@@ -5,6 +5,16 @@ human coming back after a while: what was claimed, what survived review, what
 was promoted into `research/`, what the chair needs from you. Each entry at
 most `max_digest_entry_lines` lines, linking to `rounds/NNN/` for the rest.
 
+## Cycle 3 planning -- 2026-11-29 -- rounds 141-160
+Six persona plans (`cycles/003/plan/`) merged into `cycles/003/plan.md`. All six name H-023 (child = End(T) for gate-admitted J = 0 steps) as the weakest claim for a second cycle.
+- **Questions:** (1) H-023 for monomial acyclic library steps; (2) H-032 with `refuseNonTilting` on, n = 11 and 12; (3) F-055's NO without q_S (planted pair, Nikulin audit); (4) why two nu-families (H-025, new **H-033**); (5) S-1 n = 17, H-010.
+- **Phase focus:** 1 research with partial literature (scholar 141-142); 2 research; **3 problem session on H-023** (proved / refuted / exact missing step); 4 research; 5 backlog and replication, 160 closing conference.
+- **Owed code first:** `isTiltingAtVertex` and `isMutable` refusals, toolsmith, round 141; skeptic referees against F-041 counts.
+- **Disagreements:** overnight n = 12 depth-8 run (none approved unless sizing shows it decides H-032); H-031 retirement waits for the scholar's match.
+- Progress means an H-023 F-entry or a named single missing step; failure is H-023 still resting on n <= 6.
+- Next: round 141 (ordinary).
+**Edit `cycles/003/plan.md` or `STEERING.md` if you want the cycle to go differently.**
+
 ## Cycle 2 retrospective -- 2026-11-28 -- rounds 121-140 (dispatcher)
 `cycles/002/retrospective.md` (copy: `retrospectives/004-cycle-002.md`). 20 rounds, 44 E-entries, **4 F-entries** (F-055..F-058, the first since the workshop began), 2 retractions (R-017, R-018), 5 status changes (H-015 REFUTED; H-025, H-027 CONFIRMED; H-029, H-030 SUPPORTED). Reviews: 4 accept, 38 minor, 3 major.
 - **Cost (real).** Ordinary rounds with opus personas $10.69-$20.72, mean $16.41 (about $5 on sonnet before); conferences $2.43; planning $4.90; cycle $263.

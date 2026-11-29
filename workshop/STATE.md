@@ -3,27 +3,25 @@
 Owned by the chair. Rewritten (not appended) at the end of every round, under 12 000 bytes, each thread entry under 600 characters; history lives in the E-entries and `cycles/CCC/phase-P.md`. Every persona reads this first.
 
 last_round: 140
-cycle: 3 (rounds 141-160; CYCLE.md; plan in cycles/003/plan.md once the planning step has run). Cycle 2 closed: rounds/140/proceedings.md, cycles/002/backlog.md, cycles/002/retrospective.md
-phase: none yet (planning step next)
-focus: research by default; the cycle 3 plan may give a phase or personas a focus (literature, backlog, replication, problem session; CYCLE.md). Owed code from cycles/002/backlog.md ("Carried", Code) goes in the first ordinary round.
-next_round_kind: planning
+cycle: 3 (rounds 141-160; CYCLE.md; plan in cycles/003/plan.md, written 2026-11-29). Cycle 2 closed: rounds/140/proceedings.md, cycles/002/backlog.md, cycles/002/retrospective.md
+phase: 1 (rounds 141-144)
+focus: research, with partial literature (scholar 141-142; one theorist slot; one maverick slot). Phase 3 (149-152) is a problem session on H-023; phase 5 (157-160) backlog and replication. Owed code (isTiltingAtVertex illegal-relation refusal, isMutable upstream-cycle refusal) goes first, toolsmith, round 141; never carried a third time.
+next_round_kind: ordinary
 
 ## What the project is doing now
 Tilting mutation of quivers with relations; derived equivalence of Nakayama algebras (LNAs). The search (`quivermutation/search.py`) walks mutations under a *gate* and a *Coxeter-key guard*; the guard is not a tilting test (E-147, E-151, E-332), and whether a guarded walk leaves a derived class through a J != 0 step is settled only at n = 11 (F-057); n = 12 and depth >= 8 are open. Cycle 2 retrospective: cycles/002/retrospective.md; cycle 1: cycles/001/retrospective.md; retrospective 2: retrospectives/002-rounds-045-100.md.
 
-## Cycle 3 agenda (proposed at round 140; the planning step revises it)
-1. H-023 at algebra level: End(T) vs child on E-357's 14 steps with a planted wrong-ideal control (also F-057's blocker); KY/DWZ/Oppermann hypothesis match.
-2. F-055 NO side without q_S: planted same-charpoly different-class pair; certificate for the group of 140.
-3. F-058: why two tau-orbit families (parity split first; N_16(8); N_15(7) control).
-4. T10 at n = 12 (group of 47, depth 8), E-316 depth 5, after the two small code refusals (toolsmith).
-5. H-010 proof; S-1 n = 17 h >= 4.
+## Cycle 3 agenda (cycles/003/plan.md)
+1. H-023 theorem for monomial acyclic library steps (argument, citation chain, End(T) certificate, plants); problem session in phase 3.
+2. H-032 with `refuseNonTilting` on: one walk component per SNF class at n = 11, 12?
+3. F-055 NO side without q_S (planted pair, Nikulin audit); 4. why two nu-families (H-025, H-033); 5. S-1 n = 17, H-010.
 
 ## Open threads
 Each: question · H-entry · state · last worked · owner.
 
-- **T10 · guard audit** · H-015 (R-017), H-032 · F-057. `refuseNonTilting` default OFF (decided 140; E-350: loses 93-180 in-class nodes per depth-4 walk at E-316, nothing measured cross-class). E-354, E-357: n = 11 rebuild and Hom check agree. Open: n = 12 group of 47 at depth 8, E-316 depth 5, 4 duals (overnight-sized, not approved). · 139 · toolsmith
+- **T10 · guard audit** · H-015 (R-017), H-032 · F-057. `refuseNonTilting` default OFF (decided 140; E-350: loses 93-180 in-class nodes per depth-4 walk at E-316, nothing measured cross-class). E-354, E-357: n = 11 rebuild and Hom check agree. Open: n = 12 group of 47 at depth 8, E-316 depth 5, 4 duals (overnight-sized, not approved). · 139 · toolsmith (sizing; experimentalist runs refusal-on balls, H-032)
 - **T5 / H-023 · J = 0 premise, child = End(T)** · H-023, H-031 · E-345: child ~ End(T) at 587 of 587 decided J = 0 steps (n <= 6 acyclic); E-348: 341/341 planted wrong children NO. Open: algebra-level End(T) on the 14 E-357 steps, n >= 7, cyclic children, 5 undecided, Anick (H3)(ii) UNVERIFIED, H-031 (carried). · 135 · skeptic
-- **T3/T8 · Cartan-level invariants** · H-024 (F-055), H-025 (F-058) · E-353, E-355, E-356. Open: F-055 NO side rests on q_S and the E-308/E-272 chain (Nikulin 1.13.3 UNVERIFIED); group of 140, singular S; why two nu-orbit families; m = 132 control; non-uniserial orbits. · 139 · theorist, maverick
+- **T3/T8 · Cartan-level invariants** · H-024 (F-055), H-025 (F-058) · E-353, E-355, E-356. Open: F-055 NO side rests on q_S and the E-308/E-272 chain (Nikulin 1.13.3 UNVERIFIED); group of 140, singular S; why two nu-orbit families; m = 132 control; non-uniserial orbits. · 139 · theorist, maverick. H-033 (new, cycle 3): two families, (p, r) formula pre-registered before N_16(8)
 - **T7 · H-010** · E-343: no clean interior (8,4)(10,3) cell lowers overlap; 9 capped cells, k = 5 overnight-sized; theorist proof owed. · 133 · experimentalist
 - **S-1 · vertex deletion** · H-026 (SUPPORTED, odd n only) · K0 = min(h, n-4-h) at key level (E-301, E-304, E-349); even n fails (E-307). Open: tail end, non-lone law, n = 17 h >= 4 (prediction logged). · 135 · experimentalist
 - **Closed:** T11 (H-030), T6 (H-017b), H-027 (F-056), H-029 (retired), T1, T2; **T9 long runs** parked (`OVERNIGHT.md` Menu 4).

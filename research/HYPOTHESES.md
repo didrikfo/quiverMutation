@@ -6,6 +6,13 @@ it. Status is one of `OPEN`, `SUPPORTED`, `CONFIRMED → F-nnn`, `REFUTED → R-
 
 ---
 
+## H-033 — F-058's two nu-orbit families: for non-hypersurface Fuchsian type <2,a,b], the nu-periodic indecomposables form exactly two families up to shift, with (p, r) a formula in (a, b)
+*2026-11-29* · **OPEN** *(E-355: every certified periodic-not-FCY LNA has two periodic nu-orbit families among its uniserials, slopes (p+r)/p such as 9/8 and 10/9 at N_15(3); N_16(8) = <2,3,11] untested)* · *workshop cycle 003 planning, maverick*
+
+**Claim:** for an LNA whose singularity category is of Fuchsian type <2,a,b] that is not a hypersurface (LMR 2112.15587 Thm 6.3(3)), the nu-periodic indecomposables of D^b (not only uniserials) form exactly two nu-orbit families up to shift, with (p, r) given by a formula in (a, b) to be written before N_16(8) is run. **Falsifiable:** N_16(8) misses the pre-registered (p, r), shows one or three families, or a non-uniserial periodic object lies in a third family; N_15(7) should give one family. Bears on H-025 / F-058's open point "why two families". Speculation level: idea (two-family count tested on small cases).
+
+---
+
 ## H-032 — Inside a Coxeter key group, walk-connected iff Phi-equivariantly Z-congruent Cartan forms (n <= 12; converse of H-024; proposed cycle 2 planning)
 *2026-11-07* · **OPEN, narrowed at rounds 124, 125, 129: the 'walk-connected' side fails for key-guarded walks with a J != 0 step, F/R (E-318, E-323, R-017) and pure F at n = 11 (E-332); no F-only crossing at n = 12 depth 5 (E-331) or n <= 10 (E-321); written up as F-057 at round 132** *(first case: the singular n = 12 key group of 47, split 14 + 33 by SNF(S), E-314; n = 9 F-010 group split 18 + 18 by q_S, E-306)* · *workshop cycle 002 planning, maverick*
 
