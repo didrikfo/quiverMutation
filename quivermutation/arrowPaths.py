@@ -112,6 +112,21 @@ def hasOrientedCycle(quiver):
     return not nx.is_directed_acyclic_graph(quiver)
 
 
+def hasCycleUpstream(quiver, vertex):
+    """Whether some vertex on an oriented cycle (or a loop) has a path to `vertex`.
+
+    `vertex` on a cycle counts.  Exactly then a path *into* `vertex` can revisit
+    a vertex, so the vertex-simple enumeration of `allPathsBetween` misses paths
+    into it (research E-329, R-018; E-338 (c)).  The whole-quiver test first:
+    the gate asks this at every vertex of every acyclic walk node, and the
+    subgraph view costs about five times as much (round 141).
+    """
+    if not hasOrientedCycle(quiver):
+        return False
+    above = nx.ancestors(quiver, vertex) | {vertex}
+    return hasOrientedCycle(quiver.subgraph(above))
+
+
 def warnIfCyclic(quiver, caller, stacklevel = 3):
     """Warn (never raise) when `quiver` has an oriented cycle or a loop.
 

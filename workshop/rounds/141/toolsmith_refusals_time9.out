@@ -1,0 +1,2 @@
+[TIME n=9] gate: 12870 calls; OLD 7.07/6.90 s, NEW 7.01/7.20 s; answers identical True
+[TIME n=9] tilt: 12870 calls; OLD 6.96/7.34 s, NEW 7.92/7.72 s; answers identical True

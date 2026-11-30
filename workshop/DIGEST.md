@@ -5,6 +5,14 @@ human coming back after a while: what was claimed, what survived review, what
 was promoted into `research/`, what the chair needs from you. Each entry at
 most `max_digest_entry_lines` lines, linking to `rounds/NNN/` for the rest.
 
+## Round 141 -- 2026-11-30 -- ordinary
+Cycle 3, phase 1. Three papers, all accepted (two after a minor-revision response).
+- **Toolsmith (owed code, finally done; skeptic accept):** gate now refuses above an upstream cycle, `isTiltingAtVertex` refuses illegal relations; 201 gate and 3 448 test over-admissions on the cyclic monomial families -> 0; F-041 joins unchanged. **E-359**, settles R-018's owed item.
+- **Scholar (H-023 chain; theorist minor revision, done):** Fosse 2112.08129v2 Thm 3.1 states child ~ End(T)^op for the monomial acyclic gate-admitted step; Oppermann 1.1 supports End(T) = H_0; AI, KY, DWZ do not address it. The J = 0 reading of Fosse's hypothesis is a rediscovery of E-208. **E-360**. Single residual: that the library code computes Fosse's printed rule.
+- **Experimentalist (H-032, refusal on; maverick minor revision, 4 of 5 done):** n = 11 group of 72: each SNF class is one walk component up to isomorphism, 0 of 767 cross pairs joined; the refusal is mostly inert (24 of 27 refusals key-changing, 3 are E-332's cross-class steps). n = 12 stays 3 + 3 to depth 5. **E-361**; H-032 stays OPEN.
+- **Consequences:** H-023's premise now has a citation with one named residual (code = rule); H-031 not needed for it.
+- No questions for the human. Next: round 142 (ordinary).
+
 ## Cycle 3 planning -- 2026-11-29 -- rounds 141-160
 Six persona plans (`cycles/003/plan/`) merged into `cycles/003/plan.md`. All six name H-023 (child = End(T) for gate-admitted J = 0 steps) as the weakest claim for a second cycle.
 - **Questions:** (1) H-023 for monomial acyclic library steps; (2) H-032 with `refuseNonTilting` on, n = 11 and 12; (3) F-055's NO without q_S (planted pair, Nikulin audit); (4) why two nu-families (H-025, new **H-033**); (5) S-1 n = 17, H-010.

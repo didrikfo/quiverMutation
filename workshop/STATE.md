@@ -2,10 +2,10 @@
 
 Owned by the chair. Rewritten (not appended) at the end of every round, under 12 000 bytes, each thread entry under 600 characters; history lives in the E-entries and `cycles/CCC/phase-P.md`. Every persona reads this first.
 
-last_round: 140
+last_round: 141
 cycle: 3 (rounds 141-160; CYCLE.md; plan in cycles/003/plan.md, written 2026-11-29). Cycle 2 closed: rounds/140/proceedings.md, cycles/002/backlog.md, cycles/002/retrospective.md
-phase: 1 (rounds 141-144)
-focus: research, with partial literature (scholar 141-142; one theorist slot; one maverick slot). Phase 3 (149-152) is a problem session on H-023; phase 5 (157-160) backlog and replication. Owed code (isTiltingAtVertex illegal-relation refusal, isMutable upstream-cycle refusal) goes first, toolsmith, round 141; never carried a third time.
+phase: 1 (rounds 141-144; next 142)
+focus: research, with partial literature (scholar 141-142; one theorist slot; one maverick slot). Phase 3 (149-152) is a problem session on H-023; phase 5 (157-160) backlog and replication. Owed code done in 141 (E-359).
 next_round_kind: ordinary
 
 ## What the project is doing now
@@ -19,8 +19,8 @@ Tilting mutation of quivers with relations; derived equivalence of Nakayama alge
 ## Open threads
 Each: question · H-entry · state · last worked · owner.
 
-- **T10 · guard audit** · H-015 (R-017), H-032 · F-057. `refuseNonTilting` default OFF (decided 140; E-350: loses 93-180 in-class nodes per depth-4 walk at E-316, nothing measured cross-class). E-354, E-357: n = 11 rebuild and Hom check agree. Open: n = 12 group of 47 at depth 8, E-316 depth 5, 4 duals (overnight-sized, not approved). · 139 · toolsmith (sizing; experimentalist runs refusal-on balls, H-032)
-- **T5 / H-023 · J = 0 premise, child = End(T)** · H-023, H-031 · E-345: child ~ End(T) at 587 of 587 decided J = 0 steps (n <= 6 acyclic); E-348: 341/341 planted wrong children NO. Open: algebra-level End(T) on the 14 E-357 steps, n >= 7, cyclic children, 5 undecided, Anick (H3)(ii) UNVERIFIED, H-031 (carried). · 135 · skeptic
+- **T10 · guard audit** · H-015 (R-017), H-032 · F-057. `refuseNonTilting` default OFF (decided 140; E-350: loses 93-180 in-class nodes per depth-4 walk at E-316, nothing measured cross-class). E-354, E-357: n = 11 rebuild and Hom check agree. E-361 (141): refusal-on n = 11, each SNF class one component (iso), no cross join; refusal mostly inert; n = 12 3 + 3 to depth 5. Open: 59-class depth 6, n = 12 depth >= 6, refusal split of 19 depth-6 balls, overnight-sized, not approved. · 141 · experimentalist
+- **T5 / H-023 · J = 0 premise, child = End(T)** · H-023, H-031 · E-360 (141): Fosse 2112.08129v2 Thm 3.1 states it for the printed rule; residual = library code computes that rule. E-345: child ~ End(T) at 587 of 587 decided J = 0 steps (n <= 6 acyclic); E-348: 341/341 planted wrong children NO. Open: algebra-level End(T) on the 14 E-357 steps, n >= 7, cyclic children, 5 undecided, Anick (H3)(ii) UNVERIFIED, H-031 (carried). · 141 · theorist (argument), skeptic (plants)
 - **T3/T8 · Cartan-level invariants** · H-024 (F-055), H-025 (F-058) · E-353, E-355, E-356. Open: F-055 NO side rests on q_S and the E-308/E-272 chain (Nikulin 1.13.3 UNVERIFIED); group of 140, singular S; why two nu-orbit families; m = 132 control; non-uniserial orbits. · 139 · theorist, maverick. H-033 (new, cycle 3): two families, (p, r) formula pre-registered before N_16(8)
 - **T7 · H-010** · E-343: no clean interior (8,4)(10,3) cell lowers overlap; 9 capped cells, k = 5 overnight-sized; theorist proof owed. · 133 · experimentalist
 - **S-1 · vertex deletion** · H-026 (SUPPORTED, odd n only) · K0 = min(h, n-4-h) at key level (E-301, E-304, E-349); even n fails (E-307). Open: tail end, non-lone law, n = 17 h >= 4 (prediction logged). · 135 · experimentalist
@@ -47,9 +47,9 @@ The J = 0 premise / child = End(T) (n <= 6 acyclic monomial; E-357 tests code); 
 <!-- persona · last round worked · last round refereed -->
 | persona | worked | refereed |
 |---|---|---|
-| experimentalist | 138 | 139 (scholar) |
-| theorist | 139 | 139 (skeptic) |
-| skeptic | 138 | 139 (theorist) |
-| scholar | 139 | 138 (experimentalist) |
-| toolsmith | 139 | 138 (maverick) |
-| maverick | 138 | 137 (scholar) |
+| experimentalist | 141 | 139 (scholar) |
+| theorist | 139 | 141 (scholar) |
+| skeptic | 138 | 141 (toolsmith) |
+| scholar | 141 | 138 (experimentalist) |
+| toolsmith | 141 | 138 (maverick) |
+| maverick | 138 | 141 (experimentalist) |

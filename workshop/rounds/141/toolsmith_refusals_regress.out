@@ -1,0 +1,4 @@
+R2 E-318: gate True, key kept True, tilting False, SNF tail (1, 2, 4) -> (1, 2, 2); depth-1 walk reaches child: off True, on False -> PASS
+R3 E-323: gate True, key kept True, tilting False, SNF tail (1, 1, 20) -> (1, 1, 12); depth-1 walk reaches child: off True, on False -> PASS
+R4 seed 514 v5 F: gate True, Hom-tilting False, library isTiltingAtVertex False -> PASS
+R4 seed 3277 v3 R: gate True, Hom-tilting False, library isTiltingAtVertex False -> PASS

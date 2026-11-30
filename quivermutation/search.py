@@ -334,15 +334,18 @@ def mutationSearchDepthFirst(pathAlg, depth, mutationVertices = None, quiverName
     start's is not taken.  `baseKey` carries the start's key down the recursion
     and is computed here when the caller does not supply it.
 
-    What it does *not* do: an equal key is necessary for a derived equivalence,
-    not sufficient (E-147, E-151), so a key-kept step could still leave the
-    derived class.  One does (E-318, R-017: at n = 11 a key-kept J != 0
-    step changes SNF(S)); no recorded LNA-to-LNA merge uses one (E-321).  13 key-kept
-    steps examined at n = 7, class 1 are joined by derived-equivalence chains
-    (E-300), but "generation assumed", and 12 of the 13 chains are E-297's,
-    not re-verified there; this is not a proof of equivalence.  A J != 0
-    step is a derived equivalence only if the mutation is still tilting
-    (E-308).  Nothing here proves the walk stays in one class.
+    What it does *not* do: **the guard is not a tilting test.**  An equal key
+    is necessary for a derived equivalence, not sufficient (E-147, E-151), so a
+    key-kept step can leave the derived class, and walks with these defaults
+    do: at n = 11 a key-kept J != 0 step changes SNF(S) (E-318, R-017), and a
+    pure-F walk of this function crosses classes at depth 6 (E-332); at n = 12
+    an F/R walk joins two inequivalent LNAs (E-323; F-057).  No recorded
+    library LNA-to-LNA merge uses such a step (E-321).  A J != 0 step is not
+    a tilting mutation (Ladkani 2.3(c)), so it witnesses nothing, even where
+    its two ends happen to be derived equivalent (E-300: 13 key-kept steps at
+    n = 7, class 1 joined by chains, "generation assumed").  Nothing here
+    proves the walk stays in one class; `refuseNonTilting` is the per-step
+    test.
     The guard is also **inert on cyclic input**: the key is None for a quiver
     with an oriented cycle, the guard is then switched off at the start (or the
     step let through), and the search does not descend from a cyclic node
@@ -375,7 +378,11 @@ def mutationSearchDepthFirst(pathAlg, depth, mutationVertices = None, quiverName
     key-kept and still changes SNF(C + C^T).  A J = 0 step is a tilting
     mutation, hence a derived equivalence (Ladkani), so with the option every
     step taken is one, up to the correctness of the procedure's output
-    (H-023).  Off, the walk is unchanged.  E-321: the recorded n <= 10
+    (H-023).  That reading of `isTiltingAtVertex` is proved for acyclic nodes
+    with legal relations (E-351), which are the only nodes the walk expands
+    (cyclic nodes are not expanded, illegal children are discarded); elsewhere
+    the test refuses (round 141).  Off (the default, decided round 140; E-350:
+    it removes in-class nodes at n = 9), the walk is unchanged.  E-321: the recorded n <= 10
     LNA-to-LNA merges and their depth-3 balls hold no key-kept J != 0 step,
     so the option would remove none of them.
     """
@@ -592,11 +599,14 @@ def linesReachedFrom(pathAlg, depth, alsoDual = True, deeperWhen = None, refuseN
 
     That last step used to be justified here by "every step of the procedure is a
     tilting mutation", which is true of the procedure and was **not** true of the
-    walk this function performs -- R-012.  It holds now because
-    `mutationSearchDepthFirst` guards every step on the Coxeter polynomial as
-    well as on admissibility (F-038).  What the guard gives is still a necessary
-    condition rather than a proof; H-015 is whether it is also sufficient, and a
-    link that matters is worth replaying and checking rather than trusting.
+    walk this function performs -- R-012.  It does **not** hold by default
+    either: `mutationSearchDepthFirst` guards every step on the Coxeter
+    polynomial as well as on admissibility (F-038), but the guard is a necessary
+    condition, not a tilting test, and a guarded walk does leave its class (H-015
+    refuted in its step reading, R-017; E-318, E-332, F-057).  With
+    `refuseNonTilting = True` every step is J = 0, hence tilting, so a path is a
+    witness up to H-023.  A link found with the default is a lead: replay it and
+    check every step (`mutation.isTiltingAtVertex`) before trusting it.
 
     With `alsoDual`, the search is run from the opposite algebra as well, whose
     lines are read back through the dual.  Two algebras are derived equivalent

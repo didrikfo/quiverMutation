@@ -1,0 +1,2 @@
+[ORBITS n=8] 429 LNAs, 29 orbits, 10 F-041 pairs; fired: {} (0 s)
+[F-041 n=8] pairs 10 of 10: joined off 10, on 10; fired: {'upstream checks': 13544, 'upstream TRUE': 0, 'tilt calls': 3120, 'tilt False': 0} (40 s)

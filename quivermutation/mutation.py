@@ -74,7 +74,9 @@ def mutationIsPossibleAtVertex(pathAlg, vertex, allowParallelArrows = True):
     algebra, and the paper says it is in general not equivalent to a condition
     on the quiver.  A rewrite performed on the strength of this can still fail
     to be a derived equivalence (research R-005), so a caller that cares about
-    the class wants more than this alone.
+    the class wants more than this alone.  It also refuses (False) when an
+    oriented cycle lies upstream of `vertex`, which it cannot decide (round
+    141; E-329, R-018; see `procedure.isMutable`).
 
     `allowParallelArrows = False` restores the refusal of any vertex of a quiver
     with parallel arrows anywhere, which is what the gate did while a path was a
@@ -96,18 +98,33 @@ def isTiltingAtVertex(pathAlg, vertex):
     so it is not a derived equivalence.  Linear algebra over the rationals, on
     the arrow relations, so parallel arrows and coefficients are respected.
 
-    Acyclic quivers only: on a quiver with an oriented cycle the candidate
-    paths are vertex-simple but the ideal basis is not, so the count can be
-    wrong (workshop round 127, toolsmith: 1 <-> 2 with the 2-cycle killed at 1,
-    1 -> 3 -> 4 with (1 3 4) = 0, mutated at 3, returns True; the answer is
-    False, as the gate says).  It warns
-    (`CyclicQuiverWarning`) there and returns the same value as before.
+    **Refusals** (return False, as the gate refuses; round 141).  False means
+    "not certified tilting": either J != 0, or one of two cases this code
+    cannot decide, where it used to return True wrongly:
+
+    - a relation with `arrowPaths.isIllegalRelation` True (not one source and
+      one target, or a path revisiting a vertex): E-351's abd + cd on
+      1->2->3->5, 4->3 returned True at 3 where Hom says not tilting;
+    - an oriented cycle (or loop) with a path to `vertex`
+      (`arrowPaths.hasCycleUpstream`): the paths into `vertex` are counted
+      vertex-simple, so a non-simple one is missed (round 127: 1 <-> 2 with
+      (1 2 1) = 0, 1 -> 3 -> 4 with (1 3 4) = 0, at 3, returned True; E-329's
+      bag, a:4>5 b:5>4 g:5>1 x1:1>2 with ab, bagx1, at 1; R-018).
+
+    A cycle elsewhere (not upstream) is not refused; there the function still
+    warns (`CyclicQuiverWarning`) and is proved for acyclic quivers only
+    (E-351).  The search calls this only on acyclic nodes, where neither
+    refusal can come from a cycle.
     """
     from fractions import Fraction
     from . import arrowPaths as ap
     quiver = pathAlg.quiver
     ap.warnIfCyclic(quiver, "mutation.isTiltingAtVertex")
     relations = procedure.relationsFrom(pathAlg)
+    if any(ap.isIllegalRelation(quiver, r) for r in relations):
+        return False
+    if ap.hasCycleUpstream(quiver, vertex):
+        return False
     outArrows = ap.arrowsOutOf(quiver, vertex)
     for i in quiver.nodes:
         if i == vertex:

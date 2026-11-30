@@ -1,0 +1,6 @@
+[SWEEP n=4 arrows<=5 rel length<=4, all (side, vertex) with an out-arrow] (4 s)
+  down/illegal       {'inst': 263, 'exact True': 229, 'OLD gate over-admits': 0, 'NEW gate over-admits': 0, 'OLD gate under': 0, 'NEW gate refuses exact-True': 0, 'OLD tilt over': 0, 'NEW tilt over': 0, 'OLD tilt under': 0, 'NEW tilt refuses exact-True': 229}
+  elsewhere/illegal  {'inst': 11, 'exact True': 11, 'OLD gate over-admits': 0, 'NEW gate over-admits': 0, 'OLD gate under': 0, 'NEW gate refuses exact-True': 0, 'OLD tilt over': 0, 'NEW tilt over': 0, 'OLD tilt under': 0, 'NEW tilt refuses exact-True': 11}
+  up/illegal         {'inst': 126, 'exact True': 36, 'OLD gate over-admits': 8, 'NEW gate over-admits': 0, 'OLD gate under': 0, 'NEW gate refuses exact-True': 36, 'OLD tilt over': 90, 'NEW tilt over': 0, 'OLD tilt under': 0, 'NEW tilt refuses exact-True': 36}
+  updown/illegal     {'inst': 548, 'exact True': 275, 'OLD gate over-admits': 0, 'NEW gate over-admits': 0, 'OLD gate under': 0, 'NEW gate refuses exact-True': 275, 'OLD tilt over': 273, 'NEW tilt over': 0, 'OLD tilt under': 0, 'NEW tilt refuses exact-True': 275}
+  NEW gate over-admissions left: 0 [] | NEW tilt over-admissions left: 0

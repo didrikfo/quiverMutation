@@ -133,7 +133,7 @@ def toPathAlgebra(quiver, relations):
 
 # -- admissibility ---------------------------------------------------------
 
-def isMutable(quiver, relations, vertex, allowParallelArrows = True):
+def isMutable(quiver, relations, vertex, allowParallelArrows = True, allowCycleAbove = False):
     """Whether the procedure may be applied at `vertex`.  The search's gate.
 
     The paper's theorem names two cases where mutation is impossible: no arrow
@@ -167,9 +167,21 @@ def isMutable(quiver, relations, vertex, allowParallelArrows = True):
     gate, so the two together are that test alone (research E-080, E-327;
     workshop round 137).  Both assume each relation has one source and one
     target (`arrowPaths.isIllegalRelation` False): with the non-uniform
-    relation abd + cd on 1->2->3->5, 4->3, both say yes at 3, and with the
-    same ideal split as abd, cd both say no.  Coefficients are rationals: a residue mod p such as
+    relation abd + cd on 1->2->3->5, 4->3, this gate says yes at 3 (the
+    tilting test now refuses, round 141), and with the same ideal split as
+    abd, cd both say no.  Coefficients are rationals: a residue mod p such as
     32002 for -1 is a different algebra (research E-312, R-016).
+
+    **A cycle upstream of the vertex is refused** (returns False, like the other
+    refusals here; workshop round 141).  The paths into the vertex are enumerated
+    vertex-simple, so when a vertex on an oriented cycle has a path to `vertex`
+    a non-simple nonzero path into it is never looked at, and the old gate
+    admitted steps the exact gate refuses (research E-329: a:4>5, b:5>4, g:5>1,
+    x1:1>2, x2:2>3 with ab, bagx1 at 1 -- the path bag dies against x1; R-018).
+    So False here means "ruled out *or* not decided by this code", not "the
+    theorem forbids it".  The search never expands a cyclic node (search.py),
+    so its walks do not meet this refusal.  `allowCycleAbove = True` restores
+    the old answer, for measuring only.
     """
     if quiver.has_edge(vertex, vertex):
         return False
@@ -177,6 +189,8 @@ def isMutable(quiver, relations, vertex, allowParallelArrows = True):
     if not outArrows:
         return False
     if not allowParallelArrows and ap.hasParallelArrows(quiver):
+        return False
+    if not allowCycleAbove and ap.hasCycleUpstream(quiver, vertex):
         return False
 
     for sourceVertex in quiver.nodes:

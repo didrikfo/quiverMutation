@@ -1,0 +1,6 @@
+[GLUE nL<=6 long, all (side, vertex)] (18 s)
+  down/illegal       {'inst': 2975, 'exact True': 2342, 'OLD gate over-admits': 0, 'NEW gate over-admits': 0, 'OLD gate under': 0, 'NEW gate refuses exact-True': 0, 'OLD tilt over': 0, 'NEW tilt over': 0, 'OLD tilt under': 0, 'NEW tilt refuses exact-True': 2342}
+  elsewhere/illegal  {'inst': 1562, 'exact True': 1041, 'OLD gate over-admits': 0, 'NEW gate over-admits': 0, 'OLD gate under': 0, 'NEW gate refuses exact-True': 0, 'OLD tilt over': 0, 'NEW tilt over': 0, 'OLD tilt under': 0, 'NEW tilt refuses exact-True': 1041}
+  up/illegal         {'inst': 2271, 'exact True': 815, 'OLD gate over-admits': 175, 'NEW gate over-admits': 0, 'OLD gate under': 0, 'NEW gate refuses exact-True': 815, 'OLD tilt over': 485, 'NEW tilt over': 0, 'OLD tilt under': 0, 'NEW tilt refuses exact-True': 815}
+  updown/illegal     {'inst': 2816, 'exact True': 1462, 'OLD gate over-admits': 0, 'NEW gate over-admits': 0, 'OLD gate under': 0, 'NEW gate refuses exact-True': 1462, 'OLD tilt over': 1354, 'NEW tilt over': 0, 'OLD tilt under': 0, 'NEW tilt refuses exact-True': 1462}
+  NEW gate over-admissions left: 0 [] | NEW tilt over-admissions left: 0

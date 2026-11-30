@@ -1,0 +1,23 @@
+plant (a) iso        crossJoins 1 [['003033030', '030033030', 'lna']] crossNodes 0 joins {'lnaHit': 62, 'isoChecked': 5, 'isoMeet': 5}
+plant (a) --labelled crossJoins 1 [['003033030', '030033030', 'lna']] crossNodes 0 joins {'lnaHit': 62}
+plant (b) iso        crossJoins 1 [['030033030', '500033030', 'iso']] crossNodes 1 joins {'lnaHit': 61, 'isoChecked': 6, 'isoMeet': 6}
+plant (b) --labelled crossJoins 0 [] crossNodes 1 joins {'lnaHit': 61}
+003033030(root, node depth 4)  ~  500033030(root, node depth 2): relabelled key equal: True; 7 vertices moved; bijection [(1, 3), (2, 4), (3, 5), (4, 2), (5, 1), (6, 6), (7, 7), (8, 8), (9, 11), (10, 10), (11, 9)]
+302330400(dual, node depth 4)  ~  303400330(root, node depth 4): relabelled key equal: True; 8 vertices moved; bijection [(1, 1), (2, 2), (3, 3), (4, 5), (5, 8), (6, 9), (7, 10), (8, 6), (9, 7), (10, 11), (11, 4)]
+302440030(dual, node depth 2)  ~  303304400(root, node depth 4): relabelled key equal: True; 8 vertices moved; bijection [(1, 1), (2, 2), (3, 3), (4, 5), (5, 7), (6, 8), (7, 9), (8, 10), (9, 6), (10, 11), (11, 4)]
+303303000(root, node depth 2)  ~  303305000(root, node depth 4): relabelled key equal: True; 5 vertices moved; bijection [(1, 1), (2, 2), (3, 3), (4, 4), (5, 5), (6, 6), (7, 11), (8, 10), (9, 7), (10, 8), (11, 9)]
+303500030(root, node depth 2)  ~  305003030(root, node depth 4): relabelled key equal: True; 7 vertices moved; bijection [(1, 1), (2, 2), (3, 3), (4, 8), (5, 7), (6, 4), (7, 5), (8, 6), (9, 11), (10, 10), (11, 9)]
+304400230(root, node depth 2)  ~  440033030(dual, node depth 4): relabelled key equal: True; 8 vertices moved; bijection [(1, 8), (2, 1), (3, 6), (4, 2), (5, 3), (6, 4), (7, 5), (8, 7), (9, 9), (10, 10), (11, 11)]
+shown 6
+003033030(root, node depth 6)  ~  500033030(root, node depth 4): relabelled key equal: True; 7 vertices moved; bijection [(1, 3), (2, 4), (3, 5), (4, 2), (5, 1), (6, 6), (7, 7), (8, 8), (9, 11), (10, 10), (11, 9)]
+303303000(root, node depth 4)  ~  303305000(root, node depth 6): relabelled key equal: True; 5 vertices moved; bijection [(1, 1), (2, 2), (3, 3), (4, 4), (5, 5), (6, 6), (7, 11), (8, 10), (9, 7), (10, 8), (11, 9)]
+303305000(root, node depth 6)  ~  305500030(root, node depth 7): relabelled key equal: True; 8 vertices moved; bijection [(1, 1), (2, 2), (3, 3), (4, 11), (5, 7), (6, 9), (7, 8), (8, 10), (9, 5), (10, 4), (11, 6)]
+303305000(root, node depth 5)  ~  303500030(root, node depth 6): relabelled key equal: True; 3 vertices moved; bijection [(1, 1), (2, 2), (3, 3), (4, 9), (5, 5), (6, 6), (7, 7), (8, 8), (9, 11), (10, 10), (11, 4)]
+303500030(root, node depth 4)  ~  305003030(root, node depth 6): relabelled key equal: True; 5 vertices moved; bijection [(1, 1), (2, 2), (3, 3), (4, 8), (5, 7), (6, 4), (7, 5), (8, 6), (9, 9), (10, 10), (11, 11)]
+305003030(root, node depth 5)  ~  500033030(root, node depth 6): relabelled key equal: True; 3 vertices moved; bijection [(1, 6), (2, 2), (3, 3), (4, 4), (5, 5), (6, 8), (7, 7), (8, 1), (9, 9), (10, 10), (11, 11)]
+shown 6
+# spot check on the edited working tree (md5 c1648e2e9e) vs frozen 10c966ac (9e563de793)
+{"n": 11, "name": "003033030", "side": "root", "D": 4, "flag": "on", "nodes": 252, "cross": 0, "noKey": 0, "visits": 465, "lnaHits": [], "nonTiltingCalls": 0, "secs": 13.3, "md5": "c1648e2e9e"}
+{"n": 11, "name": "305500030", "side": "root", "D": 4, "flag": "on", "nodes": 295, "cross": 0, "noKey": 0, "visits": 553, "lnaHits": [], "nonTiltingCalls": 0, "secs": 14.9, "md5": "c1648e2e9e"}
+{"n": 11, "name": "030033030", "side": "root", "D": 4, "flag": "on", "nodes": 284, "cross": 0, "noKey": 0, "visits": 538, "lnaHits": ["030330030", "030330330"], "nonTiltingCalls": 0, "secs": 14.8, "md5": "c1648e2e9e"}
+{"n": 11, "name": "500033030", "side": "root", "D": 6, "flag": "on", "nodes": 2376, "cross": 0, "noKey": 0, "visits": 4772, "lnaHits": [], "nonTiltingCalls": 3, "secs": 141.8, "md5": "c1648e2e9e"}
