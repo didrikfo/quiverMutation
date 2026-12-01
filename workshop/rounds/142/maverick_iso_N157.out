@@ -1,0 +1,7 @@
+REL 7777777700000 n 15 P 2147483647 m 14
+controls: uniserial stalks accepted 84 of 84; decomposable [a,c]+[c+1,e] rejected 224 of 224
+dimension-vector stalk hits (returns and links) 648; isomorphic to the uniserial 648; not 0 [] 4s
+
+real	0m4.831s
+user	0m4.783s
+sys	0m0.016s

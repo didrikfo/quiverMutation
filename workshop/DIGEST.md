@@ -5,6 +5,14 @@ human coming back after a while: what was claimed, what survived review, what
 was promoted into `research/`, what the chair needs from you. Each entry at
 most `max_digest_entry_lines` lines, linking to `rounds/NNN/` for the rest.
 
+## Round 142 -- 2026-12-01 -- ordinary
+Cycle 3, phase 1. Three papers on H-033 (two nu-families); all minor revision, all required items done, all accepted.
+- **Theorist (skeptic):** for complete-intersection Fuchsian type the two shift families are tau^{d_i} ~ [2], d_i the relation degrees (16,18), (11,12), (10,12); a theorem given one unverified step (W). A K0 argument shows **N_16(8) = <2,3,11] has no periodic object with nonzero class and is not a CI**, so it cannot test H-033. The (p, r) rule from K0 periods is post-hoc, not a pre-registration. **E-364.**
+- **Maverick (experimentalist):** N_14(5) has 2 shift families but **3 + 1 nu-orbits**, N_15(8) 2 + 1: E-355's "one orbit per family" fails; control N_15(7) one family (7,1). Orbits distinct by an independent K0 check. **E-362.**
+- **Scholar (toolsmith):** CDIM has no Nakayama result, LMR Sec 3-4 no (p, r) formula; degrees match 5 of 5 but equal "two largest cyclotomic indices" (no separation); LMR Thm 6.3(3) itself wrongly lists (2,3,11) as a CI. **E-363.**
+- **Consequences:** H-033's test case N_16(8) and "one orbit per family" are void (status line and claim updated); literature summary of 2112.15587 annotated.
+- No questions for the human; no overnight run. Next: round 143 (ordinary), 144 conference.
+
 ## Round 141 -- 2026-11-30 -- ordinary
 Cycle 3, phase 1. Three papers, all accepted (two after a minor-revision response).
 - **Toolsmith (owed code, finally done; skeptic accept):** gate now refuses above an upstream cycle, `isTiltingAtVertex` refuses illegal relations; 201 gate and 3 448 test over-admissions on the cyclic monomial families -> 0; F-041 joins unchanged. **E-359**, settles R-018's owed item.

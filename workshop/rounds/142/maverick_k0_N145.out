@@ -1,0 +1,6 @@
+C C^-T within-orbit all reachable: True cross matrix: [[True, False, False, False], [False, True, False, False], [False, False, True, False], [False, False, False, True]]
+C^T C^-1 within-orbit all reachable: True cross matrix: [[True, False, False, False], [False, True, False, False], [False, False, True, False], [False, False, False, True]]
+
+real	0m1.407s
+user	0m1.373s
+sys	0m0.032s

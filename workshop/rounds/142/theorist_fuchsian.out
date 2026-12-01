@@ -1,0 +1,90 @@
+== Fuchsian rings R(p1,p2,p3) = (+) S_{n w}: generator degrees, minimal relation degrees (<= 30) ==
+(2, 3, 7) gens [6, 14, 21] relations [] sum d - sum g = -41 | no relation <= 30
+(2, 3, 8) gens [6, 8, 15] relations [30] sum d - sum g = 1 | hypersurface
+(2, 3, 9) gens [6, 8, 9] relations [24] sum d - sum g = 1 | hypersurface
+(2, 4, 5) gens [4, 10, 15] relations [30] sum d - sum g = 1 | hypersurface
+(2, 3, 10) gens [6, 8, 9, 10] relations [16, 18] sum d - sum g = 1 | CI codim 2
+(2, 4, 8) gens [4, 6, 7, 8] relations [12, 14] sum d - sum g = 1 | CI codim 2
+(2, 5, 7) gens [4, 5, 6, 7] relations [11, 12] sum d - sum g = 1 | CI codim 2
+(2, 6, 6) gens [4, 5, 6, 6] relations [10, 12] sum d - sum g = 1 | CI codim 2
+(3, 3, 7) gens [3, 5, 6, 7] relations [10, 12] sum d - sum g = 1 | CI codim 2
+(3, 4, 6) gens [3, 4, 5, 6] relations [9, 10] sum d - sum g = 1 | CI codim 2
+(3, 5, 5) gens [3, 4, 5, 5] relations [8, 10] sum d - sum g = 1 | CI codim 2
+(4, 4, 5) gens [3, 4, 4, 5] relations [8, 9] sum d - sum g = 1 | CI codim 2
+(2, 3, 11) gens [6, 8, 9, 10, 11] relations [16, 17, 18, 19, 20] sum d - sum g = 46 | NOT CI: emb.dim 5, 5 relations <= 30
+(2, 3, 12) gens [6, 8, 9, 10, 11, 12] relations [16, 17, 18, 18, 19, 20, 20, 21, 22] sum d - sum g = 115 | NOT CI: emb.dim 6, 9 relations <= 30
+(2, 4, 9) gens [4, 6, 7, 8, 9] relations [12, 13, 14, 15, 16] sum d - sum g = 36 | NOT CI: emb.dim 5, 5 relations <= 30
+(2, 5, 8) gens [4, 5, 6, 7, 8] relations [11, 12, 12, 13, 14] sum d - sum g = 32 | NOT CI: emb.dim 5, 5 relations <= 30
+== Coxeter polynomials (Phi = -C^T C^-1), maximal cyclotomic indices ==
+050404400 n=11 ? {2: 1, 4: 1, 12: 1, 8: 1} order 24 maximal [8, 12]
+040404000 n=11 ? {2: 1, 8: 1, 18: 1} order 72 maximal [8, 18]
+45050400 n=10 ? {12: 1, 7: 1} order 84 maximal [7, 12]
+444444444400 n=14 <2,5,7] {12: 1, 11: 1} order 132 maximal [11, 12]
+666666660000 n=14 <2,5,7] {12: 1, 11: 1} order 132 maximal [11, 12]
+3333333333330 n=15 <2,3,10] {2: 1, 18: 1, 16: 1} order 144 maximal [16, 18]
+8888888000000 n=15 <2,3,10] {2: 1, 18: 1, 16: 1} order 144 maximal [16, 18]
+555555555000 n=14 <2,6,6] {2: 2, 6: 1, 3: 1, 10: 1, 12: 1} order 60 maximal [10, 12]
+444444400 n=11 <2,4,5] hyp {2: 1, 6: 1, 30: 1} order 30 maximal [30]
+333333333330 n=14 <2,3,9] hyp {3: 1, 12: 1, 24: 1} order 24 maximal [24]
+88888888000000 n=16 <2,3,11] {'x**16 + x**15 - x**13 - x**12 + x**10 + x**9 + x**8 + x**7 + x**6 - x**4 - x**3 + x + 1': 1} order None maximal []
+7777777700000 n=15 ? {2: 3, 14: 2} order 14 maximal [14]
+== K0 shadow: least p with tau^p [U] = (-1)^r [U] over uniserials U (p <= 400) ==
+-- class of tau = -C C^-T
+050404400 uniserials 43 K0 (p0, r mod 2) histogram {(24, 0): 38, (6, 1): 1, (8, 0): 4} | recorded compatible ['(8,2):4', '(6,1):1'] | wrong []
+040404000 uniserials 42 K0 (p0, r mod 2) histogram {(4, 1): 2, (72, 0): 36, (9, 1): 4} | recorded compatible ['(9,1):4', '(4,1):2'] | wrong []
+45050400 uniserials 39 K0 (p0, r mod 2) histogram {(6, 1): 3, (7, 0): 3, (84, 0): 33} | recorded compatible ['(7,2):3', '(6,1):3'] | wrong ['(7,1):0', '(6,2):0']
+444444444400 uniserials 50 K0 (p0, r mod 2) histogram {(11, 0): 7, (132, 0): 41, (6, 1): 2} | recorded compatible ['(11,2):7', '(6,1):2'] | wrong ['(11,1):0', '(6,2):0', '(12,1):0']
+666666660000 uniserials 69 K0 (p0, r mod 2) histogram {(11, 0): 7, (132, 0): 59, (6, 1): 3} | recorded compatible ['(11,2):7', '(6,1):3'] | wrong []
+3333333333330 uniserials 42 K0 (p0, r mod 2) histogram {(144, 0): 32, (8, 1): 8, (9, 1): 2} | recorded compatible ['(8,1):8', '(9,1):2'] | wrong ['(8,2):0', '(9,2):0', '(16,1):0']
+444444400 uniserials 38 K0 (p0, r mod 2) histogram {(15, 1): 38} | recorded compatible ['(15,1):38'] | wrong []
+88888888000000 uniserials 100 K0 (p0, r mod 2) histogram {None: 100} | recorded compatible [] | wrong []
+7777777700000 uniserials 84 K0 (p0, r mod 2) histogram {(7, 1): 84} | recorded compatible [] | wrong []
+333333333330 uniserials 39 K0 (p0, r mod 2) histogram {(12, 1): 3, (24, 0): 36} | recorded compatible [] | wrong []
+555555555000 uniserials 60 K0 (p0, r mod 2) histogram {(12, 0): 17, (5, 1): 2, (60, 0): 41} | recorded compatible [] | wrong []
+8888888000000 uniserials 92 K0 (p0, r mod 2) histogram {(144, 0): 76, (8, 1): 5, (9, 1): 11} | recorded compatible [] | wrong []
+-- class of tau = -C^T C^-1
+050404400 uniserials 43 K0 (p0, r mod 2) histogram {(24, 0): 38, (6, 1): 1, (8, 0): 4} | recorded compatible ['(8,2):4', '(6,1):1'] | wrong []
+040404000 uniserials 42 K0 (p0, r mod 2) histogram {(4, 1): 2, (72, 0): 36, (9, 1): 4} | recorded compatible ['(9,1):4', '(4,1):2'] | wrong []
+45050400 uniserials 39 K0 (p0, r mod 2) histogram {(6, 1): 3, (7, 0): 3, (84, 0): 33} | recorded compatible ['(7,2):3', '(6,1):3'] | wrong ['(7,1):0', '(6,2):0']
+444444444400 uniserials 50 K0 (p0, r mod 2) histogram {(11, 0): 7, (132, 0): 41, (6, 1): 2} | recorded compatible ['(11,2):7', '(6,1):2'] | wrong ['(11,1):0', '(6,2):0', '(12,1):0']
+666666660000 uniserials 69 K0 (p0, r mod 2) histogram {(11, 0): 7, (132, 0): 59, (6, 1): 3} | recorded compatible ['(11,2):7', '(6,1):3'] | wrong []
+3333333333330 uniserials 42 K0 (p0, r mod 2) histogram {(144, 0): 32, (8, 1): 8, (9, 1): 2} | recorded compatible ['(8,1):8', '(9,1):2'] | wrong ['(8,2):0', '(9,2):0', '(16,1):0']
+444444400 uniserials 38 K0 (p0, r mod 2) histogram {(15, 1): 38} | recorded compatible ['(15,1):38'] | wrong []
+88888888000000 uniserials 100 K0 (p0, r mod 2) histogram {None: 100} | recorded compatible [] | wrong []
+7777777700000 uniserials 84 K0 (p0, r mod 2) histogram {(7, 1): 84} | recorded compatible [] | wrong []
+333333333330 uniserials 39 K0 (p0, r mod 2) histogram {(12, 1): 3, (24, 0): 36} | recorded compatible [] | wrong []
+555555555000 uniserials 60 K0 (p0, r mod 2) histogram {(12, 0): 17, (5, 1): 2, (60, 0): 41} | recorded compatible [] | wrong []
+8888888000000 uniserials 92 K0 (p0, r mod 2) histogram {(144, 0): 76, (8, 1): 5, (9, 1): 11} | recorded compatible [] | wrong []
+== K0-short-period uniserials vs the returning uniserials of E-355 (rounds/138/maverick.md table) ==
+050404400 (8, 2) K0 set == returning set: True 
+050404400 (6, 1) K0 set == returning set: True 
+040404000 (9, 1) K0 set == returning set: True 
+040404000 (4, 1) K0 set == returning set: True 
+45050400 (7, 2) K0 set == returning set: True 
+45050400 (6, 1) K0 set == returning set: True 
+444444444400 (11, 2) K0 set == returning set: True 
+444444444400 (6, 1) K0 set == returning set: True 
+666666660000 (11, 2) K0 set == returning set: True 
+666666660000 (6, 1) K0 set == returning set: True 
+3333333333330 (8, 1) K0 set == returning set: True 
+3333333333330 (9, 1) K0 set == returning set: True 
+== K0 orbits: uniserials U, U' joined when T^k [U] = +-[U'] for some k (necessary for one nu-orbit) ==
+050404400 {(6, 1): [1], (8, 0): [4], (24, 0): [4, 2, 2, 2, 1, 1, 1, 2, 1, 4, 1, 1, 1, 1, 2, 4, 1, 2, 1, 1, 1, 1, 1]} (K0 orbits per (p0, sign): sizes)
+040404000 {(4, 1): [2], (9, 1): [4], (72, 0): [6, 4, 2, 3, 2, 2, 17]} (K0 orbits per (p0, sign): sizes)
+45050400 {(6, 1): [3], (7, 0): [3], (84, 0): [5, 4, 12, 2, 10]} (K0 orbits per (p0, sign): sizes)
+444444444400 {(6, 1): [2], (11, 0): [7], (132, 0): [6, 1, 8, 2, 1, 2, 2, 3, 14, 2]} (K0 orbits per (p0, sign): sizes)
+666666660000 {(6, 1): [3], (11, 0): [7], (132, 0): [12, 1, 2, 14, 1, 2, 2, 4, 10, 1, 4, 3, 1, 1, 1]} (K0 orbits per (p0, sign): sizes)
+3333333333330 {(8, 1): [8], (9, 1): [2], (144, 0): [15, 2, 2, 4, 4, 5]} (K0 orbits per (p0, sign): sizes)
+7777777700000 {(7, 1): [2, 2, 3, 2, 1, 3, 3, 2, 2, 3, 7, 4, 7, 4, 3, 1, 4, 2, 4, 3, 3, 2, 2, 2, 7, 1, 1, 3, 1]} (K0 orbits per (p0, sign): sizes)
+333333333330 {(12, 1): [3], (24, 0): [1, 2, 1, 18, 1, 1, 6, 6]} (K0 orbits per (p0, sign): sizes)
+444444400 {(15, 1): [4, 12, 9, 3, 2, 6, 2]} (K0 orbits per (p0, sign): sizes)
+555555555000 {(5, 1): [2], (12, 0): [10, 2, 5], (60, 0): [1, 2, 1, 2, 4, 4, 11, 2, 2, 1, 11]} (K0 orbits per (p0, sign): sizes)
+8888888000000 {(8, 1): [5], (9, 1): [3, 8], (144, 0): [28, 4, 1, 8, 2, 2, 1, 10, 16, 4]} (K0 orbits per (p0, sign): sizes)
+== retro-check: simples + projectives of N_14(5), N_15(3), N_15(8) with short K0 period (E-346: 10 of 28 at N_14(5)) ==
+555555555000 S+P: 28 short K0 period: 10 [('S2', (5, 1)), ('S4', (12, 0)), ('S11', (12, 0)), ('S13', (5, 1)), ('P3', (12, 0)), ('P4', (12, 0)), ('P7', (12, 0)), ('P8', (12, 0)), ('P11', (12, 0)), ('P12', (12, 0))]
+3333333333330 S+P: 30 short K0 period: 9 [('S5', (9, 1)), ('S11', (9, 1)), ('P2', (8, 1)), ('P4', (8, 1)), ('P6', (8, 1)), ('P8', (8, 1)), ('P10', (8, 1)), ('P12', (8, 1)), ('P14', (8, 1))]
+8888888000000 S+P: 30 short K0 period: 9 [('S2', (8, 1)), ('S5', (8, 1)), ('S8', (8, 1)), ('S11', (8, 1)), ('S14', (8, 1)), ('P3', (9, 1)), ('P6', (9, 1)), ('P10', (9, 1)), ('P13', (9, 1))]
+
+real	0m7.381s
+user	0m7.636s
+sys	0m0.048s

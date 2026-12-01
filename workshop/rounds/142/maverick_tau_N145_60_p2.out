@@ -1,0 +1,59 @@
+REL 555555555000 n 14 P 2 m 60 U [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 14, 14, 14, 14]
+iterated 60 uniserials 27s
+  returns (1, 3) first (p,q) = (12, 14) tau^p ~ [q-p] with q-p = 2 at m: 70
+  returns (1, 4) first (p,q) = (12, 14) tau^p ~ [q-p] with q-p = 2 at m: 70
+  returns (2, 2) first (p,q) = (5, 6) tau^p ~ [q-p] with q-p = 1 at m: 72
+  returns (3, 7) first (p,q) = (12, 14) tau^p ~ [q-p] with q-p = 2 at m: 70
+  returns (4, 4) first (p,q) = (12, 14) tau^p ~ [q-p] with q-p = 2 at m: 70
+  returns (4, 6) first (p,q) = (12, 14) tau^p ~ [q-p] with q-p = 2 at m: 70
+  returns (4, 8) first (p,q) = (12, 14) tau^p ~ [q-p] with q-p = 2 at m: 70
+  returns (5, 6) first (p,q) = (12, 14) tau^p ~ [q-p] with q-p = 2 at m: 70
+  returns (5, 8) first (p,q) = (12, 14) tau^p ~ [q-p] with q-p = 2 at m: 70
+  returns (7, 8) first (p,q) = (12, 14) tau^p ~ [q-p] with q-p = 2 at m: 70
+  returns (7, 10) first (p,q) = (12, 14) tau^p ~ [q-p] with q-p = 2 at m: 70
+  returns (7, 11) first (p,q) = (12, 14) tau^p ~ [q-p] with q-p = 2 at m: 70
+  returns (8, 12) first (p,q) = (12, 14) tau^p ~ [q-p] with q-p = 2 at m: 70
+  returns (9, 10) first (p,q) = (12, 14) tau^p ~ [q-p] with q-p = 2 at m: 70
+  returns (9, 11) first (p,q) = (12, 14) tau^p ~ [q-p] with q-p = 2 at m: 70
+  returns (11, 11) first (p,q) = (12, 14) tau^p ~ [q-p] with q-p = 2 at m: 70
+  returns (11, 14) first (p,q) = (12, 14) tau^p ~ [q-p] with q-p = 2 at m: 70
+  returns (12, 14) first (p,q) = (12, 14) tau^p ~ [q-p] with q-p = 2 at m: 70
+  returns (13, 13) first (p,q) = (5, 6) tau^p ~ [q-p] with q-p = 1 at m: 72
+  nu-orbits up to shift among uniserials (k <= m): 15
+    size 11 returning at m 0 first returns [] members 1-1 1-5 2-3 3-6 5-5 5-9 7-7 9-9 9-13 12-12 13-14
+    size 11 returning at m 0 first returns [] members 1-2 2-6 3-3 6-6 6-10 8-8 9-12 10-10 10-14 12-13 14-14
+    size 10 returning at m 10 first returns [(12, 14)] members 1-3 1-4 3-7 4-4 4-8 7-11 8-12 11-11 11-14 12-14
+    size 5 returning at m 5 first returns [(12, 14)] members 4-6 5-6 7-8 9-10 9-11
+    size 4 returning at m 0 first returns [] members 2-4 4-5 8-11 11-12
+    size 4 returning at m 0 first returns [] members 3-4 4-7 10-11 11-13
+    size 2 returning at m 2 first returns [(5, 6)] members 2-2 13-13
+    size 2 returning at m 0 first returns [] members 3-5 10-12
+    size 2 returning at m 0 first returns [] members 5-7 7-9
+    size 2 returning at m 2 first returns [(12, 14)] members 5-8 7-10
+    size 2 returning at m 0 first returns [] members 6-7 8-9
+    size 2 returning at m 0 first returns [] members 6-8 8-10
+    size 1 returning at m 0 first returns [] members 2-5
+    size 1 returning at m 0 first returns [] members 6-9
+    size 1 returning at m 0 first returns [] members 10-13
+  condition (pd<=1, Hom(M,A)=0): 0 of 46 non-projective; H(nu M) = tau_A M[1] on 0 of 0
+  (outside the condition H(nu M) = tau_A M[1] anyway on 0 of 46)
+  dual condition (id<=1, Hom(DA,N)=0): 0; H(nu tau_A^-1 N) = N[1] on 0 of 0
+  AR-triangle test (condition or dual condition): 0 sequences, members agree 0, disagree 0 (sequences with no returning member skipped)
+  naive control (all non-projective): 46 sequences, members agree 48, disagree 93 (sequences with no returning member skipped)
+     disagree: M (1, 1) neighbour (1, 1) shift(M) 72 shift(nb) None
+     disagree: M (1, 1) neighbour (1, 2) shift(M) 72 shift(nb) None
+     disagree: M (1, 2) neighbour (1, 2) shift(M) 70 shift(nb) None
+     disagree: M (1, 2) neighbour (2, 3) shift(M) 70 shift(nb) None
+     disagree: M (1, 2) neighbour (2, 2) shift(M) 70 shift(nb) 72
+     disagree: M (1, 3) neighbour (2, 4) shift(M) 70 shift(nb) None
+     disagree: M (1, 3) neighbour (2, 3) shift(M) 70 shift(nb) None
+     disagree: M (1, 4) neighbour (2, 5) shift(M) 70 shift(nb) None
+     disagree: M (1, 4) neighbour (1, 5) shift(M) 70 shift(nb) None
+     disagree: M (1, 4) neighbour (2, 4) shift(M) 70 shift(nb) None
+     disagree: M (2, 2) neighbour (3, 3) shift(M) 72 shift(nb) None
+     disagree: M (2, 2) neighbour (2, 3) shift(M) 72 shift(nb) None
+done 27s
+
+real	0m26.914s
+user	0m26.648s
+sys	0m0.004s

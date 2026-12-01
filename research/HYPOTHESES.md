@@ -7,9 +7,9 @@ it. Status is one of `OPEN`, `SUPPORTED`, `CONFIRMED → F-nnn`, `REFUTED → R-
 ---
 
 ## H-033 — F-058's two nu-orbit families: for non-hypersurface Fuchsian type <2,a,b], the nu-periodic indecomposables form exactly two families up to shift, with (p, r) a formula in (a, b)
-*2026-11-29* · **OPEN** *(E-355: every certified periodic-not-FCY LNA has two periodic nu-orbit families among its uniserials, slopes (p+r)/p such as 9/8 and 10/9 at N_15(3); N_16(8) = <2,3,11] untested)* · *workshop cycle 003 planning, maverick*
+*2026-11-29* · **OPEN** *(E-362: "one orbit per family" fails at N_14(5), N_15(8) but two shift families stand; E-364: N_16(8) cannot test it, no periodic object with nonzero K0 class; E-364 gives the CI formula tau^{d_i} ~ [2] given (W))* · *workshop cycle 003 planning, maverick*
 
-**Claim:** for an LNA whose singularity category is of Fuchsian type <2,a,b] that is not a hypersurface (LMR 2112.15587 Thm 6.3(3)), the nu-periodic indecomposables of D^b (not only uniserials) form exactly two nu-orbit families up to shift, with (p, r) given by a formula in (a, b) to be written before N_16(8) is run. **Falsifiable:** N_16(8) misses the pre-registered (p, r), shows one or three families, or a non-uniserial periodic object lies in a third family; N_15(7) should give one family. Bears on H-025 / F-058's open point "why two families". Speculation level: idea (two-family count tested on small cases).
+**Claim:** for an LNA whose singularity category is of Fuchsian type <2,a,b] that is not a hypersurface (LMR 2112.15587 Thm 6.3(3)), the nu-periodic indecomposables of D^b (not only uniserials) form exactly two nu-orbit families up to shift, with (p, r) given by a formula in (a, b) to be written before N_16(8) is run. **Round 142 (E-362, E-364):** N_16(8) is not a CI and has no periodic object with nonzero K0 class, so it is not a test; "one orbit per family" is dropped (3 + 1 orbits at N_14(5)); the test case becomes N_14(5)/N_15(8) non-uniserial objects. **Falsifiable (original):** N_16(8) misses the pre-registered (p, r), shows one or three families, or a non-uniserial periodic object lies in a third family; N_15(7) should give one family. Bears on H-025 / F-058's open point "why two families". Speculation level: idea (two-family count tested on small cases).
 
 ---
 

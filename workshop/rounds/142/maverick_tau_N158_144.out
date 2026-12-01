@@ -1,0 +1,54 @@
+REL 8888888000000 n 15 P 2147483647 m 144 U [8, 9, 10, 11, 12, 13, 14, 15, 15, 15, 15, 15, 15, 15, 15]
+iterated 92 uniserials 250s
+  returns (1, 3) first (p,q) = (9, 10) tau^p ~ [q-p] with q-p = 1 at m: 160
+  returns (1, 6) first (p,q) = (9, 10) tau^p ~ [q-p] with q-p = 1 at m: 160
+  returns (2, 2) first (p,q) = (8, 9) tau^p ~ [q-p] with q-p = 1 at m: 162
+  returns (3, 10) first (p,q) = (9, 10) tau^p ~ [q-p] with q-p = 1 at m: 160
+  returns (4, 6) first (p,q) = (9, 10) tau^p ~ [q-p] with q-p = 1 at m: 160
+  returns (4, 9) first (p,q) = (9, 10) tau^p ~ [q-p] with q-p = 1 at m: 160
+  returns (5, 5) first (p,q) = (8, 9) tau^p ~ [q-p] with q-p = 1 at m: 162
+  returns (6, 13) first (p,q) = (9, 10) tau^p ~ [q-p] with q-p = 1 at m: 160
+  returns (7, 9) first (p,q) = (9, 10) tau^p ~ [q-p] with q-p = 1 at m: 160
+  returns (7, 12) first (p,q) = (9, 10) tau^p ~ [q-p] with q-p = 1 at m: 160
+  returns (8, 8) first (p,q) = (8, 9) tau^p ~ [q-p] with q-p = 1 at m: 162
+  returns (10, 12) first (p,q) = (9, 10) tau^p ~ [q-p] with q-p = 1 at m: 160
+  returns (10, 15) first (p,q) = (9, 10) tau^p ~ [q-p] with q-p = 1 at m: 160
+  returns (11, 11) first (p,q) = (8, 9) tau^p ~ [q-p] with q-p = 1 at m: 162
+  returns (13, 15) first (p,q) = (9, 10) tau^p ~ [q-p] with q-p = 1 at m: 160
+  returns (14, 14) first (p,q) = (8, 9) tau^p ~ [q-p] with q-p = 1 at m: 162
+  nu-orbits up to shift among uniserials (k <= m): 13
+    size 28 returning at m 0 first returns [] members 1-1 1-2 1-7 1-8 2-3 2-9 3-3 3-9 4-4 4-5 5-6 6-6 7-7 7-8 7-13 7-14 8-9 8-15 9-9 9-15 10-10 10-11 11-12 12-12 13-13 13-14 14-15 15-15
+    size 16 returning at m 0 first returns [] members 1-4 1-5 2-6 3-6 4-7 4-8 4-10 4-11 5-12 6-12 8-12 9-12 10-13 10-14 11-15 12-15
+    size 10 returning at m 0 first returns [] members 2-4 3-5 3-7 5-7 6-8 8-10 9-11 9-13 11-13 12-14
+    size 8 returning at m 8 first returns [(9, 10)] members 1-3 1-6 3-10 4-6 6-13 10-12 10-15 13-15
+    size 8 returning at m 0 first returns [] members 2-7 3-4 3-8 6-7 8-13 9-10 9-14 12-13
+    size 5 returning at m 5 first returns [(8, 9)] members 2-2 5-5 8-8 11-11 14-14
+    size 4 returning at m 0 first returns [] members 2-5 5-8 8-11 11-14
+    size 4 returning at m 0 first returns [] members 5-9 6-9 7-10 7-11
+    size 3 returning at m 3 first returns [(9, 10)] members 4-9 7-9 7-12
+    size 2 returning at m 0 first returns [] members 2-8 8-14
+    size 2 returning at m 0 first returns [] members 5-10 6-11
+    size 1 returning at m 0 first returns [] members 5-11
+    size 1 returning at m 0 first returns [] members 6-10
+  condition (pd<=1, Hom(M,A)=0): 0 of 77 non-projective; H(nu M) = tau_A M[1] on 0 of 0
+  (outside the condition H(nu M) = tau_A M[1] anyway on 0 of 77)
+  dual condition (id<=1, Hom(DA,N)=0): 0; H(nu tau_A^-1 N) = N[1] on 0 of 0
+  AR-triangle test (condition or dual condition): 0 sequences, members agree 0, disagree 0 (sequences with no returning member skipped)
+  naive control (all non-projective): 77 sequences, members agree 40, disagree 102 (sequences with no returning member skipped)
+     disagree: M (1, 1) neighbour (1, 1) shift(M) 162 shift(nb) None
+     disagree: M (1, 1) neighbour (1, 2) shift(M) 162 shift(nb) None
+     disagree: M (1, 2) neighbour (1, 2) shift(M) 160 shift(nb) None
+     disagree: M (1, 2) neighbour (2, 3) shift(M) 160 shift(nb) None
+     disagree: M (1, 2) neighbour (2, 2) shift(M) 160 shift(nb) 162
+     disagree: M (1, 3) neighbour (2, 4) shift(M) 160 shift(nb) None
+     disagree: M (1, 3) neighbour (1, 4) shift(M) 160 shift(nb) None
+     disagree: M (1, 3) neighbour (2, 3) shift(M) 160 shift(nb) None
+     disagree: M (1, 5) neighbour (1, 5) shift(M) 160 shift(nb) None
+     disagree: M (1, 5) neighbour (2, 6) shift(M) 160 shift(nb) None
+     disagree: M (1, 5) neighbour (2, 5) shift(M) 160 shift(nb) None
+     disagree: M (1, 6) neighbour (2, 7) shift(M) 160 shift(nb) None
+done 250s
+
+real	4m10.011s
+user	4m6.634s
+sys	0m0.041s
