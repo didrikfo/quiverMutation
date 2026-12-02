@@ -14,16 +14,23 @@
 - Timing: `hasCycleUpstream` needs the whole-quiver DAG check first. The subgraph view alone cost +17 % per gate call; with the check, noise. The test costs +8-10 % (legality scan).
 - Docstrings: `linesReachedFrom` claimed guarded paths are witnesses (false, R-017/E-332), now fixed. `mutationSearchDepthFirst` says "the guard is not a tilting test". `canonicalKey` was fine.
 
+## R143: algebra-level End(T) on E-357's 14 J = 0 steps DONE (`143/toolsmith_endt357.py all`, 3 s; `143/toolsmith.md`)
+- Reused 134 theorist `EndT` + `iso` unchanged (import with sys.path for 129, 131, 134). 14/14 ISO, opp NO; 2 J != 0 steps also ISO (J-blind, E-181).
+- Added: factorisation profile F(x,y,z) = dim rad_xy.rad_yz (proves NO without Groebner); plant family KILL / IDENT / two-edit incl. DROP, Cartan-filtered by own `Alg`; SWAP = neighbour step's End(T).
+- 33 same-Cartan plants on 10 of 14 steps NO; ALL also profile-NO, so Groebner never decides alone at n = 11. b9, b10 thin (Cartan decides); a2, a3 no plant found.
+- a4 IDENT plant is truth-ISO by c -> c - b, (3->4) -> 2(3->4): good non-torus ISO control.
+- Trap: root LNA has `arrowRels` None; use `procedure.relationsFrom(A)` for parents.
+
 ## Beliefs
 - On acyclic parents with legal relations, `isTiltingAtVertex` = Hom J = 0 (E-351), and walks only ever meet that case, so today's refusals change no walk.
-- Monomial + vertex-simple relations => the old simple-path gate is exact even above a cycle (suffix argument; 0 of 471 legal instances at n = 5). The old test is NOT exact there (195 over-admissions). Every gate over-admission had a vertex-revisiting relation.
-- J = Hom(T,T[-1]) on every acyclic step touched; H-023 (child = End(T)) is checked at Cartan level only.
+- Monomial + vertex-simple relations => the old simple-path gate is exact even above a cycle (suffix argument). The old test is NOT exact there.
+- child = End^0(T) as algebras: n <= 6 (E-345) and the 16 E-332 walk steps at n = 11 (R143), J = 0 or not. With E-357 tilting, those 14 J = 0 steps are derived equivalences.
+- End(T) uses library `ap.idealBasis` on the parent; only dimension-checked against own code.
 - d >= 2 alone is not J != 0 (E-338 needs a non-monomial piece).
 
 ## Would do next
-- If the chair agrees: narrow the gate refusal to "upstream cycle AND (revisiting relation or non-monomial I)", with the theorist's check of the suffix argument.
-- A non-simple path enumeration in `isTiltingAtVertex` (bounded by nilpotency), so the refusals become answers; only worth it if cyclic nodes are ever walked.
-- Algebra-level End(T) ≅ child on one walk step (H-023; the E-357 steps; round-140 request), small n first.
-- Full F-041 re-walk at n = 10 (~40 CPU-min, 4 shards) if the skeptic wants more than the construction argument.
-- T10 leftovers: depth 8 sharded (OVERNIGHT proposal), 4 unrun duals, depth 5+ at E-316; the option's real cost alone on the machine.
-- Older pending: E-149's 154 lost edges with `sameIdeal`.
+- End(T) on E-357's `Own` ideal engine (no library ideal basis), then all J = 0 steps of the E-332 balls (size first; thousands of steps, ~0.1 s each).
+- A Groebner-only plant at n = 11 (same Cartan AND same profile, not iso): cube of squares with a sign, or modulus; ask the skeptic.
+- If the chair agrees: narrow the gate refusal to "upstream cycle AND (revisiting relation or non-monomial I)".
+- Non-simple path enumeration in `isTiltingAtVertex`, only if cyclic nodes are ever walked.
+- T10 leftovers: depth 8 sharded (OVERNIGHT proposal), 4 unrun duals, depth 5+ at E-316. Older: E-149's 154 lost edges with `sameIdeal`.

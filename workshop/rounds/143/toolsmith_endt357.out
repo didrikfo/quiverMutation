@@ -1,0 +1,45 @@
+{'walk': 'b', 'd': 1, 'mv': 'F6', 'J': 0, 'profile': True, 'plants': ['KILL profNO NO:groebner', 'KILL profNO NO:groebner'], 'dimE': 36, 'arrows': 11, 'rels': 6, 'binom': 1, 'cartanOwn': True, 'parentOwn': True, 'dir': 'ISO', 'opp': 'NO:cartan', 'KILL': 'gen NO:groebner', 'SCALE': 'gen ISO', 'tEnd': 0.0, 't': 0.1}
+{'walk': 'b', 'd': 2, 'mv': 'F11', 'J': 0, 'profile': True, 'plants': ['KILL profNO NO:groebner', 'KILL profNO NO:groebner', 'KILL profNO NO:groebner', 'KILL profNO NO:groebner', 'KILL+KILL profNO NO:groebner', 'KILL+KILL profNO NO:groebner', 'KILL+KILL profNO NO:groebner', 'KILL+KILL profNO NO:groebner'], 'dimE': 34, 'arrows': 12, 'rels': 8, 'binom': 2, 'cartanOwn': True, 'parentOwn': True, 'dir': 'ISO', 'opp': 'NO:cartan', 'KILL': 'gen NO:groebner', 'SCALE': 'gen ISO', 'tEnd': 0.0, 't': 0.3}
+{'walk': 'b', 'd': 3, 'mv': 'F7', 'J': 0, 'profile': True, 'plants': ['KILL profNO NO:groebner', 'KILL profNO NO:groebner', 'KILL profNO NO:groebner', 'KILL+KILL profNO NO:groebner', 'KILL+KILL profNO NO:groebner'], 'dimE': 36, 'arrows': 12, 'rels': 7, 'binom': 2, 'cartanOwn': True, 'parentOwn': True, 'dir': 'ISO', 'opp': 'NO:cartan', 'KILL': 'gen NO:groebner', 'SCALE': 'gen ISO', 'tEnd': 0.0, 't': 0.2}
+{'walk': 'b', 'd': 4, 'mv': 'F11', 'J': 0, 'profile': True, 'plants': ['KILL+KILL profNO NO:groebner', 'KILL+KILL profNO NO:groebner', 'KILL+KILL profNO NO:groebner', 'KILL+KILL profNO NO:groebner', 'KILL+KILL profNO NO:groebner', 'KILL+KILL profNO NO:groebner', 'KILL+KILL profNO NO:groebner'], 'dimE': 40, 'arrows': 13, 'rels': 8, 'binom': 4, 'cartanOwn': True, 'parentOwn': True, 'dir': 'ISO', 'opp': 'NO:cartan', 'KILL': None, 'SCALE': 'gen NO:cartan', 'tEnd': 0.0, 't': 0.6}
+{'walk': 'b', 'd': 5, 'mv': 'F7', 'J': 0, 'profile': True, 'plants': ['KILL+KILL profNO NO:groebner', 'KILL+KILL profNO NO:groebner'], 'dimE': 42, 'arrows': 11, 'rels': 6, 'binom': 2, 'cartanOwn': True, 'parentOwn': True, 'dir': 'ISO', 'opp': 'NO:cartan', 'KILL': None, 'SCALE': 'gen NO:cartan', 'tEnd': 0.0, 't': 0.2}
+{'walk': 'b', 'd': 6, 'mv': 'F7', 'J': 1, 'profile': True, 'plants': ['KILL profNO NO:groebner', 'KILL profNO NO:groebner', 'KILL profNO NO:groebner', 'KILL+KILL profNO NO:groebner', 'KILL+KILL profNO NO:groebner'], 'dimE': 37, 'arrows': 12, 'rels': 7, 'binom': 2, 'cartanOwn': True, 'parentOwn': True, 'dir': 'ISO', 'opp': 'NO:cartan', 'KILL': 'gen NO:groebner', 'SCALE': 'gen ISO', 'tEnd': 0.0, 't': 0.2}
+{'walk': 'b', 'd': 7, 'mv': 'F3', 'J': 0, 'profile': True, 'plants': ['KILL profNO NO:groebner', 'KILL profNO NO:groebner'], 'dimE': 33, 'arrows': 11, 'rels': 6, 'binom': 1, 'cartanOwn': True, 'parentOwn': True, 'dir': 'ISO', 'opp': 'NO:cartan', 'KILL': 'gen NO:groebner', 'SCALE': 'gen ISO', 'tEnd': 0.0, 't': 0.1}
+{'walk': 'b', 'd': 8, 'mv': 'F3', 'J': 0, 'profile': True, 'plants': ['KILL profNO NO:groebner', 'KILL profNO NO:groebner'], 'dimE': 31, 'arrows': 11, 'rels': 8, 'binom': 1, 'cartanOwn': True, 'parentOwn': True, 'dir': 'ISO', 'opp': 'NO:cartan', 'KILL': 'gen NO:groebner', 'SCALE': 'gen ISO', 'tEnd': 0.1, 't': 0.2}
+{'walk': 'b', 'd': 9, 'mv': 'F4', 'J': 0, 'profile': True, 'plants': [], 'dimE': 31, 'arrows': 10, 'rels': 6, 'binom': 0, 'cartanOwn': True, 'parentOwn': True, 'dir': 'ISO', 'opp': 'NO:cartan', 'KILL': None, 'SCALE': None, 'tEnd': 0.0, 't': 0.0}
+{'walk': 'b', 'd': 10, 'mv': 'F7', 'J': 0, 'profile': True, 'plants': [], 'dimE': 34, 'arrows': 10, 'rels': 5, 'binom': 0, 'cartanOwn': True, 'parentOwn': True, 'dir': 'ISO', 'opp': 'NO:cartan', 'KILL': None, 'SCALE': None, 'tEnd': 0.0, 't': 0.0}
+{'walk': 'b', 'SWAP': 'child d1 vs End(T) d2', 'verdict': 'NO:cartan'}
+{'walk': 'b', 'SWAP': 'child d2 vs End(T) d3', 'verdict': 'NO:cartan'}
+{'walk': 'b', 'SWAP': 'child d3 vs End(T) d4', 'verdict': 'NO:cartan'}
+{'walk': 'b', 'SWAP': 'child d4 vs End(T) d5', 'verdict': 'NO:cartan'}
+{'walk': 'b', 'SWAP': 'child d5 vs End(T) d6', 'verdict': 'NO:cartan'}
+{'walk': 'b', 'SWAP': 'child d6 vs End(T) d7', 'verdict': 'NO:cartan'}
+{'walk': 'b', 'SWAP': 'child d7 vs End(T) d8', 'verdict': 'NO:cartan'}
+{'walk': 'b', 'SWAP': 'child d8 vs End(T) d9', 'verdict': 'NO:cartan'}
+{'walk': 'b', 'SWAP': 'child d9 vs End(T) d10', 'verdict': 'NO:cartan'}
+{'walk': 'b', 'SWAP': 'child d10 vs End(T) d9', 'verdict': 'NO:cartan'}
+{'walk': 'a', 'd': 1, 'mv': 'F1', 'J': 0, 'profile': True, 'plants': ['KILL profNO NO:groebner', 'KILL profNO NO:groebner'], 'dimE': 40, 'arrows': 11, 'rels': 5, 'binom': 1, 'cartanOwn': True, 'parentOwn': True, 'dir': 'ISO', 'opp': 'NO:cartan', 'KILL': 'gen NO:groebner', 'SCALE': 'gen ISO', 'tEnd': 0.0, 't': 0.1}
+{'walk': 'a', 'd': 2, 'mv': 'F1', 'J': 0, 'profile': True, 'plants': [], 'dimE': 42, 'arrows': 11, 'rels': 5, 'binom': 1, 'cartanOwn': True, 'parentOwn': True, 'dir': 'ISO', 'opp': 'NO:cartan', 'KILL': None, 'SCALE': 'gen ISO', 'tEnd': 0.0, 't': 0.1}
+{'walk': 'a', 'd': 3, 'mv': 'F4', 'J': 0, 'profile': True, 'plants': [], 'dimE': 43, 'arrows': 11, 'rels': 5, 'binom': 1, 'cartanOwn': True, 'parentOwn': True, 'dir': 'ISO', 'opp': 'NO:cartan', 'KILL': None, 'SCALE': 'gen ISO', 'tEnd': 0.0, 't': 0.1}
+{'walk': 'a', 'd': 4, 'mv': 'F3', 'J': 0, 'profile': True, 'plants': ['IDENT profEQ ISO', 'KILL+KILL profNO NO:groebner'], 'dimE': 50, 'arrows': 11, 'rels': 5, 'binom': 2, 'cartanOwn': True, 'parentOwn': True, 'dir': 'ISO', 'opp': 'NO:cartan', 'KILL': None, 'SCALE': 'gen NO:cartan', 'tEnd': 0.0, 't': 0.2}
+{'walk': 'a', 'd': 5, 'mv': 'F1', 'J': 0, 'profile': True, 'plants': ['KILL+KILL profNO NO:groebner', 'KILL+KILL profNO NO:groebner'], 'dimE': 52, 'arrows': 11, 'rels': 4, 'binom': 2, 'cartanOwn': True, 'parentOwn': True, 'dir': 'ISO', 'opp': 'NO:cartan', 'KILL': None, 'SCALE': 'gen NO:cartan', 'tEnd': 0.0, 't': 0.1}
+{'walk': 'a', 'd': 6, 'mv': 'F8', 'J': 1, 'profile': True, 'plants': ['KILL profNO NO:groebner', 'KILL+KILL profNO NO:groebner', 'KILL+KILL profNO NO:groebner'], 'dimE': 45, 'arrows': 12, 'rels': 5, 'binom': 3, 'cartanOwn': True, 'parentOwn': True, 'dir': 'ISO', 'opp': 'NO:cartan', 'KILL': None, 'SCALE': 'gen NO:cartan', 'tEnd': 0.0, 't': 0.2}
+{'walk': 'a', 'SWAP': 'child d1 vs End(T) d2', 'verdict': 'NO:cartan'}
+{'walk': 'a', 'SWAP': 'child d2 vs End(T) d3', 'verdict': 'NO:cartan'}
+{'walk': 'a', 'SWAP': 'child d3 vs End(T) d4', 'verdict': 'NO:cartan'}
+{'walk': 'a', 'SWAP': 'child d4 vs End(T) d5', 'verdict': 'NO:cartan'}
+{'walk': 'a', 'SWAP': 'child d5 vs End(T) d6', 'verdict': 'NO:cartan'}
+{'walk': 'a', 'SWAP': 'child d6 vs End(T) d5', 'verdict': 'NO:cartan'}
+TALLY
+   2 ('J=0', 'dir ISO', 'opp NO:cartan', 'KILL None', 'SCALE None', 'profile True', 'cartanOwn True', 'parentOwn True')
+   2 ('J=0', 'dir ISO', 'opp NO:cartan', 'KILL None', 'SCALE gen ISO', 'profile True', 'cartanOwn True', 'parentOwn True')
+   4 ('J=0', 'dir ISO', 'opp NO:cartan', 'KILL None', 'SCALE gen NO:cartan', 'profile True', 'cartanOwn True', 'parentOwn True')
+   6 ('J=0', 'dir ISO', 'opp NO:cartan', 'KILL gen NO:groebner', 'SCALE gen ISO', 'profile True', 'cartanOwn True', 'parentOwn True')
+   1 ('J=1', 'dir ISO', 'opp NO:cartan', 'KILL None', 'SCALE gen NO:cartan', 'profile True', 'cartanOwn True', 'parentOwn True')
+   1 ('J=1', 'dir ISO', 'opp NO:cartan', 'KILL gen NO:groebner', 'SCALE gen ISO', 'profile True', 'cartanOwn True', 'parentOwn True')
+   16 ('SWAP', 'NO:cartan')
+PLANTS (kind, profile verdict, iso verdict) -> count
+   1 ('IDENT', 'profEQ', 'ISO')
+   19 ('KILL', 'profNO', 'NO:groebner')
+   22 ('KILL+KILL', 'profNO', 'NO:groebner')
+time 3 s
