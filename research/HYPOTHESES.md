@@ -69,14 +69,14 @@ For a Nakayama algebra of finite global dimension, a periodic Coxeter transforma
 ---
 
 ## H-024 — Derived equivalent LNAs have Phi-equivariantly Z-congruent Cartan forms
-*2026-10-30* · **SUPPORTED, scoped finding F-055 (round 124)** *(necessity step sourced: Ladkani math/0610685 Cor. 3.13, Lemma 3.14, E-272, E-274; E-269 YES on 3 literature pairs; E-275 supplies mixed-digit pairs, E-276 shows the bound is closed-form; E-281: E-269 YES on the 6 mixed pairs and on 11 low-lam within-quipu pairs; E-292: NO on 19 of 19 q_S-separated pairs, lam >= 1.661; NO at lam < 1.5 untested)*
+*2026-10-30* · **SUPPORTED, scoped finding F-055 (round 124)** *(necessity step sourced: Ladkani math/0610685 Cor. 3.13, Lemma 3.14, E-272, E-274; E-269 YES on 3 literature pairs; E-275 supplies mixed-digit pairs, E-276 shows the bound is closed-form; E-281: E-269 YES on the 6 mixed pairs and on 11 low-lam within-quipu pairs; E-292: NO on 19 of 19 q_S-separated pairs, lam >= 1.661; NO at lam < 1.5 untested; E-366: q_S plants 22 of 22 NO at 4 more n = 11 groups, no in-class NO in 57 groups, no NO uses Nikulin)*
 
 If A and B are derived equivalent, there is P in GL_n(Z) with P^T C_B P = C_A (or the symmetrised C + C^T) and P Phi_A = Phi_B P. Every Cartan-level NO of the workshop (the 9 NO answers of E-265 and E-269, via q_S and the Phi-commutant search) uses this as its necessity step; E-269's bound is a floating-point majorant. **Falsifiable:** one certified-equivalent pair (the 1 002 same-name n = 9 pairs of E-238, the 6 n = 12 within-quipu pairs) on which the E-269 test finds no P. **Would settle it:** a theorem number matched in the source or a proof from the Grothendieck-group isometry induced by a derived equivalence, plus the power control above.
 
 ---
 
 ## H-023 — Every gate-admitted J = 0 mutation step is a derived equivalence
-*2026-10-30* · **OPEN** *(workshop cycle 001 planning; the premise of T5 and under H-015; E-360: Fosse 2112.08129v2 Thm 3.1 states it for the printed rule, residual = library code computes that rule; E-348: E-345's test passes 341 planted wrong children; E-345: child = End(T) at 587 of 587 decided J = 0 steps, n <= 6 acyclic; E-329: loop-at-i admission vacuous, 12 136 cyclic-parent steps pass; E-284: loop case cancels in ten hand-sized models, computation only; M1 proved E-290, M2 proved E-294)*
+*2026-10-30* · **OPEN** *(workshop cycle 001 planning; the premise of T5 and under H-015; E-365: child ~ End(T)^op as algebras at the 14 J = 0 steps of E-357, n = 11; E-360: Fosse 2112.08129v2 Thm 3.1 states it for the printed rule, residual = library code computes that rule; E-348: E-345's test passes 341 planted wrong children; E-345: child = End(T) at 587 of 587 decided J = 0 steps, n <= 6 acyclic; E-329: loop-at-i admission vacuous, 12 136 cyclic-parent steps pass; E-284: loop case cancels in ten hand-sized models, computation only; M1 proved E-290, M2 proved E-294)*
 
 If the gate admits a step with J = 0 (acyclic D(i), no loops of degree >= 1 at i, omega-reduced), the mutated algebra is derived equivalent to its parent. Proved so far: cancellation (E-235), Lemma A directly (E-240), step-7 kernel = Oppermann's for acyclic D(i) (E-199), F/R convention (E-252, E-258); the library refuses cyclic D(i) (E-211, E-222); a loop of degree >= 1 at i forces i onto a cycle, so library steps never meet one (E-279). **Falsifiable:** a gate-admitted J = 0 step whose child has a different derived invariant (Cartan form, Phi, Hochschild data). **Open joints:** E-235 step 4 against Lemma A's hypotheses after omega-reduction (E-256), loops of degree >= 1 at i (Oppermann's theorem allows them, needs a unitriangular cancellation, E-273). Join searches cannot test it (E-250, E-255, E-268). If it holds, H-015 reduces to J != 0 steps.
 
@@ -1101,7 +1101,7 @@ by hand is cheap and, this time, it was the search bound.
 ---
 
 ## H-010 — Overlap is reducible only at an end, and that is a theorem about the procedure
-*2026-09-16, strengthened the same day* · **SUPPORTED**
+*2026-09-16, strengthened the same day* · **SUPPORTED** *(E-367, round 143: one more capped clean cell decided at k = 4, no lowering; 0 of 16)*
 
 F-022 is an empirical statement: no interior sequence found so far reduces the
 overlap of an isolated pair. The suspicion is that it is exact -- that **no**

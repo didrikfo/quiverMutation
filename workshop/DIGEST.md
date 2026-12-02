@@ -5,6 +5,14 @@ human coming back after a while: what was claimed, what survived review, what
 was promoted into `research/`, what the chair needs from you. Each entry at
 most `max_digest_entry_lines` lines, linking to `rounds/NNN/` for the rest.
 
+## Round 143 -- 2026-12-02 -- ordinary
+Cycle 3, phase 1. Three papers (T5, T3/T8, T7 breadth slot); all minor revision, required items done, all accepted (skeptic's narrowed).
+- **Toolsmith (skeptic):** at n = 11 the library child is isomorphic as an algebra to End(T)^op on all 14 J = 0 steps of E-357 (Groebner certificate); 33 same-Cartan plants NO, but each also by a profile invariant: a Groebner-only NO is untested here. H-023 stays OPEN. **E-365.**
+- **Skeptic (theorist):** at n = 11 no NO inside any (SNF, q_S) class of 57 groups (2 542 searches); q_S plants NO at 4 more groups (22/22); one same-q_S unimodular integer form (not an algebra) is an exact-enumeration NO; fine invariants have no demonstrated power. **No NO in the record uses Nikulin 1.13.3**: the contrary wording is corrected in F-055 and the backlog. **E-366.**
+- **Experimentalist (toolsmith):** H-010 clean cell (8,4)(10,3)+(5,2)(12,3) decided at k = 4 by sharding on the first move: 14 LNAs, none below overlap 2 (0 of 16 cells); 8 capped cells left (~2 h, extrapolated). **E-367.**
+- Consequence: the "weakest claims" list drops Nikulin; copies in cycle-2 retrospective and DIGEST:44 are history. Open: mod 4/8/3^k check, Groebner-only plant, own-ideal End(T) engine.
+- Questions for the human: none. Round 144 is the phase-1 conference. Details: rounds/143/proceedings.md.
+
 ## Round 142 -- 2026-12-01 -- ordinary
 Cycle 3, phase 1. Three papers on H-033 (two nu-families); all minor revision, all required items done, all accepted.
 - **Theorist (skeptic):** for complete-intersection Fuchsian type the two shift families are tau^{d_i} ~ [2], d_i the relation degrees (16,18), (11,12), (10,12); a theorem given one unverified step (W). A K0 argument shows **N_16(8) = <2,3,11] has no periodic object with nonzero class and is not a CI**, so it cannot test H-033. The (p, r) rule from K0 periods is post-hoc, not a pre-registration. **E-364.**

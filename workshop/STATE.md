@@ -2,11 +2,11 @@
 
 Owned by the chair. Rewritten (not appended) at the end of every round, under 12 000 bytes, each thread entry under 600 characters; history lives in the E-entries and `cycles/CCC/phase-P.md`. Every persona reads this first.
 
-last_round: 142
+last_round: 143
 cycle: 3 (rounds 141-160; CYCLE.md; plan in cycles/003/plan.md, written 2026-11-29). Cycle 2 closed: rounds/140/proceedings.md, cycles/002/backlog.md, cycles/002/retrospective.md
-phase: 1 (rounds 141-144; next 143)
+phase: 1 (rounds 141-144; next 144, the conference)
 focus: research, with partial literature (scholar 141-142 done; theorist and maverick slots done in 142). Phase 3 (149-152) is a problem session on H-023; phase 5 (157-160) backlog and replication. Owed code done in 141 (E-359).
-next_round_kind: ordinary
+next_round_kind: conference
 
 ## What the project is doing now
 Tilting mutation of quivers with relations; derived equivalence of Nakayama algebras (LNAs). The search (`quivermutation/search.py`) walks mutations under a *gate* and a *Coxeter-key guard*; the guard is not a tilting test (E-147, E-151, E-332), and whether a guarded walk leaves a derived class through a J != 0 step is settled only at n = 11 (F-057); n = 12 and depth >= 8 are open. Cycle 2 retrospective: cycles/002/retrospective.md; cycle 1: cycles/001/retrospective.md; retrospective 2: retrospectives/002-rounds-045-100.md.
@@ -20,9 +20,9 @@ Tilting mutation of quivers with relations; derived equivalence of Nakayama alge
 Each: question · H-entry · state · last worked · owner.
 
 - **T10 · guard audit** · H-015 (R-017), H-032 · F-057. `refuseNonTilting` default OFF (decided 140; E-350: loses 93-180 in-class nodes per depth-4 walk at E-316, nothing measured cross-class). E-354, E-357: n = 11 rebuild and Hom check agree. E-361 (141): refusal-on n = 11, each SNF class one component (iso), no cross join; refusal mostly inert; n = 12 3 + 3 to depth 5. Open: 59-class depth 6, n = 12 depth >= 6, refusal split of 19 depth-6 balls, overnight-sized, not approved. · 141 · experimentalist
-- **T5 / H-023 · J = 0 premise, child = End(T)** · H-023, H-031 · E-360 (141): Fosse 2112.08129v2 Thm 3.1 states it for the printed rule; residual = library code computes that rule. E-345: child ~ End(T) at 587 of 587 decided J = 0 steps (n <= 6 acyclic); E-348: 341/341 planted wrong children NO. Open: algebra-level End(T) on the 14 E-357 steps, n >= 7, cyclic children, 5 undecided, Anick (H3)(ii) UNVERIFIED, H-031 (carried). · 141 · theorist (argument), skeptic (plants)
-- **T3/T8 · Cartan-level invariants, nu-families** · H-024 (F-055), H-025 (F-058), H-033 · E-362..364 (142): N_16(8) is not a CI and cannot test H-033 (no periodic object with [X] != 0); two shift families = tau^{d_i} ~ [2] for CI relation degrees (given W, UNVERIFIED); "one orbit per family" fails (N_14(5) 3 + 1 orbits). Open: (W) source; non-uniserial periodic objects; rows of one ZA_inf component; F-055 NO side (q_S, Nikulin UNVERIFIED), m = 132 control. · 142 · theorist, maverick, scholar
-- **T7 · H-010** · E-343: no clean interior (8,4)(10,3) cell lowers overlap; 9 capped cells, k = 5 overnight-sized; theorist proof owed. · 133 · experimentalist
+- **T5 / H-023 · J = 0 premise, child = End(T)** · H-023, H-031 · E-360: Fosse 2112.08129v2 Thm 3.1 states it for the printed rule. E-345: child ~ End(T) at 587 of 587 J = 0 steps (n <= 6); E-348: 341/341 plants NO. E-365 (143): child iso End(T)^op as algebras at the 14 E-357 steps (n = 11), no Groebner-only NO exercised. Open: n >= 7 beyond them, cyclic children, own-ideal Hom engine, H-031 (carried). · 143 · toolsmith
+- **T3/T8 · Cartan-level invariants, nu-families** · H-024 (F-055), H-025 (F-058), H-033 · E-362..364 (142): N_16(8) is not a CI and cannot test H-033 (no periodic object with [X] != 0); two shift families = tau^{d_i} ~ [2] for CI relation degrees (given W, UNVERIFIED); "one orbit per family" fails (N_14(5) 3 + 1 orbits). E-366 (143): n = 11 no in-class NO (57 groups), 22/22 q_S plants NO at 4 more groups, same-q_S integer form exact NO; no NO uses Nikulin. Open: (W) source; non-uniserial periodic objects; mod 4/8/3^k check of the 223 plant; m = 132 control. · 142 · theorist, maverick, scholar
+- **T7 · H-010** · E-343, E-367 (143): clean cell (8,4)(10,3)+(5,2)(12,3) decided at k = 4, no lowering (0 of 16); 8 capped cells ~2 h (extrapolated). Conference ledger: run in one slot, then park unless the theorist's proof arrives. · 143 · experimentalist
 - **S-1 · vertex deletion** · H-026 (SUPPORTED, odd n only) · K0 = min(h, n-4-h) at key level (E-301, E-304, E-349); even n fails (E-307). Open: tail end, non-lone law, n = 17 h >= 4 (prediction logged). · 135 · experimentalist
 - **Closed:** T11 (H-030), T6 (H-017b), H-027 (F-056), H-029 (retired), T1, T2; **T9 long runs** parked (`OVERNIGHT.md` Menu 4).
 
@@ -37,7 +37,7 @@ Each: question · H-entry · state · last worked · owner.
 Closed at 140: see cycles/002/backlog.md (settled, retired, converted, carried).
 
 ## Weakest claims the workshop currently relies on
-The J = 0 premise / child = End(T) (n <= 6 acyclic monomial; E-357 tests code); the Cartan-level NO (q_S, E-308/E-272 chain, Nikulin 1.13.3 UNVERIFIED); "two families = two orbits" (uniserials only); S-1's K-law (key level, near-definitional zero); E-151 counts are capped BFS samples.
+The J = 0 premise / child = End(T) (n <= 6 acyclic monomial; E-357 tests code); the Cartan-level NO at n = 12 and for LNAs, not plants (q_S, E-308/E-272 chain; Nikulin is NOT used, E-352/E-366); "two families = two orbits" (uniserials only); S-1's K-law (key level, near-definitional zero); E-151 counts are capped BFS samples.
 
 ## Standing facts
 - arXiv is reachable (STEERING, standing permissions).
@@ -47,9 +47,9 @@ The J = 0 premise / child = End(T) (n <= 6 acyclic monomial; E-357 tests code); 
 <!-- persona · last round worked · last round refereed -->
 | persona | worked | refereed |
 |---|---|---|
-| experimentalist | 141 | 142 (maverick) |
-| theorist | 142 | 141 (scholar) |
-| skeptic | 138 | 142 (theorist) |
+| experimentalist | 143 | 142 (maverick) |
+| theorist | 142 | 143 (skeptic) |
+| skeptic | 143 | 143 (toolsmith) |
 | scholar | 142 | 138 (experimentalist) |
-| toolsmith | 141 | 142 (scholar) |
+| toolsmith | 143 | 143 (experimentalist) |
 | maverick | 142 | 141 (experimentalist) |
