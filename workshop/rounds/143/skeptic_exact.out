@@ -14,3 +14,7 @@ group of 140 pair, n = 12, slack 5.0
 rank 14  eigen residual (60 digits) 4.0e-60  |lam_a - lam_b| 9.3e-61  max|G_r(float) - G_r(60)| 1.46e-13  lambda_min 2.0290
   float Q error on {Q <= 17.611}: <= k * err * Q / lambda_min = 1.8e-11   (slack 5.0)
   EXACT rational enumeration: bound 17.611284 (= n-2+lam+1/lam + slack + 1e-20), nodes 52, vectors 21, congruences 0 -> NO  2s
+223 plant, n = 11, slack 30.0
+rank 17  eigen residual (60 digits) 2.3e-60  |lam_a - lam_b| 1.6e-60  max|G_r(float) - G_r(60)| 1.07e-14  lambda_min 0.9732
+  float Q error on {Q <= 41.879}: <= k * err * Q / lambda_min = 7.8e-12   (slack 30.0)
+  EXACT rational enumeration: bound 41.879385 (= n-2+lam+1/lam + slack + 1e-20), nodes 96895, vectors 64519, congruences 0 -> NO  318s
