@@ -1,86 +1,152 @@
-CLASS g1 groupsize 2 coarse ((10, 1), (2, 2, 20)) |detS| 80 members 2 qS-classes 1 fine-classes 1 quipus {'Q909': 2} 0s
-CLASS g2 groupsize 2 coarse ((10, 1), (2, 4, 4)) |detS| 32 members 2 qS-classes 1 fine-classes 1 quipus {'Q743': 2} 0s
+# skeptic_census11.out, regenerated after review (round 143): skeptic_zphi.py census 11 LO HI, slices 0 41, 41 70, 70 76, 76 78, 78 79,
+# concatenated in that order, no dedup. Quipu labels: first 8 hex of sha1(str(quipu)), stable across runs; each KEY line gives label -> quipu
+# (first use in its own slice, so a label can have a KEY line in more than one slice). The submitted version used hash(str(q)) % 997 (per-process random).
+KEY Qb2209916 ((1, 0, 0, 0, 1), (1, 1, 2, 1))
+CLASS g1 groupsize 2 coarse ((10, 1), (2, 2, 20)) |detS| 80 members 2 qS-classes 1 fine-classes 1 quipus {'Qb2209916': 2} 0s
+KEY Q550be9e2 ((1, 0, 1, 0, 1), (1, 1, 1, 1))
+CLASS g2 groupsize 2 coarse ((10, 1), (2, 4, 4)) |detS| 32 members 2 qS-classes 1 fine-classes 1 quipus {'Q550be9e2': 2} 0s
 CLASS g3 groupsize 2 coarse ((9, 1), (0, 4, 4)) |detS| 0 members 2 qS-classes 1 fine-classes 1 quipus {'none': 2} 0s
 CLASS g4 groupsize 2 coarse ((9, 2), (2, 2, 4)) |detS| 16 members 2 qS-classes 1 fine-classes 1 quipus {'none': 2} 0s
-CLASS g5 groupsize 4 coarse ((10, 1), (84,)) |detS| 84 members 4 qS-classes 1 fine-classes 1 quipus {'Q25': 4} 0s
-CLASS g6 groupsize 4 coarse ((9, 2), (18,)) |detS| 18 members 4 qS-classes 1 fine-classes 1 quipus {'none': 4} 0s
+KEY Qa1e8d831 ((1, 0, 0, 2), (1, 2, 2))
+CLASS g5 groupsize 4 coarse ((10, 1), (84,)) |detS| 84 members 4 qS-classes 1 fine-classes 1 quipus {'Qa1e8d831': 4} 0s
+CLASS g6 groupsize 4 coarse ((9, 2), (18,)) |detS| 18 members 4 qS-classes 1 fine-classes 1 quipus {'none': 4} 1s
 CLASS g7 groupsize 5 coarse ((9, 1), (0, 2, 6)) |detS| 0 members 5 qS-classes 1 fine-classes 1 quipus {'none': 5} 1s
-CLASS g8 groupsize 6 coarse ((10, 1), (68,)) |detS| 68 members 6 qS-classes 1 fine-classes 1 quipus {'Q474': 6} 1s
-CLASS g9 groupsize 6 coarse ((10, 1), (2, 2, 12)) |detS| 48 members 6 qS-classes 1 fine-classes 1 quipus {'none': 2, 'Q239': 4} 1s
-CLASS g10 groupsize 6 coarse ((10, 1), (76,)) |detS| 76 members 6 qS-classes 1 fine-classes 1 quipus {'Q31': 6} 1s
-CLASS g11 groupsize 6 coarse ((10, 1), (2, 2, 12)) |detS| 48 members 6 qS-classes 1 fine-classes 1 quipus {'none': 2, 'Q763': 4} 1s
-CLASS g12 groupsize 7 coarse ((9, 2), (16,)) |detS| 16 members 7 qS-classes 1 fine-classes 1 quipus {'none': 7} 1s
-CLASS g13 groupsize 9 coarse ((10, 1), (80,)) |detS| 80 members 9 qS-classes 1 fine-classes 1 quipus {'Q515': 9} 2s
-CLASS g14 groupsize 10 coarse ((10, 1), (2, 2, 18)) |detS| 72 members 10 qS-classes 1 fine-classes 1 quipus {'Q412': 10} 3s
-CLASS g15 groupsize 11 coarse ((10, 1), (2, 2, 8)) |detS| 32 members 11 qS-classes 1 fine-classes 1 quipus {'none': 7, 'Q313': 4} 3s
-CLASS g16 groupsize 12 coarse ((10, 1), (3, 24)) |detS| 72 members 12 qS-classes 1 fine-classes 1 quipus {'Q602': 12} 4s
-CLASS g17 groupsize 12 coarse ((10, 1), (68,)) |detS| 68 members 12 qS-classes 1 fine-classes 1 quipus {'Q626': 12} 4s
-CLASS g18 groupsize 12 coarse ((10, 1), (2, 2, 12)) |detS| 48 members 12 qS-classes 1 fine-classes 1 quipus {'Q332': 8, 'none': 4} 5s
-CLASS g19 groupsize 14 coarse ((10, 1), (3, 12)) |detS| 36 members 14 qS-classes 1 fine-classes 1 quipus {'Q6': 8, 'none': 6} 5s
-CLASS g20 groupsize 15 coarse ((9, 2), (2, 2, 2)) |detS| 8 members 15 qS-classes 1 fine-classes 1 quipus {'none': 15} 5s
-CLASS g21 groupsize 16 coarse ((9, 2), (10,)) |detS| 10 members 16 qS-classes 1 fine-classes 1 quipus {'none': 16} 6s
-CLASS g22 groupsize 20 coarse ((10, 1), (44,)) |detS| 44 members 20 qS-classes 1 fine-classes 1 quipus {'Q311': 12, 'none': 8} 6s
-CLASS g23 groupsize 20 coarse ((10, 1), (3, 12)) |detS| 36 members 20 qS-classes 1 fine-classes 1 quipus {'Q289': 8, 'none': 12} 7s
-CLASS g24 groupsize 24 coarse ((10, 1), (66,)) |detS| 66 members 24 qS-classes 1 fine-classes 1 quipus {'Q545': 24} 7s
-CLASS g25 groupsize 24 coarse ((10, 1), (56,)) |detS| 56 members 24 qS-classes 1 fine-classes 1 quipus {'Q227': 24} 8s
-CLASS g26 groupsize 24 coarse ((10, 1), (44,)) |detS| 44 members 24 qS-classes 1 fine-classes 1 quipus {'Q686': 24} 8s
-CLASS g27 groupsize 24 coarse ((9, 2), (8,)) |detS| 8 members 24 qS-classes 1 fine-classes 1 quipus {'none': 24} 9s
-CLASS g28 groupsize 25 coarse ((9, 0), (0, 0, 4)) |detS| 0 members 25 qS-classes 1 fine-classes 1 quipus {'none': 25} 9s
-CLASS g29 groupsize 27 coarse ((9, 2), (4,)) |detS| 4 members 27 qS-classes 1 fine-classes 1 quipus {'none': 27} 10s
-CLASS g30 groupsize 30 coarse ((10, 1), (62,)) |detS| 62 members 30 qS-classes 1 fine-classes 1 quipus {'Q945': 30} 11s
-CLASS g31 groupsize 30 coarse ((10, 1), (2, 2, 10)) |detS| 40 members 30 qS-classes 1 fine-classes 1 quipus {'Q261': 20, 'none': 10} 13s
-CLASS g32 groupsize 30 coarse ((9, 1), (0, 9)) |detS| 0 members 30 qS-classes 1 fine-classes 1 quipus {'none': 30} 14s
-CLASS g33 groupsize 36 coarse ((10, 1), (52,)) |detS| 52 members 36 qS-classes 2 fine-classes 2 quipus {'Q717': 18, 'Q131': 12, 'none': 6} 15s
-CLASS g34 groupsize 36 coarse ((10, 1), (48,)) |detS| 48 members 36 qS-classes 1 fine-classes 1 quipus {'Q50': 36} 16s
-CLASS g35 groupsize 36 coarse ((10, 1), (36,)) |detS| 36 members 36 qS-classes 1 fine-classes 1 quipus {'Q477': 36} 17s
-CLASS g36 groupsize 40 coarse ((10, 1), (2, 2, 4)) |detS| 16 members 40 qS-classes 1 fine-classes 1 quipus {'none': 24, 'Q232': 16} 19s
-CLASS g37 groupsize 40 coarse ((10, 1), (2, 2, 8)) |detS| 32 members 40 qS-classes 1 fine-classes 1 quipus {'Q63': 16, 'none': 24} 21s
-CLASS g38 groupsize 48 coarse ((10, 1), (28,)) |detS| 28 members 48 qS-classes 1 fine-classes 1 quipus {'none': 24, 'Q927': 24} 24s
-CLASS g39 groupsize 50 coarse ((10, 1), (2, 4, 4)) |detS| 32 members 34 qS-classes 1 fine-classes 1 quipus {'Q253': 20, 'none': 14} 25s
-CLASS g39 groupsize 50 coarse ((10, 1), (2, 2, 8)) |detS| 32 members 16 qS-classes 1 fine-classes 1 quipus {'none': 8, 'Q800': 8} 25s
-CLASS g40 groupsize 56 coarse ((10, 1), (2, 2, 4)) |detS| 16 members 56 qS-classes 1 fine-classes 1 quipus {'none': 40, 'Q932': 16} 27s
-done 11 0 41 fine splits inside a q_S class 0 27s
-CLASS g41 groupsize 60 coarse ((10, 1), (38,)) |detS| 38 members 60 qS-classes 1 fine-classes 1 quipus {'Q624': 36, 'none': 24} 3s
-CLASS g42 groupsize 60 coarse ((10, 1), (54,)) |detS| 54 members 60 qS-classes 1 fine-classes 1 quipus {'Q939': 60} 7s
-CLASS g43 groupsize 60 coarse ((10, 1), (50,)) |detS| 50 members 60 qS-classes 1 fine-classes 1 quipus {'Q893': 60} 13s
-CLASS g44 groupsize 62 coarse ((10, 1), (20,)) |detS| 20 members 62 qS-classes 1 fine-classes 1 quipus {'none': 38, 'Q59': 24} 21s
-CLASS g45 groupsize 64 coarse ((9, 2), (4,)) |detS| 4 members 64 qS-classes 1 fine-classes 1 quipus {'none': 64} 25s
-CLASS g46 groupsize 64 coarse ((9, 2), (4,)) |detS| 4 members 64 qS-classes 1 fine-classes 1 quipus {'none': 64} 28s
-CLASS g47 groupsize 66 coarse ((10, 1), (2, 2, 6)) |detS| 24 members 66 qS-classes 1 fine-classes 1 quipus {'Q445': 24, 'none': 42} 32s
-CLASS g48 groupsize 68 coarse ((9, 1), (0, 2, 2)) |detS| 0 members 68 qS-classes 1 fine-classes 1 quipus {'none': 68} 37s
-CLASS g49 groupsize 72 coarse ((9, 1), (0, 2, 4)) |detS| 0 members 13 qS-classes 1 fine-classes 1 quipus {'none': 13} 37s
-CLASS g49 groupsize 72 coarse ((9, 1), (0, 2, 2)) |detS| 0 members 59 qS-classes 1 fine-classes 1 quipus {'none': 59} 40s
-CLASS g50 groupsize 90 coarse ((10, 1), (38,)) |detS| 38 members 90 qS-classes 1 fine-classes 1 quipus {'Q650': 90} 44s
-CLASS g51 groupsize 94 coarse ((10, 1), (28,)) |detS| 28 members 94 qS-classes 1 fine-classes 1 quipus {'Q965': 40, 'none': 54} 50s
-CLASS g52 groupsize 95 coarse ((9, 1), (0, 5)) |detS| 0 members 95 qS-classes 1 fine-classes 1 quipus {'none': 95} 60s
-CLASS g53 groupsize 98 coarse ((10, 1), (30,)) |detS| 30 members 98 qS-classes 1 fine-classes 1 quipus {'Q77': 40, 'none': 58} 70s
-CLASS g54 groupsize 120 coarse ((10, 1), (2, 2, 6)) |detS| 24 members 120 qS-classes 1 fine-classes 1 quipus {'Q459': 50, 'none': 70} 81s
-CLASS g55 groupsize 144 coarse ((10, 1), (2, 2, 4)) |detS| 16 members 144 qS-classes 1 fine-classes 1 quipus {'Q452': 68, 'none': 76} 96s
-CLASS g56 groupsize 166 coarse ((10, 1), (12,)) |detS| 12 members 166 qS-classes 1 fine-classes 1 quipus {'none': 134, 'Q745': 32} 103s
-CLASS g57 groupsize 201 coarse ((10, 1), (24,)) |detS| 24 members 201 qS-classes 1 fine-classes 1 quipus {'Q796': 80, 'none': 121} 124s
-CLASS g58 groupsize 208 coarse ((10, 1), (3, 6)) |detS| 18 members 208 qS-classes 1 fine-classes 1 quipus {'none': 160, 'Q850': 48} 136s
-CLASS g59 groupsize 216 coarse ((9, 1), (0, 2, 2)) |detS| 0 members 216 qS-classes 1 fine-classes 1 quipus {'none': 216} 146s
-CLASS g60 groupsize 231 coarse ((10, 1), (20,)) |detS| 20 members 231 qS-classes 1 fine-classes 1 quipus {'Q761': 96, 'none': 135} 163s
-CLASS g61 groupsize 242 coarse ((10, 1), (20,)) |detS| 20 members 242 qS-classes 2 fine-classes 2 quipus {'Q67': 66, 'Q359': 48, 'none': 128} 171s
-CLASS g62 groupsize 252 coarse ((10, 1), (22,)) |detS| 22 members 252 qS-classes 1 fine-classes 1 quipus {'Q328': 108, 'none': 144} 189s
-CLASS g63 groupsize 282 coarse ((10, 1), (32,)) |detS| 32 members 282 qS-classes 2 fine-classes 2 quipus {'Q848': 102, 'Q765': 72, 'none': 108} 196s
-CLASS g64 groupsize 288 coarse ((10, 0), (0, 2, 2)) |detS| 0 members 272 qS-classes 1 fine-classes 1 quipus {'none': 240, 'Q631': 32} 205s
-CLASS g64 groupsize 288 coarse ((9, 1), (0, 2, 4)) |detS| 0 members 16 qS-classes 1 fine-classes 1 quipus {'none': 16} 205s
-CLASS g65 groupsize 292 coarse ((10, 1), (12,)) |detS| 12 members 292 qS-classes 1 fine-classes 1 quipus {'Q906': 72, 'none': 220} 213s
-CLASS g66 groupsize 346 coarse ((10, 1), (12,)) |detS| 12 members 346 qS-classes 1 fine-classes 1 quipus {'Q131': 132, 'none': 214} 226s
-CLASS g67 groupsize 512 coarse ((11, 0), (12,)) |detS| 12 members 512 qS-classes 1 fine-classes 1 quipus {'Q970': 512} 243s
-CLASS g68 groupsize 515 coarse ((10, 1), (18,)) |detS| 18 members 515 qS-classes 1 fine-classes 1 quipus {'Q826': 208, 'none': 307} 257s
-CLASS g69 groupsize 534 coarse ((10, 1), (2, 2, 2)) |detS| 8 members 534 qS-classes 1 fine-classes 1 quipus {'none': 454, 'Q508': 80} 271s
-done 11 41 70 fine splits inside a q_S class 0 271s
-CLASS g70 groupsize 535 coarse ((9, 2), (2,)) |detS| 2 members 535 qS-classes 1 fine-classes 1 quipus {'none': 535} 30s
-CLASS g71 groupsize 576 coarse ((10, 1), (14,)) |detS| 14 members 576 qS-classes 1 fine-classes 1 quipus {'Q62': 120, 'none': 456} 97s
-CLASS g72 groupsize 606 coarse ((10, 1), (8,)) |detS| 8 members 606 qS-classes 1 fine-classes 1 quipus {'none': 534, 'Q247': 72} 133s
-CLASS g73 groupsize 705 coarse ((11, 0), (4,)) |detS| 4 members 705 qS-classes 1 fine-classes 1 quipus {'Q493': 257, 'none': 448} 157s
-CLASS g74 groupsize 988 coarse ((10, 1), (4,)) |detS| 4 members 988 qS-classes 1 fine-classes 1 quipus {'none': 892, 'Q273': 96} 190s
-CLASS g75 groupsize 1305 coarse ((10, 1), (8,)) |detS| 8 members 1305 qS-classes 1 fine-classes 1 quipus {'Q622': 304, 'none': 1001} 223s
-done 11 70 76 fine splits inside a q_S class 0 223s
-CLASS g76 groupsize 1360 coarse ((9, 1), (0,)) |detS| 0 members 1360 qS-classes 1 fine-classes 1 quipus {'none': 1360} 99s
-CLASS g77 groupsize 1521 coarse ((10, 1), (6,)) |detS| 6 members 1521 qS-classes 1 fine-classes 1 quipus {'Q622': 328, 'none': 1193} 173s
-done 11 76 78 fine splits inside a q_S class 0 173s
-CLASS g78 groupsize 2914 coarse ((10, 1), (2,)) |detS| 2 members 2914 qS-classes 1 fine-classes 1 quipus {'Q60': 388, 'none': 2526} 127s
-done 11 78 79 fine splits inside a q_S class 0 127s
+KEY Q9e21be2b ((1, 0, 0, 0, 1), (1, 1, 1, 2))
+CLASS g8 groupsize 6 coarse ((10, 1), (68,)) |detS| 68 members 6 qS-classes 1 fine-classes 1 quipus {'Q9e21be2b': 6} 1s
+KEY Q3a52e471 ((1, 0, 0, 1, 1), (1, 1, 1, 1))
+CLASS g9 groupsize 6 coarse ((10, 1), (2, 2, 12)) |detS| 48 members 6 qS-classes 1 fine-classes 1 quipus {'none': 2, 'Q3a52e471': 4} 1s
+KEY Q38f5a1bf ((1, 0, 0, 1), (1, 3, 2))
+CLASS g10 groupsize 6 coarse ((10, 1), (76,)) |detS| 76 members 6 qS-classes 1 fine-classes 1 quipus {'Q38f5a1bf': 6} 2s
+KEY Q26ebd18e ((1, 0, 1, 1), (1, 3, 1))
+CLASS g11 groupsize 6 coarse ((10, 1), (2, 2, 12)) |detS| 48 members 6 qS-classes 1 fine-classes 1 quipus {'none': 2, 'Q26ebd18e': 4} 2s
+CLASS g12 groupsize 7 coarse ((9, 2), (16,)) |detS| 16 members 7 qS-classes 1 fine-classes 1 quipus {'none': 7} 2s
+KEY Qc5a6e929 ((1, 0, 0, 1), (2, 2, 2))
+CLASS g13 groupsize 9 coarse ((10, 1), (80,)) |detS| 80 members 9 qS-classes 1 fine-classes 1 quipus {'Qc5a6e929': 9} 3s
+KEY Q27528fe1 ((1, 0, 0, 1), (1, 2, 3))
+CLASS g14 groupsize 10 coarse ((10, 1), (2, 2, 18)) |detS| 72 members 10 qS-classes 1 fine-classes 1 quipus {'Q27528fe1': 10} 4s
+KEY Qcd04729d ((1, 1, 1, 1), (1, 2, 1))
+CLASS g15 groupsize 11 coarse ((10, 1), (2, 2, 8)) |detS| 32 members 11 qS-classes 1 fine-classes 1 quipus {'none': 7, 'Qcd04729d': 4} 4s
+KEY Qa2674fd5 ((1, 0, 0, 2), (2, 1, 2))
+CLASS g16 groupsize 12 coarse ((10, 1), (3, 24)) |detS| 72 members 12 qS-classes 1 fine-classes 1 quipus {'Qa2674fd5': 12} 5s
+KEY Qe2d5ac9e ((1, 0, 0, 2), (1, 1, 3))
+CLASS g17 groupsize 12 coarse ((10, 1), (68,)) |detS| 68 members 12 qS-classes 1 fine-classes 1 quipus {'Qe2d5ac9e': 12} 5s
+KEY Q93eb3336 ((1, 1, 0, 2), (1, 1, 2))
+CLASS g18 groupsize 12 coarse ((10, 1), (2, 2, 12)) |detS| 48 members 12 qS-classes 1 fine-classes 1 quipus {'Q93eb3336': 8, 'none': 4} 6s
+KEY Q82cbcc5c ((1, 0, 1, 2), (1, 1, 2))
+CLASS g19 groupsize 14 coarse ((10, 1), (3, 12)) |detS| 36 members 14 qS-classes 1 fine-classes 1 quipus {'Q82cbcc5c': 8, 'none': 6} 6s
+CLASS g20 groupsize 15 coarse ((9, 2), (2, 2, 2)) |detS| 8 members 15 qS-classes 1 fine-classes 1 quipus {'none': 15} 7s
+CLASS g21 groupsize 16 coarse ((9, 2), (10,)) |detS| 10 members 16 qS-classes 1 fine-classes 1 quipus {'none': 16} 7s
+KEY Q4b748d98 ((1, 0, 1, 1), (1, 2, 2))
+CLASS g22 groupsize 20 coarse ((10, 1), (44,)) |detS| 44 members 20 qS-classes 1 fine-classes 1 quipus {'Q4b748d98': 12, 'none': 8} 8s
+KEY Qb4720d5e ((2, 1, 2), (2, 2))
+CLASS g23 groupsize 20 coarse ((10, 1), (3, 12)) |detS| 36 members 20 qS-classes 1 fine-classes 1 quipus {'Qb4720d5e': 8, 'none': 12} 9s
+KEY Q7397c02b ((2, 0, 2), (2, 3))
+CLASS g24 groupsize 24 coarse ((10, 1), (66,)) |detS| 66 members 24 qS-classes 1 fine-classes 1 quipus {'Q7397c02b': 24} 10s
+KEY Qb4d56640 ((1, 0, 3), (2, 3))
+CLASS g25 groupsize 24 coarse ((10, 1), (56,)) |detS| 56 members 24 qS-classes 1 fine-classes 1 quipus {'Qb4d56640': 24} 11s
+KEY Qbe791b86 ((1, 0, 3), (1, 4))
+CLASS g26 groupsize 24 coarse ((10, 1), (44,)) |detS| 44 members 24 qS-classes 1 fine-classes 1 quipus {'Qbe791b86': 24} 11s
+CLASS g27 groupsize 24 coarse ((9, 2), (8,)) |detS| 8 members 24 qS-classes 1 fine-classes 1 quipus {'none': 24} 12s
+CLASS g28 groupsize 25 coarse ((9, 0), (0, 0, 4)) |detS| 0 members 25 qS-classes 1 fine-classes 1 quipus {'none': 25} 13s
+CLASS g29 groupsize 27 coarse ((9, 2), (4,)) |detS| 4 members 27 qS-classes 1 fine-classes 1 quipus {'none': 27} 13s
+KEY Q463bbfaa ((1, 0, 0, 1), (2, 1, 3))
+CLASS g30 groupsize 30 coarse ((10, 1), (62,)) |detS| 62 members 30 qS-classes 1 fine-classes 1 quipus {'Q463bbfaa': 30} 14s
+KEY Qfc8beb76 ((1, 0, 1, 1), (3, 1, 1))
+CLASS g31 groupsize 30 coarse ((10, 1), (2, 2, 10)) |detS| 40 members 30 qS-classes 1 fine-classes 1 quipus {'Qfc8beb76': 20, 'none': 10} 16s
+CLASS g32 groupsize 30 coarse ((9, 1), (0, 9)) |detS| 0 members 30 qS-classes 1 fine-classes 1 quipus {'none': 30} 17s
+KEY Qa9a183ef ((1, 0, 0, 1), (1, 1, 4))
+KEY Qfbd1c192 ((1, 0, 1, 1), (2, 2, 1))
+CLASS g33 groupsize 36 coarse ((10, 1), (52,)) |detS| 52 members 36 qS-classes 2 fine-classes 2 quipus {'Qa9a183ef': 18, 'Qfbd1c192': 12, 'none': 6} 17s
+KEY Qbfb7cc45 ((1, 0, 2), (4, 2))
+CLASS g34 groupsize 36 coarse ((10, 1), (48,)) |detS| 48 members 36 qS-classes 1 fine-classes 1 quipus {'Qbfb7cc45': 36} 19s
+KEY Qa53bdd2d ((1, 0, 2), (1, 5))
+CLASS g35 groupsize 36 coarse ((10, 1), (36,)) |detS| 36 members 36 qS-classes 1 fine-classes 1 quipus {'Qa53bdd2d': 36} 19s
+KEY Q9934d709 ((1, 0, 3, 1), (1, 1, 1))
+CLASS g36 groupsize 40 coarse ((10, 1), (2, 2, 4)) |detS| 16 members 40 qS-classes 1 fine-classes 1 quipus {'none': 24, 'Q9934d709': 16} 21s
+KEY Q406bd724 ((1, 1, 3), (1, 3))
+CLASS g37 groupsize 40 coarse ((10, 1), (2, 2, 8)) |detS| 32 members 40 qS-classes 1 fine-classes 1 quipus {'Q406bd724': 16, 'none': 24} 22s
+KEY Q14e96bda ((1, 0, 2, 1), (2, 1, 1))
+CLASS g38 groupsize 48 coarse ((10, 1), (28,)) |detS| 28 members 48 qS-classes 1 fine-classes 1 quipus {'none': 24, 'Q14e96bda': 24} 25s
+KEY Q8838820c ((1, 0, 1, 1), (1, 1, 3))
+CLASS g39 groupsize 50 coarse ((10, 1), (2, 4, 4)) |detS| 32 members 34 qS-classes 1 fine-classes 1 quipus {'Q8838820c': 20, 'none': 14} 26s
+KEY Qd5a0ab44 ((1, 0, 2, 1), (1, 2, 1))
+CLASS g39 groupsize 50 coarse ((10, 1), (2, 2, 8)) |detS| 32 members 16 qS-classes 1 fine-classes 1 quipus {'none': 8, 'Qd5a0ab44': 8} 26s
+KEY Q6225d28d ((1, 1, 2, 1), (1, 1, 1))
+CLASS g40 groupsize 56 coarse ((10, 1), (2, 2, 4)) |detS| 16 members 56 qS-classes 1 fine-classes 1 quipus {'none': 40, 'Q6225d28d': 16} 28s
+done 11 0 41 fine splits inside a q_S class 0 28s
+KEY Q5159c2c3 ((1, 0, 1, 1), (2, 1, 2))
+CLASS g41 groupsize 60 coarse ((10, 1), (38,)) |detS| 38 members 60 qS-classes 1 fine-classes 1 quipus {'Q5159c2c3': 36, 'none': 24} 1s
+KEY Qa0cf2b56 ((1, 0, 2), (3, 3))
+CLASS g42 groupsize 60 coarse ((10, 1), (54,)) |detS| 54 members 60 qS-classes 1 fine-classes 1 quipus {'Qa0cf2b56': 60} 3s
+KEY Q63b2f0a8 ((1, 0, 2), (2, 4))
+CLASS g43 groupsize 60 coarse ((10, 1), (50,)) |detS| 50 members 60 qS-classes 1 fine-classes 1 quipus {'Q63b2f0a8': 60} 6s
+KEY Q73823db9 ((1, 0, 2, 1), (1, 1, 2))
+CLASS g44 groupsize 62 coarse ((10, 1), (20,)) |detS| 20 members 62 qS-classes 1 fine-classes 1 quipus {'none': 38, 'Q73823db9': 24} 9s
+CLASS g45 groupsize 64 coarse ((9, 2), (4,)) |detS| 4 members 64 qS-classes 1 fine-classes 1 quipus {'none': 64} 11s
+CLASS g46 groupsize 64 coarse ((9, 2), (4,)) |detS| 4 members 64 qS-classes 1 fine-classes 1 quipus {'none': 64} 12s
+KEY Q7dc19046 ((1, 1, 1, 1), (1, 1, 2))
+CLASS g47 groupsize 66 coarse ((10, 1), (2, 2, 6)) |detS| 24 members 66 qS-classes 1 fine-classes 1 quipus {'Q7dc19046': 24, 'none': 42} 14s
+CLASS g48 groupsize 68 coarse ((9, 1), (0, 2, 2)) |detS| 0 members 68 qS-classes 1 fine-classes 1 quipus {'none': 68} 16s
+CLASS g49 groupsize 72 coarse ((9, 1), (0, 2, 4)) |detS| 0 members 13 qS-classes 1 fine-classes 1 quipus {'none': 13} 16s
+CLASS g49 groupsize 72 coarse ((9, 1), (0, 2, 2)) |detS| 0 members 59 qS-classes 1 fine-classes 1 quipus {'none': 59} 18s
+KEY Qb0642852 ((1, 0, 1), (3, 4))
+CLASS g50 groupsize 90 coarse ((10, 1), (38,)) |detS| 38 members 90 qS-classes 1 fine-classes 1 quipus {'Qb0642852': 90} 19s
+KEY Q5d17bacb ((1, 1, 2), (1, 4))
+CLASS g51 groupsize 94 coarse ((10, 1), (28,)) |detS| 28 members 94 qS-classes 1 fine-classes 1 quipus {'Q5d17bacb': 40, 'none': 54} 22s
+CLASS g52 groupsize 95 coarse ((9, 1), (0, 5)) |detS| 0 members 95 qS-classes 1 fine-classes 1 quipus {'none': 95} 27s
+KEY Q4086216a ((1, 1, 2), (3, 2))
+CLASS g53 groupsize 98 coarse ((10, 1), (30,)) |detS| 30 members 98 qS-classes 1 fine-classes 1 quipus {'Q4086216a': 40, 'none': 58} 31s
+KEY Qf21b9a3c ((1, 1, 1), (3, 3))
+CLASS g54 groupsize 120 coarse ((10, 1), (2, 2, 6)) |detS| 24 members 120 qS-classes 1 fine-classes 1 quipus {'Qf21b9a3c': 50, 'none': 70} 36s
+KEY Qf13c92eb ((1, 1, 1), (1, 5))
+CLASS g55 groupsize 144 coarse ((10, 1), (2, 2, 4)) |detS| 16 members 144 qS-classes 1 fine-classes 1 quipus {'Qf13c92eb': 68, 'none': 76} 42s
+KEY Q0828ff24 ((1, 3, 2), (1, 2))
+CLASS g56 groupsize 166 coarse ((10, 1), (12,)) |detS| 12 members 166 qS-classes 1 fine-classes 1 quipus {'none': 134, 'Q0828ff24': 32} 45s
+KEY Q9b57ea51 ((3, 3), (4,))
+CLASS g57 groupsize 201 coarse ((10, 1), (24,)) |detS| 24 members 201 qS-classes 1 fine-classes 1 quipus {'Q9b57ea51': 80, 'none': 121} 55s
+KEY Q81e01aad ((1, 2, 2), (2, 2))
+CLASS g58 groupsize 208 coarse ((10, 1), (3, 6)) |detS| 18 members 208 qS-classes 1 fine-classes 1 quipus {'none': 160, 'Q81e01aad': 48} 61s
+CLASS g59 groupsize 216 coarse ((9, 1), (0, 2, 2)) |detS| 0 members 216 qS-classes 1 fine-classes 1 quipus {'none': 216} 68s
+KEY Q018041c6 ((2, 4), (4,))
+CLASS g60 groupsize 231 coarse ((10, 1), (20,)) |detS| 20 members 231 qS-classes 1 fine-classes 1 quipus {'Q018041c6': 96, 'none': 135} 80s
+KEY Q47183d48 ((1, 0, 1), (1, 6))
+KEY Q9df13302 ((1, 2, 2), (1, 3))
+CLASS g61 groupsize 242 coarse ((10, 1), (20,)) |detS| 20 members 242 qS-classes 2 fine-classes 2 quipus {'Q47183d48': 66, 'Q9df13302': 48, 'none': 128} 85s
+KEY Qf8061507 ((1, 1, 1), (2, 4))
+CLASS g62 groupsize 252 coarse ((10, 1), (22,)) |detS| 22 members 252 qS-classes 1 fine-classes 1 quipus {'Qf8061507': 108, 'none': 144} 102s
+KEY Q03801158 ((1, 0, 1), (2, 5))
+KEY Q7393b5aa ((1, 1, 2), (2, 3))
+CLASS g63 groupsize 282 coarse ((10, 1), (32,)) |detS| 32 members 282 qS-classes 2 fine-classes 2 quipus {'Q03801158': 102, 'Q7393b5aa': 72, 'none': 108} 108s
+KEY Q0c904a1e ((1, 5, 1), (1, 1))
+CLASS g64 groupsize 288 coarse ((10, 0), (0, 2, 2)) |detS| 0 members 272 qS-classes 1 fine-classes 1 quipus {'none': 240, 'Q0c904a1e': 32} 116s
+CLASS g64 groupsize 288 coarse ((9, 1), (0, 2, 4)) |detS| 0 members 16 qS-classes 1 fine-classes 1 quipus {'none': 16} 117s
+KEY Q791e0dfa ((1, 2, 1), (1, 4))
+CLASS g65 groupsize 292 coarse ((10, 1), (12,)) |detS| 12 members 292 qS-classes 1 fine-classes 1 quipus {'Q791e0dfa': 72, 'none': 220} 125s
+KEY Q52cc0dd5 ((2, 2), (6,))
+CLASS g66 groupsize 346 coarse ((10, 1), (12,)) |detS| 12 members 346 qS-classes 1 fine-classes 1 quipus {'Q52cc0dd5': 132, 'none': 214} 135s
+KEY Qa0a584a7 ((0, 10), (0,))
+CLASS g67 groupsize 512 coarse ((11, 0), (12,)) |detS| 12 members 512 qS-classes 1 fine-classes 1 quipus {'Qa0a584a7': 512} 152s
+KEY Qabcfcafd ((2, 3), (5,))
+CLASS g68 groupsize 515 coarse ((10, 1), (18,)) |detS| 18 members 515 qS-classes 1 fine-classes 1 quipus {'Qabcfcafd': 208, 'none': 307} 166s
+KEY Q592c27bf ((1, 3, 1), (1, 3))
+CLASS g69 groupsize 534 coarse ((10, 1), (2, 2, 2)) |detS| 8 members 534 qS-classes 1 fine-classes 1 quipus {'none': 454, 'Q592c27bf': 80} 180s
+done 11 41 70 fine splits inside a q_S class 0 180s
+CLASS g70 groupsize 535 coarse ((9, 2), (2,)) |detS| 2 members 535 qS-classes 1 fine-classes 1 quipus {'none': 535} 13s
+KEY Q7a7c74eb ((1, 2, 1), (2, 3))
+CLASS g71 groupsize 576 coarse ((10, 1), (14,)) |detS| 14 members 576 qS-classes 1 fine-classes 1 quipus {'Q7a7c74eb': 120, 'none': 456} 43s
+KEY Q3b257389 ((1, 3, 1), (2, 2))
+CLASS g72 groupsize 606 coarse ((10, 1), (8,)) |detS| 8 members 606 qS-classes 1 fine-classes 1 quipus {'none': 534, 'Q3b257389': 72} 61s
+KEY Q34eb79e8 ((1, 1), (8,))
+CLASS g73 groupsize 705 coarse ((11, 0), (4,)) |detS| 4 members 705 qS-classes 1 fine-classes 1 quipus {'Q34eb79e8': 257, 'none': 448} 77s
+KEY Q87bc876c ((1, 4, 1), (1, 2))
+CLASS g74 groupsize 988 coarse ((10, 1), (4,)) |detS| 4 members 988 qS-classes 1 fine-classes 1 quipus {'none': 892, 'Q87bc876c': 96} 102s
+KEY Qa70f68a4 ((1, 4), (5,))
+CLASS g75 groupsize 1305 coarse ((10, 1), (8,)) |detS| 8 members 1305 qS-classes 1 fine-classes 1 quipus {'Qa70f68a4': 304, 'none': 1001} 133s
+done 11 70 76 fine splits inside a q_S class 0 133s
+CLASS g76 groupsize 1360 coarse ((9, 1), (0,)) |detS| 0 members 1360 qS-classes 1 fine-classes 1 quipus {'none': 1360} 45s
+KEY Qe384c734 ((1, 3), (6,))
+CLASS g77 groupsize 1521 coarse ((10, 1), (6,)) |detS| 6 members 1521 qS-classes 1 fine-classes 1 quipus {'Qe384c734': 328, 'none': 1193} 90s
+done 11 76 78 fine splits inside a q_S class 0 90s
+KEY Q19f8c954 ((1, 2), (7,))
+CLASS g78 groupsize 2914 coarse ((10, 1), (2,)) |detS| 2 members 2914 qS-classes 1 fine-classes 1 quipus {'Q19f8c954': 388, 'none': 2526} 58s
+done 11 78 79 fine splits inside a q_S class 0 58s
