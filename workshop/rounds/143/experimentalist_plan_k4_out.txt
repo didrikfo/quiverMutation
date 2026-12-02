@@ -1,1 +1,6 @@
 plan K 4 margin 1 cap 400
+((8, 4), (10, 3), (12, 3), (14, 2)) L 23 K 4 expanded<K 681 mut<K 1537 secs<K 119.8 s/mut 0.0074 mut@K 6829 pred_secs 170 LNAs<K 5 min_ov<K 2 base 2
+((8, 4), (10, 3), (13, 2), (14, 3)) L 24 K 4 expanded<K 1028 mut<K 2355 secs<K 310.0 s/mut 0.0115 mut@K 12370 pred_secs 452 LNAs<K 8 min_ov<K 2 base 2
+((5, 2), (8, 4), (10, 3), (12, 3)) CAP 400 s (plan itself capped)
+((5, 2), (8, 4), (10, 3), (13, 5)) CAP 400 s (plan itself capped)
+((5, 3), (8, 4), (10, 3), (12, 4)) CAP 400 s (plan itself capped)

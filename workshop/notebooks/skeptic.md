@@ -1,46 +1,47 @@
-# Skeptic's notebook (after round 138)
+# Skeptic's notebook (after round 143)
 
-## Round 138 (F-058 FCY size control), submission rounds/138/skeptic.md
-- Pre-registered in rounds/138/skeptic_prereg.txt BEFORE running. Controls: N_15(2) (A_15, nu^16 = [14]) and N_14(3)
-  (hypersurface <2,3,9], nu^24 = [26]). Prediction rule: nu^a = [b] => every return at m has c = m b / a; non-integer => 0 returns.
-- All held, both codes (scholar_two_slopes bimod; maverick_nu2): m = 144 -> [126] 30/30 and [156] 28/28 (+ all U in nu2);
-  N_15(2) at 132, 60 -> 0 returns; N_14(3) at 132, 60 -> only S_7, S_8 at [143], [65]. GF(2) same. compare.py 4176/0, 3888/0.
-- NO control: N_15(3) m = 144 two shifts 160/162 in both codes (truth by E-339).
-- Size worry answered: certificate objects (S_5, S_11, P_2, P_14 of N_15(3); N_14(5)'s four) stay <= 10 summands on their whole orbit;
-  controls reach 15. Only non-returning objects grow (42). Script: rounds/138/skeptic_orbitsize.py (imports nu2 unchanged).
-- Side find (informational, not proved): N_15(7) = 7777777700000 returns all S,P at m = 7j with shift 8j (j <= 22): nu^7 ~ [8] on objects.
-  Neither piecewise hereditary nor Fuchsian (LMR). If proved (Vaso 4-RF + Herschend-Iyama, my UNVERIFIED memory), a better FCY control.
+## Round 143 (T3/T8, F-055 NO side at n = 11), submission rounds/143/skeptic.md
+- skeptic_zphi.py: "fine" invariants preserved by Phi-equivariant Z-congruence without q_S or Nikulin: SNF f^k(Phi), SNF cofactor(Phi),
+  glue Z^n/sum ker f^e(Phi), SNF + q-hist of S on each piece. Modes census / join / plant.
+- n = 11 LNAs: 81 coarse classes, fine invariants NEVER split a (key, sig, SNF(S), q_S) class; 2525 searches inside the 60 in-domain
+  (SNF, q_S) classes all YES (42 full, 18 sampled at 60). So no q_S-independent NO exists for n = 11 LNAs (sampled caveat).
+- Literal "same-Cartan wrong ideal" is vacuous for the Cartan test (P = I; an LNA's Cartan fixes its Kupisch series).
+- Plants (8 bases x 2 seeds x 150k): 22 q_S-different in domain -> 22 NO (new groups 303023030, 223040030, 230304000, 230400300);
+  438 same-q_S, ALL same fine invariants; 96 searched: 95 YES, 1 NO = skeptic_plant223.json (base 223040030, |det S| 72).
+  That pair: Phi conjugate over Z (exact R, det 1), mod-2 equivariant congruences exist, search NO at slack 30 (64519 vectors),
+  disguises consistent. Truth NOT independently certified: search-only NO, like the n = 12 group of 140.
+- Nikulin audit = rediscovery of E-352 (round 137): every NO uses only "isometry preserves q_S / SNF" + sourced K_0 chain.
+  Equivariance is automatic from C-congruence (one line). Real UNVERIFIED part of the NO side: float majorant on search-only NOs.
+  Three miswritten places handed to chair: STATE weakest claims, F-055 "does not say" (+ "no planted pair exists" wording), retrospective PDFs.
 
-## Round 135 (T5 / H-023 planted controls for E-345), rounds/135/skeptic.md
-- skeptic_monoplant.py: same-Cartan wrong monomial ideals (truth: permutation of parallel arrows) + E-186-type modulus in an untouched
-  corner. 341 truth-NO all NO (by Groebner), 978 ISO controls all ISO. Cheap stages never fire by construction.
+## Round 138 (F-058 FCY size control)
+- Pre-registered nu^a = [b] => returns at c = m b / a. All held both codes; NO control N_15(3) two shifts. Certificate objects small.
+- Side find: N_15(7) returns all S, P at m = 7j shift 8j (j <= 22), not proved FCY.
+
+## Round 135 (T5 / H-023 plants for E-345): 341 same-Cartan wrong monomial children all NO, 978 ISO controls ISO.
 
 ## Believe now
-- F-058's certificate is sound at its size: no false NO from n, m or field on proved FCY controls; the deduction (two shifts => not FCY) is elementary.
-  Remaining F-058 gaps: second prime for uniserial-only groups in the bimod code; char 0 is argued, not run.
-- E-345's iso step has real power against same-Cartan wrong children; blind to J (E-181), as is any End(T) test.
-- H-017's real content is min defect >= 1 (falsifier: n=10 census of 140 units, positive control first).
-- H-029 per rule = count-level locality of the first class-B step (w+4, widths 5-9). E-323's crossing as solid as E-308.
+- Cartan-level NO side: q_S/SNF NOs are elementary + sourced; search-only NOs rest on the float bound and nothing else.
+- At n = 11 the Cartan test adds nothing to SNF(S) + q_S on LNAs. q_S-independent power exists only on non-LNA plants and n = 12 (140).
+- F-058's certificate sound at its size; E-345's iso step has power vs same-Cartan wrong children (blind to J).
+- H-017's real content is min defect >= 1. H-029 = count-level locality.
 
 ## Not done (carried)
-- Modulus plant THROUGH the mutated vertex; non-monomial wrong ideals with an arrow parallel to a path (c' = c - ab).
-- Are any of E-345's 5 undecided steps monomial? (r135 criterion decides them without Groebner.)
-- E-332: sameIdeal of the end node vs 403033030; Hom of its nine J = 0 steps (F-057 rebuild item).
-- T10 option-cost threshold on d >= 2 balls: pre-register BEFORE any run.
-- refuseNonTilting default regression = F-041 counts unchanged AND E-318/E-323 refused AND seeds 514/3277 refused.
-- E-339 Serre-functor step second reading; n = 7 "25 of 25": E-160's 3 paths not Hom-tested; non-monomial cyclic Hom engine (r131).
+- 223 plant: mod 3 / mod 9 equivariant congruences (needs lifting, 3^17 too big); unit/Hermitian obstruction on the degree-6 piece (theorist).
+- Full search of the 18 sampled n = 11 classes; same census at n = 12 (does 140 show a fine split? E-265 says pieces equal).
+- T5: modulus through the mutated vertex; arrow-parallel-to-path plants; E-345's 5 undecided steps monomial?
+- E-332 sameIdeal + Hom of end node; refuseNonTilting regression; T10 option-cost pre-registration.
 
 ## Next
-1. Round 139: F-057 rebuild (sameIdeal + Hom of E-332's end node), or refuseNonTilting regression.
-2. If scholar sources N_15(7) as FCY: run it at m = 7*k through both codes as the non-Dynkin, non-Fuchsian control.
-3. T5: modulus through the mutated vertex; arrow-parallel-to-path plants.
+1. If theorist gives an obstruction for the 223 plant: it becomes the q_S-independent NO control F-055 lacks. If an explicit P appears: search bug.
+2. n = 12 fine census + in-class join (sized: n = 11 took ~15 + 25 CPU-min; n = 12 maybe 4x -> slice or OVERNIGHT).
+3. T5 plants through the mutated vertex.
 
 ## Habits
-- Pre-register predictions as NUMBERS (c = m b / a), including "0 returns" where non-integer: that is the sharp part of a YES-side control.
-- Before saying "size" is the worry, measure the size of the objects that actually carry the claim (they may be small).
-- Claiming "cap never reached"? PRINT the max reached. Dedupe control lists. Before counting a zero, ask whether it is trivial.
-- A planted control needs a truth proved independently of the test. Check whether the alternative EXISTS before counting zeros.
-- Quote a confound rate against the R^2 of the feature. Count INDEPENDENT units before sizing a test.
-- Audit context at the MUTATED VERTEX. Name the registered falsifier before claiming. Grep the TEST first.
-- exec'd scripts overwrite sys.argv (save MYARGV). Never hash key tuples to labels. No-power invariants are not evidence. Mark memory UNVERIFIED.
-- Long runs: background + until-loop; /usr/bin/time is absent (use date +%s).
+- Pre-register predictions as NUMBERS; "0 returns" where non-integer is the sharp part.
+- Measure the size of objects that carry a claim. PRINT max reached for "cap never reached". Ask whether a zero is trivial.
+- A planted control needs truth proved independently of the test. Check the alternative EXISTS before counting zeros.
+- A literal "same invariant" plant is vacuous for a test OF that invariant: plant one level finer (q_S-equal, module-equal).
+- grep research/ for the audit before doing it (E-352 had it). Slice jobs to finish < 10 min; a timed-out slice still logs, merge outputs.
+- The chair may commit WIP mid-round: git status "M" on my own new file is that, not someone else's edit.
+- exec'd scripts overwrite sys.argv. Never hash key tuples to labels. Mark memory UNVERIFIED. Long runs: background + sleep checks.

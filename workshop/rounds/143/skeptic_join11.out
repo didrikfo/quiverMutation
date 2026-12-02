@@ -1,0 +1,72 @@
+JOIN g0 size 1 SNF (2, 2, 16) class 1 tested 0 {} 0s
+JOIN g1 size 2 SNF (2, 2, 20) class 2 tested 1 {True: 1} 1s
+JOIN g2 size 2 SNF (2, 4, 4) class 2 tested 1 {True: 1} 2s
+JOIN g5 size 4 SNF (84,) class 4 tested 3 {True: 3} 3s
+JOIN g8 size 6 SNF (68,) class 6 tested 5 {True: 5} 5s
+JOIN g9 size 6 SNF (2, 2, 12) class 6 tested 5 {True: 5} 11s
+JOIN g10 size 6 SNF (76,) class 6 tested 5 {True: 5} 13s
+JOIN g11 size 6 SNF (2, 2, 12) class 6 tested 5 {True: 5} 17s
+JOIN g13 size 9 SNF (80,) class 9 tested 8 {True: 8} 20s
+JOIN g14 size 10 SNF (2, 2, 18) class 10 tested 9 {True: 9} 29s
+JOIN g15 size 11 SNF (2, 2, 8) class 11 tested 10 {True: 10} 46s
+JOIN g16 size 12 SNF (3, 24) class 12 tested 11 {True: 11} 56s
+JOIN g17 size 12 SNF (68,) class 12 tested 11 {True: 11} 62s
+JOIN g18 size 12 SNF (2, 2, 12) class 12 tested 11 {True: 11} 72s
+JOIN g19 size 14 SNF (3, 12) class 14 tested 13 {True: 13} 79s
+JOIN g22 size 20 SNF (44,) class 20 tested 19 {True: 19} 86s
+JOIN g23 size 20 SNF (3, 12) class 20 tested 19 {True: 19} 96s
+JOIN g24 size 24 SNF (66,) class 24 tested 23 {True: 23} 105s
+JOIN g25 size 24 SNF (56,) class 24 tested 23 {True: 23} 114s
+JOIN g26 size 24 SNF (44,) class 24 tested 23 {True: 23} 123s
+JOIN g30 size 30 SNF (62,) class 30 tested 29 {True: 29} 134s
+JOIN g31 size 30 SNF (2, 2, 10) class 30 tested 29 {True: 29} 157s
+JOIN g33 size 36 SNF (52,) class 18 tested 17 {True: 17} 163s
+JOIN g33 size 36 SNF (52,) class 18 tested 17 {True: 17} 169s
+JOIN g34 size 36 SNF (48,) class 36 tested 35 {True: 35} 183s
+JOIN g35 size 36 SNF (36,) class 36 tested 35 {True: 35} 196s
+JOIN g36 size 40 SNF (2, 2, 4) class 40 tested 39 {True: 39} 224s
+JOIN g37 size 40 SNF (2, 2, 8) class 40 tested 39 {True: 39} 248s
+JOIN g38 size 48 SNF (28,) class 48 tested 47 {True: 47} 266s
+JOIN g39 size 50 SNF (2, 4, 4) class 34 tested 33 {True: 33} 290s
+JOIN g39 size 50 SNF (2, 2, 8) class 16 tested 15 {True: 15} 302s
+JOIN g40 size 56 SNF (2, 2, 4) class 56 tested 55 {True: 55} 355s
+JOIN g41 size 60 SNF (38,) class 60 tested 59 {True: 59} 377s
+JOIN g42 size 60 SNF (54,) class 60 tested 59 {True: 59} 400s
+JOIN g43 size 60 SNF (50,) class 60 tested 59 {True: 59} 423s
+JOIN g44 size 62 SNF (20,) class 62 tested 61 {True: 61} 447s
+JOIN g47 size 66 SNF (2, 2, 6) class 66 tested 65 {True: 65} 496s
+JOIN g50 size 90 SNF (38,) class 90 tested 89 {True: 89} 529s
+JOIN g51 size 94 SNF (28,) class 94 tested 93 {True: 93} 565s
+JOIN g50 size 90 SNF (38,) class 90 tested 89 {True: 89} 46s
+JOIN g51 size 94 SNF (28,) class 94 tested 93 {True: 93} 115s
+JOIN g53 size 98 SNF (30,) class 98 tested 97 {True: 97} 178s
+JOIN g54 size 120 SNF (2, 2, 6) class 120 tested 119 {True: 119} 286s
+JOIN g55 size 144 SNF (2, 2, 4) class 144 tested 60 {True: 60} 336s
+JOIN g56 size 166 SNF (12,) class 166 tested 60 {True: 60} 360s
+JOIN g57 size 201 SNF (24,) class 201 tested 60 {True: 60} 383s
+JOIN g58 size 208 SNF (3, 6) class 208 tested 60 {True: 60} 416s
+JOIN g60 size 231 SNF (20,) class 231 tested 60 {True: 60} 440s
+JOIN g61 size 242 SNF (20,) class 66 tested 65 {True: 65} 465s
+JOIN g61 size 242 SNF (20,) class 176 tested 60 {True: 60} 487s
+done join 11 50 62 tests 823 NO 0 errors 0 487s
+JOIN g58 size 208 SNF (3, 6) class 208 tested 60 {True: 60} 35s
+JOIN g60 size 231 SNF (20,) class 231 tested 60 {True: 60} 59s
+JOIN g61 size 242 SNF (20,) class 66 tested 65 {True: 65} 84s
+JOIN g61 size 242 SNF (20,) class 176 tested 60 {True: 60} 107s
+done join 11 58 62 tests 245 NO 0 errors 0 107s
+JOIN g62 size 252 SNF (22,) class 252 tested 60 {True: 60} 29s
+JOIN g63 size 282 SNF (32,) class 102 tested 101 {True: 101} 97s
+JOIN g63 size 282 SNF (32,) class 180 tested 60 {True: 60} 143s
+JOIN g65 size 292 SNF (12,) class 292 tested 60 {True: 60} 177s
+JOIN g66 size 346 SNF (12,) class 346 tested 60 {True: 60} 209s
+JOIN g68 size 515 SNF (18,) class 515 tested 60 {True: 60} 242s
+JOIN g69 size 534 SNF (2, 2, 2) class 534 tested 60 {True: 60} 300s
+done join 11 62 70 tests 461 NO 0 errors 0 300s
+JOIN g71 size 576 SNF (14,) class 576 tested 60 {True: 60} 24s
+JOIN g72 size 606 SNF (8,) class 606 tested 60 {True: 60} 58s
+JOIN g74 size 988 SNF (4,) class 988 tested 60 {True: 60} 86s
+JOIN g75 size 1305 SNF (8,) class 1305 tested 60 {True: 60} 111s
+done join 11 70 76 tests 240 NO 0 errors 0 111s
+JOIN g77 size 1521 SNF (6,) class 1521 tested 60 {True: 60} 27s
+JOIN g78 size 2914 SNF (2,) class 2914 tested 60 {True: 60} 68s
+done join 11 76 79 tests 120 NO 0 errors 0 68s

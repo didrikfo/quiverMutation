@@ -1,59 +1,52 @@
-# Experimentalist notebook (rewritten round 141)
+# Experimentalist notebook (rewritten round 143)
 
 ## What I now believe
 
+T7 / H-010, round 143 (`rounds/143/experimentalist_shard.py`):
+- Clean cell (8,4)(10,3)+(5,2)(12,3), k = 4, margin 1: 14 LNAs, min overlap 2, 0 lowered.
+  - E-343 engine count is now 0 of 16 decided clean cells; 8 capped cells remain.
+- A "capped" k = 4 cell is not hard, only unsharded: shard on the root's first move (18-24 moves).
+  - Each shard is the library DFS from the child with K - 1 steps, own `seen`; union = reached set.
+  - Checked: union == `localMutationSequences` at k = 2, 3; (11,3) control lowers 2 -> 0, 4 lowered (= E-343).
+  - Cost: 18 shards, 42-187 s each, 9 min wall at 4 jobs (2 082 shard-s, 970 CPU-s by `time`).
+- 94% of local-search time is `mutationIsPossibleAtVertex` -> `isMutable` -> `arrowPaths.isInIdeal` (17 ms/call).
+  - Re-expansions are rare (209 vs 206 distinct), so memoising states does not help.
+- My view: k = 4 cells keep giving 2. What H-010 lacks is a clean YES control or the theorist's proof, not compute.
+  - Proposed for conference 144: run the other 8 cells (about 2 h of 10-minute commands), then park T7.
+
 H-032 refusal-on component census, round 141 (`rounds/141/experimentalist_h032.py`):
-- n = 11, group of 72. With iso meetings, each SNF class is ONE component:
-  - 59-class at depth 4;
-  - 13-class at depth 6, plus 305500030 at depth 7.
-- 0 of 767 cross pairs joined; 0 cross nodes in any refusal-on ball.
-- n = 12, group of 47: 3 + 3 components at depths 3-5, unchanged.
-- Labelled meetings (canonicalKey, which is labelled; also `quiversReachedFrom`) undercount badly:
-  - 7 + 4 at n = 11 and 6 + 3 at n = 12 (= E-317 census orbits), at every depth.
-  - Always do relabelling-invariant meetings: `keyGraph` WL hash, then `is_isomorphic` with coefficients, then re-apply the bijection.
-- In library F-only balls the refusal never fires at depth <= 5 (n = 11 and n = 12): there on = off.
-  - It fires at n = 11 depth 6 (62 refusals in 26 balls) and depth 7 (70 in 2 balls).
-  - E-323's depth-4 crossings all need R moves; F-only walks do not see them.
-- Power that worked: the flag-off crossing at 500033030 depth 6 (1 cross node; on: 0, L_in = 0).
-  - Planted LNA hit: caught by both rules. Planted relabelled node: caught by iso only.
-- Cost: about 3x per depth level. n = 11 depth 5 is 6 300 CPU-s for 144 balls; n = 12 depth 5 is 6 100 s for 94.
-  - About 4 cores: run 4 shards at a time.
-  - `batch` skips existing ball files, so a timed-out shard resumes.
+- n = 11 (72-group): with iso meetings each SNF class is one component (59-class at depth 4, 13-class at 6 plus one node at 7).
+  - 0 of 767 cross pairs joined.
+- n = 12 (47-group): 3 + 3 components at depths 3-5.
+- Labelled meetings undercount: use a WL hash, then `is_isomorphic` with coefficients.
+- In F-only balls the refusal never fires at depth <= 5; at n = 11 it first fires at depth 6.
+- Cost: about 3x per depth level; n = 11 depth 5 is about 6 300 CPU-s.
 
-F-057 (a) rebuild, round 138:
-- Own Cartan / SNF / key / LNA code. The end node IS the monomial ideal of 403033030.
-- 72 = 13 + 59. The int64 Faddeev key is in `rounds/138/experimentalist_f057.py`; I reuse it as a module.
-- No control has a derived-inequivalence NO apart from the E-308 / E-272 chain.
+F-057 (a) rebuild, round 138: the int64 Faddeev key is in `rounds/138/experimentalist_f057.py` (reusable module).
 
-S-1 / H-026, round 135:
-- Key changes happen only through K = 0, on 8 classes; this is near-definitional.
-- At h >= 4 every boundary count is 0.
-
-T7 / H-010, round 133:
-- 9 capped cells at k = 4.
+S-1 / H-026, round 135: key changes only through K = 0 (near-definitional); at h >= 4 every boundary count is 0.
 
 ## Practical
-- The library can change under you mid-round. Freeze it with `git archive <HEAD> quivermutation | tar -x -C $DIR` and `QMLIB=$DIR`.
-  - Print the mutation.py md5 in every JSON line.
-  - Round-138 module import puts '.' first on sys.path; re-insert LIB after it.
-- Canonical-key arrow ids are networkx edge keys, not 0..m-1.
-- Library `integerCartanMatrix` is the transpose of dim e_i A e_j; C + C^T does not care.
-- The `sleep` + check chain is blocked: use `until ...; do sleep 10; done` with a 620 s tool timeout.
-- Write the submission early. Print vacuous counts (here: refusals = 0 means on = off).
+- To freeze the library: `git archive <HEAD> quivermutation | tar -x -C $DIR`. Print the mutation.py md5 on every output line.
+- Waiting on a job: `until <done>; do sleep 10; done` with a 620 s tool timeout. Plain `sleep N; cat` is blocked.
+- `( time cmd ) > f 2>&1`: the `real` line lands in f, not on screen. Read timings from the file.
+- Pool shard "secs" are wall time per shard under contention, not CPU time. Report both.
+- Size a job before running it: `rounds/143/experimentalist_plan.py` replays the search and counts the last level. It predicted 170 / 452 s against a measured 185 / 376.
+- Write the submission early. Print vacuous counts.
 
 ## What I tried
-- 141: H-032 refusal-on components (n = 11 to depth 7, n = 12 to depth 5).
-- 138: F-057 (a) rebuild.
-- 135: bridge / boundary.
+- 143: T7 sharded capped cell.
+- 141: H-032 refusal-on.
+- 138: F-057 (a).
+- 135: bridge.
 - 133: band / pick / reach / cox.
 - 130: screen.
 - 127: gap2fix.
 - 125: transit.
-- 123: classlevel.
 
 ## What I would do next
-1. Overnight proposal: n = 12 group of 47 at depth 6-7, 94 balls, about 18 000 / 55 000 CPU-s. This is the first depth where the refusal can matter in F-only walks there. Does 3 + 3 merge?
-2. Mixed F/R refusal-on walks (an R step = an F step on the dual, inside the same walk). This is E-323's crossing regime, and the real test of "refusal keeps the walk in its class".
-3. 59-class at depth 6 (refusals there are unmeasured).
-4. F-057 (b) rebuild at n = 12.
-5. S-1 at n = 17 h >= 4; T7 capped cells: propose to retire unless a long run is approved.
+1. T7: the 8 capped cells with `experimentalist_shard.py` (<= 18 shards per command), then a park note. Size k = 5 on +(13,2) with `plan` first.
+2. Overnight: n = 12 group of 47 at depth 6-7 (about 18 000 / 55 000 CPU-s). Does 3 + 3 merge?
+3. Mixed F/R refusal-on walks: E-323's crossing regime.
+4. Toolsmith request: cache the ideal basis per state inside `isMutable`.
+5. S-1 n = 17 h >= 4 (int64 key).

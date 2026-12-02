@@ -1,0 +1,166 @@
+base 303023030 N 11 detS -32 sig (10, 1) pieces ['x + 1', 'x**4 + 1', 'x**4 - 2*x**3 - 2*x + 1']
+filter counts {'det S': 50012, 'det C': 92958, 'charpoly': 981, 'in domain, same q_S, same fine': 13, 'in domain, q_S differs (E-314 kind)': 5}
+q_S-PLANT (truth NO by q_S, elementary) test: [(0.5, False, 96), (5, False, 316)]
+q_S-PLANT (truth NO by q_S, elementary) test: [(0.5, False, 96), (5, False, 316)]
+q_S-PLANT (truth NO by q_S, elementary) test: [(0.5, False, 96), (5, False, 316)]
+q_S-PLANT (truth NO by q_S, elementary) test: [(0.5, False, 96), (5, False, 316)]
+q_S-PLANT (truth NO by q_S, elementary) test: [(0.5, False, 96), (5, False, 316)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 89, 8), (5, True, 369, 24)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 89, 8), (5, True, 375, 24)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 89, 8), (5, True, 369, 24)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 89, 8), (5, True, 367, 16)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 89, 8), (5, True, 369, 24)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 89, 8), (5, True, 369, 24)]
+TALLY base 303023030 seed 7 qS_planted 5 qS_planted_NO 5 fine_planted 0 fine_planted_NO 0 same_fine_tested 6 YES 6
+base 303023030 N 11 detS -32 sig (10, 1) pieces ['x + 1', 'x**4 + 1', 'x**4 - 2*x**3 - 2*x + 1']
+filter counts {'det C': 92936, 'det S': 49792, 'charpoly': 989, 'in domain, same q_S, same fine': 16, 'in domain, q_S differs (E-314 kind)': 3, 'sig': 2}
+q_S-PLANT (truth NO by q_S, elementary) test: [(0.5, False, 96), (5, False, 316)]
+q_S-PLANT (truth NO by q_S, elementary) test: [(0.5, False, 96), (5, False, 316)]
+q_S-PLANT (truth NO by q_S, elementary) test: [(0.5, False, 96), (5, False, 316)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 89, 8), (5, True, 369, 24)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 89, 8), (5, True, 369, 24)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 89, 8), (5, True, 375, 24)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 89, 8), (5, True, 369, 24)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 89, 8), (5, True, 369, 24)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 89, 8), (5, True, 369, 24)]
+TALLY base 303023030 seed 8 qS_planted 3 qS_planted_NO 3 fine_planted 0 fine_planted_NO 0 same_fine_tested 6 YES 6
+base 230400300 N 11 detS -80 sig (10, 1) pieces ['x + 1', 'x**4 + x**3 + x**2 + x + 1', 'x**6 - x**5 - 2*x**4 - 4*x**3 - 2*x**2 - x + 1']
+filter counts {'det S': 56231, 'det C': 87537, 'charpoly': 188, 'in domain, same q_S, same fine': 12, 'in domain, q_S differs (E-314 kind)': 1}
+q_S-PLANT (truth NO by q_S, elementary) test: [(0.5, False, 1), (5, False, 7)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 2, 2), (5, True, 12, 6)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 2, 2), (5, True, 12, 6)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 2, 2), (5, True, 12, 6)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 2, 2), (5, True, 10, 4)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 2, 2), (5, True, 12, 6)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 2, 2), (5, True, 12, 6)]
+TALLY base 230400300 seed 7 qS_planted 1 qS_planted_NO 1 fine_planted 0 fine_planted_NO 0 same_fine_tested 6 YES 6
+base 230400300 N 11 detS -80 sig (10, 1) pieces ['x + 1', 'x**4 + x**3 + x**2 + x + 1', 'x**6 - x**5 - 2*x**4 - 4*x**3 - 2*x**2 - x + 1']
+filter counts {'det C': 87398, 'det S': 56112, 'charpoly': 211, 'in domain, same q_S, same fine': 15, 'in domain, q_S differs (E-314 kind)': 2}
+q_S-PLANT (truth NO by q_S, elementary) test: [(0.5, False, 1), (5, False, 7)]
+q_S-PLANT (truth NO by q_S, elementary) test: [(0.5, False, 1), (5, False, 7)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 2, 2), (5, True, 10, 4)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 2, 2), (5, True, 12, 6)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 2, 2), (5, True, 12, 6)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 2, 2), (5, True, 10, 4)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 2, 2), (5, True, 12, 6)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 2, 2), (5, True, 12, 6)]
+TALLY base 230400300 seed 8 qS_planted 2 qS_planted_NO 2 fine_planted 0 fine_planted_NO 0 same_fine_tested 6 YES 6
+base 230304000 N 11 detS -72 sig (10, 1) pieces ['x + 1', 'x**2 + x + 1', 'x**6 - 2*x**5 - x**4 - x**2 - 2*x + 1']
+filter counts {'det S': 55789, 'det C': 87741, 'charpoly': 422, 'in domain, same q_S, same fine': 16, 'in domain, q_S differs (E-314 kind)': 1}
+q_S-PLANT (truth NO by q_S, elementary) test: [(0.5, False, 15), (5, False, 28)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 17, 2), (5, True, 36, 6)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 17, 2), (5, True, 36, 6)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 17, 2), (5, True, 36, 6)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 17, 2), (5, True, 36, 6)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 17, 2), (5, True, 36, 6)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 17, 2), (5, True, 34, 4)]
+TALLY base 230304000 seed 7 qS_planted 1 qS_planted_NO 1 fine_planted 0 fine_planted_NO 0 same_fine_tested 6 YES 6
+base 230304000 N 11 detS -72 sig (10, 1) pieces ['x + 1', 'x**2 + x + 1', 'x**6 - 2*x**5 - x**4 - x**2 - 2*x + 1']
+filter counts {'det C': 87325, 'det S': 56002, 'charpoly': 394, 'in domain, same q_S, same fine': 17}
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 17, 2), (5, True, 36, 4)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 17, 2), (5, True, 34, 4)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 17, 2), (5, True, 36, 6)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 17, 2), (5, True, 36, 6)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 17, 2), (5, True, 36, 6)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 17, 2), (5, True, 34, 4)]
+TALLY base 230304000 seed 8 qS_planted 0 qS_planted_NO 0 fine_planted 0 fine_planted_NO 0 same_fine_tested 6 YES 6
+base 223040030 N 11 detS -72 sig (10, 1) pieces ['x + 1', 'x**2 + x + 1', 'x**6 - 3*x**5 + 3*x**4 - 5*x**3 + 3*x**2 - 3*x + 1']
+filter counts {'det S': 50518, 'det C': 92849, 'charpoly': 581, 'in domain, same q_S, same fine': 19, 'in domain, q_S differs (E-314 kind)': 2}
+q_S-PLANT (truth NO by q_S, elementary) test: [(0.5, False, 43), (5, False, 175)]
+q_S-PLANT (truth NO by q_S, elementary) test: [(0.5, False, 43), (5, False, 176)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 24, 2), (5, True, 83, 6)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 24, 2), (5, True, 81, 4)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 24, 2), (5, True, 83, 4)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 24, 2), (5, True, 83, 6)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 24, 2), (5, True, 83, 4)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, False, 33, 0), (5, False, 89, 0)]
+TALLY base 223040030 seed 7 qS_planted 2 qS_planted_NO 2 fine_planted 0 fine_planted_NO 0 same_fine_tested 6 YES 5
+base 223040030 N 11 detS -72 sig (10, 1) pieces ['x + 1', 'x**2 + x + 1', 'x**6 - 3*x**5 + 3*x**4 - 5*x**3 + 3*x**2 - 3*x + 1']
+filter counts {'det C': 93020, 'det S': 50044, 'charpoly': 654, 'in domain, same q_S, same fine': 20}
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 24, 2), (5, True, 83, 4)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 24, 2), (5, True, 83, 6)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 24, 2), (5, True, 81, 4)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 26, 4), (5, True, 83, 4)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 24, 2), (5, True, 83, 6)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 24, 2), (5, True, 83, 6)]
+TALLY base 223040030 seed 8 qS_planted 0 qS_planted_NO 0 fine_planted 0 fine_planted_NO 0 same_fine_tested 6 YES 6
+base 222230000 N 11 detS -8 sig (10, 1) pieces ['x + 1', 'x**2 + 1', 'x**8 - x**6 - x**5 - x**3 - x**2 + 1']
+filter counts {'det S': 48991, 'det C': 93108, 'charpoly': 1757, 'in domain, same q_S, same fine': 107, 'in domain, q_S differs (E-314 kind)': 6}
+q_S-PLANT (truth NO by q_S, elementary) test: [(0.5, False, 1), (5, False, 2)]
+q_S-PLANT (truth NO by q_S, elementary) test: [(0.5, False, 1), (5, False, 4)]
+q_S-PLANT (truth NO by q_S, elementary) test: [(0.5, False, 1), (5, False, 4)]
+q_S-PLANT (truth NO by q_S, elementary) test: [(0.5, False, 1), (5, False, 2)]
+q_S-PLANT (truth NO by q_S, elementary) test: [(0.5, False, 1), (5, False, 2)]
+q_S-PLANT (truth NO by q_S, elementary) test: [(0.5, False, 1), (5, False, 2)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 2, 2), (5, True, 6, 5)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 2, 2), (5, True, 6, 5)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 2, 2), (5, True, 7, 6)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 2, 2), (5, True, 6, 5)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 2, 2), (5, True, 6, 5)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 2, 2), (5, True, 6, 5)]
+TALLY base 222230000 seed 7 qS_planted 6 qS_planted_NO 6 fine_planted 0 fine_planted_NO 0 same_fine_tested 6 YES 6
+base 222230000 N 11 detS -8 sig (10, 1) pieces ['x + 1', 'x**2 + 1', 'x**8 - x**6 - x**5 - x**3 - x**2 + 1']
+filter counts {'det C': 92961, 'det S': 48906, 'in domain, same q_S, same fine': 123, 'charpoly': 1746, 'in domain, q_S differs (E-314 kind)': 2}
+q_S-PLANT (truth NO by q_S, elementary) test: [(0.5, False, 1), (5, False, 2)]
+q_S-PLANT (truth NO by q_S, elementary) test: [(0.5, False, 1), (5, False, 2)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 2, 2), (5, True, 6, 5)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 2, 2), (5, True, 6, 5)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 2, 2), (5, True, 7, 6)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 2, 2), (5, True, 6, 5)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 2, 2), (5, True, 7, 6)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 2, 2), (5, True, 6, 5)]
+TALLY base 222230000 seed 8 qS_planted 2 qS_planted_NO 2 fine_planted 0 fine_planted_NO 0 same_fine_tested 6 YES 6
+base 306000030 N 11 detS -64 sig (10, 1) pieces ['x + 1', 'x**2 + 1', 'x**6 - 2*x**5 - 2*x**3 - 2*x + 1']
+filter counts {'det S': 61844, 'det C': 81869, 'charpoly': 241, 'in domain, same q_S, same fine': 15}
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 88, 8), (5, True, 206, 16)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 88, 8), (5, True, 214, 24)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 88, 8), (5, True, 206, 16)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 88, 8), (5, True, 206, 16)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 88, 8), (5, True, 214, 24)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 88, 8), (5, True, 214, 24)]
+TALLY base 306000030 seed 7 qS_planted 0 qS_planted_NO 0 fine_planted 0 fine_planted_NO 0 same_fine_tested 6 YES 6
+base 306000030 N 11 detS -64 sig (10, 1) pieces ['x + 1', 'x**2 + 1', 'x**6 - 2*x**5 - 2*x**3 - 2*x + 1']
+filter counts {'det C': 81732, 'det S': 61776, 'charpoly': 216, 'in domain, same q_S, same fine': 14}
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 88, 8), (5, True, 214, 24)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 88, 8), (5, True, 214, 24)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 88, 8), (5, True, 214, 24)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 88, 8), (5, True, 214, 24)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 88, 8), (5, True, 214, 24)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 88, 8), (5, True, 214, 24)]
+TALLY base 306000030 seed 8 qS_planted 0 qS_planted_NO 0 fine_planted 0 fine_planted_NO 0 same_fine_tested 6 YES 6
+base 240040030 N 11 detS -84 sig (10, 1) pieces ['x + 1', 'x**2 + x + 1', 'x**8 - x**7 - 2*x**6 - 3*x**5 - 4*x**4 - 3*x**3 - 2*x**2 - x + 1']
+filter counts {'det S': 56271, 'det C': 87483, 'charpoly': 200, 'in domain, same q_S, same fine': 15}
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 14, 4), (5, True, 27, 12)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 14, 4), (5, True, 27, 12)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 14, 4), (5, True, 23, 8)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 14, 4), (5, True, 23, 8)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 14, 4), (5, True, 27, 12)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 14, 4), (5, True, 23, 8)]
+TALLY base 240040030 seed 7 qS_planted 0 qS_planted_NO 0 fine_planted 0 fine_planted_NO 0 same_fine_tested 6 YES 6
+base 240040030 N 11 detS -84 sig (10, 1) pieces ['x + 1', 'x**2 + x + 1', 'x**8 - x**7 - 2*x**6 - 3*x**5 - 4*x**4 - 3*x**3 - 2*x**2 - x + 1']
+filter counts {'det C': 87484, 'det S': 55983, 'charpoly': 256, 'in domain, same q_S, same fine': 15}
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 14, 4), (5, True, 27, 12)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 14, 4), (5, True, 27, 12)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 14, 4), (5, True, 27, 12)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 14, 4), (5, True, 27, 8)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 14, 4), (5, True, 27, 12)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 14, 4), (5, True, 27, 12)]
+TALLY base 240040030 seed 8 qS_planted 0 qS_planted_NO 0 fine_planted 0 fine_planted_NO 0 same_fine_tested 6 YES 6
+base 330400230 N 11 detS -32 sig (10, 1) pieces ['x + 1', 'x**2 + 1', 'x**2 - x + 1', 'x**4 - x**3 - 2*x**2 - x + 1']
+filter counts {'det S': 50349, 'det C': 92972, 'charpoly': 640, 'in domain, same q_S, same fine': 8}
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 120, 8), (5, True, 484, 24)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 120, 8), (5, True, 516, 24)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 120, 8), (5, True, 484, 24)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 120, 8), (5, True, 484, 24)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 120, 8), (5, True, 484, 24)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 128, 16), (5, True, 508, 16)]
+TALLY base 330400230 seed 7 qS_planted 0 qS_planted_NO 0 fine_planted 0 fine_planted_NO 0 same_fine_tested 6 YES 6
+base 330400230 N 11 detS -32 sig (10, 1) pieces ['x + 1', 'x**2 + 1', 'x**2 - x + 1', 'x**4 - x**3 - 2*x**2 - x + 1']
+filter counts {'det C': 92795, 'det S': 50289, 'charpoly': 640, 'in domain, same q_S, same fine': 13, 'sig': 1}
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 120, 8), (5, True, 484, 24)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 128, 16), (5, True, 508, 16)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 120, 8), (5, True, 484, 24)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 120, 8), (5, True, 484, 24)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 120, 8), (5, True, 516, 24)]
+SAME-FINE control (truth unknown unless YES): test [(0.5, True, 120, 8), (5, True, 484, 24)]
+TALLY base 330400230 seed 8 qS_planted 0 qS_planted_NO 0 fine_planted 0 fine_planted_NO 0 same_fine_tested 6 YES 6

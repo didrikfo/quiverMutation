@@ -28,11 +28,11 @@ def replay(L, rl, lo, hi, K, countLast):
     allowed = list(range(max(1, lo - MARGIN), min(L, hi + 1 + MARGIN) + 1))
     startName = lines.className(rl)
     best, seen = {}, {}
-    st = {"expanded": 0, "mut": 0, "mutsecs": 0.0, "last": 0}
+    st = {"expanded": 0, "mut": 0, "mutsecs": 0.0, "last": 0, "keys": set()}
     def walk(A, steps, history):
         if steps == 0:
             return
-        st["expanded"] += 1
+        st["expanded"] += 1; st["keys"].add(lm._stateKey(A))
         dual = lm._quiet(pathAlgebra.dualPathAlgebra, A)
         for vertex in allowed:
             for signed in (vertex, -vertex):
@@ -71,7 +71,7 @@ def plan(a):
         secs = time.time() - t0
         mean = st["mutsecs"] / max(1, st["mut"])
         return (pat, "L", L, "K", K, "expanded<K", st["expanded"], "mut<K", st["mut"], "secs<K", round(secs, 1),
-                "s/mut", round(mean, 4), "mut@K", st["last"], "pred_secs", round(secs + st["last"] * mean),
+                "s/mut", round(mean, 4), "mut@K", st["last"], "distinct_expanded", len(st["keys"]), "pred_secs", round(secs + st["last"] * mean),
                 "LNAs<K", len(best), "min_ov<K", min((ov.maxOverlap([int(c) for c in n]) for n in best), default=None),
                 "base", ov.maxOverlap(rl))
     except TimeoutError:
