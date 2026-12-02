@@ -13,7 +13,7 @@ usage (repo root):
   timeout 10m .venv/bin/python -W ignore workshop/rounds/143/skeptic_zphi.py census N        # LNAs of one n, all key groups
   timeout 10m .venv/bin/python -W ignore workshop/rounds/143/skeptic_zphi.py plant SEED TRIES # planted non-LNA pairs, n = 11
 """
-import sys, collections, itertools, time, random
+import sys, collections, itertools, time, random, hashlib
 from fractions import Fraction
 import numpy as np, sympy as sp
 sys.path.insert(0, "workshop/rounds/139")
@@ -88,6 +88,15 @@ def fine(C):
 def coarse(C):
     S = C + C.T; return (TZ.signature(S), snf_diag(S.tolist()))
 
+QKEY = {}
+def qlabel(q):
+    """Stable quipu label (sha1 of str(q), first 8 hex digits; r143 used Python's per-process string hash, not comparable
+    across runs).  The first time a label is used, a KEY line prints label -> str(q)."""
+    if q is None: return "none"
+    lab = "Q" + hashlib.sha1(str(q).encode()).hexdigest()[:8]
+    if lab not in QKEY: QKEY[lab] = str(q); print("KEY %s %s" % (lab, QKEY[lab]), flush=True)
+    return lab
+
 def census(N, lo=0, hi=10 ** 9):
     keys = ct.lnaKeys(N); groups = collections.defaultdict(list)
     for rl, k in keys.items(): groups[k].append(tuple(rl))
@@ -112,7 +121,7 @@ def census(N, lo=0, hi=10 ** 9):
                     print("FINE SPLIT inside one q_S class: g%d groupsize %d coarse %s |detS| %d parts %s" % (gi, len(mem), cd, detS,
                           [(len(v), v[0], sorted({str(quip[r]) for r in v})) for v in parts]), flush=True)
             print("CLASS g%d groupsize %d coarse %s |detS| %d members %d qS-classes %d fine-classes %d quipus %s %.0fs" % (gi, len(mem), cd, detS, len(rls),
-                  len(byq), len(cls), dict(collections.Counter("none" if q is None else "Q%d" % (hash(str(q)) % 997) for q in quip.values())), time.time() - t0), flush=True)
+                  len(byq), len(cls), dict(collections.Counter(qlabel(q) for q in quip.values())), time.time() - t0), flush=True)
     print("done", N, lo, hi, "fine splits inside a q_S class", nfine, "%.0fs" % (time.time() - t0))
 
 if __name__ == "__main__":

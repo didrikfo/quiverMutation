@@ -111,6 +111,10 @@ def run(w, tmax):
         pn = sorted(A.quiver.nodes); pa_ = list(A.quiver.edges(keys=True)); pr_ = [dict(r) for r in procedure.relationsFrom(A)]; CA = E.alg_cartan(pn, pa_, pr_); Cat = J.Cat(A)
         parent_own = all(len(Cat.basis(x, y)) == CA[(x, y)] for x in pn for y in pn)   # library idealBasis vs own engine
         nbin = sum(len(r) == 2 for r in rels)
+        alc = E.TH.Alg(len(nodes), arrows, rels)   # own engine: max number of standard paths over vertex pairs x != z
+        Gq = nx.MultiDiGraph(); Gq.add_nodes_from(nodes); Gq.add_edges_from(arrows)   # child quiver, before relations
+        qpaths = max((len(list(nx.all_simple_edge_paths(Gq, x, z))) for x in nodes for z in nodes if x != z), default=0)
+        maxpaths = max((len(alc.std(x, z)) for x in nodes for z in nodes if x != z), default=0)
         v_dir = E.iso(Et, nodes, arrows, rels, tmax)
         v_opp = E.iso(Et, *E.reverse(nodes, arrows, rels), tmax)
         pk = E.planted(nodes, arrows, rels, 'KILL'); ps = E.planted(nodes, arrows, rels, 'SCALE')
@@ -122,7 +126,7 @@ def run(w, tmax):
             pr = 'profNO' if profile_alg(nodes, arrows, R2) != PE else 'profEQ'
             pl.append('%s %s %s' % (tag, pr, E.iso(Et, nodes, arrows, R2, tmax)))
             PLANTS[(tag, pr, pl[-1].split()[-1])] += 1
-        r = dict(walk=w, d=d, mv=mv, J=Jv, profile=(Pc == PE), plants=pl, dimE=sum(Et.cartan().values()), arrows=len(arrows), rels=len(rels), binom=nbin,
+        r = dict(walk=w, d=d, mv=mv, J=Jv, profile=(Pc == PE), plants=pl, dimE=sum(Et.cartan().values()), arrows=len(arrows), rels=len(rels), binom=nbin, maxpaths=maxpaths, qpaths=qpaths,
                  cartanOwn=cart_own, parentOwn=parent_own, dir=v_dir, opp=v_opp, KILL=kill, SCALE=scale, tEnd=round(tE, 1), t=round(time.time() - t0, 1))
         rows.append(r); print(r, flush=True)
     # SWAP: child of step d against End(T) of step d+1 (and d-1 for the last)
@@ -144,4 +148,8 @@ if __name__ == '__main__':
                    'SCALE ' + str(r['SCALE']), 'profile ' + str(r['profile']), 'cartanOwn ' + str(r['cartanOwn']), 'parentOwn ' + str(r['parentOwn']))] += 1
     print('TALLY'); [print('  ', v, k) for k, v in sorted(tab.items(), key=str)]
     print('PLANTS (kind, profile verdict, iso verdict) -> count'); [print('  ', v, k) for k, v in sorted(PLANTS.items(), key=str)]
+    print('maxpaths (max dim e_x C e_z, x != z, own engine) per step:', ' '.join('%s%d=%d' % (r['walk'], r['d'], r['maxpaths']) for r in rows if 'maxpaths' in r))
+    print('qpaths (max number of quiver paths x -> z, x != z, child quiver) per step:', ' '.join('%s%d=%d' % (r['walk'], r['d'], r['qpaths']) for r in rows if 'qpaths' in r))
+    for r in rows:   # referee item 3: where binom = 0, at most one quiver path per pair, so the ideal is monomial and the Cartan matrix fixes it
+        if r.get('binom') == 0: assert r['qpaths'] <= 1 and r['maxpaths'] <= 1 and not r['plants'], r
     print('time %.0f s' % (time.time() - t0))

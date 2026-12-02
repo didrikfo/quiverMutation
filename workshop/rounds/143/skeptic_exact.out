@@ -1,0 +1,16 @@
+223 plant, n = 11, slack 5.0
+rank 17  eigen residual (60 digits) 2.3e-60  |lam_a - lam_b| 1.6e-60  max|G_r(float) - G_r(60)| 1.07e-14  lambda_min 0.9732
+  float Q error on {Q <= 16.879}: <= k * err * Q / lambda_min = 3.1e-12   (slack 5.0)
+  EXACT rational enumeration: bound 16.879385 (= n-2+lam+1/lam + slack + 1e-20), nodes 315, vectors 89, congruences 0 -> NO  2s
+control: base vs itself
+rank 17  eigen residual (60 digits) 5.2e-61  |lam_a - lam_b| 0.0e+00  max|G_r(float) - G_r(60)| 8.88e-15  lambda_min 0.3858
+  float Q error on {Q <= 16.879}: <= k * err * Q / lambda_min = 6.6e-12   (slack 5.0)
+  EXACT rational enumeration: bound 16.879385 (= n-2+lam+1/lam + slack + 1e-20), nodes 553, vectors 83, congruences 6 -> YES  2s
+group of 140 pair, n = 12, slack 0.5
+rank 14  eigen residual (60 digits) 4.0e-60  |lam_a - lam_b| 9.3e-61  max|G_r(float) - G_r(60)| 1.46e-13  lambda_min 2.0290
+  float Q error on {Q <= 13.111}: <= k * err * Q / lambda_min = 1.3e-11   (slack 0.5)
+  EXACT rational enumeration: bound 13.111284 (= n-2+lam+1/lam + slack + 1e-20), nodes 32, vectors 12, congruences 0 -> NO  1s
+group of 140 pair, n = 12, slack 5.0
+rank 14  eigen residual (60 digits) 4.0e-60  |lam_a - lam_b| 9.3e-61  max|G_r(float) - G_r(60)| 1.46e-13  lambda_min 2.0290
+  float Q error on {Q <= 17.611}: <= k * err * Q / lambda_min = 1.8e-11   (slack 5.0)
+  EXACT rational enumeration: bound 17.611284 (= n-2+lam+1/lam + slack + 1e-20), nodes 52, vectors 21, congruences 0 -> NO  2s
