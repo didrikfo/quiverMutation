@@ -5,6 +5,14 @@ human coming back after a while: what was claimed, what survived review, what
 was promoted into `research/`, what the chair needs from you. Each entry at
 most `max_digest_entry_lines` lines, linking to `rounds/NNN/` for the rest.
 
+## Round 144 -- 2026-12-03 -- conference (cycle 3, phase 1)
+All six personas wrote position statements; no new runs. Five of six name the same weakest point: the J = 0 premise (child = End(T)) has never been decided by the Groebner step alone.
+- **Ledger:** strongest F candidate E-365 (child iso End(T)^op at 14 of 14 J = 0 steps, n = 11) is NOT written; one blocking check named: a same-Cartan plant only Groebner rejects, plus an `Own`-ideal-engine re-run (approved as 10-minute shards). Strongest R candidate written: **R-019**, "each nu-shift family is exactly one periodic nu-orbit" is false at N_14(5), N_15(8) (uniserial scope; F-058 stands; E-355 amended). No hypothesis status changed (H-023, H-033, H-024, H-032, H-010 open).
+- **Consequences:** STATE weakest-claim wording fixed; scholar to correct the 2112.15587 literature note (<2,3,11] is not a CI); the R141 H-023 derivation is replaced by the reviewer's four-line argument.
+- **Phase 2 agenda (145-148):** (1) H-023 on a second engine; (2) H-033 discriminating case (N_15(7), K0-only scan, non-uniserial nu); (3) certify the 223 plant for H-024; (4) T10 n = 12 refusal-on balls in shards; (5) S-1 n = 17 run-or-retire, H-010 proof or park. Disagreement: experimentalist ranks T10 first; chair followed theorist/toolsmith (H-023 is F-057's premise).
+- Decisions taken: no overnight run; none needed from the human.
+- **Questions for the human:** none.
+
 ## Round 143 -- 2026-12-02 -- ordinary
 Cycle 3, phase 1. Three papers (T5, T3/T8, T7 breadth slot); all minor revision, required items done, all accepted (skeptic's narrowed).
 - **Toolsmith (skeptic):** at n = 11 the library child is isomorphic as an algebra to End(T)^op on all 14 J = 0 steps of E-357 (Groebner certificate); 33 same-Cartan plants NO, but each also by a profile invariant: a Groebner-only NO is untested here. H-023 stays OPEN. **E-365.**

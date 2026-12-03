@@ -6,6 +6,17 @@ does not. See [`README.md`](README.md).
 
 ---
 
+## R-019 — "Each nu-shift family of an LNA is exactly one periodic nu-orbit" (E-355's pattern, carried in STATE's weakest claims), at uniserial scope: false at N_14(5) and N_15(8)
+*retracted 2026-12-03* · corrected by E-362 (workshop round 142, maverick, refereed by experimentalist; conference round 144)
+
+Held: E-355 (six certificate algebras, n = 10-15) and the STATE.md weakest-claims line "two families = two orbits" read each shift family as one periodic nu-orbit among uniserials.
+
+**False.** N_14(5) = <2,6,6] has 4 periodic uniserial nu-orbits (10 + 5 + 2 in the (12, 2) family, 1 in (5, 1)); N_15(8) has 3, although N_15(8) ~ N_15(3) (LMR Prop 4.1(3)), which has one orbit per family. The orbit count seen by uniserials is not a derived invariant. The orbits are distinct by a K0 Coxeter-class check independent of the nu code (rebuilt by the referee).
+
+**Scope of the retraction.** Uniserial modules only; non-uniserial periodic objects never examined (whether they join the orbits or add a family is open, H-033). The two shift families themselves (F-058) stand. Not retracted: F-058's non-FCY certificate.
+
+---
+
 ## R-018 — "The gate (`isMutable` / `isTiltingAtVertex`) decides tilting at a vertex" (E-310 (15)'s cyclic-parent clause), at library scope: false on cyclic monomial parents
 *retracted 2026-11-19* · corrected by E-340, E-329 (workshop rounds 131, 126; conference round 132)
 
