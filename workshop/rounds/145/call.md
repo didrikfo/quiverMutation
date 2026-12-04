@@ -8,4 +8,6 @@ Open questions from round 144: none (proceedings: "None"; nothing pending in STE
 ## Revisions due
 (none)
 ## Referees
-(filled in at step 3)
+- skeptic: referees toolsmith.md
+- theorist: referees maverick.md
+- experimentalist: referees scholar.md

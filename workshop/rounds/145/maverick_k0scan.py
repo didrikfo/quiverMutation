@@ -144,7 +144,7 @@ def run(n, relsets, label):
 
 
 def show(rel, res, s1, s1b, s2, full=False):
-    n = len(rel) + 2
+    n = len(res['chi']) - 1
     nper = sum(1 for r in res['rows'] if r[1])
     print("  %s n=%d I=%s M=%s L2=%s ord=%s | uniserials %d, periodic %d | S1 %d S1b %d S2 %d" % (
         rel, n, res['I'], res['M'], res['L2'], res['ord'], len(res['rows']), nper, len(s1), len(s1b), len(s2)))
@@ -190,9 +190,10 @@ if __name__ == '__main__':
     elif a[0] == 'rad':
         for n in range(int(a[1]), int(a[2]) + 1):
             for r in range(2, n):
-                rel = Nn(n, r)
+                rels = [(s, s + r) for s in range(n - r)]
+                rel = fmt_rel(n, rels)
                 ks = cyclo_ks(n); roots = {k: np.exp(2j * np.pi / k) for k in ks}
-                res = analyse(n, rels_from_string(rel) if r >= 2 else [], ks, roots)
+                res = analyse(n, rels, ks, roots)
                 if res is None: print("N_%d(%d)" % (n, r), "no cyclotomic factor"); continue
                 s1, s1b, s2 = verdict(res)
                 print("N_%d(%d)" % (n, r), end=''); show(rel, res, s1, s1b, s2)

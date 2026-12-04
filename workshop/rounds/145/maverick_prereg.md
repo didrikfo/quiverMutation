@@ -78,3 +78,16 @@ L2: [5-6] never, others (p0, 2); "tube" guess (mine): (p0, 0), nu-shift = p0, i.
 00334504030 (n = 13, chi = Phi_2^3 Phi_6 Phi_8 Phi_10, M = {6, 8, 10}, L2 = {8, 10}, ord 120): uniserial p0 are
 only 15 (1, eps -), 40 (18, eps +), 120 (27, eps +). D and L2: no uniserial ever returns.
 O strict: 1 returns first at nu (15, 16), 18 at nu (40, 42). Run at m = 40.
+
+## Addendum 5 (radical powers n <= 17; BEFORE running)
+- N_17(6) = <6^11, 0^4> (n = 17): chi = Phi_2 Phi_8 Phi_9 Phi_18, M = {8, 18}, L2 = {9, 18}, ord 72. The only
+  no-Phi_1 D-vs-L2 separator among N_n(r), n <= 17. 4 uniserials p0 = 4 (eps -): D and O: first return
+  tau (4, 1) = nu (4, 5); L2: never. 14 at p0 = 18 (eps +): all: tau (18, 2) = nu (18, 20). 69 at p0 = 72: D, L2,
+  O(strict): never. Run m = 8 (and 18 if cheap).
+- N_14(7) = <7^7, 0^5> (n = 14): chi = Phi_2^2 Phi_14 Phi_18, M = L2 = {14, 18}, ord 126. 4 at p0 = 7, 11 at
+  p0 = 9 (eps -): all readings: tau (p0, 1). 62 at p0 = 63 (eps -): D, L2: never; O strict: nu (63, 64).
+  Run m = 63.
+
+## Addendum 6 (n = 13 largest S1 group; BEFORE running)
+00334403330 (n = 13, chi = Phi_2^3 Phi_10 Phi_14, M = L2 = {10, 14}, ord 70), m = 35: D: 1 at tau (5, 1),
+4 at tau (7, 1); 37 (p0 = 35) never. O strict: the 37 at tau (35, 1) = nu (35, 36).

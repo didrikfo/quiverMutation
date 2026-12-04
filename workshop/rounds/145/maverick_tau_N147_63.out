@@ -1,0 +1,56 @@
+REL 777777700000 n 14 P 2147483647 m 63 U [7, 8, 9, 10, 11, 12, 13, 14, 14, 14, 14, 14, 14, 14]
+iterated 77 uniserials 59s
+  returns (1, 3) first (p,q) = (9, 10) tau^p ~ [q-p] with q-p = 1 at m: 70
+  returns (1, 6) first (p,q) = (9, 10) tau^p ~ [q-p] with q-p = 1 at m: 70
+  returns (2, 2) first (p,q) = (7, 8) tau^p ~ [q-p] with q-p = 1 at m: 72
+  returns (3, 9) first (p,q) = (9, 10) tau^p ~ [q-p] with q-p = 1 at m: 70
+  returns (4, 6) first (p,q) = (9, 10) tau^p ~ [q-p] with q-p = 1 at m: 70
+  returns (4, 8) first (p,q) = (9, 10) tau^p ~ [q-p] with q-p = 1 at m: 70
+  returns (5, 5) first (p,q) = (7, 8) tau^p ~ [q-p] with q-p = 1 at m: 72
+  returns (6, 12) first (p,q) = (9, 10) tau^p ~ [q-p] with q-p = 1 at m: 70
+  returns (7, 8) first (p,q) = (9, 10) tau^p ~ [q-p] with q-p = 1 at m: 70
+  returns (7, 11) first (p,q) = (9, 10) tau^p ~ [q-p] with q-p = 1 at m: 70
+  returns (9, 11) first (p,q) = (9, 10) tau^p ~ [q-p] with q-p = 1 at m: 70
+  returns (9, 14) first (p,q) = (9, 10) tau^p ~ [q-p] with q-p = 1 at m: 70
+  returns (10, 10) first (p,q) = (7, 8) tau^p ~ [q-p] with q-p = 1 at m: 72
+  returns (12, 14) first (p,q) = (9, 10) tau^p ~ [q-p] with q-p = 1 at m: 70
+  returns (13, 13) first (p,q) = (7, 8) tau^p ~ [q-p] with q-p = 1 at m: 72
+  nu-orbits up to shift among uniserials (k <= m): 20
+    size 12 returning at m 0 first returns [] members 1-1 1-7 2-3 3-8 4-4 5-6 7-7 7-13 9-9 10-11 12-12 13-14
+    size 12 returning at m 0 first returns [] members 1-2 2-8 3-3 4-5 6-6 7-12 8-8 8-14 9-10 11-11 12-13 14-14
+    size 8 returning at m 8 first returns [(9, 10)] members 1-3 1-6 3-9 4-6 6-12 9-11 9-14 12-14
+    size 7 returning at m 0 first returns [] members 1-4 2-6 4-7 4-10 6-11 9-12 10-14
+    size 7 returning at m 0 first returns [] members 1-5 3-6 4-9 5-11 8-11 9-13 11-14
+    size 4 returning at m 4 first returns [(7, 8)] members 2-2 5-5 10-10 13-13
+    size 4 returning at m 0 first returns [] members 3-4 6-7 8-9 11-12
+    size 3 returning at m 0 first returns [] members 2-4 5-7 10-12
+    size 3 returning at m 0 first returns [] members 3-5 8-10 11-13
+    size 3 returning at m 3 first returns [(9, 10)] members 4-8 7-8 7-11
+    size 2 returning at m 0 first returns [] members 2-5 10-13
+    size 2 returning at m 0 first returns [] members 3-7 8-12
+    size 2 returning at m 0 first returns [] members 5-8 7-9
+    size 2 returning at m 0 first returns [] members 6-8 7-10
+    size 1 returning at m 0 first returns [] members 2-7
+    size 1 returning at m 0 first returns [] members 5-9
+    size 1 returning at m 0 first returns [] members 5-10
+    size 1 returning at m 0 first returns [] members 6-9
+    size 1 returning at m 0 first returns [] members 6-10
+    size 1 returning at m 0 first returns [] members 8-13
+  condition (pd<=1, Hom(M,A)=0): 0 of 63 non-projective; H(nu M) = tau_A M[1] on 0 of 0
+  (outside the condition H(nu M) = tau_A M[1] anyway on 0 of 63)
+  dual condition (id<=1, Hom(DA,N)=0): 0; H(nu tau_A^-1 N) = N[1] on 0 of 0
+  AR-triangle test (condition or dual condition): 0 sequences, members agree 0, disagree 0 (sequences with no returning member skipped)
+  naive control (all non-projective): 63 sequences, members agree 38, disagree 97 (sequences with no returning member skipped)
+     disagree: M (1, 1) neighbour (1, 1) shift(M) 72 shift(nb) None
+     disagree: M (1, 1) neighbour (1, 2) shift(M) 72 shift(nb) None
+     disagree: M (1, 2) neighbour (1, 2) shift(M) 70 shift(nb) None
+     disagree: M (1, 2) neighbour (2, 3) shift(M) 70 shift(nb) None
+     disagree: M (1, 2) neighbour (2, 2) shift(M) 70 shift(nb) 72
+     disagree: M (1, 3) neighbour (2, 4) shift(M) 70 shift(nb) None
+     disagree: M (1, 3) neighbour (1, 4) shift(M) 70 shift(nb) None
+     disagree: M (1, 3) neighbour (2, 3) shift(M) 70 shift(nb) None
+     disagree: M (1, 5) neighbour (1, 5) shift(M) 70 shift(nb) None
+     disagree: M (1, 5) neighbour (2, 6) shift(M) 70 shift(nb) None
+     disagree: M (1, 5) neighbour (2, 5) shift(M) 70 shift(nb) None
+     disagree: M (1, 6) neighbour (2, 7) shift(M) 70 shift(nb) None
+done 59s

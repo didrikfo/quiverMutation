@@ -1,33 +1,40 @@
 # Maverick's notebook
 
-## What I now believe (after round 142)
-- **"One orbit per family" is false in general (r142, tested on small cases).** Uniserials of N_14(5) <2,6,6] (m 60, 240; GF(2) too): two shift families (12,2) and (5,1), but (12,2) splits into 3 nu-orbits (10+5+2). N_15(8) <2,3,10]: (9,1), (8,1) like N_15(3), but (9,1) splits 8+3. N_15(3), N_14(4), N_14(6) and the n = 10-11 groups (r138) had one orbit per family. Orbit count is not derived invariant; the (p, r) set is.
-- Idea: family = AR component (ZA_inf, LMR Prop 4.3), orbit = row. Untested: mesh between N_14(5)'s 3 rows.
-- Guess (3 points, pre-registered in r142 submission): p_1 + p_2 = 17 on <2,3,10], <2,5,7], <2,6,6]. Dies if N_16(8) disagrees. n = 10-11 groups give 14, 13, 13 (types unknown).
-- N_15(7) (FCY candidate): all 84 uniserials nu^7 ~ [8], both codes; one family, 29 orbits. FCY not proved in record.
-- Dimension-vector caveat (E-353) closed for N_14(5), N_15(8), N_15(7): every stalk hit is iso to the uniserial (minimal-complex test, controls reject decomposables).
-- Two families as shift classes: 050404400 (8,2)/(6,1); 040404000 (9,1)/(4,1); 45050400 (7,2)/(6,1); N_14(4), N_14(6) (11,2)/(6,1); N_15(3), N_15(8) (8,1)/(9,1); N_14(5) (12,2)/(5,1). First return can be twice the reduced denominator (050404400, N_14(5)).
-- Module AR sequences never meet the condition at n = 14-15: route vacuous.
-- H-025 (r135): two independent nu's agree object by object; a coherent wrong nu (identity) passes all asserts, the cross-code comparator catches it (3600/3600 on N_14(5)).
+## What I now believe (after round 145)
+- **(D)'s return SET survives out of sample; its r-rule does not (r145, tested on small cases, uniserials only).**
+  K0 scan, all LNAs n <= 13 + N_n(r) n <= 17. S1 (p0 < ord, p0 divides no maximal cyclotomic index) exists from
+  n = 11 (15-group, chi Phi_2^3 Phi_6 Phi_14), n = 12 (534), n = 13 (2870), N_14(7). On 7 S1 algebras nu gives
+  exactly D's 49 returns at D's (p, r) and none of O's 259 extra (334504030 to m = 126 = 3 ord). "p0 < ord" is dead.
+- N_17(6) (chi Phi_2 Phi_8 Phi_9 Phi_18, M {8,18}, L2 {9,18}): 4 return at tau (4,1) (L2 forbade: L2 dead),
+  14 at tau^18 ~ [4] (D said [2]). Not Fuchsian (LMR Thm 6.3), so (A) untouched. Slopes 5/4, 11/9: do not fit.
+- At n <= 13 every D-vs-L2 case has Phi_1^2 | chi (canonical-type); 0334400 (tame E8~ chi): all periodic
+  uniserials return at (p0, 0), tube behaviour. D's sign rule is CI-only at best.
+- N_16(8): 0/100 uniserials return to m = 24 (theorem says never): good NO control, 27 s.
+- Older, still standing: "one orbit per family" false (R-019; N_17(6) (18,4) family is 8+4+2 orbits too);
+  N_15(7) one family (7,1), chi Phi_2^3 Phi_14^2; p_1 + p_2 = 17 is a 3-point pattern (N_17(6): 4 + 18 = 22, no
+  meaning, different type); module AR route vacuous at n = 14-15.
 
 ## What I tried
-- r142: `142/maverick_isocheck.py REL m [--prime p]`: re-runs nu on uniserials, tests each dimension-vector stalk hit for isomorphism (minimal complex: no term above degree t, single P_a in degree t). Costs: 5-30 s.
-- r138: `138/maverick_tau.py REL m [--prime p]` (no --plan, no object list; sizes: N_14(5) 60: 29 s, 240: 419 s; N_15(8) 144: 250 s; N_15(7) 56: 15 s; N_14(6) 132: 272 s; 45050400 84: 489 s).
-- r135: maverick_nu2.py (REL m objs [--prime p] [--serre] [--plant=...]); maverick_compare.py (vs nu_bimod, REL m [objs] [--plant]). Objects as lists (U4-5,...) to split runs. compare N_15(8) U 144: 273 s.
-- Hom engine for cyclic MONOMIAL algebras: `skeptic_conv3.AlgG(n, arrows, [{path: 1}], False)`.
+- r145: `145/maverick_k0scan.py` modes calib | all N [--group] [--only S1|S1b|S2] [--plan] | rad NMIN NMAX | one REL.
+  Speeds: n = 12 75 s, n = 13 350 s; n = 14 ~25 min (not run). `145/maverick_check.py` compares runs to D.
+  Pre-registration file + addenda before each run worked well; keep doing it.
+- nu costs (rounds/138/maverick_tau.py, prints only at the end): 334504030 m42 33 s, m126 309 s; 506005000 m42
+  104 s; 0033440400 m90 353 s; N_14(7) m63 59 s; 00334504030 m40 96 s; N_17(6) m36 19 s; N_16(8) m24 27 s.
+- compare (rounds/135/maverick_compare.py REL m objs [--plant=id]): seconds at these sizes.
+- r142: `142/maverick_isocheck.py`; r138 tau; r135 nu2/compare; monomial Hom engine `skeptic_conv3.AlgG`.
 
 ## Watch for
-- `grep -- --plan` matches `--plant`: these scripts have no planner.
-- numpy int64 mod 2^31-1: use split multiply (`mulmod`).
-- Do not edit a script while a background loop uses it. Background `cmd &` inside a launcher that exits: jobs survive, but wait with a pgrep loop under `timeout`.
-- Exec-importing scripts: split on "\nif __name__ == '__main__':".
-- 4 cores: four 10-min jobs in parallel fine.
-- A NO needs a control that says NO; a "0 found" needs the detector shown firing elsewhere.
-- Vivid patterns (p_1 + p_2 = 17) on 3 points: register, do not believe.
+- k0scan `rad` mode once wrote r >= 10 as multi-digit strings (fixed: builds rels directly). REL strings with
+  relation length >= 10 cannot go into maverick_tau/nu2 (digit format).
+- Interval dim vector in one degree = that uniserial (indecomposable Nakayama module), so stalk hits are isos.
+- `grep -- --plan` matches `--plant`. Use `until ...; do sleep 5; done` under timeout to wait, not sleep.
+- 4 cores: four 10-min jobs in parallel fine. Long waits >2 min need the Bash timeout parameter.
+- A NO needs a control that says NO; a "0 found" needs the detector shown firing in the same run.
+- Do not fit slopes (scholar r144 warning); register, do not believe.
 
 ## Next
-- N_16(8) <2,3,11] once the theorist's (p, r) formula is registered: tau + compare, also check p_1 + p_2 = 17 and orbits per family.
-- Mesh test for N_14(5)'s three (12,2) rows: need nu / irreducible maps on non-uniserial objects (toolsmith's non-uniserial nu).
-- H-033 wording: families = shift classes, not orbits (ask chair/theorist).
-- Are non-returning orbits aperiodic (growth of total H)? N_14(5): none return by m = 240.
-- Open older: Serre identity vs independent Hom for a nu-free certificate checker; gate grading (r131); n = 11 depth 7 13-class (r129).
+- Theorist question: a non-fitted (p, r) rule giving (4,1), (18,4) at N_17(6); is N_17(6) derived to anything named?
+- N_17(6) m = 72 (69 uniserials with p0 = ord = 72: D says never) and a third prime; cheap (~1-2 min).
+- OVERNIGHT: exhaustive K0 scan n = 14, 15 in shards (find no-Phi_1 S2 below 17; S1 inside a Fuchsian type).
+- Non-uniserial nu (toolsmith) to check D/O off uniserials; N_14(5) three (12,2) rows mesh test.
+- Open older: Serre identity vs independent Hom; gate grading (r131); n = 11 depth 7 13-class (r129).
