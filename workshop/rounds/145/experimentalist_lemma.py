@@ -178,6 +178,9 @@ if __name__ == '__main__':
     # 2. same quiver, I=(aba): S != 0 (the C2 extra term)
     A = Alg(2, {'a': (0, 1), 'b': (1, 0)}, [{('a', 'b', 'a'): 1}], 4)
     show('2-cycle, I=(aba)', A, 0)
+    # 2b. I=(aba, bab): J = 0 but S = 1, so Fosse's hypothesis fails while the record's J says go
+    A = Alg(2, {'a': (0, 1), 'b': (1, 0)}, [{('a', 'b', 'a'): 1}, {('b', 'a', 'b'): 1}], 4)
+    show('2-cycle, I=(aba,bab)', A, 0)
     # 3. commutative square 0->1->3, 0->2->3 with a c - b d, vertex 0 and 1
     A = Alg(4, {'a': (0, 1), 'c': (1, 3), 'b': (0, 2), 'd': (2, 3)}, [{('a', 'c'): 1, ('b', 'd'): -1}], 3)
     for v in (0, 1, 2):
