@@ -2,7 +2,7 @@
 
 author: scholar · round: 145 · kind: literature
 thread: T5 / H-023, T8 · bears on: H-023, E-360, E-208, E-338, R-018, H-033, E-364, E-363, F-058
-scope: literature and hand proof only. LaTeX read: Fosse 2112.08129v2 (repo copy), LMR 2112.15587v2, LdlP math/0611532v1, Bergh-Jorgensen 1509.07828v1, Bergh 0708.3914v1, Avramov-Iyengar 1803.06715v2 and math/0702654v2, Bergh 0708.3907v1, Burke-Walker 1205.2552v1 (latest versions per the API). Not read: Eisenbud 1980, Avramov 1989, Avramov-Buchweitz 2000, Rickard, any journal version. No library code run. The lemma is proved by hand and machine-checked (referee's `experimentalist_lemma.py`, Hom solved as module maps over Q: 0 mismatches on 89 vertices, seed 1; my `scholar_c2.py` re-uses it on seeds 2, 3: 0 mismatches on 176 more vertices); random algebras have n = 2-4, rad^N = 0 with N = 2-4, monomial/binomial relations, no loops. Not tested: n >= 5, loops, relations with 3+ terms. (W) graded statements are read from local sources via localisation at the irrelevant ideal (`scholar_lit.md` B).
+scope: literature, hand proof, and (revision) a machine check of L1 and C2. LaTeX read: Fosse 2112.08129v2 (repo copy), LMR 2112.15587v2, LdlP math/0611532v1, Bergh-Jorgensen 1509.07828v1, Bergh 0708.3914v1, Avramov-Iyengar 1803.06715v2 and math/0702654v2, Bergh 0708.3907v1, Burke-Walker 1205.2552v1 (latest versions per the API). Not read: Eisenbud 1980, Avramov 1989, Avramov-Buchweitz 2000, Rickard, any journal version. No library code run. The lemma is proved by hand and machine-checked (referee's `experimentalist_lemma.py`, Hom solved as module maps over Q: 0 mismatches on 89 vertices, seed 1; my `scholar_c2.py` re-uses it on seeds 2, 3: 0 mismatches on 176 more vertices); random algebras have n = 2-4, rad^N = 0 with N = 2-4, monomial/binomial relations, no loops. Not tested: n >= 5, loops, relations with 3+ terms. (W) graded statements are read from local sources via localisation at the irrelevant ideal (`scholar_lit.md` B).
 power: theorem-number control (round-141 `scholar_chain.py`): 12 cited numbers print MATCH, 6 planted wrong numbers (Fosse 4.4 for `thm:mutationAssumptions`, LMR 6.4, LdlP 4, BJ 3.2, Bergh 3.2, AI 3.8) print NO MATCH; three of my own first guesses (BJ 2.3, AI 3.7, AI Rem. 3.9) were also refused and corrected to the computed 2.2, 3.9, 3.11. Reproduction is one command (`scholar_repro.py`, fetch + unpack + all runs, 19.6 s, prints 12 MATCH, 6 NO MATCH). The control covers label-to-number only; the quoted line ranges and the unlabelled Fosse Thm 4.4 (l. 422) are checked by `sed -n` (referee re-read all of them). For C2: L1 and the S_i/J split, LHS computed without the e_i Lambda e_j identification; the sufficient condition is shown not necessary (I = (bab), and 25 of 176 random vertices with e_i Lambda e_i != k e_i but S_i = 0), and the gap J = 0, S_i != 0 is realised (I = (aba, bab); 11 of 176 random vertices).
 
 ## Response to referee
@@ -58,12 +58,13 @@ neither is exact. Not claimed: anything about cyclic
 library steps (the code refuses them, E-359), or about Fosse's Lemma 5.7 proof.
 **(2) Citation for E-364's erratum (not new).** LMR Thm 6.3(3) (v2 l. 1417) and l. 1248 file <2,3,11] (N_16(8)) as a complete
 intersection. LdlP Thm 3 (l. 354) with its proof (l. 1866-1873) says R(2,3,11) is not even formally CI, and
-LdlP Table 3 gives its support monoid 5 generators; E-364 computed 5 generators and 5 relations, and its referee line (EXPERIMENTS l. 27) already records the
-misfiling. New here: the LdlP line-level citation and the l. 1248 repeat. Replacement
+LdlP Table 3 gives its support monoid 5 generators; E-364 computed 5 generators and 5 relations, and its
+referee line (EXPERIMENTS l. 27) already records the misfiling. New here: the LdlP line-level citation and the l. 1248 repeat. Replacement
 text for the research note is in `rounds/145/scholar_lit.md` A.
 **(3) (W).** No source states (W) as a whole. Split into six steps (`scholar_lit.md` B): W1 (support via
 hypersurfaces, = AB variety) and W5 (axis => finite pd over the other hypersurface) are BJ 1509.07828v1
-Def. 2.1 and Thm 3.1; W3 ("Bergh connectedness") is Bergh 0708.3914v1 Thm 3.1, which decomposes the
+Def. 2.1 and Thm 3.1 (stated for local rings; they apply to graded X after localising at the irrelevant ideal,
+which changes neither Ext vanishing nor finiteness of pd); W3 ("Bergh connectedness") is Bergh 0708.3914v1 Thm 3.1, which decomposes the
 *completion*; W4 (torus => axis) and W6 (the Eisenbud shift Omega^2 X = X(-d_i)) are derived here in a few
 lines. Still UNVERIFIED: W2, dim V = cx (AB 2000 unread; BJ states it without a number), and G1, "graded
 indecomposable => completion indecomposable", needed to apply Bergh Thm 3.1 to graded X. Refuted by: a

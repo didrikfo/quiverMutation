@@ -30,14 +30,20 @@ Let i have at least one out-arrow and no arrow i -> i. Then
 
 **The j = i summand (C2).** For x = c e_i + y, y in e_i (rad Lambda) e_i: alpha·x = c·alpha + alpha·y with
 alpha·y in rad^2, and alpha is not in rad^2 (I admissible), so c = 0. The summand is
-{ y in e_i rad Lambda e_i : alpha·y = 0 for all alpha }. It is 0 when i lies on no nonzero cycle of Lambda,
-in particular on every acyclic parent. On a cyclic parent it can be nonzero, and the record's J (summands
-j != v only; E-128, E-199, E-338) then understates Fosse's hypothesis. The library is not exposed:
-`mutation.isTiltingAtVertex` returns False whenever a cycle lies upstream of the vertex (E-359), which
-includes every cycle through it. The round-141 text said "acyclicity is needed only at j = i"; the exact
-need is "e_i Lambda e_i = k e_i".
+{ y in e_i rad Lambda e_i : alpha·y = 0 for all alpha }. Call it S_i. So Hom(P_i^*[1], Lambda) = J (+) S_i, and
+Fosse's hypothesis is "J = 0 and S_i = 0" (exact). S_i = 0 whenever e_i Lambda e_i = k e_i, i.e. i lies on no
+nonzero cycle of Lambda, in particular on every acyclic parent; this is **sufficient, not necessary**:
+a: 0 -> 1, b: 1 -> 0, I = (bab) (traversal order), i = 0 has e_0 Lambda e_0 = <e_0, ab> (dim 2) but
+alpha·ab = aba != 0, so S_0 = 0 (and J = Hom = 0). On a cyclic parent S_i can be nonzero while J = 0, and then
+the record's J (summands j != v only; E-128, E-199, E-338) admits a step Fosse's hypothesis refuses:
+same quiver, I = (aba, bab), i = 0: J = 0, S_0 = <ab>, Hom = 1. Machine check (referee's
+`experimentalist_lemma.py 0`, 0.6 s; wider: `scholar_c2.py 40 2` and `40 3`): L1 holds on 89 + 176 random
+vertices; 7 + 25 have e_i Lambda e_i != k e_i but S_i = 0; 11 of the 176 have J = 0, S_i != 0. The library
+is not exposed: `mutation.isTiltingAtVertex` returns False whenever a cycle lies upstream of the vertex
+(E-359), which includes every cycle through it. The round-141 text said "acyclicity is needed only at j = i";
+that, like e_i Lambda e_i = k e_i, is a sufficient condition; the exact one is S_i = 0.
 
-**Corollary.** For i with an out-arrow and e_i Lambda e_i = k e_i: Fosse's hypothesis
+**Corollary.** For i with an out-arrow and S_i = 0 (e.g. e_i Lambda e_i = k e_i): Fosse's hypothesis
 Hom(P_i^*[1], Lambda) = 0 <=> J_j = 0 for all j != i, J_j = { x in (paths j -> i) : x killed by every arrow
 out of i } (E-128 l. 1817 of EXPERIMENTS: J_i = {x in e_i A e_v : x·rad A = 0}, same set, written left to
 right). Needs neither E-128 L2 nor acyclicity of Q. Prior record: E-208 (round 071, "derived, not printed",
@@ -46,7 +52,7 @@ monomial parents); this lemma is the general (any I) form of it. Gate + monomial
 ## The chain for H-023 (a gate-admitted J = 0 library step at i is a derived equivalence)
 | link | statement | source (matched) | status |
 |---|---|---|---|
-| L1 | J = 0 <=> Hom(P_i^*[1], Lambda) = 0 (out-arrow at i, e_i Lambda e_i = k e_i) | Lemma above; E-208 | proved here (4 lines) |
+| L1 | J = 0 <=> Hom(P_i^*[1], Lambda) = 0 (out-arrow at i, S_i = 0; e.g. e_i Lambda e_i = k e_i) | Lemma above; E-208 | proved here (4 lines); machine-checked, 265 vertices |
 | L2 | Hom(P_i^*[1], Lambda) = 0 => T = Lambda/P_i (+) P_i^* tilting | Fosse Thm 4.3, l. 391 (proof l. 395-412 checks both conditions); also AI 1009.3370v3 Thm 2.32 via E-128 | cited, proof read, not refereed by us |
 | L3 | child of Fosse's printed rule m_i(Q) ~= End(T)^op | Fosse Thm 3.1, l. 136-140 (hypotheses: no arrow i -> i; L2's) | cited; Lemma 5.7 proof unrefereed (phase 3) |
 | L4 | T tilting => End(T)^op ~der Lambda (left modules) | Rickard, via Keller math/0601185v5 Thm 3.12 (E-279) | **UNVERIFIED**; the side: at T = Lambda, End(Lambda)^op ~= Lambda with standard composition, which is the side Fosse's ^op and E-258/E-365 use |
@@ -60,7 +66,8 @@ Field: Fosse works over any field (l. 91); Oppermann's Constr. 2.2 assumes k alg
 - `workshop/rounds/141/scholar.md`, heading of the "Derivation of ..." paragraph: append
   "(superseded by rounds/145/scholar_h023chain.md; the first version's shift error is quoted in the review)".
 - `research/EXPERIMENTS.md` E-360 Scope: "direct argument in the submission" -> "direct argument in
-  rounds/145/scholar_h023chain.md (needs e_i Lambda e_i = k e_i, not acyclicity; on a cyclic parent Fosse's
-  hypothesis has an extra j = i term)".
+  rounds/145/scholar_h023chain.md (Fosse's hypothesis = J (+) S_i = 0, S_i the j = i summand; S_i = 0 when
+  e_i Lambda e_i = k e_i, sufficient not necessary; J = 0 with S_i != 0 occurs on cyclic parents, e.g. the
+  2-cycle with I = (aba, bab); the library refuses cycles through the vertex, E-359)".
 - `research/HYPOTHESES.md` H-023 status line: add "chain L1-L5 in rounds/145/scholar_h023chain.md: L1 proved
-  (4 lines), L2/L3 Fosse Thm 4.3/3.1, L4 Rickard UNVERIFIED, L5 computational".
+  (4 lines; needs S_i = 0, implied by e_i Lambda e_i = k e_i, which holds on every acyclic parent), L2/L3 Fosse Thm 4.3/3.1, L4 Rickard UNVERIFIED, L5 computational".

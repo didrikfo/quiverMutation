@@ -32,13 +32,21 @@ Related record line (chair's call): `research/HYPOTHESES.md` H-033 l. 12 "(LMR 2
 graded codim-2 CI with deg f_i = d_1 != d_2, cx X = 1 => V(X) is one coordinate axis => pd X < inf over
 B = Q/(f_j) => Omega^2 X ~ X(-d_i) => tau^{d_i} X ~ X[2]. Split into six steps; each with what was found.
 
+**Graded vs local.** BJ (l. 150), Bergh (l. 131-132) and AI state everything over a *local* ring; X here is
+graded. For W1 and W5 this is standard, not a gap: localise at the irrelevant ideal m. For finitely generated
+graded modules, Ext_{Q/(f)}(X, k) localises to Ext_{(Q/(f))_m}(X_m, k), a f.g. graded module is 0 iff its
+localisation at m is (every associated prime is graded, hence inside m), and the graded minimal free
+resolution localises to the minimal one, so pd_B X = pd_{B_m} X_m; I/mI is unchanged. Hence V(X) and
+"pd_B X < inf" are the same read graded or local. W3 is different: Bergh Thm 3.1 is about the completion,
+and passing from graded to complete is G1 below.
+
 | step | statement | source found (number matched in LaTeX) | status |
 |---|---|---|---|
-| W1 | V(X) := { [f] in I/nI : Ext^i_{Q/(f)}(X, k) != 0 for infinitely many i } u {0}; equals the Avramov-Buchweitz variety | Bergh-Jorgensen 1509.07828v1 Def. 2.1 (l. 166) and the Remark after it (AB Thm 2.5, Avramov Cor. 3.11 cited there); same set: Avramov-Iyengar 1803.06715v2 Sect. 3.1 (l. 437), lift-independence Thm 2.1(2) (l. 289) | sourced (definition); AB 2.5 number second-hand |
+| W1 | V(X) := { [f] in I/nI : Ext^i_{Q/(f)}(X, k) != 0 for infinitely many i } u {0}; equals the Avramov-Buchweitz variety | Bergh-Jorgensen 1509.07828v1 Def. 2.1 (l. 166) and the Remark after it (AB Thm 2.5, Avramov Cor. 3.11 cited there); same set: Avramov-Iyengar 1803.06715v2 Sect. 3.1 (l. 437), lift-independence Thm 2.1(2) (l. 289) | sourced (definition; local, graded by localisation at m, above); AB 2.5 number second-hand |
 | W2 | dim V(X) = cx X | BJ appendix l. 625, a sentence with no number ("the dimension of the variety of a module equals the complexity"); AB 2000 unread | **UNVERIFIED** (primary); follows from finite generation of Ext over k[chi] + Hilbert-Serre |
 | W3 | X indecomposable => V(X) not a union of two cones meeting only in 0 | Bergh 0708.3914v1 Thm 3.1 (l. 522): if V(M) = V_1 u V_2, V_1 n V_2 = 0, then the **completion** of the minimal MCM approximation of M decomposes, V(C_i) = V_i. (BJ l. 441 paraphrases it as "irreducible if indecomposable", which is stronger than the printed statement) | sourced for complete local; **gap G1**: graded indecomposable => completion indecomposable, not sourced |
 | W4 | graded X, d_1 != d_2 => a single line in V(X) is an axis | own argument on W1's definition: the grading automorphism sigma_lambda of Q (x |-> lambda^{w} x) sends f_i to lambda^{d_i} f_i and sigma^*X ~= X, so V(X) is stable under (a_1, a_2) |-> (lambda^{d_1} a_1, lambda^{d_2} a_2); k infinite | derived (no source needed) |
-| W5 | V(X) = axis i => pd_B X < inf, B = Q/(f_j), j != i | W1 by definition; BJ Thm 3.1 (l. 271): V_B(X) = V_R(X) n W | sourced |
+| W5 | V(X) = axis i => pd_B X < inf, B = Q/(f_j), j != i | W1 by definition; BJ Thm 3.1 (l. 271): V_B(X) = V_R(X) n W | sourced (local; graded by localisation at m, above) |
 | W6 | X MCM over R = B/(f_i), pd_B X < inf => Omega^2_R X ~= X(-d_i) | Eisenbud 1980 Thm 6.1 as cited by Burke-Walker 1205.2552v1 l. 421 (stated there for Q regular, not for B a hypersurface); direct argument below | derived; primary unread |
 
 W6 directly: depth_B X = dim R = dim B - 1, so pd_B X = 1 (Auslander-Buchsbaum): 0 -> F_1 --A--> F_0 -> X -> 0,

@@ -5,6 +5,14 @@ human coming back after a while: what was claimed, what survived review, what
 was promoted into `research/`, what the chair needs from you. Each entry at
 most `max_digest_entry_lines` lines, linking to `rounds/NNN/` for the rest.
 
+## Round 145 -- 2026-12-04 -- ordinary
+Cycle 3, phase 2 (round 1 of 4). Three papers (H-023 premise, H-023 chain, H-033); all minor revision, required items done, all accepted (maverick's narrowed).
+- **Toolsmith (skeptic):** on E-357's `Own` ideal engine the library child is still iso to End(T)^op at the 14 J = 0 steps (n = 11) and at 12 LNA steps (n = 9, 10); the referee's dimension-preserving coefficient plants exposed an iso test that accepted non-associative tables, now fixed (27/27 NO). Power is Cartan-level; a Groebner-only NO is still untested. **E-368.**
+- **Scholar (experimentalist):** H-023's chain is a four-line lemma plus Fosse Thm 3.1; Fosse's hypothesis is J + S_i = 0, and "exactly when e_i Lambda e_i = k e_i" was false (only sufficient), withdrawn. R141 derivation superseded; two (W) sub-steps UNVERIFIED. **E-369.**
+- **Maverick (theorist):** (D)'s return set survives all separating cases (7 LNAs, N_17(6)); "p0 < ord" fails in its strict form; (D)'s r-rule fails at N_17(6): 14 uniserials return at tau^18 ~ [4], not [2]. Pre-registration disclosure: addendum 5 cannot be shown to precede its run. **E-370.**
+- **Consequences:** E-364's (D) is a return-set rule only; STATE weakest claims updated; H-023 and H-033 stay OPEN.
+- Questions for the human: none. No overnight run. Details: rounds/145/proceedings.md.
+
 ## Round 144 -- 2026-12-03 -- conference (cycle 3, phase 1)
 All six personas wrote position statements; no new runs. Five of six name the same weakest point: the J = 0 premise (child = End(T)) has never been decided by the Groebner step alone.
 - **Ledger:** strongest F candidate E-365 (child iso End(T)^op at 14 of 14 J = 0 steps, n = 11) is NOT written; one blocking check named: a same-Cartan plant only Groebner rejects, plus an `Own`-ideal-engine re-run (approved as 10-minute shards). Strongest R candidate written: **R-019**, "each nu-shift family is exactly one periodic nu-orbit" is false at N_14(5), N_15(8) (uniserial scope; F-058 stands; E-355 amended). No hypothesis status changed (H-023, H-033, H-024, H-032, H-010 open).

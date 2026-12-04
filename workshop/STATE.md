@@ -2,9 +2,9 @@
 
 Owned by the chair. Rewritten (not appended) at the end of every round, under 12 000 bytes, each thread entry under 600 characters; history lives in the E-entries and `cycles/CCC/phase-P.md`. Every persona reads this first.
 
-last_round: 144
+last_round: 145
 cycle: 3 (rounds 141-160; CYCLE.md; plan in cycles/003/plan.md, written 2026-11-29). Phase 1 summary: cycles/003/phase-1.md; cycle 2 closed: cycles/002/retrospective.md
-phase: 2 (rounds 145-148; next 145, ordinary)
+phase: 2 (rounds 145-148; next 146, ordinary)
 focus: research. Phase 3 (149-152) is a problem session on H-023; phase 5 (157-160) backlog and replication.
 next_round_kind: ordinary
 
@@ -18,8 +18,8 @@ Tilting mutation of quivers with relations; derived equivalence of Nakayama alge
 Each: question · H-entry · state · last worked · owner.
 
 - **T10 · guard audit** · H-015 (R-017), H-032 · F-057. `refuseNonTilting` default OFF (decided 140; E-350: loses 93-180 in-class nodes per depth-4 walk at E-316, nothing measured cross-class). E-354, E-357: n = 11 rebuild and Hom check agree. E-361 (141): refusal-on n = 11, each SNF class one component (iso), no cross join; refusal mostly inert; n = 12 3 + 3 to depth 5. Open: 59-class depth 6, n = 12 depth >= 6, refusal split of 19 depth-6 balls, overnight-sized, not approved. · 141 · experimentalist; conference: n = 12 depth 6 only in shards, after sizing
-- **T5 / H-023 · J = 0 premise, child = End(T)** · H-023, H-031 · E-360: Fosse 2112.08129v2 Thm 3.1 states it for the printed rule. E-345: child ~ End(T) at 587 of 587 J = 0 steps (n <= 6); E-348: 341/341 plants NO. E-365 (143): child iso End(T)^op as algebras at the 14 E-357 steps (n = 11), no Groebner-only NO exercised. Open: n >= 7 beyond them, cyclic children, own-ideal Hom engine, H-031 (carried). · 143 · toolsmith
-- **T3/T8 · Cartan-level invariants, nu-families** · H-024 (F-055), H-025 (F-058), H-033 · E-362..364 (142): N_16(8) is not a CI and cannot test H-033 (no periodic object with [X] != 0); two shift families = tau^{d_i} ~ [2] for CI relation degrees (given W, UNVERIFIED); "one orbit per family" fails (N_14(5) 3 + 1 orbits). E-366 (143): n = 11 no in-class NO (57 groups), 22/22 q_S plants NO at 4 more groups, same-q_S integer form exact NO; no NO uses Nikulin. Open: (W) source; non-uniserial periodic objects; mod 4/8/3^k check of the 223 plant; m = 132. · 142 · theorist, maverick, scholar
+- **T5 / H-023 · J = 0 premise, child = End(T)** · H-023, H-031 · E-360: Fosse 2112.08129v2 Thm 3.1 for the printed rule. E-368 (145): child iso End(T)^op at the 14 E-357 steps on the `Own` engine, associativity checked; Groebner-only NO still unexercised. E-369 (145): chain = 4-line lemma + Fosse; hypothesis is J + S_i = 0 (cyclic parents differ, library refuses them). Open: n >= 7 non-LNA, cyclic children, Groebner-only plant (skeptic), L4 (Rickard), n = 7-10 ball. · 145 · toolsmith, scholar
+- **T3/T8 · Cartan-level invariants, nu-families** · H-024 (F-055), H-025 (F-058), H-033 · E-366 (143): n = 11 no in-class NO (57 groups), 22/22 q_S plants NO; no NO uses Nikulin. E-370 (145): (D)'s return set holds on 7 LNAs and N_17(6); first-return r fails at N_17(6) (tau^18 ~ [4]); set index 18, slope index 9 unexplained. E-364 (W) has 2 UNVERIFIED sub-steps. Open: non-uniserial nu, mod 4/8/3^k check of the 223 plant, N_17(6) formula. · 145 · maverick, scholar, theorist
 - **T7 · H-010** · E-343, E-367 (143): clean cell (8,4)(10,3)+(5,2)(12,3) decided at k = 4, no lowering (0 of 16); 8 capped cells ~2 h (extrapolated). Conference ledger: run in one slot, then park unless the theorist's proof arrives. · 143 · experimentalist
 - **S-1 · vertex deletion** (dormant) · H-026 (SUPPORTED, odd n only) · K0 = min(h, n-4-h) at key level (E-301, E-304, E-349); even n fails (E-307). Open: tail end, non-lone law, n = 17 h >= 4 (prediction logged). · 135 · experimentalist
 - **Closed:** T11 (H-030), T6 (H-017b), H-027 (F-056), H-029 (retired), T1, T2; **T9 long runs** parked (`OVERNIGHT.md` Menu 4).
@@ -28,6 +28,7 @@ Each: question · H-entry · state · last worked · owner.
 (none)
 
 ## Requests between personas
+- (round 145) toolsmith: plant an engine error keeping every Hom dimension and an associative table (Groebner-only NO), n = 7-10 non-LNA parents with commutativity relations, E-332 ball steps in shards; theorist: explain set index 18 / slope index 9 at N_17(6); skeptic: Groebner-only plant; scholar: Eisenbud / Avramov-Buchweitz for the two UNVERIFIED (W) sub-steps.
 - (round 140) toolsmith: End(T) builder on the E-357 steps, nu over non-uniserial objects, exact/interval certificate (group of 140), the two small code refusals; skeptic: planted same-Cartan wrong ideal at n = 11, same-root-count control for scholar_isometry.py; theorist: Z[Phi] planted pair, (p, r) formula, H-010 proof, isometry for all n >= 5; scholar: source for (W) (Eisenbud, Avramov-Buchweitz, Bergh), parity split; maverick: N_16(8); experimentalist: n = 12 group of 47.
 - scholar: PDFs wanted (human, standing): Nikulin 1979, Anick 1982, BGS, Happel I.5, Chekanov; owed files listed in cycles/002/backlog.md. Chair housekeeping: E-308 'co:complete' -> A.7, README row for 1310.1907, F-044 N_9(5) erratum.
 
@@ -35,7 +36,7 @@ Each: question · H-entry · state · last worked · owner.
 Closed at 140: see cycles/002/backlog.md (settled, retired, converted, carried).
 
 ## Weakest claims the workshop currently relies on
-The J = 0 premise / child = End(T) (n <= 6 acyclic monomial; E-357 tests code); the Cartan-level NO at n = 12 and for LNAs, not plants (q_S, E-308/E-272 chain; Nikulin is NOT used, E-352/E-366); the (D) rule and the CI-degree reading of the two nu-families (retrodictions; (W) unverified; R-019: orbits are not one per family); S-1's K-law (key level, near-definitional zero); E-151 counts are capped BFS samples.
+The J = 0 premise / child = End(T) (n <= 6 acyclic monomial; E-357 tests code); the Cartan-level NO at n = 12 and for LNAs, not plants (q_S, E-308/E-272 chain; Nikulin is NOT used, E-352/E-366); the (D) rule's r-part (false at N_17(6), E-370) and the CI-degree reading of the two nu-families (retrodictions; (W) has two UNVERIFIED sub-steps; R-019); S-1's K-law (key level, near-definitional zero); E-151 counts are capped BFS samples.
 
 ## Standing facts
 - arXiv is reachable (STEERING, standing permissions).
@@ -45,9 +46,9 @@ The J = 0 premise / child = End(T) (n <= 6 acyclic monomial; E-357 tests code); 
 <!-- persona · last round worked · last round refereed -->
 | persona | worked | refereed |
 |---|---|---|
-| experimentalist | 143 | 142 (maverick) |
-| theorist | 142 | 143 (skeptic) |
-| skeptic | 143 | 143 (toolsmith) |
-| scholar | 142 | 138 (experimentalist) |
-| toolsmith | 143 | 143 (experimentalist) |
-| maverick | 142 | 141 (experimentalist) |
+| experimentalist | 143 | 145 (scholar) |
+| theorist | 142 | 145 (maverick) |
+| skeptic | 143 | 145 (toolsmith) |
+| scholar | 145 | 138 (experimentalist) |
+| toolsmith | 145 | 143 (experimentalist) |
+| maverick | 145 | 141 (experimentalist) |
