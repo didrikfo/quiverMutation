@@ -1,0 +1,20 @@
+guard control: library Cat raises inside nolib() -- ok
+LNA 3060000 n = 9 relations 2
+{'step': '3060000 k1', 'k': 1, 'J_own': 0, 'own_tilt': True, 'dimE': 41, 'cart3': True, 'parentOwnVsLib': True, 'profile': True, 'dir': 'ISO', 'opp': 'NO:cartan', 'plants': ['KILL profNO NO:groebner', 'KILL profNO NO:groebner'], 'PDROP': ['NO:cartan', 'NO:cartan'], 'PERR': '1->4 dimchg=True NO:cartan', 't': 0.1}
+{'step': '3060000 k2', 'k': 2, 'J_own': 0, 'own_tilt': True, 'dimE': 31, 'cart3': True, 'parentOwnVsLib': True, 'profile': True, 'dir': 'ISO', 'opp': 'NO:cartan', 'plants': [], 'PDROP': ['NO:cartan', 'NO:cartan'], 'PERR': '1->4 dimchg=True NO:cartan', 't': 0.0}
+  k=3 gate refuses
+{'step': '3060000 k4', 'k': 4, 'J_own': 0, 'own_tilt': True, 'dimE': 31, 'cart3': True, 'parentOwnVsLib': True, 'profile': True, 'dir': 'ISO', 'opp': 'NO:cartan', 'plants': [], 'PDROP': ['NO:cartan', 'NO:cartan'], 'PERR': '1->4 dimchg=True ISO', 't': 0.0}
+{'step': '3060000 k5', 'k': 5, 'J_own': 0, 'own_tilt': True, 'dimE': 31, 'cart3': True, 'parentOwnVsLib': True, 'profile': True, 'dir': 'ISO', 'opp': 'NO:cartan', 'plants': [], 'PDROP': ['NO:cartan', 'NO:cartan'], 'PERR': '1->4 dimchg=True NO:cartan', 't': 0.0}
+{'step': '3060000 k6', 'k': 6, 'J_own': 0, 'own_tilt': True, 'dimE': 31, 'cart3': True, 'parentOwnVsLib': True, 'profile': True, 'dir': 'ISO', 'opp': 'NO:cartan', 'plants': [], 'PDROP': ['NO:cartan', 'NO:cartan'], 'PERR': '1->4 dimchg=True NO:cartan', 't': 0.0}
+{'step': '3060000 k7', 'k': 7, 'J_own': 0, 'own_tilt': True, 'dimE': 31, 'cart3': True, 'parentOwnVsLib': True, 'profile': True, 'dir': 'ISO', 'opp': 'NO:cartan', 'plants': [], 'PDROP': ['NO:cartan', 'NO:cartan'], 'PERR': '1->4 dimchg=True NO:cartan', 't': 0.0}
+  k=8 gate refuses
+  k=9 gate refuses
+TALLY (J own, tilt own, dir, opp, Cartan End(T)=Own(child)=Alg(child), parent Own=lib dims, profile) -> count
+   6 ('J=0', 'tilt True', 'dir ISO', 'opp NO', 'cart3 True', 'parentOwn=lib True', 'profile True')
+PLANTS -> count
+   2 ('KILL', 'profNO', 'NO')
+   12 ('PDROP', 'NO')
+   1 ('PERR', 'dimchg', 'ISO')
+   5 ('PERR', 'dimchg', 'NO')
+J=0 steps not ISO: []
+time 0 s

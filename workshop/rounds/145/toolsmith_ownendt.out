@@ -1,0 +1,46 @@
+guard control: library Cat raises inside nolib() -- ok
+{'step': 'b1 F6', 'k': 6, 'J_own': 0, 'own_tilt': True, 'dimE': 36, 'cart3': True, 'parentOwnVsLib': True, 'profile': True, 'dir': 'ISO', 'opp': 'NO:cartan', 'plants': ['KILL profNO NO:groebner', 'KILL profNO NO:groebner'], 'PDROP': ['NO:cartan', 'NO:cartan', 'NO:cartan', 'NO:cartan'], 'PERR': '4->1 dimchg=True NO:cartan', 't': 0.1}
+{'step': 'b2 F11', 'k': 11, 'J_own': 0, 'own_tilt': True, 'dimE': 34, 'cart3': True, 'parentOwnVsLib': True, 'profile': True, 'dir': 'ISO', 'opp': 'NO:cartan', 'plants': ['KILL profNO NO:groebner', 'KILL profNO NO:groebner', 'KILL profNO NO:groebner', 'KILL profNO NO:groebner', 'KILL+KILL profNO NO:groebner', 'KILL+KILL profNO NO:groebner', 'KILL+KILL profNO NO:groebner', 'KILL+KILL profNO NO:groebner'], 'PDROP': ['NO:cartan', 'NO:cartan', 'NO:cartan', 'NO:cartan', 'NO:cartan', 'NO:cartan'], 'PERR': '4->1 dimchg=True NO:cartan', 't': 0.3}
+{'step': 'b3 F7', 'k': 7, 'J_own': 0, 'own_tilt': True, 'dimE': 36, 'cart3': True, 'parentOwnVsLib': True, 'profile': True, 'dir': 'ISO', 'opp': 'NO:cartan', 'plants': ['KILL profNO NO:groebner', 'KILL profNO NO:groebner', 'KILL profNO NO:groebner', 'KILL+KILL profNO NO:groebner', 'KILL+KILL profNO NO:groebner'], 'PDROP': ['NO:cartan', 'NO:cartan', 'NO:cartan', 'NO:cartan', 'NO:cartan', 'NO:cartan', 'NO:cartan', 'NO:cartan'], 'PERR': '4->1 dimchg=True NO:cartan', 't': 0.3}
+{'step': 'b4 F11', 'k': 11, 'J_own': 0, 'own_tilt': True, 'dimE': 40, 'cart3': True, 'parentOwnVsLib': True, 'profile': True, 'dir': 'ISO', 'opp': 'NO:cartan', 'plants': ['KILL+KILL profNO NO:groebner', 'KILL+KILL profNO NO:groebner', 'KILL+KILL profNO NO:groebner', 'KILL+KILL profNO NO:groebner', 'KILL+KILL profNO NO:groebner', 'KILL+KILL profNO NO:groebner', 'KILL+KILL profNO NO:groebner'], 'PDROP': ['NO:cartan', 'NO:cartan', 'NO:cartan', 'NO:cartan', 'NO:cartan', 'NO:cartan', 'NO:cartan'], 'PERR': '4->1 dimchg=True NO:cartan', 't': 0.6}
+{'step': 'b5 F7', 'k': 7, 'J_own': 0, 'own_tilt': True, 'dimE': 42, 'cart3': True, 'parentOwnVsLib': True, 'profile': True, 'dir': 'ISO', 'opp': 'NO:cartan', 'plants': ['KILL+KILL profNO NO:groebner', 'KILL+KILL profNO NO:groebner'], 'PDROP': ['NO:cartan', 'NO:cartan', 'NO:cartan', 'NO:cartan', 'NO:cartan', 'NO:cartan', 'NO:cartan', 'NO:cartan'], 'PERR': '4->1 dimchg=True NO:cartan', 't': 0.2}
+{'step': 'b6 F7', 'k': 7, 'J_own': 1, 'own_tilt': False, 'dimE': 37, 'cart3': True, 'parentOwnVsLib': True, 'profile': True, 'dir': 'ISO', 'opp': 'NO:cartan', 'plants': ['KILL profNO NO:groebner', 'KILL profNO NO:groebner', 'KILL profNO NO:groebner', 'KILL+KILL profNO NO:groebner', 'KILL+KILL profNO NO:groebner'], 'PDROP': ['ISO', 'NO:cartan', 'NO:cartan', 'NO:cartan', 'NO:cartan', 'NO:cartan'], 'PERR': '4->1 dimchg=True NO:cartan', 't': 0.3}
+{'step': 'b7 F3', 'k': 3, 'J_own': 0, 'own_tilt': True, 'dimE': 33, 'cart3': True, 'parentOwnVsLib': True, 'profile': True, 'dir': 'ISO', 'opp': 'NO:cartan', 'plants': ['KILL profNO NO:groebner', 'KILL profNO NO:groebner'], 'PDROP': ['NO:cartan', 'NO:cartan', 'NO:cartan', 'NO:cartan', 'NO:cartan', 'NO:cartan', 'NO:cartan'], 'PERR': '3->1 dimchg=True NO:cartan', 't': 0.2}
+{'step': 'b8 F3', 'k': 3, 'J_own': 0, 'own_tilt': True, 'dimE': 31, 'cart3': True, 'parentOwnVsLib': True, 'profile': True, 'dir': 'ISO', 'opp': 'NO:cartan', 'plants': ['KILL profNO NO:groebner', 'KILL profNO NO:groebner'], 'PDROP': ['NO:cartan', 'NO:cartan', 'NO:cartan', 'NO:cartan', 'NO:cartan', 'NO:cartan'], 'PERR': '4->1 dimchg=True NO:cartan', 't': 0.2}
+{'step': 'b9 F4', 'k': 4, 'J_own': 0, 'own_tilt': True, 'dimE': 31, 'cart3': True, 'parentOwnVsLib': True, 'profile': True, 'dir': 'ISO', 'opp': 'NO:cartan', 'plants': [], 'PDROP': ['NO:cartan', 'NO:cartan', 'NO:cartan', 'NO:cartan', 'ISO', 'NO:cartan', 'NO:cartan', 'NO:cartan'], 'PERR': '2->3 dimchg=True NO:cartan', 't': 0.1}
+{'step': 'b10 F7', 'k': 7, 'J_own': 0, 'own_tilt': True, 'dimE': 34, 'cart3': True, 'parentOwnVsLib': True, 'profile': True, 'dir': 'ISO', 'opp': 'NO:cartan', 'plants': [], 'PDROP': ['NO:cartan', 'NO:cartan', 'NO:cartan', 'NO:cartan', 'NO:cartan', 'NO:cartan'], 'PERR': '2->3 dimchg=True NO:cartan', 't': 0.2}
+{'SWAP': 'b child d1 vs OwnEnd(T) d2', 'verdict': 'NO:cartan'}
+{'SWAP': 'b child d2 vs OwnEnd(T) d3', 'verdict': 'NO:cartan'}
+{'SWAP': 'b child d3 vs OwnEnd(T) d4', 'verdict': 'NO:cartan'}
+{'SWAP': 'b child d4 vs OwnEnd(T) d5', 'verdict': 'NO:cartan'}
+{'SWAP': 'b child d5 vs OwnEnd(T) d6', 'verdict': 'NO:cartan'}
+{'SWAP': 'b child d6 vs OwnEnd(T) d7', 'verdict': 'NO:cartan'}
+{'SWAP': 'b child d7 vs OwnEnd(T) d8', 'verdict': 'NO:cartan'}
+{'SWAP': 'b child d8 vs OwnEnd(T) d9', 'verdict': 'NO:cartan'}
+{'SWAP': 'b child d9 vs OwnEnd(T) d10', 'verdict': 'NO:cartan'}
+{'SWAP': 'b child d10 vs OwnEnd(T) d9', 'verdict': 'NO:cartan'}
+{'step': 'a1 F1', 'k': 1, 'J_own': 0, 'own_tilt': True, 'dimE': 40, 'cart3': True, 'parentOwnVsLib': True, 'profile': True, 'dir': 'ISO', 'opp': 'NO:cartan', 'plants': ['KILL profNO NO:groebner', 'KILL profNO NO:groebner'], 'PDROP': ['NO:cartan', 'NO:cartan', 'NO:cartan', 'NO:cartan'], 'PERR': '1->4 dimchg=True NO:cartan', 't': 0.1}
+{'step': 'a2 F1', 'k': 1, 'J_own': 0, 'own_tilt': True, 'dimE': 42, 'cart3': True, 'parentOwnVsLib': True, 'profile': True, 'dir': 'ISO', 'opp': 'NO:cartan', 'plants': [], 'PDROP': ['NO:cartan', 'NO:cartan', 'NO:cartan', 'NO:cartan', 'NO:cartan'], 'PERR': '1->6 dimchg=True NO:cartan', 't': 0.1}
+{'step': 'a3 F4', 'k': 4, 'J_own': 0, 'own_tilt': True, 'dimE': 43, 'cart3': True, 'parentOwnVsLib': True, 'profile': True, 'dir': 'ISO', 'opp': 'NO:cartan', 'plants': [], 'PDROP': ['NO:cartan', 'NO:cartan', 'NO:cartan', 'NO:cartan', 'NO:cartan'], 'PERR': '1->9 dimchg=True NO:cartan', 't': 0.1}
+{'step': 'a4 F3', 'k': 3, 'J_own': 0, 'own_tilt': True, 'dimE': 50, 'cart3': True, 'parentOwnVsLib': True, 'profile': True, 'dir': 'ISO', 'opp': 'NO:cartan', 'plants': ['IDENT profEQ ISO', 'KILL+KILL profNO NO:groebner'], 'PDROP': ['NO:cartan', 'NO:cartan', 'NO:cartan', 'NO:cartan', 'NO:cartan'], 'PERR': '1->9 dimchg=True NO:cartan', 't': 0.3}
+{'step': 'a5 F1', 'k': 1, 'J_own': 0, 'own_tilt': True, 'dimE': 52, 'cart3': True, 'parentOwnVsLib': True, 'profile': True, 'dir': 'ISO', 'opp': 'NO:cartan', 'plants': ['KILL+KILL profNO NO:groebner', 'KILL+KILL profNO NO:groebner'], 'PDROP': ['NO:cartan', 'NO:cartan', 'NO:cartan', 'NO:cartan', 'NO:cartan'], 'PERR': '1->6 dimchg=True NO:cartan', 't': 0.1}
+{'step': 'a6 F8', 'k': 8, 'J_own': 1, 'own_tilt': False, 'dimE': 45, 'cart3': True, 'parentOwnVsLib': True, 'profile': True, 'dir': 'ISO', 'opp': 'NO:cartan', 'plants': ['KILL profNO NO:groebner', 'KILL+KILL profNO NO:groebner', 'KILL+KILL profNO NO:groebner'], 'PDROP': ['NO:cartan', 'NO:cartan', 'NO:cartan', 'NO:cartan'], 'PERR': '1->11 dimchg=True NO:cartan', 't': 0.2}
+{'SWAP': 'a child d1 vs OwnEnd(T) d2', 'verdict': 'NO:cartan'}
+{'SWAP': 'a child d2 vs OwnEnd(T) d3', 'verdict': 'NO:cartan'}
+{'SWAP': 'a child d3 vs OwnEnd(T) d4', 'verdict': 'NO:cartan'}
+{'SWAP': 'a child d4 vs OwnEnd(T) d5', 'verdict': 'NO:cartan'}
+{'SWAP': 'a child d5 vs OwnEnd(T) d6', 'verdict': 'NO:cartan'}
+{'SWAP': 'a child d6 vs OwnEnd(T) d5', 'verdict': 'NO:cartan'}
+TALLY (J own, tilt own, dir, opp, Cartan End(T)=Own(child)=Alg(child), parent Own=lib dims, profile) -> count
+   14 ('J=0', 'tilt True', 'dir ISO', 'opp NO', 'cart3 True', 'parentOwn=lib True', 'profile True')
+   2 ('J=1', 'tilt False', 'dir ISO', 'opp NO', 'cart3 True', 'parentOwn=lib True', 'profile True')
+PLANTS -> count
+   1 ('IDENT', 'profEQ', 'ISO')
+   19 ('KILL', 'profNO', 'NO')
+   22 ('KILL+KILL', 'profNO', 'NO')
+   2 ('PDROP', 'ISO')
+   92 ('PDROP', 'NO')
+   16 ('PERR', 'dimchg', 'NO')
+   16 ('SWAP', 'NO')
+J=0 steps not ISO: []
+time 4 s

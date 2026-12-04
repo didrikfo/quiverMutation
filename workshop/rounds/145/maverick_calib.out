@@ -1,0 +1,23 @@
+  050404400 n=11 I={2: 1, 4: 1, 8: 1, 12: 1} M=[8, 12] L2=[8, 12] ord=24 | uniserials 43, periodic 43 | S1 0 S1b 0 S2 0
+    (p0,eps),D,L2,O -> count: {'((24, 1), False, False, False)': 38, '((8, 1), True, True, True)': 4, '((6, -1), True, True, True)': 1}
+  040404000 n=11 I={2: 1, 8: 1, 18: 1} M=[8, 18] L2=[8, 18] ord=72 | uniserials 42, periodic 42 | S1 0 S1b 0 S2 0
+    (p0,eps),D,L2,O -> count: {'((72, 1), False, False, False)': 36, '((9, -1), True, True, True)': 4, '((4, -1), True, True, True)': 2}
+  45050400 n=10 I={7: 1, 12: 1} M=[7, 12] L2=[7, 12] ord=84 | uniserials 39, periodic 39 | S1 0 S1b 0 S2 0
+    (p0,eps),D,L2,O -> count: {'((84, 1), False, False, False)': 33, '((7, 1), True, True, True)': 3, '((6, -1), True, True, True)': 3}
+  444444444400 n=14 I={11: 1, 12: 1} M=[11, 12] L2=[11, 12] ord=132 | uniserials 50, periodic 50 | S1 0 S1b 0 S2 0
+    (p0,eps),D,L2,O -> count: {'((132, 1), False, False, False)': 41, '((11, 1), True, True, True)': 7, '((6, -1), True, True, True)': 2}
+  666666660000 n=14 I={11: 1, 12: 1} M=[11, 12] L2=[11, 12] ord=132 | uniserials 69, periodic 69 | S1 0 S1b 0 S2 0
+    (p0,eps),D,L2,O -> count: {'((132, 1), False, False, False)': 59, '((11, 1), True, True, True)': 7, '((6, -1), True, True, True)': 3}
+  3333333333330 n=15 I={2: 1, 16: 1, 18: 1} M=[16, 18] L2=[16, 18] ord=144 | uniserials 42, periodic 42 | S1 0 S1b 0 S2 0
+    (p0,eps),D,L2,O -> count: {'((144, 1), False, False, False)': 32, '((8, -1), True, True, True)': 8, '((9, -1), True, True, True)': 2}
+  8888888000000 n=15 I={2: 1, 16: 1, 18: 1} M=[16, 18] L2=[16, 18] ord=144 | uniserials 92, periodic 92 | S1 0 S1b 0 S2 0
+    (p0,eps),D,L2,O -> count: {'((144, 1), False, False, False)': 76, '((9, -1), True, True, True)': 11, '((8, -1), True, True, True)': 5}
+  555555555000 n=14 I={2: 2, 3: 1, 6: 1, 10: 1, 12: 1} M=[10, 12] L2=[10, 12] ord=60 | uniserials 60, periodic 60 | S1 0 S1b 0 S2 0
+    (p0,eps),D,L2,O -> count: {'((60, 1), False, False, False)': 41, '((12, 1), True, True, True)': 17, '((5, -1), True, True, True)': 2}
+  7777777700000 n=15 I={2: 3, 14: 2} M=[14] L2=[2, 14] ord=14 | uniserials 84, periodic 84 | S1 0 S1b 0 S2 0
+    (p0,eps),D,L2,O -> count: {'((7, -1), True, True, True)': 84}
+  333333333330 n=14 I={3: 1, 12: 1, 24: 1} M=[24] L2=[12, 24] ord=24 | uniserials 39, periodic 39 | S1 0 S1b 36 S2 0
+    (p0,eps),D,L2,O -> count: {'((24, 1), True, True, False)': 36, '((12, -1), True, True, True)': 3}
+  444444400 n=11 I={2: 1, 6: 1, 30: 1} M=[30] L2=[6, 30] ord=30 | uniserials 38, periodic 38 | S1 0 S1b 0 S2 0
+    (p0,eps),D,L2,O -> count: {'((15, -1), True, True, True)': 38}
+88888888000000 no cyclotomic factor
