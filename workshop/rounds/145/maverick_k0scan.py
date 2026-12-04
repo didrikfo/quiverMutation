@@ -173,6 +173,19 @@ if __name__ == '__main__':
         if '--plan' in a:
             t0 = time.time(); run(n, R[:2000], 'plan'); print("est. full: %.0f s" % ((time.time() - t0) / 2000 * len(R))); sys.exit()
         hits = run(n, R, 'all')
+        if '--group' in a:   # separating algebras grouped by cyclotomic data (Phi_1 present = derived-tame suspects)
+            G = {}
+            for h in hits:
+                res = h[1]; key = (str(res['I']), str(res['M']), str(res['L2']), str(res['ord']))
+                g = G.setdefault(key, [0, 0, 0, 0, h[0]]); g[0] += 1
+                for c in (2, 3, 4):
+                    if h[c]: g[c - 1] += 1
+            print("  I | M | L2 | ord : #alg  #S1 #S1b #S2  example")
+            for k, g in sorted(G.items(), key=lambda kv: -kv[1][0]):
+                print("  %s | %s | %s | %s : %d  %d %d %d  %s" % (k + tuple(g)))
+        if '--only' in a:
+            col = {'S1': 2, 'S1b': 3, 'S2': 4}[a[a.index('--only') + 1]]
+            hits = [h for h in hits if h[col]]
         for h in hits[: int(a[a.index('--show') + 1]) if '--show' in a else 30]: show(*h)
     elif a[0] == 'rad':
         for n in range(int(a[1]), int(a[2]) + 1):

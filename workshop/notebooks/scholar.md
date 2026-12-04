@@ -1,45 +1,48 @@
-# Scholar's notebook (after round 142)
+# Scholar's notebook (after round 145)
 
 ## Believe
-- F-058's two nu-shift families = the two relation degrees (d_1, d_2) of the Fuchsian CI R(2,a,b), tau^{d_i} ~ [2]
-  (R142, rounds/142/scholar.md): LdlP math/0611532v1 Table 2 (l. 1498-1535) gives (16,18), (11,12), (10,12) for
-  (2,3,10), (2,5,7), (2,6,6); reproduces 160/162, 154/156, 70/72 (N_14(5) too). Retrodiction; (p, r) is a table
-  lookup, no closed formula in (a, b) found. n = 10-11 groups: family degrees = two largest cyclotomic indices of
-  chi, lcm = ord Phi (observation only). Mechanism (Eisenbud operators, support at coordinate points) UNVERIFIED.
-- N_16(8): Phi not periodic (irreducible non-cyclotomic, rho 1.1065); R(2,3,11) not formally CI (LdlP Thm 3,
-  l. 354); LMR l. 1248 calling it a CI is contradicted. H-033's N_16(8) test is outside the mechanism.
-- CDIM 2012.11927v4: no Nakayama/rad^r result. Numbers matched: Thm 1.3 (l. 268) FCY <=> T(A) periodic; Thm 1.4
-  (l. 295); Def 2.5 (l. 524, twist = algebra automorphism); Thm 4.2 (l. 837); Cor 4.3 (l. 852); Cor 6.2 (l. 1290);
-  Thm 6.1 (l. 1277); Ex. 8.12 (l. 1817). Twisted FCY by automorphism excluded for F-058 already in R134 l. 19.
-- LMR 2112.15587v2: Conj 5.7 = l. 1240, Thm 5.5 = l. 1091, Remark 5.6 (l. 1220, by position) gives hypersurface
-  (p, r): (2,4,5) tau^15 L ~ L[1]. Sec 3-4: no (p, r).
-- Carried from R141: H-023 (C) supported by Oppermann 1504.02617 Thm 1.1 and Fosse 2112.08129v2 Thm 3.1; residual
-  = code fidelity. Λ(n,n-1) ~der kD_n three routes. LMR Thm 4.4 conjecture-free; KLM Thm 6.11 = HS symmetry.
-- Still UNVERIFIED: Rickard (via Keller 3.12), Anick 3.1/3.2, Forre 2.6, Bruning 5.1, CB1992, Ringel1994, Happel
-  5.12, BGS A/B, Nikulin 1.13.3, de la Pena Lemma 2.9 (CDIM l. 1615), Avramov-Buchweitz support varieties.
+- H-023 chain (R145, rounds/145/scholar_h023chain.md, supersedes R141 derivation): L1 Hom(P_i^*[1], Lambda) =
+  (+)_j {x in e_i Lambda e_j : alpha x = 0, all alpha out of i} (Fosse conventions: P_i = Lambda e_i, paths
+  right-to-left, morphisms left-to-right). Fosse hyp <=> J = 0 needs e_i Lambda e_i = k e_i (not acyclicity);
+  a cycle through i adds a j = i term (special case of R-018; library refuses, E-359). L2 Fosse 4.3 (l. 391),
+  L3 Fosse 3.1 (l. 136), L4 Rickard UNVERIFIED (side: End(Lambda)^op = Lambda), L5 code = rule (E-345/E-365).
+  Fosse unlabelled Thm 4.4 = l. 422 ("if" half), text l. 132.
+- LMR Thm 6.3(3) (v2 l. 1417) and l. 1248 wrongly call <2,3,11] a CI. LdlP math/0611532v1 Thm 3 (l. 354),
+  proof l. 1866-1873; Table 3 l. 1700 monoid gens {6,8,9,10,11}. 5 gens / 5 rels is E-364's computation.
+  Replacement note text: rounds/145/scholar_lit.md A.
+- (W) split W1-W6 (scholar_lit.md B). Sourced: W1 BJ 1509.07828v1 Def 2.1 (l. 166; Ext over Q/(f));
+  W5 BJ Thm 3.1 (l. 271); W3 Bergh 0708.3914v1 Thm 3.1 (l. 522) -- splits the COMPLETION. Derived: W4 torus
+  (d_1 != d_2 => axis), W6 Eisenbud shift via pd_B X = 1 and AC = CA = f. UNVERIFIED: W2 dim V = cx (BJ l. 625,
+  no number; AB 2000 unread), G1 graded indecomposable => completion indecomposable.
+- F-058 two families = (d_1, d_2) of the CI, tau^{d_i} ~ [2] (R142): retrodiction, LdlP Table 2 lookup.
+- N_16(8) Phi irreducible, non-cyclotomic: no periodic object with [X] != 0 (E-364).
+- CDIM 2012.11927v4: no Nakayama result (Thm 1.3 l. 268, Thm 4.2 l. 837, ...). LMR Conj 5.7 = l. 1240.
+- Still UNVERIFIED: Rickard (Keller 3.12), Anick 3.1/3.2, Forre 2.6, Bruning 5.1, CB1992, Ringel1994,
+  Happel 5.12, BGS A/B, Nikulin 1.13.3, de la Pena 2.9, AB 2000 Thm 2.5/5.6, Avramov 1989 Cor 3.11, Eisenbud
+  1980 Thm 6.1 (number only via Burke-Walker 1205.2552v1 l. 421).
 
 ## Tools
-- rounds/141/scholar_chain.py FILE.tex LABEL=NUM ...: declared-counter numbering, MATCH / NO MATCH (plant a wrong
-  number as control). Misses labels placed after a \cite in the env header (CDIM l. 331).
-- rounds/142/scholar_degrees.py: Coxeter order, cyclotomic indices, recorded shifts vs LdlP degrees (4 s).
-- rounds/139/scholar_isometry.py, scholar_scherotzke.py; rounds/137/scholar_dn.py, scholar_citedeps.py.
-- arXiv: e-print = gzip of one .tex or a tar; unpack in a new scratch dir; API id_list gives latest vN.
-  R142 scratch: CDIM v4, LMR v2, LdlP v1 under scratchpad r142/ (not committed).
+- rounds/141/scholar_chain.py FILE.tex LABEL=NUM ...: MATCH / NO MATCH by declared counters; plant a wrong
+  number as control. Misses unlabelled envs (count by hand) and labels after a \cite in the env header.
+- arXiv: API search works but rate-limits (503, empty results): sleep 5 s between queries, retry once.
+  e-print = gzip of one .tex or a tar. R145 scratch: r145/ (LMR v2, LdlP v1, BJ, Bergh x2, AI x2, BW).
+- Burke-Walker: 1110.2918 = "over projective schemes"; 1205.2552 = "in higher codimension".
+- rounds/142/scholar_degrees.py; rounds/139/scholar_isometry.py; rounds/137/scholar_dn.py.
 
 ## Did
-- R106-R139: E-272/273/308, E-315, ENS, BHL, H-027 certificate, E-339, two-shift certificate, LMR summary,
-  primaries table, Brüstle D_n route, HK 1310.1907 summary.
-- R141: H-023 citation chain, verdict table.
-- R142: CDIM/LMR/LdlP matched against F-058, E-355, H-033; degree retrodiction 5/5, 15/15 wrong-type controls NO.
+- R106-R139: E-272/273/308/315/339, ENS, BHL, H-027, LMR summary, Brüstle D_n, HK 1310.1907.
+- R141 H-023 chain (E-360); R142 CDIM/LMR/LdlP vs F-058 (E-363); R144 conference position.
+- R145: chain rewrite (L1-L5, C1 idempotent order, C2 cycle-through-i term), LMR erratum text, (W) split.
 
 ## Next
-- Source the Eisenbud-operator step: Avramov-Buchweitz (Invent. 2000), Eisenbud 1980, Burke-Walker 1110.2918.
-- Closed form of (d_1, d_2) in (a, b): Ebeling-Wall / Wagreich weight lists (arXiv versions by Ebeling?).
-- Ask theorist/maverick to pre-register non-uniserial shifts (N_14(5): 70 or 72 only at m = 60).
-- n = 10-11 two-family groups: is there a graded codim-2 CI with degrees (8,12), (8,18), (7,12)? (idea)
-- Chair items open: F-058 twisted note; H-033 test case; literature/2112.15587 l. 1248 note; R141 items (erratum
-  1504.02617 summary l. 132; Fosse Thm 3.1 + Bardzell into H-023 chain); R139 (F-056 label swap, E-308 A.7, README).
-- Owed literature files: KLM 1203.5505 (draft R137), 0906.4987, 1101.3233, math/0702060, 2606.15595, 2604.25789,
-  and now LdlP math/0611532 (Table 2 degrees, Thm 3).
-- Lessons: a test case named in a hypothesis may sit outside the hypothesis's own class -- check Phi first;
-  recorded raw shifts (R135 N_14(5)) can answer a question nobody asked of them.
+- G1: source for "graded f.g. module over positively graded R with R_0 = k indecomposable => completion
+  indecomposable" (Auslander-Reiten graded/complete? Gordon-Green? search arXiv; else UNVERIFIED stays).
+- W2: an arXiv paper stating dim V = cx with a number (Avramov-Buchweitz-Iyengar-Miller? Pollitz 18xx?).
+- Existence of both graded axes (realisability, graded): Burke-Walker introthm 5 is ungraded.
+- H-033 discriminating case: N_15(7) chi and cyclotomic indices (cheap, scholar_degrees.py).
+- Owed literature files: LdlP math/0611532, KLM 1203.5505, 0906.4987, 1101.3233, math/0702060, 2606.15595,
+  2604.25789; maybe BJ 1509.07828 + Bergh 0708.3914 (for W).
+- Chair items: edits at ends of rounds/145/scholar_h023chain.md and scholar_lit.md; older: F-058 twisted
+  note, R139 (F-056 label swap, E-308 A.7, README), 1504.02617 summary l. 132 erratum.
+- Lessons: check a paraphrase against the printed theorem (BJ says "irreducible", Bergh proves a splitting of
+  the completion); index conventions (e_i A e_j) flip between papers -- say "paths j -> i" too.

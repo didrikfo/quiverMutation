@@ -1,0 +1,42 @@
+n 13 LNAs 208012
+all n=13: {'alg': 208012, 'cyc': 208012, 'per': 58029, 'S1': 2870, 'S1b': 16929, 'S2': 1660}  (349.1 s)
+  00334403330 n=13 I={2: 3, 10: 1, 14: 1} M=[10, 14] L2=[10, 14] ord=70 | uniserials 42, periodic 42 | S1 37 S1b 0 S2 0
+  00334404030 n=13 I={2: 3, 10: 1, 14: 1} M=[10, 14] L2=[10, 14] ord=70 | uniserials 45, periodic 45 | S1 38 S1b 0 S2 0
+  00334500000 n=13 I={2: 3, 10: 1, 14: 1} M=[10, 14] L2=[10, 14] ord=70 | uniserials 52, periodic 52 | S1 49 S1b 0 S2 0
+  00334500002 n=13 I={2: 3, 10: 1, 14: 1} M=[10, 14] L2=[10, 14] ord=70 | uniserials 47, periodic 47 | S1 45 S1b 0 S2 0
+  00334500020 n=13 I={2: 3, 10: 1, 14: 1} M=[10, 14] L2=[10, 14] ord=70 | uniserials 44, periodic 44 | S1 43 S1b 0 S2 0
+  00334500022 n=13 I={2: 3, 10: 1, 14: 1} M=[10, 14] L2=[10, 14] ord=70 | uniserials 43, periodic 43 | S1 42 S1b 0 S2 0
+  00334500300 n=13 I={2: 3, 10: 1, 14: 1} M=[10, 14] L2=[10, 14] ord=70 | uniserials 46, periodic 46 | S1 42 S1b 0 S2 0
+  00334500302 n=13 I={2: 3, 10: 1, 14: 1} M=[10, 14] L2=[10, 14] ord=70 | uniserials 44, periodic 44 | S1 40 S1b 0 S2 0
+  00334504000 n=13 I={2: 3, 10: 1, 14: 1} M=[10, 14] L2=[10, 14] ord=70 | uniserials 48, periodic 48 | S1 44 S1b 0 S2 0
+  00334504002 n=13 I={2: 3, 10: 1, 14: 1} M=[10, 14] L2=[10, 14] ord=70 | uniserials 45, periodic 45 | S1 41 S1b 0 S2 0
+  00334504030 n=13 I={2: 3, 6: 1, 8: 1, 10: 1} M=[6, 8, 10] L2=[8, 10] ord=120 | uniserials 46, periodic 46 | S1 19 S1b 0 S2 0
+  00336700000 n=13 I={2: 3, 10: 1, 14: 1} M=[10, 14] L2=[10, 14] ord=70 | uniserials 56, periodic 56 | S1 52 S1b 0 S2 0
+  00340440330 n=13 I={2: 3, 10: 1, 14: 1} M=[10, 14] L2=[10, 14] ord=70 | uniserials 45, periodic 45 | S1 38 S1b 0 S2 0
+  00340450030 n=13 I={2: 3, 10: 1, 14: 1} M=[10, 14] L2=[10, 14] ord=70 | uniserials 48, periodic 48 | S1 42 S1b 0 S2 0
+  00345500000 n=13 I={2: 3, 10: 1, 14: 1} M=[10, 14] L2=[10, 14] ord=70 | uniserials 54, periodic 54 | S1 49 S1b 0 S2 0
+  00345500002 n=13 I={2: 3, 10: 1, 14: 1} M=[10, 14] L2=[10, 14] ord=70 | uniserials 49, periodic 49 | S1 45 S1b 0 S2 0
+  00345500020 n=13 I={2: 3, 10: 1, 14: 1} M=[10, 14] L2=[10, 14] ord=70 | uniserials 46, periodic 46 | S1 43 S1b 0 S2 0
+  00345500022 n=13 I={2: 3, 10: 1, 14: 1} M=[10, 14] L2=[10, 14] ord=70 | uniserials 45, periodic 45 | S1 42 S1b 0 S2 0
+  00345500300 n=13 I={2: 3, 10: 1, 14: 1} M=[10, 14] L2=[10, 14] ord=70 | uniserials 48, periodic 48 | S1 44 S1b 0 S2 0
+  00345500302 n=13 I={2: 3, 10: 1, 14: 1} M=[10, 14] L2=[10, 14] ord=70 | uniserials 46, periodic 46 | S1 42 S1b 0 S2 0
+  00345550000 n=13 I={2: 3, 10: 1, 14: 1} M=[10, 14] L2=[10, 14] ord=70 | uniserials 52, periodic 52 | S1 49 S1b 0 S2 0
+  00345550002 n=13 I={2: 3, 10: 1, 14: 1} M=[10, 14] L2=[10, 14] ord=70 | uniserials 48, periodic 48 | S1 46 S1b 0 S2 0
+  00347700000 n=13 I={2: 3, 10: 1, 14: 1} M=[10, 14] L2=[10, 14] ord=70 | uniserials 58, periodic 58 | S1 53 S1b 0 S2 0
+  00350045000 n=13 I={2: 3, 10: 1, 14: 1} M=[10, 14] L2=[10, 14] ord=70 | uniserials 52, periodic 52 | S1 46 S1b 0 S2 0
+  00350500000 n=13 I={2: 3, 10: 1, 14: 1} M=[10, 14] L2=[10, 14] ord=70 | uniserials 56, periodic 56 | S1 52 S1b 0 S2 0
+  00350500002 n=13 I={2: 3, 10: 1, 14: 1} M=[10, 14] L2=[10, 14] ord=70 | uniserials 51, periodic 51 | S1 48 S1b 0 S2 0
+  00350500020 n=13 I={2: 3, 10: 1, 14: 1} M=[10, 14] L2=[10, 14] ord=70 | uniserials 48, periodic 48 | S1 45 S1b 0 S2 0
+  00350500022 n=13 I={2: 3, 10: 1, 14: 1} M=[10, 14] L2=[10, 14] ord=70 | uniserials 47, periodic 47 | S1 44 S1b 0 S2 0
+  00350504000 n=13 I={2: 3, 10: 1, 14: 1} M=[10, 14] L2=[10, 14] ord=70 | uniserials 52, periodic 52 | S1 49 S1b 0 S2 0
+  00350504002 n=13 I={2: 3, 10: 1, 14: 1} M=[10, 14] L2=[10, 14] ord=70 | uniserials 49, periodic 49 | S1 47 S1b 0 S2 0
+  00350505000 n=13 I={2: 3, 6: 1, 8: 1, 10: 1} M=[6, 8, 10] L2=[8, 10] ord=120 | uniserials 54, periodic 54 | S1 22 S1b 0 S2 0
+  00350550000 n=13 I={2: 3, 10: 1, 14: 1} M=[10, 14] L2=[10, 14] ord=70 | uniserials 54, periodic 54 | S1 49 S1b 0 S2 0
+  00350550002 n=13 I={2: 3, 10: 1, 14: 1} M=[10, 14] L2=[10, 14] ord=70 | uniserials 50, periodic 50 | S1 46 S1b 0 S2 0
+  00350700000 n=13 I={2: 3, 10: 1, 14: 1} M=[10, 14] L2=[10, 14] ord=70 | uniserials 60, periodic 60 | S1 56 S1b 0 S2 0
+  00356005000 n=13 I={2: 3, 10: 1, 14: 1} M=[10, 14] L2=[10, 14] ord=70 | uniserials 56, periodic 56 | S1 56 S1b 0 S2 0
+  00356055000 n=13 I={2: 3, 10: 1, 14: 1} M=[10, 14] L2=[10, 14] ord=70 | uniserials 54, periodic 54 | S1 51 S1b 0 S2 0
+  00360055000 n=13 I={2: 3, 10: 1, 14: 1} M=[10, 14] L2=[10, 14] ord=70 | uniserials 56, periodic 56 | S1 51 S1b 0 S2 0
+  00367005000 n=13 I={2: 3, 10: 1, 14: 1} M=[10, 14] L2=[10, 14] ord=70 | uniserials 58, periodic 58 | S1 56 S1b 0 S2 0
+  00370005000 n=13 I={2: 3, 10: 1, 14: 1} M=[10, 14] L2=[10, 14] ord=70 | uniserials 60, periodic 60 | S1 56 S1b 0 S2 0
+  00444440000 n=13 I={2: 3, 10: 1, 14: 1} M=[10, 14] L2=[10, 14] ord=70 | uniserials 52, periodic 52 | S1 47 S1b 0 S2 0

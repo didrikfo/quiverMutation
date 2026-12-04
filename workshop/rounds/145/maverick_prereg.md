@@ -43,3 +43,38 @@ two incomparable indices; S2 cases are rarer. Radical powers N_n(r), n <= 17: no
 If a separating case with n <= 12 is found, I will run maverick_tau.py (nu on uniserials) on it at
 m = a multiple of the relevant p0 and report which reading the return set matches; the predictions per
 reading will be printed by the scan script before that run.
+
+## Addendum (written after the K0 scan n <= 12 and after reading rounds/134/scholar_uniserial.out, BEFORE any nu run this round)
+The scan's first S1 cases are the 15 n = 11 LNAs with chi = Phi_2^3 Phi_6 Phi_14 (M = L2 = {6, 14}, ord = 42),
+e.g. 334504030: 11 uniserials have p0 = 7 (eps -), 26 have p0 = 21 (eps -); 21 divides neither 6 nor 14.
+Already in the record (r134 scholar, m = 21, one prime): exactly 11 uniserials return at k = 21 with
+nu-shift 24 (tau^21 ~ [3]); I find they are exactly the 11 with p0 = 7 (retrodiction, seen before this addendum).
+Predictions for `maverick_tau.py 334504030 42` (nu-shift s = p + r):
+- D (= L2 here): the 11 p0 = 7 uniserials first return at k = 7, s = 8; returns at 14, 21, 28, 35, 42 with
+  s = 16, 24, 32, 40, 48; the 26 p0 = 21 uniserials never return (none at 21 or 42).
+- O (strict, first return by sign): the 26 also return, first at k = 21 with s = 22 (r = 1).
+  O weak (returns at some multiple of p0): the 26 return at k = 42 at the latest, s = 42 + even.
+- A miss for D: any p0 = 21 uniserial returning, or a p0 = 7 one first returning at k != 7 or with r != 1.
+
+## Addendum 2 (after the 334504030 m = 42 run, which met D exactly; BEFORE these runs)
+Representatives of the other S1 groups (tables: maverick_one_*.out). Same rule for each reading:
+D/L2: p0 | some d in M returns first at (p0, 1) (all eps here are -); the S1 uniserials never return.
+O strict: S1 uniserials return first at (p0, 1); O weak: at some multiple of p0.
+- 506005000 (n = 11, same chi as 334504030), m = 42: D: 12 return first at nu (7, 8); 39 (p0 = 21) never.
+- 0033440400 (n = 12, chi = Phi_2^2 Phi_10 Phi_18, M = {10, 18}, ord 90), m = 90: D: 1 uniserial first at
+  nu (5, 6), 4 at nu (9, 10); 37 (p0 = 45) never; O strict: 37 at nu (45, 46).
+- 3345040330 (n = 12, chi = Phi_2^4 Phi_6^2 Phi_10, M = {6, 10}, ord 30), m = 30: D: 1 at nu (5, 6);
+  39 (p0 = 15) never; O strict: 39 at nu (15, 16).
+- 334504030 at m = 126 (P = 2^31-1) and m = 42 at GF(2): D as before; O weak: the 26 at k = 42, 84 or 126.
+
+## Addendum 3 (S2 cases; BEFORE running)
+At n <= 12 every S2 (D vs L2) algebra has Phi_1^2 | chi: chi of a canonical algebra of weight (2,3,5), (2,3,7),
+(2,3,8), (2,3,9) (n = 9, 11, 12). There tube objects satisfy tau^p X ~ X (r = 0), outside (A)'s "r != 0".
+Run 0334400 (n = 9, chi = Phi_1^2 Phi_2 Phi_3 Phi_5, tame E8~ type), m = 30. Predictions for the 10 periodic
+uniserials (7 p0 = 5, [5-6] p0 = 2, [8-8] p0 = 3, all eps +): D: first return (p0, 2), nu-shift p0 + 2;
+L2: [5-6] never, others (p0, 2); "tube" guess (mine): (p0, 0), nu-shift = p0, i.e. both D and L2 wrong on r.
+
+## Addendum 4 (n = 13 scan; BEFORE running)
+00334504030 (n = 13, chi = Phi_2^3 Phi_6 Phi_8 Phi_10, M = {6, 8, 10}, L2 = {8, 10}, ord 120): uniserial p0 are
+only 15 (1, eps -), 40 (18, eps +), 120 (27, eps +). D and L2: no uniserial ever returns.
+O strict: 1 returns first at nu (15, 16), 18 at nu (40, 42). Run at m = 40.
