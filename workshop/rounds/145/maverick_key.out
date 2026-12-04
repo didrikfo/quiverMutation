@@ -1,0 +1,17 @@
+key: label [a-e] in maverick_one = '(a, e)' in maverick_tau; nu (k, q) means tau^k X ~ X[q - k]
+run N176_36  (field GF(2147483647), k <= 36)
+  p0  4 eps -1  n  4  D: returns, first nu (4, 5)    observed first {(4, 5): 4}  nu-shift at k=m {45: 4}
+  p0 18 eps +1  n 14  D: returns, first nu (18, 20)  observed first {(18, 22): 14}  nu-shift at k=m {44: 14}
+  p0 72 eps +1  n 69  D: never                       observed first {None: 69}  nu-shift at k=m {None: 69}
+run N176_36_p2  (field GF(2), k <= 36)
+  p0  4 eps -1  n  4  D: returns, first nu (4, 5)    observed first {(4, 5): 4}  nu-shift at k=m {45: 4}
+  p0 18 eps +1  n 14  D: returns, first nu (18, 20)  observed first {(18, 22): 14}  nu-shift at k=m {44: 14}
+  p0 72 eps +1  n 69  D: never                       observed first {None: 69}  nu-shift at k=m {None: 69}
+run N176_36_p65521  (field GF(65521), k <= 36)
+  p0  4 eps -1  n  4  D: returns, first nu (4, 5)    observed first {(4, 5): 4}  nu-shift at k=m {45: 4}
+  p0 18 eps +1  n 14  D: returns, first nu (18, 20)  observed first {(18, 22): 14}  nu-shift at k=m {44: 14}
+  p0 72 eps +1  n 69  D: never                       observed first {None: 69}  nu-shift at k=m {None: 69}
+run N176_72  (field GF(2147483647), k <= 72)
+  p0  4 eps -1  n  4  D: returns, first nu (4, 5)    observed first {(4, 5): 4}  nu-shift at k=m {90: 4}
+  p0 18 eps +1  n 14  D: returns, first nu (18, 20)  observed first {(18, 22): 14}  nu-shift at k=m {88: 14}
+  p0 72 eps +1  n 69  D: never                       observed first {None: 69}  nu-shift at k=m {None: 69}

@@ -11,6 +11,8 @@ What changes against round 143 (workshop/rounds/143/toolsmith_endt357.py, E-365)
   J       : from Own (`own_verdict`, E-357's own Hom(T, T[-1]) and approximation), not the library `perI` copy.
   child   : Cartan of the child's ideal on two own engines, `Own` (all p r q, rank) and round-131 `Alg`; End(T)'s Cartan
             must equal both.  The child itself (reducePathAlgebra(quiverMutationAtVertex(A, k))) is the object under test.
+Round-145 revision (referee item 1): every End(T) table is checked for associativity (`assoc`, failing basis triples,
+printed per row as nonassoc=); an ISO on a non-associative table becomes NO:assoc (also for PDROP / PERR plants).
 Verdict: round-134 `iso` (label-preserving, Cartan, rad/rad^2, Groebner over QQ), both orientations, unchanged.
 Also reported: ISO between the library-ideal End(T) (round 143) and the Own-ideal End(T) is implied when both say ISO to
 the same child; the per-slot Cartan of the two End(T) tables and of the parent (Own vs library) are compared directly.
@@ -115,7 +117,34 @@ def nolib():
     finally:
         for n, f in old.items(): setattr(ap, n, f)
 
-TALLY = collections.Counter(); PL = collections.Counter(); BAD = []
+import itertools
+def assoc(Et):
+    """number of basis triples (a, b, c) with (ab)c != a(bc) in the End(T) table Et.M ("f then g": M[(X,Y,Z)][a][b] = a.b
+    in Hom(T_X, T_Z)); copied from the skeptic's round-145 skeptic_coef.py.  iso() never checks this."""
+    n = len(Et.T); M = Et.M; bad = 0
+    for X, Y, Z, W in itertools.product(range(n), repeat=4):
+        dXY, dYZ, dZW = len(Et.basis[(X, Y)]), len(Et.basis[(Y, Z)]), len(Et.basis[(Z, W)])
+        if not (dXY and dYZ and dZW): continue
+        dXZ, dYW, dXW = len(Et.basis[(X, Z)]), len(Et.basis[(Y, W)]), len(Et.basis[(X, W)])
+        for a in range(dXY):
+            for b in range(dYZ):
+                for c in range(dZW):
+                    l = [sum(M[(X, Y, Z)][a][b][i] * M[(X, Z, W)][i][c][o] for i in range(dXZ)) for o in range(dXW)]
+                    r = [sum(M[(Y, Z, W)][b][c][j] * M[(X, Y, W)][a][j][o] for j in range(dYW)) for o in range(dXW)]
+                    if l != r: bad += 1
+    return bad
+
+def iso_checked(Et, nodes, arrows, rels, tmax):
+    """round-134 iso, then (only if it says ISO) the associativity check: an ISO on a non-associative table is 'NO:assoc'.
+    With the table associative, ISO is a proof: iso finds arrow images killing the child relations and independent mod
+    rad^2, so kQ_c/I_c -> E is a surjective unital map between algebras of equal dimension."""
+    v = E.iso(Et, nodes, arrows, rels, tmax)
+    if v == 'ISO':
+        nb = assoc(Et)
+        if nb: return 'NO:assoc(%d)' % nb
+    return v
+
+TALLY = collections.Counter(); ASSOC = collections.Counter(); PL = collections.Counter(); BAD = []
 
 def one_step(tag, A, k, ch, tmax, Esame=None):
     t0 = time.time()
@@ -125,6 +154,8 @@ def one_step(tag, A, k, ch, tmax, Esame=None):
     with nolib():
         Eo = OwnEndT(A, k).table().rad()
         v_dir = E.iso(Eo, nodes, arrows, rels, tmax)
+        nassoc = assoc(Eo)
+        if v_dir == 'ISO' and nassoc: v_dir = 'NO:assoc(%d)' % nassoc
     cE = Eo.cartan()
     cOwnChild = own_cartan(ch); cAlgChild = E.alg_cartan(nodes, arrows, rels)
     cart3 = (cE == cOwnChild == cAlgChild)
@@ -143,7 +174,7 @@ def one_step(tag, A, k, ch, tmax, Esame=None):
         Ad = ns(A, prel[:i] + prel[i + 1:])
         if own_cartan(Ad) == pc: pd.append('redundant'); continue
         if not H.own_verdict(Ad, k)['own_tilt']: pass   # still a valid planted algebra; tilting not needed for the iso test
-        try: v = E.iso(OwnEndT(Ad, k).table().rad(), nodes, arrows, rels, tmax)
+        try: v = iso_checked(OwnEndT(Ad, k).table().rad(), nodes, arrows, rels, tmax)
         except AssertionError as e: v = 'NO:assert'
         pd.append(v.split(':')[0] + (':' + v.split(':')[1] if ':' in v else ''))
         PL[('PDROP', v.split(':')[0])] += 1
@@ -153,13 +184,14 @@ def one_step(tag, A, k, ch, tmax, Esame=None):
     if slot is not None:
         Ep = OwnEndT(A, k, perr=slot)
         Cp = Ep.C; changed = any(len(Cp.basis(x, y)) != pc[(x, y)] for (x, y) in pc)
-        try: perr = E.iso(Ep.table().rad(), nodes, arrows, rels, tmax)
+        try: perr = iso_checked(Ep.table().rad(), nodes, arrows, rels, tmax)
         except AssertionError: perr = 'NO:assert'
         perr = '%s->%s dimchg=%s %s' % (slot[0], slot[1], changed, perr)
         PL[('PERR', 'dimchg' if changed else 'nodimchg', perr.split()[-1].split(':')[0])] += 1
-    r = dict(step=tag, k=k, J_own=Jo, own_tilt=ov['own_tilt'], dimE=sum(cE.values()), cart3=cart3, parentOwnVsLib=parLib, profile=prof,
+    r = dict(step=tag, k=k, J_own=Jo, own_tilt=ov['own_tilt'], dimE=sum(cE.values()), nonassoc=nassoc, cart3=cart3, parentOwnVsLib=parLib, profile=prof,
              dir=v_dir, opp=v_opp, plants=pl, PDROP=pd, PERR=perr, t=round(time.time() - t0, 1))
     print(r, flush=True)
+    ASSOC[nassoc] += 1
     TALLY[('J=%d' % Jo, 'tilt %s' % ov['own_tilt'], 'dir ' + v_dir, 'opp ' + v_opp.split(':')[0], 'cart3 %s' % cart3, 'parentOwn=lib %s' % parLib, 'profile %s' % prof)] += 1
     if Jo == 0 and v_dir != 'ISO': BAD.append(tag)
     return Eo
@@ -194,5 +226,6 @@ if __name__ == '__main__':
     print('TALLY (J own, tilt own, dir, opp, Cartan End(T)=Own(child)=Alg(child), parent Own=lib dims, profile) -> count')
     for kk, v in sorted(TALLY.items(), key=str): print('  ', v, kk)
     print('PLANTS -> count'); [print('  ', v, kk) for kk, v in sorted(PL.items(), key=str)]
+    print('End(T) associativity (failing triples -> rows):', dict(ASSOC))
     print('J=0 steps not ISO:', BAD)
     print('time %.0f s' % (time.time() - t0))

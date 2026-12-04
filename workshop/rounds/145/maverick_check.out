@@ -9,3 +9,5 @@ N147_63            D-returns 15  O-only (S1) 62  returned 15  set==D True  first
 00334403330_35     D-returns  5  O-only (S1) 37  returned  5  set==D True  first-return mismatches 0 []
 N176_36            D-returns 18  O-only (S1)  0  returned 18  set==D True  first-return mismatches 14 [((2, 2), (18, 20), (18, 22)), ((2, 3), (18, 20), (18, 22))]
 N176_36_p2         D-returns 18  O-only (S1)  0  returned 18  set==D True  first-return mismatches 14 [((2, 2), (18, 20), (18, 22)), ((2, 3), (18, 20), (18, 22))]
+N176_36_p65521     D-returns 18  O-only (S1)  0  returned 18  set==D True  first-return mismatches 14 [((2, 2), (18, 20), (18, 22)), ((2, 3), (18, 20), (18, 22))]
+N176_72            D-returns 18  O-only (S1)  0  returned 18  set==D True  first-return mismatches 14 [((2, 2), (18, 20), (18, 22)), ((2, 3), (18, 20), (18, 22))]

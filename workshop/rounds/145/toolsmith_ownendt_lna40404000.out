@@ -1,14 +1,14 @@
 guard control: library Cat raises inside nolib() -- ok
 LNA 40404000 n = 10 relations 3
-{'step': '40404000 k1', 'k': 1, 'J_own': 0, 'own_tilt': True, 'dimE': 37, 'cart3': True, 'parentOwnVsLib': True, 'profile': True, 'dir': 'ISO', 'opp': 'NO:cartan', 'plants': ['KILL profNO NO:groebner', 'KILL profNO NO:groebner'], 'PDROP': ['NO:cartan', 'NO:cartan', 'NO:cartan'], 'PERR': '1->5 dimchg=True NO:cartan', 't': 0.1}
-{'step': '40404000 k2', 'k': 2, 'J_own': 0, 'own_tilt': True, 'dimE': 33, 'cart3': True, 'parentOwnVsLib': True, 'profile': True, 'dir': 'ISO', 'opp': 'NO:cartan', 'plants': [], 'PDROP': ['NO:cartan', 'NO:cartan', 'NO:cartan'], 'PERR': '1->5 dimchg=True NO:cartan', 't': 0.0}
-{'step': '40404000 k3', 'k': 3, 'J_own': 0, 'own_tilt': True, 'dimE': 35, 'cart3': True, 'parentOwnVsLib': True, 'profile': True, 'dir': 'ISO', 'opp': 'NO:cartan', 'plants': ['KILL profNO NO:groebner'], 'PDROP': ['NO:cartan', 'NO:cartan', 'NO:cartan'], 'PERR': '1->5 dimchg=True NO:cartan', 't': 0.1}
+{'step': '40404000 k1', 'k': 1, 'J_own': 0, 'own_tilt': True, 'dimE': 37, 'nonassoc': 0, 'cart3': True, 'parentOwnVsLib': True, 'profile': True, 'dir': 'ISO', 'opp': 'NO:cartan', 'plants': ['KILL profNO NO:groebner', 'KILL profNO NO:groebner'], 'PDROP': ['NO:cartan', 'NO:cartan', 'NO:cartan'], 'PERR': '1->5 dimchg=True NO:cartan', 't': 0.1}
+{'step': '40404000 k2', 'k': 2, 'J_own': 0, 'own_tilt': True, 'dimE': 33, 'nonassoc': 0, 'cart3': True, 'parentOwnVsLib': True, 'profile': True, 'dir': 'ISO', 'opp': 'NO:cartan', 'plants': [], 'PDROP': ['NO:cartan', 'NO:cartan', 'NO:cartan'], 'PERR': '1->5 dimchg=True NO:cartan', 't': 0.0}
+{'step': '40404000 k3', 'k': 3, 'J_own': 0, 'own_tilt': True, 'dimE': 35, 'nonassoc': 0, 'cart3': True, 'parentOwnVsLib': True, 'profile': True, 'dir': 'ISO', 'opp': 'NO:cartan', 'plants': ['KILL profNO NO:groebner'], 'PDROP': ['NO:cartan', 'NO:cartan', 'NO:cartan'], 'PERR': '1->5 dimchg=True NO:cartan', 't': 0.1}
   k=4 gate refuses
-{'step': '40404000 k5', 'k': 5, 'J_own': 0, 'own_tilt': True, 'dimE': 34, 'cart3': True, 'parentOwnVsLib': True, 'profile': True, 'dir': 'ISO', 'opp': 'NO:cartan', 'plants': ['KILL profNO NO:groebner'], 'PDROP': ['NO:cartan', 'NO:cartan', 'NO:cartan'], 'PERR': '1->5 dimchg=True ISO', 't': 0.1}
+{'step': '40404000 k5', 'k': 5, 'J_own': 0, 'own_tilt': True, 'dimE': 34, 'nonassoc': 0, 'cart3': True, 'parentOwnVsLib': True, 'profile': True, 'dir': 'ISO', 'opp': 'NO:cartan', 'plants': ['KILL profNO NO:groebner'], 'PDROP': ['NO:cartan', 'NO:cartan', 'NO:cartan'], 'PERR': '1->5 dimchg=True ISO', 't': 0.1}
   k=6 gate refuses
-{'step': '40404000 k7', 'k': 7, 'J_own': 0, 'own_tilt': True, 'dimE': 32, 'cart3': True, 'parentOwnVsLib': True, 'profile': True, 'dir': 'ISO', 'opp': 'NO:cartan', 'plants': [], 'PDROP': ['NO:cartan', 'NO:cartan', 'NO:cartan'], 'PERR': '1->5 dimchg=True NO:cartan', 't': 0.0}
+{'step': '40404000 k7', 'k': 7, 'J_own': 0, 'own_tilt': True, 'dimE': 32, 'nonassoc': 0, 'cart3': True, 'parentOwnVsLib': True, 'profile': True, 'dir': 'ISO', 'opp': 'NO:cartan', 'plants': [], 'PDROP': ['NO:cartan', 'NO:cartan', 'NO:cartan'], 'PERR': '1->5 dimchg=True NO:cartan', 't': 0.0}
   k=8 gate refuses
-{'step': '40404000 k9', 'k': 9, 'J_own': 0, 'own_tilt': True, 'dimE': 34, 'cart3': True, 'parentOwnVsLib': True, 'profile': True, 'dir': 'ISO', 'opp': 'NO:cartan', 'plants': [], 'PDROP': ['NO:cartan', 'NO:cartan', 'NO:cartan'], 'PERR': '1->5 dimchg=True NO:cartan', 't': 0.1}
+{'step': '40404000 k9', 'k': 9, 'J_own': 0, 'own_tilt': True, 'dimE': 34, 'nonassoc': 0, 'cart3': True, 'parentOwnVsLib': True, 'profile': True, 'dir': 'ISO', 'opp': 'NO:cartan', 'plants': [], 'PDROP': ['NO:cartan', 'NO:cartan', 'NO:cartan'], 'PERR': '1->5 dimchg=True NO:cartan', 't': 0.1}
   k=10 gate refuses
 TALLY (J own, tilt own, dir, opp, Cartan End(T)=Own(child)=Alg(child), parent Own=lib dims, profile) -> count
    6 ('J=0', 'tilt True', 'dir ISO', 'opp NO', 'cart3 True', 'parentOwn=lib True', 'profile True')
@@ -17,5 +17,6 @@ PLANTS -> count
    18 ('PDROP', 'NO')
    1 ('PERR', 'dimchg', 'ISO')
    5 ('PERR', 'dimchg', 'NO')
+End(T) associativity (failing triples -> rows): {0: 6}
 J=0 steps not ISO: []
 time 0 s
