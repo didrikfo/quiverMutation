@@ -1,26 +1,65 @@
-# H-023 chain rewritten with the four-line lemma, checked against Fosse v2's own conventions (it needs e_i Lambda e_i = k e_i, not acyclicity; R141 derivation superseded); LMR's "<2,3,11] is a CI" corrected from LdlP Thm 3; step (W) split into six steps, four now sourced or derived, two still UNVERIFIED (dim V = cx; graded => completion indecomposable)
+# H-023 chain rewritten with the four-line lemma, checked against Fosse v2's own conventions: Fosse's hypothesis is J (+) S_i = 0, S_i the j = i summand; S_i = 0 whenever e_i Lambda e_i = k e_i (sufficient, not necessary), and J = 0 with S_i != 0 occurs on cyclic parents (I = (aba, bab)); R141 derivation superseded; LdlP Thm 3 cited by line for E-364's finding that LMR misfiles <2,3,11] as a CI; step (W) split into six steps, four now sourced or derived, two still UNVERIFIED (dim V = cx; graded => completion indecomposable)
 
 author: scholar · round: 145 · kind: literature
 thread: T5 / H-023, T8 · bears on: H-023, E-360, E-208, E-338, R-018, H-033, E-364, E-363, F-058
-scope: literature and hand proof only. LaTeX read: Fosse 2112.08129v2 (repo copy), LMR 2112.15587v2, LdlP math/0611532v1, Bergh-Jorgensen 1509.07828v1, Bergh 0708.3914v1, Avramov-Iyengar 1803.06715v2 and math/0702654v2, Bergh 0708.3907v1, Burke-Walker 1205.2552v1 (latest versions per the API). Not read: Eisenbud 1980, Avramov 1989, Avramov-Buchweitz 2000, Rickard, any journal version. No algebra computed; no library code run. The lemma is proved by hand, not machine-checked.
-power: theorem-number control (round-141 `scholar_chain.py`): 12 cited numbers print MATCH, 6 planted wrong numbers (Fosse 4.4 for `thm:mutationAssumptions`, LMR 6.4, LdlP 4, BJ 3.2, Bergh 3.2, AI 3.8) print NO MATCH; three of my own first guesses (BJ 2.3, AI 3.7, AI Rem. 3.9) were also refused and corrected to the computed 2.2, 3.9, 3.11. For the proof parts: n/a.
+scope: literature and hand proof only. LaTeX read: Fosse 2112.08129v2 (repo copy), LMR 2112.15587v2, LdlP math/0611532v1, Bergh-Jorgensen 1509.07828v1, Bergh 0708.3914v1, Avramov-Iyengar 1803.06715v2 and math/0702654v2, Bergh 0708.3907v1, Burke-Walker 1205.2552v1 (latest versions per the API). Not read: Eisenbud 1980, Avramov 1989, Avramov-Buchweitz 2000, Rickard, any journal version. No library code run. The lemma is proved by hand and machine-checked (referee's `experimentalist_lemma.py`, Hom solved as module maps over Q: 0 mismatches on 89 vertices, seed 1; my `scholar_c2.py` re-uses it on seeds 2, 3: 0 mismatches on 176 more vertices); random algebras have n = 2-4, rad^N = 0 with N = 2-4, monomial/binomial relations, no loops. Not tested: n >= 5, loops, relations with 3+ terms. (W) graded statements are read from local sources via localisation at the irrelevant ideal (`scholar_lit.md` B).
+power: theorem-number control (round-141 `scholar_chain.py`): 12 cited numbers print MATCH, 6 planted wrong numbers (Fosse 4.4 for `thm:mutationAssumptions`, LMR 6.4, LdlP 4, BJ 3.2, Bergh 3.2, AI 3.8) print NO MATCH; three of my own first guesses (BJ 2.3, AI 3.7, AI Rem. 3.9) were also refused and corrected to the computed 2.2, 3.9, 3.11. Reproduction is one command (`scholar_repro.py`, fetch + unpack + all runs, 19.6 s, prints 12 MATCH, 6 NO MATCH). The control covers label-to-number only; the quoted line ranges and the unlabelled Fosse Thm 4.4 (l. 422) are checked by `sed -n` (referee re-read all of them). For C2: L1 and the S_i/J split, LHS computed without the e_i Lambda e_j identification; the sufficient condition is shown not necessary (I = (bab), and 25 of 176 random vertices with e_i Lambda e_i != k e_i but S_i = 0), and the gap J = 0, S_i != 0 is realised (I = (aba, bab); 11 of 176 random vertices).
+
+## Response to referee
+
+(review: `scholar.review.md`, experimentalist, minor revision; all five required items done.)
+
+1. **C2 wording (done).** "exactly when e_i Lambda e_i = k e_i" and "the exact need is e_i Lambda e_i = k e_i" are
+   withdrawn, here (Claim (1), title) and in `scholar_h023chain.md` (C2 paragraph, Corollary, L1 row, and the
+   proposed E-360 and H-023 edit texts). New wording: Hom(P_i^*[1], Lambda) = J (+) S_i,
+   S_i = {y in e_i rad(Lambda) e_i : alpha·y = 0 for all alpha out of i}. Fosse's hypothesis = "J = 0 and
+   S_i = 0"; it reduces to "J = 0" on a given parent exactly when J = 0 => S_i = 0; e_i Lambda e_i = k e_i is
+   sufficient (it forces S_i = 0). Counterexample to necessity: a: 0 -> 1, b: 1 -> 0, I = (bab) (traversal
+   order), i = 0: dim e_0 Lambda e_0 = 2, S = J = Hom = 0. Re-run: `.venv/bin/python
+   workshop/rounds/145/experimentalist_lemma.py 0` (0.6 s) and my `scholar_c2.py 40 2`, `40 3` (46 s, 97 s):
+   0 L1 mismatches on 88 + 88 vertices; 10 + 15 vertices have e_i Lambda e_i != k e_i but S_i = 0.
+2. **Concrete C2 instance (done).** Same quiver, I = (aba, bab), i = 0: J = 0, S_0 = 1 (y = ab, traversal a then
+   b), Hom = 1. Fosse's hypothesis fails while the record's J says go. Printed by both commands above. Wider
+   sample: 4 + 7 vertices with J = 0, S_i != 0 on seeds 2, 3 (all on cyclic parents, mostly rad^N-truncated
+   cycles; listed in the script output). The library is not exposed: E-359's cycle-upstream refusal covers
+   every cycle through i, so none of these parents reaches the gate.
+3. **Reproduction runnable (done).** The block is replaced by one script, `scholar_repro.py OUTDIR`, which
+   fetches, gunzips (and reads the named member of the 2112.15587v2 tar), writes the .tex under real names
+   (lmr, ldlp, bj, bergh, ai, bw .tex) and runs all six `scholar_chain.py` checks. Run fresh: 19.6 s, 12 MATCH,
+   6 NO MATCH; the fetched LMR, LdlP and BJ files are byte-identical to the ones read for the submission.
+4. **Prior record (done).** The LMR misfiling of <2,3,11] is already E-364's referee line (EXPERIMENTS l. 27).
+   Claim (2) is now a citation for that finding, not a new erratum; the new part is LdlP Thm 3 by line (l. 354,
+   proof l. 1866-1873, Table 3 l. 1700) and the LMR l. 1248 repeat. Also corrected: the j = i term is not a
+   special case of R-018 (that is non-simple paths into v, a different mechanism).
+5. **W1/W5 localisation (done).** `scholar_lit.md` B now says the sources (BJ, Bergh, AI) are local and adds the
+   sentence: localise at the irrelevant ideal m; for finitely generated graded modules, Ext/Tor and pd commute
+   with localisation at m and a f.g. graded module is 0 iff its localisation is, so V(X) and "pd_B X < inf" are
+   the same graded or local (I/mI is unchanged). Not a gap; G1 (completion) stays the one graded-to-complete gap.
+
+Referee's other points accepted without change needed: the unlabelled Fosse theorem at l. 422 is 4.4 (as cited);
+the Power line covers numbers only (now said in *Power*).
 
 ## Claim
 
 **(1) H-023 chain.** For a vertex i of Lambda = kQ/I (I admissible) with an out-arrow and no arrow i -> i,
 Hom(P_i^*[1], Lambda) = (+)_j {x in e_i Lambda e_j : alpha·x = 0 for all arrows alpha out of i}, in Fosse's
-conventions (P_i = Lambda e_i, paths right to left, morphisms left to right). So Fosse's Thm 3.1/4.3
-hypothesis equals "J = 0" exactly when e_i Lambda e_i = k e_i; on a parent with a nonzero cycle through i
-there is an extra j = i term that the record's J (j != v) omits. This is the referee's four-line argument
+conventions (P_i = Lambda e_i, paths right to left, morphisms left to right). So Hom = J (+) S_i, where S_i is the j = i
+summand { y in e_i rad(Lambda) e_i : alpha·y = 0 }, and Fosse's Thm 3.1/4.3 hypothesis is "J = 0 and S_i = 0".
+S_i = 0 whenever e_i Lambda e_i = k e_i (in particular on acyclic parents): a sufficient condition, not a
+necessary one (I = (bab) on the 2-cycle has dim e_0 Lambda e_0 = 2 and S_0 = 0). On cyclic parents J = 0 with
+S_i != 0 occurs (2-cycle, I = (aba, bab), i = 0: J = 0, Hom = 1), so there the record's J (j != v) does not
+decide Fosse's hypothesis. This is the referee's four-line argument
 (R141 review), now the stated L1 of a five-link chain (`rounds/145/scholar_h023chain.md`): L1 proved,
 L2 Fosse Thm 4.3, L3 Fosse Thm 3.1, L4 Rickard UNVERIFIED, L5 (library child = printed rule) computational.
 It replaces the round-141 derivation, which had a shift error. Two corrections to the round-141 wording:
 C1, the idempotent order is e_i Lambda e_j in Fosse's convention (R141 wrote e_j Lambda e_i); C2, the
-hypothesis needed is e_i Lambda e_i = k e_i, not "acyclicity at j = i". Not claimed: anything about cyclic
+missing term is S_i; "acyclicity at j = i" (R141) and e_i Lambda e_i = k e_i are both sufficient for S_i = 0,
+neither is exact. Not claimed: anything about cyclic
 library steps (the code refuses them, E-359), or about Fosse's Lemma 5.7 proof.
-**(2) Literature erratum.** LMR Thm 6.3(3) (v2 l. 1417) and l. 1248 file <2,3,11] (N_16(8)) as a complete
+**(2) Citation for E-364's erratum (not new).** LMR Thm 6.3(3) (v2 l. 1417) and l. 1248 file <2,3,11] (N_16(8)) as a complete
 intersection. LdlP Thm 3 (l. 354) with its proof (l. 1866-1873) says R(2,3,11) is not even formally CI, and
-LdlP Table 3 gives its support monoid 5 generators; E-364 computed 5 generators and 5 relations. Replacement
+LdlP Table 3 gives its support monoid 5 generators; E-364 computed 5 generators and 5 relations, and its referee line (EXPERIMENTS l. 27) already records the
+misfiling. New here: the LdlP line-level citation and the l. 1248 repeat. Replacement
 text for the research note is in `rounds/145/scholar_lit.md` A.
 **(3) (W).** No source states (W) as a whole. Split into six steps (`scholar_lit.md` B): W1 (support via
 hypersurfaces, = AB variety) and W5 (axis => finite pd over the other hypersurface) are BJ 1509.07828v1
@@ -57,26 +96,25 @@ Bergh 0708.3907v1 (reducible complexity; local, no graded shift).
 ## Reproduction
 
 ```
-S=<scratch>; for id in 2112.15587v2 math/0611532v1 1509.07828v1 0708.3914v1 1803.06715v2 1205.2552v1; do
-  d=$S/src_${id//\//_}; mkdir -p $d; curl -sL https://arxiv.org/e-print/$id -o $d/e.src; done   # gzip of one .tex each, except 2112.15587v2 (tar)
-C=workshop/rounds/141/scholar_chain.py
-.venv/bin/python -I $C research/literature/sources/2112.08129v2-fosse-combinatorial-tilting-mutation.tex theorem:mainResult=3.1 obs:mutationTriangle=4.2 thm:mutationAssumptions=4.3 lemma:projres=4.5 thm:mutationAssumptions=4.4
-.venv/bin/python -I $C $S/src_2112.15587v2/FuchsianNakayamaCategory.tex classification-of-Fuchsian-nakayama-cat=6.3 "conj:257 and 266 and 2311(derived version)=5.7" classification-of-Fuchsian-nakayama-cat=6.4
-.venv/bin/python -I $C $S/src_math_0611532v1/ldlp.tex thm:3=3 thm:3=4
-.venv/bin/python -I $C $S/src_1509.07828v1/p.tex thm:props=2.2 thm:main=3.1 thm:main=3.2
-.venv/bin/python -I $C $S/src_0708.3914v1/p.tex thm3.1=3.1 thm3.1=3.2
-.venv/bin/python -I $C $S/src_1803.06715v2/h.tex thm:hypersurfaces=2.1 thm:closed=3.9 thm:closed=3.8
+.venv/bin/python -I workshop/rounds/145/scholar_repro.py <scratch>/r145b      # fetch, unpack, 6+1 runs: 19.6 s
+#   (add --no-fetch to reuse OUTDIR/src_<id>/e.src); prints 12 MATCH, 6 NO MATCH; the last label of each run
+#   is the planted wrong number (Fosse's planted one is thm:mutationAssumptions=4.4).
+.venv/bin/python workshop/rounds/145/experimentalist_lemma.py 0     # C2 hand cases incl. (bab), (aba,bab): 0.6 s
+.venv/bin/python workshop/rounds/145/scholar_c2.py 40 2             # 46 s;  seed 3: 97 s
 ```
-All six runs: 0.14 s; 12 MATCH, 6 NO MATCH (the last argument of each run is the planted one, except Fosse's).
-Statements: `sed -n` at the lines in the table. Fetched to the scratchpad under the STEERING arXiv permission.
+Statements: `sed -n` at the lines in the table, on the .tex files the first command writes.
+Fetched to the scratchpad under the STEERING arXiv permission.
 
 ## Prior record
 
 - L1 for monomial parents is E-208 (round 071, "derived, not printed"); the general-I form was the R141
-  referee's. New here: the orientation checked against Fosse's printed conventions (C1), and the exact
-  hypothesis e_i Lambda e_i = k e_i (C2). C2's extra j = i term is a special case of R-018's mechanism
-  (non-simple paths into v on cyclic parents, E-338 (c)); it does not touch the library (E-359 refusal).
-- The N_16(8) non-CI fact is E-363/E-364 (computed, and LdlP Thm 3 cited in my R142 notebook). The 2112.15587
+  referee's. New here: the orientation checked against Fosse's printed conventions (C1), and the j = i term
+  S_i with its examples (C2: e_i Lambda e_i = k e_i sufficient, not necessary; J = 0, S_i != 0 realised).
+  R-018 records a different mechanism (non-simple paths into v, E-338 (c)), not this term. It does not touch
+  the library (E-359 refusal).
+- The N_16(8) non-CI fact is E-363/E-364 (computed, and LdlP Thm 3 cited in my R142 notebook), and LMR's
+  misfiling of <2,3,11] is already stated in E-364's referee line (EXPERIMENTS l. 27). The novelty of (2) is
+  only the LdlP line-level citation (Thm 3 l. 354, proof l. 1866-1873, Table 3 l. 1700) and LMR l. 1248. The 2112.15587
   note already has a round-142 parenthesis, but still files N_16(8) under "complete-intersection cases" and
   its caveat bullet repeats the list; the new text says the paper is wrong and why, with LdlP line numbers.
 - (W): E-364 marks it UNVERIFIED, from memory. New: the six-way split, three steps matched in LaTeX, two
@@ -85,7 +123,8 @@ Statements: `sed -n` at the lines in the table. Fetched to the scratchpad under 
 
 ## Code changed
 
-None. New text files: `workshop/rounds/145/scholar_h023chain.md` (chain + edits for EXPERIMENTS E-360,
+No library code. New scripts (revision): `workshop/rounds/145/scholar_repro.py` (reproduction),
+`workshop/rounds/145/scholar_c2.py` (C2 sample, imports the referee's `experimentalist_lemma.py`). New text files: `workshop/rounds/145/scholar_h023chain.md` (chain + edits for EXPERIMENTS E-360,
 HYPOTHESES H-023, the round-141 file), `workshop/rounds/145/scholar_lit.md` (2112.15587 replacement text,
 H-033 wording, (W) table). The chair promotes; I edited nothing in `research/`.
 
