@@ -96,7 +96,7 @@ Totals: COB 32 ISO, all associative and profile-equal. ZERO: 509 non-associative
 **Step I am least sure of (the lemma):** that "same profile" forces the same S and the same C4.
 - S: for 1-dimensional slots the profile rank of (X, Y, Z) is 0 or 1, which is exactly membership in S.
 - C4: (ab)c != 0 iff (X, Y, Z) in S and (X, Z, W) in S, because ab spans Hom(X, Z). Associativity then gives the same condition for the other bracketing.
-- Units: identity slots are 1-dimensional and are not twisted.
+- Units: identity slots are 1-dimensional (directedness) and are assumed untouched by the error (hypothesis on the error class, not a fact about the engine).
 - UCT: H^2(C; D) = Hom(H_2, D) + Ext(H_1, D), and the Ext term vanishes because D = k* is divisible. Truncating the complex at C_1 changes only H_1.
 
 **b5, a4, a5 (not proved).** By hand, b5 looks rigid. The slot (11,7) has two independent lines (via 4 and via 6). The two kernel lines, of precomposition by 5->11 and of postcomposition by 7->3, must coincide, because otherwise Hom(5,3) = 1 drops to 0 (a Cartan change). They must also avoid the lines via 4 and via 6, because otherwise the profile at (5,4,7) changes. The torus then normalises the remaining choices. a4 and a5 have the same "diamond with two tails" shape. I did not write this out, so it stays open.
@@ -120,14 +120,14 @@ Re-run once: identical apart from the timing fields. Both scripts build End(T) i
 
   This classical simple-connectedness theory is the source of the rigidity used here. Applying it to E-368's test, and the 8 associative NO:groebner plants, are new.
 - Round-145 COEF plants: the 4 associative ones were truth-ISO by explicit rescalings, which is consistent with H_2 = 0. Those rescalings are coboundaries.
-- The lemma is the standard fact that, for a schurian algebra with fixed support, the structure constants modulo rescaling are classified by H^2 of the support complex (the simply-connectedness literature). I did not look up a citation. Scholar: Bardzell-Marcos or Bustamante on the classifying space of a bound quiver would be the place to look.
+- The lemma is the standard fact that, for a schurian algebra with fixed support, the structure constants modulo rescaling are classified by H^2 of the support complex (see Prop 5.7 above). A primary citation, for example Bardzell-Marcos or Bustamante on the classifying space of a bound quiver, is not looked up.
 
 ## Code changed
 
-None in `quivermutation/`. New: `workshop/rounds/146/skeptic_twist.py` and `workshop/rounds/146/skeptic_xratio.py`. Both import round-145 `toolsmith_ownendt.py` unchanged. No tests run, because no library file was touched.
+None in `quivermutation/`. New: `workshop/rounds/146/skeptic_twist.py`, `skeptic_xratio.py`, and `skeptic_octa.py` and `skeptic_directed.py` (both adapted from the referee's checks). Both import round-145 `toolsmith_ownendt.py` unchanged. No tests run, because no library file was touched.
 
 ## Next
 
 - theorist: write out the rigidity of b5, a4, a5 (the diamond argument above), or find a modulus there. That would close "Groebner-only" for all 14 steps.
 - toolsmith: add `schurian and H_2 = 0` as a printed certificate column beside `iso_checked`. Where it holds, Cartan + profile + associativity already decide, and the Groebner verdict is a second proof.
-- experimentalist: to exercise a Groebner-only NO on a real mutation step, scan n = 7-10 acyclic parents with commutativity relations for an End(T) with either vertex H_2 != 0 or a 2-dimensional slot fed by >= 4 middles (a cross-ratio). Size the scan first. If no step has one, the caveat is vacuous wherever it has been asked.
+- experimentalist: to exercise a Groebner-only NO on a real mutation step, scan n = 7-10 acyclic parents with commutativity relations for an End(T) with either vertex H_2 != 0 or a 2-dimensional slot fed by >= 4 middles (a cross-ratio). Size the scan first. If no step has one, no real step has a sense-(ii) Groebner-only NO wherever it has been asked.

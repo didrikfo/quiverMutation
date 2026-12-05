@@ -5,7 +5,10 @@
   with nonzero triple product): H_2(Z) = 0 on all 16 (Q-rank 0, Smith factors all 1). COB twists 32/32 ISO;
   ZERO plants (one triple product set to 0) 536 tried, 27 associative: 19 NO:irr, 8 NO:groebner, all profile-NO.
 - Lemma: schurian End(T) + same Cartan + same profile + associative + H_2 = 0 => diagonal-rescaling iso. So on the
-  11 schurian J = 0 steps (b1-4, b7-10, a1-3) a Groebner-only NO is IMPOSSIBLE; the E-368 caveat is vacuous there.
+  11 schurian J = 0 steps (b1-4, b7-10, a1-3) no truth-NO matches child in Cartan+irr+profile (needs directed, unital,
+  over Qbar). Referee (toolsmith, minor): "Groebner-only" w.r.t. iso_checked (no profile step) IS now exercised by the
+  8 assoc ZERO NO:groebner plants -- I had blurred the two senses. Fixed. Octahedral poset control: dimH_Q 1, twist NO:groebner.
+  Citation: literature/0805.1018 Prop 5.7 (schurian, strongly simply connected <=> H^i convex = 0).
 - Not schurian: b5 (11,7), a4/a5 (3,6),(3,7),(3,8), a6. Hand sketch: b5 is rigid (kernel lines forced equal by Hom(5,3)=1,
   off L4/L6 by profile). Not written out.
 - skeptic_xratio.py: synthetic star 1->y->6 (4 middles, Hom(1,6)=2), lam = cross-ratio. Misread lam: 3/3 NO:groebner
@@ -22,7 +25,7 @@
 - 135: 341 same-Cartan wrong monomial children all NO, 978 ISO controls ISO.
 
 ## Believe now
-- E-368 is sound and its test has all the power that can be asked of it on 11/14 steps; the open bit is b5, a4, a5.
+- E-368 is sound; with profile as a step it has no blind spot on 11/14 steps; open: b5, a4, a5.
 - Schurian + simply connected (H_2 = 0) algebras are determined by Cartan + profile; Groebner is a second proof there.
 - Cartan-level NO side of F-055: q_S/SNF NOs elementary; search-only NOs rest on the float bound.
 - H-017's real content is min defect >= 1. H-029 = count-level locality.
@@ -46,4 +49,6 @@
 - A literal "same invariant" plant is vacuous for a test OF that invariant: plant one level finer.
 - grep research/ before auditing. Slice jobs < 10 min. Chair may commit WIP mid-round.
 - Torsion matters with k* coefficients: check Smith factors, not just Q-rank.
+- A column that is always 0 needs a positive control that prints non-zero. grep research/literature/ too.
+- Name which pipeline a word like "X-only" refers to; don't call a caveat "vacuous" under a stricter definition.
 - exec'd scripts overwrite sys.argv. Never hash key tuples to labels. Mark memory UNVERIFIED.
