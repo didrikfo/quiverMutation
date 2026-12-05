@@ -1,0 +1,9 @@
+octahedron: |S| 8 |C4| 0 dimZ 8 dimB 7 dimH_Q 1 smith []
+engine t=1 vs child t=1 {'cartan': True, 'irr': True, 'profile': True, 'nonassoc': 0} ISO
+engine t=2 vs child t=1 {'cartan': True, 'irr': True, 'profile': True, 'nonassoc': 0} NO:groebner
+engine t=-1 vs child t=1 {'cartan': True, 'irr': True, 'profile': True, 'nonassoc': 0} NO:groebner
+engine t=1/3 vs child t=1 {'cartan': True, 'irr': True, 'profile': True, 'nonassoc': 0} NO:groebner
+
+real	0m1.273s
+user	0m1.195s
+sys	0m0.128s

@@ -6,12 +6,13 @@
   - It IS separated, exactly and elementarily, by the (x+1)-eigenlattice of Phi with C restricted: [[5,4,2],[4,5,2],[2,2,3]]
     (min 2) vs [[4,5,0],[5,11,0],[0,0,1]] (min 1). Same genus (rational isometry with denominator 3). So this is a class-number
     phenomenon.
-  - Lemma: an equivariant Z-congruence maps each K_f = ker f(Phi) ∩ Z^n isometrically. The class, not just the genus, of every
+  - Lemma: an equivariant Z-congruence maps each K_f = ker f(Phi) ∩ Z^n isometrically. C|K symmetric only on the true
+    eigenspace ker(Phi+1); here ker(Phi+1) = ker(Phi+1)^3 (checked, `theorist_jordan.py`). The class, not just the genus, of every
     definite S|K_f is an invariant. The "fine invariants" of E-366 are only genus data, which is why they missed it.
   - Group of 140 (n = 12): the definite blocks agree. The separation must be in the indefinite degree-8 block (a rank-1 Hermitian
     lattice over Z[Phi]?) or in the glue.
-- H-033 / N_17(6) (K0 only): "tau^9 permutes the 14 uniserials up to [2]" is refuted at K0 (Phi^9[X] is a +-uniserial class for 4
-  of the 14). My reading, a conjecture: degree 9 with a Z/2 twist (chi has the factor (x^9+1)/(x^3+1)). The return set is
+- H-033 / N_17(6) (K0 only): "tau^9 permutes the 14 uniserials up to [2]" is refuted at K0 for all 14 (the 4 order-2 matches
+  have sign -, which [2] forbids; referee caught my sign slip, round 146). My reading, a conjecture: degree 9 with a Z/2 twist (chi has the factor (x^9+1)/(x^3+1)). The return set is
   ord(sigma)*9 = 18 and the slope is 2/9. Prediction: a pure-V(Phi_18) object returns at (18, 4), never at (9, 1).
 - From 142 (unchanged): (A) CI families tau^{d_i} ~ [2] given (W). (B) K0 parity rule. (D) return set holds (E-370) but its r-rule
   fails at N_17(6). R(2,3,11) is not a CI.

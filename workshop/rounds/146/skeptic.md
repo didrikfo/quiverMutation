@@ -1,15 +1,46 @@
-# At n = 11, on 11 of the 14 J = 0 steps of E-368, a Groebner-only NO cannot be planted: every associative End(T) table with the true Cartan matrix and profile is a diagonal rescaling of the true one (vertex H_2 = 0); the 27 associative dimension-keeping engine errors that can be planted are all rejected (8 by the Groebner step), and the Groebner step rejects a true Groebner-only NO on a synthetic 4-line algebra
+# At n = 11, on 11 of the 14 J = 0 steps of E-368, no truth-NO table agrees with the child in Cartan matrix, irr and profile: every associative unital End(T) table with the true Cartan matrix and profile is a diagonal rescaling of the true one (directed, schurian, vertex H_2 = 0); the 27 associative single-triple ZERO plants (of 536) on the 16 rows are all rejected (19 NO:irr, 8 NO:groebner, all profile-NO), and the Groebner step rejects a true Groebner-only NO on a synthetic 4-line algebra and on a twisted octahedral poset (H_2 = Z)
+
+## Response to referee (toolsmith, minor revision)
+
+1. **Title narrowed** (done). "the 27 ... that can be planted" is now "the 27 associative single-triple ZERO plants (of 536) on the 16 rows". The plant families were never exhaustive.
+2. **Two senses of "Groebner-only"** (done; "vacuous" dropped). The referee is right that the submission blurred them.
+   - *(i) As E-368 records it*: `iso_checked` = Cartan -> irr -> Groebner, no profile step. In this sense E-368's caveat "the Groebner step alone never decides a truth-NO" is **now exercised**. It is exercised by the 8 associative ZERO plants that return NO:groebner (4 on J = 0 rows: b2, b3, a3 x2; 4 on b6, a6). It is also exercised by the 3 synthetic and 3 octahedral controls.
+   - *(ii) With the profile counted as a step*: on the 11 schurian J = 0 steps, no truth-NO table agrees with the child in Cartan matrix, irr and profile (the lemma). So there, a NO:groebner is always backed by a profile-NO.
+   - The *Claim* now states both senses.
+3. **Hypotheses stated** (done; new script `skeptic_directed.py`, 1.4 s).
+   - The lemma also assumes End(T) is directed with End(T_X) = k. This holds on all 16 rows: max dim End(T_X) = 1, 0 pairs with Hom in both directions, and 0 nonzero products X -> Y -> X.
+   - It also assumes the table is unital with the identity slots untouched. That restricts the class of engine errors; it is not a fact about the engine.
+   - Field: phi takes values in Q*, and the coboundary psi exists over k = the algebraic closure of Q, not necessarily over Q. This matters only for a false NO, and none occurs.
+4. **Positive control for `cohom()`/`torsion()`** (done; `skeptic_octa.py`, adapted from the referee's `octa.py`, 1.3 s).
+   - Input: the incidence algebra of the poset {1,2} < {3,4} < {5,6}. Its order complex is an octahedron.
+   - The code prints |S| 8, |C4| 0, dim Z 8, dim B 7, **dimH_Q 1**. The Smith list is empty because ∂3 = 0, so H_2 = Z.
+   - Twisting one commutativity relation by t = 2, -1 or 1/3 gives Cartan, irr and profile all equal, 0 non-associative triples, and NO:groebner. With t = 1 the result is ISO.
+   - The truth for t != 1 is NO: t = r11 r22 / (r12 r21) is invariant under the torus. So the H_Q column can print non-zero, and when it does the Groebner step decides.
+5. **Prior record** (done). The rigidity is the schurian simple-connectedness theory: `research/literature/0805.1018-spectral-analysis-and-singularities.md` l.121-125 (Prop 5.7). There, for a schurian algebra, strongly simply connected <=> H^i(C) = 0 for every convex subcategory C. The grep is widened to `research/literature/`.
+
+Not done this sitting: the rigidity of b5, a4 and a5 (open, as before).
 
 author: skeptic · round: 146 · kind: negative
 thread: T5 / H-023 · bears on: E-368, E-365, H-023
-scope: n = 11, the 16 rows of E-368 (14 J = 0 steps of E-357 + the 2 J != 0 steps b6, a6), own engine (`OwnEndT`, round 145), F side only. Engine-error families: TWIST (every composition through a vertex triple scaled by a scalar cocycle) and ZERO (one composition Hom(X,Y) x Hom(Y,Z) -> Hom(X,Z) set to 0, kept only if the table stays associative). The impossibility lemma covers the 11 schurian J = 0 steps (b1-b4, b7-b10, a1-a3; every off-diagonal Hom of End(T) has dimension <= 1). Not covered: b5, a4, a5 (one to three Hom spaces of dimension 2), other walks, the E-332 balls, n != 11. The synthetic control is one quiver (1 -> y -> 6, four middles), not a mutation step
-power: Synthetic control (`skeptic_xratio.py`), where a Groebner-only NO is the truth: the algebras have the same Cartan matrix, irr and profile and are associative, but their cross-ratios differ, which proves non-isomorphism. Result: 3 of 3 NO:groebner, and 2 of 2 truth-ISO controls (same lam; arrow rescaled x5) ISO. On the E-368 rows: 32 of 32 coboundary twists (truth-ISO by construction) give ISO; 27 of 27 associative ZERO plants give NO (19 NO:irr, 8 NO:groebner), truth certified by the profile
+scope: n = 11, the 16 rows of E-368 (14 J = 0 steps of E-357 + the 2 J != 0 steps b6, a6), own engine (`OwnEndT`, round 145), F side only. Engine-error families: TWIST (every composition through a vertex triple scaled by a scalar cocycle) and ZERO (one composition Hom(X,Y) x Hom(Y,Z) -> Hom(X,Z) set to 0, kept only if the table stays associative). The impossibility lemma covers the 11 schurian J = 0 steps (b1-b4, b7-b10, a1-a3; every off-diagonal Hom of End(T) has dimension <= 1). Not covered: b5, a4, a5 (one to three Hom spaces of dimension 2), other walks, the E-332 balls, n != 11. The synthetic and octahedral controls are not mutation steps. Hypotheses of the lemma: End(T) directed with End(T_X) = k (checked on all 16 rows), table unital with identity slots untouched (an assumption about the error class), rescaling over k = algebraic closure of Q. "Groebner-only" is used in two senses (see *Claim*)
+power: Synthetic control (`skeptic_xratio.py`), where a Groebner-only NO is the truth: the algebras have the same Cartan matrix, irr and profile and are associative, but their cross-ratios differ, which proves non-isomorphism. Result: 3 of 3 NO:groebner, and 2 of 2 truth-ISO controls (same lam; arrow rescaled x5) ISO. Cohomology code (`skeptic_octa.py`): on the octahedral poset it prints dimH_Q = 1, so a 0 in the H_Q column is not a constant output. The 3 twists there that are truly NO give NO:groebner, and t = 1 gives ISO. On the E-368 rows: 32 of 32 coboundary twists (truth-ISO by construction) give ISO; 27 of 27 associative ZERO plants give NO (19 NO:irr, 8 NO:groebner), truth certified by the profile
 
 ## Claim
 
 The assignment asks for a planted engine error in End(T) with three properties: every Hom dimension kept, the multiplication table still associative, and only the Groebner step able to reject it (Cartan, irr and the factorisation profile of round 143 all equal to the child's). **On 11 of the 14 J = 0 steps no such error exists.** This is a proof, not a search.
 
-On those steps every off-diagonal Hom(T_X, T_Z) has dimension <= 1. Take any associative table E' with the true Cartan matrix and the true profile. It has the same support S, the set of distinct triples (X, Y, Z) with a nonzero product. It also has the same set C4 of 4-chains with a nonzero triple product. With one basis vector per slot, E' = E twisted by a k*-valued function phi on S, and phi is a 2-cocycle on (S, C4) because both tables are associative. I computed H_2(Z) of this complex on every row: rank 0, and every Smith invariant factor is 1. So H^2(S, C4; k*) = Hom(H_2, k*) = 0, where k is the algebraic closure of Q, and phi is a coboundary psi(XY) psi(YZ) / psi(XZ). Rescaling each b_XY by psi then gives a label-preserving iso E' ~ E, and E ~ child by E-368. Any truth-NO plant on these 11 steps must therefore differ from the child in Cartan matrix, irr or profile. A dimension-preserving associative engine error there is either harmless (truth-ISO) or visible to the profile. E-368's caveat "Groebner-only NO still unexercised" is vacuous on these 11 steps. It is not a gap in the test.
+On those steps every off-diagonal Hom(T_X, T_Z) has dimension <= 1. Take any associative table E' with the true Cartan matrix and the true profile. It has the same support S, the set of distinct triples (X, Y, Z) with a nonzero product. It also has the same set C4 of 4-chains with a nonzero triple product. With one basis vector per slot, E' = E twisted by a k*-valued function phi on S, and phi is a 2-cocycle on (S, C4) because both tables are associative. I computed H_2(Z) of this complex on every row: rank 0, and every Smith invariant factor is 1. So H^2(S, C4; k*) = Hom(H_2, k*) = 0, where k is the algebraic closure of Q, and phi is a coboundary psi(XY) psi(YZ) / psi(XZ). Rescaling each b_XY by psi then gives a label-preserving iso E' ~ E, and E ~ child by E-368. Any truth-NO plant on these 11 steps must therefore differ from the child in Cartan matrix, irr or profile. A dimension-preserving, associative, unital engine error there is either harmless (truth-ISO) or visible to the profile.
+
+The lemma uses three hypotheses:
+- End(T) is directed with End(T_X) = k. This holds on all 16 rows (`skeptic_directed.out`), so twisting only distinct-vertex triples and 4-chains loses nothing.
+- The table is unital and its identity slots are untouched.
+- Scalars are in k = algebraic closure of Q, since psi may need roots of elements of Q*.
+
+**"Groebner-only" has two senses.**
+- (i) Relative to `iso_checked` (Cartan -> irr -> Groebner, the test E-368 records): E-368's caveat is **now exercised**. 8 associative ZERO plants are rejected by the Groebner step alone, 4 of them on J = 0 rows.
+- (ii) With the profile counted as a step: on these 11 steps no truth-NO agrees with the child in Cartan matrix, irr and profile. Every NO:groebner there is also a profile-NO.
+
+This is the precise sense in which E-368's test has no blind spot on these steps.
 
 The planted families agree with the lemma:
 - **TWIST.** No non-coboundary twist exists on any of the 16 rows. The 32 random coboundary twists all return ISO.
@@ -17,9 +48,17 @@ The planted families agree with the lemma:
   - 19 are NO:irr;
   - 8 are NO:groebner (4 on J = 0 rows: b2 and b3 at 10->11->5; a3 at 3->1->4 and 3->5->4; 4 on b6 and a6).
   - All 27 are profile-NO.
-- These 8 are the first NO:groebner verdicts on an associative own-engine table. In round 145 every NO:groebner COEF plant was non-associative.
+- These 8 are the first NO:groebner verdicts on an associative own-engine table, so they exercise sense (i). In round 145 every NO:groebner COEF plant was non-associative.
 
 **The test does reject a Groebner-only NO where one exists.** The synthetic control A_lam = k(1 -> y -> 6, y = 2..5) / (p4 - p2 - p3, p5 - p2 - lam p3) has Hom(1,6) of dimension 2. Its table is built on the same own engine and run through `iso_checked`. "Engine reads lam = 2 as 3", "as 1/2" and "as -1" each say NO:groebner, with the same Cartan matrix, irr and profile and an associative table. The truth is NO, by an argument that does not use Groebner: a label-preserving iso scales each arrow, so its restriction to Hom(1,6) fixes the four lines spanned by p2..p5 and preserves their cross-ratio. That cross-ratio is a Moebius function of lam, injective in lam.
+
+**Schurian positive control** (`skeptic_octa.py`, 1.3 s). Take the incidence algebra of {1,2} < {3,4} < {5,6}, whose vertex complex has H_2 = Z (dimH_Q 1). Twisting one commutativity relation by t = 2, -1 or 1/3 gives the following:
+- same Cartan matrix, irr and profile;
+- associative;
+- NO:groebner;
+- truth-NO, because the torus invariant r11 r22 / (r12 r21) = t.
+
+t = 1 gives ISO. So where H_2 != 0, sense (ii) does occur, and the Groebner step decides it.
 
 So the answer to the assignment: on these steps the test is not missing anything it would need. The only open part is b5, a4 and a5, where End(T) has 2-dimensional Hom spaces and the lemma does not apply.
 
@@ -67,13 +106,19 @@ Totals: COB 32 ISO, all associative and profile-equal. ZERO: 509 non-associative
 ```
 timeout 10m .venv/bin/python -W ignore workshop/rounds/146/skeptic_twist.py all 60    # 6 s -> skeptic_twist.out
 timeout 10m .venv/bin/python -W ignore workshop/rounds/146/skeptic_xratio.py           # 2 s -> skeptic_xratio.out
+timeout 10m .venv/bin/python -W ignore workshop/rounds/146/skeptic_octa.py             # 1.3 s -> skeptic_octa.out
+timeout 10m .venv/bin/python -W ignore workshop/rounds/146/skeptic_directed.py         # 1.4 s -> skeptic_directed.out
 ```
 Re-run once: identical apart from the timing fields. Both scripts build End(T) inside `nolib()`, so the library ideal code is guarded.
 
 ## Prior record
 
 - E-368 / E-365 say "Groebner-only NO not exercised" and "none exists in the plant family". Neither says why. This submission gives the reason on 11 steps (a proof) and supplies the missing control off the steps (synthetic).
-- `grep -i "cross-ratio|cocycle|schurian|Groebner-only" research/*.md` finds only E-368's scope line. No cohomological rigidity argument is recorded.
+- `grep -ri "cross-ratio|cocycle|schurian|Groebner-only" research/*.md research/literature/` finds two things:
+  - E-368's scope line;
+  - `literature/0805.1018-spectral-analysis-and-singularities.md` l.121-125 (Prop 5.7): for a schurian algebra, strongly simply connected <=> H^i(C) = 0 for every convex subcategory C.
+
+  This classical simple-connectedness theory is the source of the rigidity used here. Applying it to E-368's test, and the 8 associative NO:groebner plants, are new.
 - Round-145 COEF plants: the 4 associative ones were truth-ISO by explicit rescalings, which is consistent with H_2 = 0. Those rescalings are coboundaries.
 - The lemma is the standard fact that, for a schurian algebra with fixed support, the structure constants modulo rescaling are classified by H^2 of the support complex (the simply-connectedness literature). I did not look up a citation. Scholar: Bardzell-Marcos or Bustamante on the classifying space of a bound quiver would be the place to look.
 
