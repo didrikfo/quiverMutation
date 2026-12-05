@@ -1,0 +1,27 @@
+n=17 h=2 (law K0=2): 167487 class rows, 8 image keys, 8 tail keys  89s
+ image keys by K: K0 {0: 76544, 1: 11424, 2: 3618, 3: 1716, 4: 966, 5: 424, 6: 584, 7: 2052}; K1 {0: 35136, 1: 4109}; K2 {0: 16000, 1: 2049}; K3 {0: 7216}; K4 {0: 3216}; K5 {0: 1412}; K6 {0: 608}; K7 {0: 255}; K8 {0: 103}; K9 {0: 38}; K10 {0: 12}; K11 {0: 5}
+ largest K >= 1 with >= 2 image keys (K0): 2; K with 1 key above it: True
+ rules key-changing edges: both K>=1 0 | K=0 -> K>=1 256 | K>=1 -> K=0 0 | both K=0 11904 ; boundary shapes {'3404->0350 rules': 256}, free-end K {1: 256}, tail changed 0 | controls on both-K>=1 edges: tail-deletion label 6080, shuffled image label 71870
+ mut   key-changing edges: both K>=1 0 | K=0 -> K>=1 256 | K>=1 -> K=0 0 | both K=0 39854 ; boundary shapes {'3404->0350 rules': 256}, free-end K {1: 256}, tail changed 0 | controls on both-K>=1 edges: tail-deletion label 19900, shuffled image label 156778
+ der   key-changing edges: both K>=1 0 | K=0 -> K>=1 256 | K>=1 -> K=0 0 | both K=0 39854 ; boundary shapes {'3404->0350 rules': 256}, free-end K {1: 256}, tail changed 0 | controls on both-K>=1 edges: tail-deletion label 19900, shuffled image label 178366
+ planted boundary error at 000000020003000 (K=7): mut boundary edges touching it now key-changing: 3
+ moves leaving the key class: 0   95s
+real	1m36.799s
+n=17 h=3 (law K0=3): 122865 class rows, 8 image keys, 8 tail keys  61s
+ image keys by K: K0 {0: 52223, 1: 10914, 2: 4044, 3: 1039, 4: 406, 5: 173, 6: 610, 7: 1032}; K1 {0: 23951, 1: 5768}; K2 {0: 10895, 1: 2060}; K3 {0: 4907, 1: 1025}; K4 {0: 2183}; K5 {0: 956}; K6 {0: 410}; K7 {0: 171}; K8 {0: 68}; K9 {0: 21}; K10 {0: 9}
+ largest K >= 1 with >= 2 image keys (K0): 3; K with 1 key above it: True
+ rules key-changing edges: both K>=1 0 | K=0 -> K>=1 128 | K>=1 -> K=0 0 | both K=0 4864 ; boundary shapes {'3405->0360 rules': 128}, free-end K {1: 128}, tail changed 0 | controls on both-K>=1 edges: tail-deletion label 2496, shuffled image label 60210
+ mut   key-changing edges: both K>=1 0 | K=0 -> K>=1 128 | K>=1 -> K=0 0 | both K=0 22104 ; boundary shapes {'3405->0360 rules': 128}, free-end K {1: 128}, tail changed 0 | controls on both-K>=1 edges: tail-deletion label 11060, shuffled image label 140564
+ der   key-changing edges: both K>=1 0 | K=0 -> K>=1 128 | K>=1 -> K=0 0 | both K=0 22104 ; boundary shapes {'3405->0360 rules': 128}, free-end K {1: 128}, tail changed 0 | controls on both-K>=1 edges: tail-deletion label 11060, shuffled image label 160512
+ planted boundary error at 000000020030000 (K=7): mut boundary edges touching it now key-changing: 3
+ moves leaving the key class: 0   66s
+real	1m6.814s
+n=17 h=1 (law K0=1): 402349 class rows, 12 image keys, 12 tail keys  201s
+ image keys by K: K0 {0: 186353, 1: 8206, 2: 9206, 3: 11895, 4: 8418, 5: 6429, 6: 2893, 7: 927, 8: 4098, 9: 553, 10: 263, 11: 351}; K1 {0: 84712, 1: 4097, 2: 1824, 3: 2055, 4: 1238, 5: 828, 6: 352}; K2 {0: 38109}; K3 {0: 16920}; K4 {0: 7385}; K5 {0: 3150}; K6 {0: 1301}; K7 {0: 511}; K8 {0: 182}; K9 {0: 62}; K10 {0: 21}; K11 {0: 7}; K12 {0: 3}
+ largest K >= 1 with >= 2 image keys (K0): 1; K with 1 key above it: True
+ rules key-changing edges: both K>=1 0 | K=0 -> K>=1 6272 | K>=1 -> K=0 0 | both K=0 26944 ; boundary shapes {'3400->0300 rules': 1024, '3403->0340 rules': 128, '4000->0300 rules': 4096, '4030->0302 rules': 1024}, free-end K {1: 6272}, tail changed 0 | controls on both-K>=1 edges: tail-deletion label 16608, shuffled image label 162334
+ mut   key-changing edges: both K>=1 0 | K=0 -> K>=1 6272 | K>=1 -> K=0 0 | both K=0 104816 ; boundary shapes {'3400->0300 rules': 1024, '3403->0340 rules': 128, '4000->0300 rules': 4096, '4030->0302 rules': 1024}, free-end K {1: 6272}, tail changed 0 | controls on both-K>=1 edges: tail-deletion label 54130, shuffled image label 369020
+ der   key-changing edges: both K>=1 0 | K=0 -> K>=1 6272 | K>=1 -> K=0 0 | both K=0 104816 ; boundary shapes {'3400->0300 rules': 1024, '3403->0340 rules': 128, '4000->0300 rules': 4096, '4030->0302 rules': 1024}, free-end K {1: 6272}, tail changed 0 | controls on both-K>=1 edges: tail-deletion label 54130, shuffled image label 414891
+ planted boundary error at 000000020000300 (K=7): mut boundary edges touching it now key-changing: 3
+ moves leaving the key class: 0   219s
+real	3m40.130s

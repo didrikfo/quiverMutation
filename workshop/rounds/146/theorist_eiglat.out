@@ -1,0 +1,24 @@
+== 223 plant (E-366 (3)) | det S -72 | q_S equal True
+  (x + 1)**3                                              rank 3  det S|K 152 / 152  sig (3, 0)  theta(S|K, <= 12): DIFFER  
+      a ((4, 2), (6, 2), (8, 4), (10, 8))
+      b ((2, 2), (8, 4), (10, 6), (12, 4))
+      C|K(x+1): a [[5, 4, 2], [4, 5, 2], [2, 2, 3]]  b [[4, 5, 0], [5, 11, 0], [0, 0, 1]]
+  x**2 + x + 1                                            rank 2  det S|K 27 / 27  sig (2, 0)  theta(S|K, <= 12): EQUAL  
+  x**6 - 3*x**5 + 3*x**4 - 5*x**3 + 3*x**2 - 3*x + 1      rank 6  det S|K -513 / -513  sig (5, 1)  indefinite: not compared
+== control: q_S plant at the same base (truth NO by q_S) | det S -72 | q_S equal False
+  (x + 1)**3                                              rank 3  det S|K 152 / 152  sig (3, 0)  theta(S|K, <= 12): EQUAL  
+      C|K(x+1): a [[5, 4, 2], [4, 5, 2], [2, 2, 3]]  b [[5, 4, -2], [4, 5, -2], [-2, -2, 3]]
+  x**2 + x + 1                                            rank 2  det S|K 27 / 3  sig (2, 0)  theta(S|K, <= 12): DIFFER  
+      a ((6, 6),)
+      b ((2, 6), (6, 6), (8, 6))
+  x**6 - 3*x**5 + 3*x**4 - 5*x**3 + 3*x**2 - 3*x + 1      rank 6  det S|K -513 / -57  sig (5, 1)  indefinite: not compared
+== control: C_a vs disguise U^T C_a U (truth YES) | det S -72 | q_S equal True
+  (x + 1)**3                                              rank 3  det S|K 152 / 152  sig (3, 0)  theta(S|K, <= 12): EQUAL  
+      C|K(x+1): a [[5, 4, 2], [4, 5, 2], [2, 2, 3]]  b [[4, 3, -1], [3, 4, -1], [-1, -1, 3]]
+  x**2 + x + 1                                            rank 2  det S|K 27 / 27  sig (2, 0)  theta(S|K, <= 12): EQUAL  
+  x**6 - 3*x**5 + 3*x**4 - 5*x**3 + 3*x**2 - 3*x + 1      rank 6  det S|K -513 / -513  sig (5, 1)  indefinite: not compared
+== n = 12 group-of-140 pair (E-269 search-only NO) | det S -40 | q_S equal True
+  (x + 1)**2                                              rank 2  det S|K 24 / 24  sig (2, 0)  theta(S|K, <= 12): EQUAL  
+      C|K(x+1): a [[2, 0], [0, 3]]  b [[2, 0], [0, 3]]
+  x**2 + 1                                                rank 2  det S|K 196 / 196  sig (2, 0)  theta(S|K, <= 12): EQUAL  
+  x**8 - x**7 - 2*x**6 - x**5 + x**4 - x**3 - 2*x**2 - x + 1 rank 8  det S|K -735 / -735  sig (7, 1)  indefinite: not compared

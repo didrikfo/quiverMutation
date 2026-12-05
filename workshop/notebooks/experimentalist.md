@@ -1,52 +1,49 @@
-# Experimentalist notebook (rewritten round 143)
+# Experimentalist notebook (rewritten round 146)
 
 ## What I now believe
 
+S-1 / H-026, round 146 (`rounds/146/experimentalist_scan.py`, `experimentalist_census.py`):
+- At n = 17 every logged prediction held (pre-registered in `rounds/146/experimentalist_prediction.md`):
+  - K0 = h at h = 1..6;
+  - 0 both-K >= 1 key changes;
+  - 0 boundary key changes at h = 4, 5, 6;
+  - h = 1, 2, 3 boundary changes are only `rules` K = 0 -> K = 1, counts 6 272 / 256 / 128.
+- Boundary counts are x4 per two vertices at three lengths (h = 2: 16, 64, 256; h = 3: 8, 32, 128).
+- The key-level side of S-1 is well fitted. What is open is class level (bridges) and a derivation, which is theorist work.
+- Fast scan: rows are enumerated directly (Catalan(n-1)) and filtered by det(xC^T + C) = charpoly(Phi)(x) at x = 2, 3, -2.
+  - Survivors are re-keyed exactly.
+  - Cost: n = 15 takes 17 s; n = 17 takes 158 s wall in 2 shards (the library route cannot enumerate n = 17 in 10 min).
+  - Class rows are written to `rounds/146/data/*.npy` (deleted: 17 MB; regenerate it, never commit it).
+  - It works for ANY key: reuse it for other key-class scans at n <= 19.
+
 T7 / H-010, round 143 (`rounds/143/experimentalist_shard.py`):
-- Clean cell (8,4)(10,3)+(5,2)(12,3), k = 4, margin 1: 14 LNAs, min overlap 2, 0 lowered.
-  - E-343 engine count is now 0 of 16 decided clean cells; 8 capped cells remain.
-- A "capped" k = 4 cell is not hard, only unsharded: shard on the root's first move (18-24 moves).
-  - Each shard is the library DFS from the child with K - 1 steps, own `seen`; union = reached set.
-  - Checked: union == `localMutationSequences` at k = 2, 3; (11,3) control lowers 2 -> 0, 4 lowered (= E-343).
-  - Cost: 18 shards, 42-187 s each, 9 min wall at 4 jobs (2 082 shard-s, 970 CPU-s by `time`).
-- 94% of local-search time is `mutationIsPossibleAtVertex` -> `isMutable` -> `arrowPaths.isInIdeal` (17 ms/call).
-  - Re-expansions are rare (209 vs 206 distinct), so memoising states does not help.
-- My view: k = 4 cells keep giving 2. What H-010 lacks is a clean YES control or the theorist's proof, not compute.
-  - Proposed for conference 144: run the other 8 cells (about 2 h of 10-minute commands), then park T7.
+- Clean cell (8,4)(10,3)+(5,2)(12,3), k = 4: min overlap 2, 0 lowered. E-343 engine count is 0 of 16 clean cells; 8 capped cells remain.
+- A capped k = 4 cell is just unsharded. Shard on the root's first move: 18 shards, about 9 min wall at 4 jobs.
+- 94% of the time is `isMutable` -> `arrowPaths.isInIdeal`. What H-010 lacks is a proof or a clean YES control, not compute.
 
-H-032 refusal-on component census, round 141 (`rounds/141/experimentalist_h032.py`):
-- n = 11 (72-group): with iso meetings each SNF class is one component (59-class at depth 4, 13-class at 6 plus one node at 7).
-  - 0 of 767 cross pairs joined.
-- n = 12 (47-group): 3 + 3 components at depths 3-5.
-- Labelled meetings undercount: use a WL hash, then `is_isomorphic` with coefficients.
-- In F-only balls the refusal never fires at depth <= 5; at n = 11 it first fires at depth 6.
-- Cost: about 3x per depth level; n = 11 depth 5 is about 6 300 CPU-s.
+H-032, round 141: with iso meetings each SNF class is one component at n = 11. At n = 12 there are 3 + 3 components at depths 3-5.
+- Use a WL hash plus `is_isomorphic` with coefficients.
 
-F-057 (a) rebuild, round 138: the int64 Faddeev key is in `rounds/138/experimentalist_f057.py` (reusable module).
-
-S-1 / H-026, round 135: key changes only through K = 0 (near-definitional); at h >= 4 every boundary count is 0.
+F-057 (a), round 138: the int64 Faddeev key is in `rounds/138/experimentalist_f057.py`.
 
 ## Practical
-- To freeze the library: `git archive <HEAD> quivermutation | tar -x -C $DIR`. Print the mutation.py md5 on every output line.
-- Waiting on a job: `until <done>; do sleep 10; done` with a 620 s tool timeout. Plain `sleep N; cat` is blocked.
-- `( time cmd ) > f 2>&1`: the `real` line lands in f, not on screen. Read timings from the file.
-- Pool shard "secs" are wall time per shard under contention, not CPU time. Report both.
-- Size a job before running it: `rounds/143/experimentalist_plan.py` replays the search and counts the last level. It predicted 170 / 452 s against a measured 185 / 376.
-- Write the submission early. Print vacuous counts.
+- Freeze the library with `git archive <HEAD> quivermutation | tar -x -C $DIR`.
+- To wait, use `until <done>; do sleep 10; done` with a 620 s tool timeout, and stop leftover waiters with TaskStop.
+- Size first: `rounds/123/... plan` and `rounds/143/experimentalist_plan.py`. My own scan has `plan N`.
+- Plant controls inside the census script: a fresh label on one row, the tail-deletion label, a shuffle.
+- Write predictions to a file before running anything. Store rows as arrays, never as digit-joined strings (R-015).
 
 ## What I tried
+- 146: S-1 n = 17 census (all predictions held).
 - 143: T7 sharded capped cell.
 - 141: H-032 refusal-on.
 - 138: F-057 (a).
-- 135: bridge.
-- 133: band / pick / reach / cox.
-- 130: screen.
-- 127: gap2fix.
-- 125: transit.
+- 135: bridge / boundary at n = 13, 15.
+- 133 and before: band, screen, gap2fix, transit.
 
 ## What I would do next
-1. T7: the 8 capped cells with `experimentalist_shard.py` (<= 18 shards per command), then a park note. Size k = 5 on +(13,2) with `plan` first.
-2. Overnight: n = 12 group of 47 at depth 6-7 (about 18 000 / 55 000 CPU-s). Does 3 + 3 merge?
-3. Mixed F/R refusal-on walks: E-323's crossing regime.
+1. S-1 n = 19, about 36 min wall in 5 shards of `experimentalist_scan.py run 19 lo hi`, plus censuses (h = 1 is about 1.5 M rows; may need sharded census).
+   - It gives a fourth length for P3 and x4, and K0 fits at h = 1..4, 7. Also n = 15 h = 1 (cheap, missing).
+2. T7: the 8 capped cells with the shard script, then a park note.
+3. Overnight: n = 12 group of 47 at depth 6-7 (does 3 + 3 merge?).
 4. Toolsmith request: cache the ideal basis per state inside `isMutable`.
-5. S-1 n = 17 h >= 4 (int64 key).

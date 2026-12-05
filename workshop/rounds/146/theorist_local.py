@@ -142,7 +142,7 @@ def run(name, Ca, Cb, plist):
         t1 = time.time(); s1 = P.level1(p)
         print("  p=%d level-1 solutions in L/pL: %d (%.0fs)" % (p, len(s1), time.time() - t1), flush=True)
         if not s1: print("  p=%d: NO, no solution mod %d" % (p, p)); continue
-        rk1 = sorted(set(rank_mod(P.dmat(c, p), p)[0] for c in s1)); print("  rank of d_c over level-1 solutions:", rk1, "of", P.wrank)
+        rk1 = sorted(set(rank_mod(P.dmat(c, p), p)[0] for c in s1[:50])); print("  rank of d_c over the first 50 level-1 solutions:", rk1, "of", P.wrank)
         try:
             r, nodes, stats = P.lift_dfs(s1, p, K)
         except RuntimeError:
@@ -167,15 +167,17 @@ def qs_control(Ca, seed=7, tries=150000):
     return None
 
 if __name__ == "__main__":
-    K2, K3 = (int(a) for a in sys.argv[1:3]) if len(sys.argv) > 2 else (6, 4)
+    mode = sys.argv[1] if len(sys.argv) > 1 else "plant"; K2, K3 = (int(a) for a in sys.argv[2:4]) if len(sys.argv) > 3 else (6, 4)
     d = json.load(open("workshop/rounds/143/skeptic_plant223.json")); Ca = sp.Matrix(d["Ca"]); Cb = sp.Matrix(d["planted"][0])
-    Pa = TZ.phi(Ca); x = sp.symbols('x')
-    print("chi =", sp.factor_list(Pa.charpoly(x).as_expr()), "| det S =", (Ca + Ca.T).det(), "| q_S", TZ.qS_hist(Ca + Ca.T))
     plist = [(2, K2), (3, K3)]
-    random.seed(146); U = sp.eye(N)
-    for _ in range(6):
-        i, j = random.sample(range(N), 2); E = sp.eye(N); E[i, j] = random.choice([-1, 1]); U = U * E
-    run("control YES: C_a vs disguise U^T C_a U", Ca, U.T * Ca * U, plist)
-    Cq = qs_control(Ca)
-    if Cq is not None: run("control NO: q_S plant at the same base (diff %s)" % [(i, j, int(Ca[i, j]), int(Cq[i, j])) for i in range(N) for j in range(N) if Ca[i, j] != Cq[i, j]], Ca, Cq, plist)
-    run("223 plant: C_a vs C_b", Ca, Cb, plist)
+    if mode == "plant":
+        x = sp.symbols('x'); print("chi =", sp.factor_list(TZ.phi(Ca).charpoly(x).as_expr()), "| det S =", (Ca + Ca.T).det())
+        run("223 plant: C_a vs C_b", Ca, Cb, plist)
+    elif mode == "yes":
+        random.seed(146); U = sp.eye(N)
+        for _ in range(6):
+            i, j = random.sample(range(N), 2); E = sp.eye(N); E[i, j] = random.choice([-1, 1]); U = U * E
+        run("control YES: C_a vs disguise U^T C_a U", Ca, U.T * Ca * U, plist)
+    elif mode == "qs":
+        Cq = qs_control(Ca)
+        run("control NO: q_S plant at the same base (diff %s)" % [(i, j, int(Ca[i, j]), int(Cq[i, j])) for i in range(N) for j in range(N) if Ca[i, j] != Cq[i, j]], Ca, Cq, plist)

@@ -1,0 +1,27 @@
+n=17 h=4 (law K0=4): 92355 class rows, 8 image keys, 8 tail keys  35s
+ image keys by K: K0 {0: 35485, 1: 11573, 2: 2367, 3: 438, 4: 340, 5: 674, 6: 1115, 7: 528}; K1 {0: 16317, 1: 5604}; K2 {0: 7445, 1: 2930}; K3 {0: 3365, 1: 1035}; K4 {0: 1503, 1: 513}; K5 {0: 661}; K6 {0: 285}; K7 {0: 122}; K8 {0: 38}; K9 {0: 17}
+ largest K >= 1 with >= 2 image keys (K0): 4; K with 1 key above it: True
+ rules key-changing edges: both K>=1 0 | K=0 -> K>=1 0 | K>=1 -> K=0 0 | both K=0 1920 ; boundary shapes {}, free-end K {}, tail changed 0 | controls on both-K>=1 edges: tail-deletion label 960, shuffled image label 51218
+ mut   key-changing edges: both K>=1 0 | K=0 -> K>=1 0 | K>=1 -> K=0 0 | both K=0 15704 ; boundary shapes {}, free-end K {}, tail changed 0 | controls on both-K>=1 edges: tail-deletion label 7804, shuffled image label 124158
+ der   key-changing edges: both K>=1 0 | K=0 -> K>=1 0 | K>=1 -> K=0 0 | both K=0 15704 ; boundary shapes {}, free-end K {}, tail changed 0 | controls on both-K>=1 edges: tail-deletion label 7804, shuffled image label 141123
+ planted boundary error at 000000020300000 (K=7): mut boundary edges touching it now key-changing: 3
+ moves leaving the key class: 0   38s
+real	0m39.466s
+n=17 h=5 (law K0=5): 74112 class rows, 8 image keys, 8 tail keys  35s
+ image keys by K: K0 {0: 24825, 1: 12695, 2: 1469, 3: 184, 4: 1292, 5: 527, 6: 404, 7: 288}; K1 {0: 11501, 1: 6111}; K2 {0: 5293, 1: 2923}; K3 {0: 2416, 1: 1502}; K4 {0: 1091, 1: 522}; K5 {0: 486, 1: 257}; K6 {0: 222}; K7 {0: 71}; K8 {0: 33}
+ largest K >= 1 with >= 2 image keys (K0): 5; K with 1 key above it: True
+ rules key-changing edges: both K>=1 0 | K=0 -> K>=1 0 | K>=1 -> K=0 0 | both K=0 320 ; boundary shapes {}, free-end K {}, tail changed 0 | controls on both-K>=1 edges: tail-deletion label 160, shuffled image label 45056
+ mut   key-changing edges: both K>=1 0 | K=0 -> K>=1 0 | K>=1 -> K=0 0 | both K=0 9532 ; boundary shapes {}, free-end K {}, tail changed 0 | controls on both-K>=1 edges: tail-deletion label 4718, shuffled image label 111704
+ der   key-changing edges: both K>=1 0 | K=0 -> K>=1 0 | K>=1 -> K=0 0 | both K=0 9532 ; boundary shapes {}, free-end K {}, tail changed 0 | controls on both-K>=1 edges: tail-deletion label 4718, shuffled image label 128774
+ planted boundary error at 000000203000000 (K=6): mut boundary edges touching it now key-changing: 3
+ moves leaving the key class: 0   38s
+real	0m39.292s
+n=17 h=6 (law K0=6): 65876 class rows, 16 image keys, 16 tail keys  31s
+ image keys by K: K0 {0: 18417, 1: 14737, 2: 20, 3: 1081, 4: 789, 5: 384, 6: 502, 7: 560, 8: 192, 9: 24, 10: 20, 11: 8, 12: 12, 13: 8, 14: 8, 15: 8}; K1 {0: 8637, 1: 7010, 2: 20, 9: 12}; K2 {0: 4029, 1: 3318, 9: 12}; K3 {0: 1866, 1: 1559}; K4 {0: 856, 1: 780}; K5 {0: 412, 1: 265}; K6 {0: 136, 1: 129}; K7 {0: 65}
+ largest K >= 1 with >= 2 image keys (K0): 6; K with 1 key above it: True
+ rules key-changing edges: both K>=1 0 | K=0 -> K>=1 0 | K>=1 -> K=0 0 | both K=0 224 ; boundary shapes {}, free-end K {}, tail changed 0 | controls on both-K>=1 edges: tail-deletion label 112, shuffled image label 42971
+ mut   key-changing edges: both K>=1 0 | K=0 -> K>=1 0 | K>=1 -> K=0 0 | both K=0 8236 ; boundary shapes {}, free-end K {}, tail changed 0 | controls on both-K>=1 edges: tail-deletion label 4070, shuffled image label 106485
+ der   key-changing edges: both K>=1 0 | K=0 -> K>=1 0 | K>=1 -> K=0 0 | both K=0 8236 ; boundary shapes {}, free-end K {}, tail changed 0 | controls on both-K>=1 edges: tail-deletion label 4070, shuffled image label 121081
+ planted boundary error at 000002030000000 (K=5): mut boundary edges touching it now key-changing: 3
+ moves leaving the key class: 0   33s
+real	0m34.085s

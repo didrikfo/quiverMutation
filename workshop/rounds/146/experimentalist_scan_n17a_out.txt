@@ -1,0 +1,4 @@
+n=17 shards 0-32 of 64 (1856 prefix jobs): 18151711 rows scanned; class rows by h {0: 37120, 1: 212148, 2: 89875, 3: 70236, 4: 50464, 5: 41325, 6: 36028}  90s
+real	1m31.346s
+user	4m17.608s
+sys	0m27.882s
