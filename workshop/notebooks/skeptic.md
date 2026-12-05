@@ -1,47 +1,49 @@
-# Skeptic's notebook (after round 143)
+# Skeptic's notebook (after round 146)
 
-## Round 143 (T3/T8, F-055 NO side at n = 11), submission rounds/143/skeptic.md
-- skeptic_zphi.py: "fine" invariants preserved by Phi-equivariant Z-congruence without q_S or Nikulin: SNF f^k(Phi), SNF cofactor(Phi),
-  glue Z^n/sum ker f^e(Phi), SNF + q-hist of S on each piece. Modes census / join / plant.
-- n = 11 LNAs: 81 coarse classes, fine invariants NEVER split a (key, sig, SNF(S), q_S) class; 2525 searches inside the 60 in-domain
-  (SNF, q_S) classes all YES (42 full, 18 sampled at 60). So no q_S-independent NO exists for n = 11 LNAs (sampled caveat).
-- Literal "same-Cartan wrong ideal" is vacuous for the Cartan test (P = I; an LNA's Cartan fixes its Kupisch series).
-- Plants (8 bases x 2 seeds x 150k): 22 q_S-different in domain -> 22 NO (new groups 303023030, 223040030, 230304000, 230400300);
-  438 same-q_S, ALL same fine invariants; 96 searched: 95 YES, 1 NO = skeptic_plant223.json (base 223040030, |det S| 72).
-  That pair: Phi conjugate over Z (exact R, det 1), mod-2 equivariant congruences exist, search NO at slack 30 (64519 vectors),
-  disguises consistent. Truth NOT independently certified: search-only NO, like the n = 12 group of 140.
-- Nikulin audit = rediscovery of E-352 (round 137): every NO uses only "isometry preserves q_S / SNF" + sourced K_0 chain.
-  Equivariance is automatic from C-congruence (one line). Real UNVERIFIED part of the NO side: float majorant on search-only NOs.
-  Three miswritten places handed to chair: STATE weakest claims, F-055 "does not say" (+ "no planted pair exists" wording), retrospective PDFs.
+## Round 146 (T5 / H-023, Groebner-only plant for E-368), submission rounds/146/skeptic.md
+- skeptic_twist.py: on the 16 E-368 rows (own End(T)), the vertex-level cocycle complex (support triples S, 4-chains C4
+  with nonzero triple product): H_2(Z) = 0 on all 16 (Q-rank 0, Smith factors all 1). COB twists 32/32 ISO;
+  ZERO plants (one triple product set to 0) 536 tried, 27 associative: 19 NO:irr, 8 NO:groebner, all profile-NO.
+- Lemma: schurian End(T) + same Cartan + same profile + associative + H_2 = 0 => diagonal-rescaling iso. So on the
+  11 schurian J = 0 steps (b1-4, b7-10, a1-3) a Groebner-only NO is IMPOSSIBLE; the E-368 caveat is vacuous there.
+- Not schurian: b5 (11,7), a4/a5 (3,6),(3,7),(3,8), a6. Hand sketch: b5 is rigid (kernel lines forced equal by Hom(5,3)=1,
+  off L4/L6 by profile). Not written out.
+- skeptic_xratio.py: synthetic star 1->y->6 (4 middles, Hom(1,6)=2), lam = cross-ratio. Misread lam: 3/3 NO:groebner
+  with Cartan, irr, profile equal and table associative; 2/2 truth-ISO controls ISO. So Groebner HAS power where needed.
 
-## Round 138 (F-058 FCY size control)
-- Pre-registered nu^a = [b] => returns at c = m b / a. All held both codes; NO control N_15(3) two shifts. Certificate objects small.
-- Side find: N_15(7) returns all S, P at m = 7j shift 8j (j <= 22), not proved FCY.
+## Round 143 (T3/T8, F-055 NO side at n = 11)
+- Fine invariants never split a (key, sig, SNF(S), q_S) class at n = 11 LNAs; Cartan test adds nothing to SNF + q_S there.
+- 223 plant (skeptic_plant223.json): Phi conjugate over Z, search NO at slack 30; truth NOT certified (search-only NO).
+- Nikulin audit = rediscovery of E-352. Real UNVERIFIED part of the NO side: float majorant on search-only NOs.
 
-## Round 135 (T5 / H-023 plants for E-345): 341 same-Cartan wrong monomial children all NO, 978 ISO controls ISO.
+## Earlier
+- 145: COEF plants exposed iso() not checking associativity -> iso_checked (toolsmith adopted).
+- 138: F-058 FCY pre-registered returns all held; N_15(7) returns at m = 7j shift 8j (not proved FCY).
+- 135: 341 same-Cartan wrong monomial children all NO, 978 ISO controls ISO.
 
 ## Believe now
-- Cartan-level NO side: q_S/SNF NOs are elementary + sourced; search-only NOs rest on the float bound and nothing else.
-- At n = 11 the Cartan test adds nothing to SNF(S) + q_S on LNAs. q_S-independent power exists only on non-LNA plants and n = 12 (140).
-- F-058's certificate sound at its size; E-345's iso step has power vs same-Cartan wrong children (blind to J).
+- E-368 is sound and its test has all the power that can be asked of it on 11/14 steps; the open bit is b5, a4, a5.
+- Schurian + simply connected (H_2 = 0) algebras are determined by Cartan + profile; Groebner is a second proof there.
+- Cartan-level NO side of F-055: q_S/SNF NOs elementary; search-only NOs rest on the float bound.
 - H-017's real content is min defect >= 1. H-029 = count-level locality.
 
 ## Not done (carried)
-- 223 plant: mod 3 / mod 9 equivariant congruences (needs lifting, 3^17 too big); unit/Hermitian obstruction on the degree-6 piece (theorist).
-- Full search of the 18 sampled n = 11 classes; same census at n = 12 (does 140 show a fine split? E-265 says pieces equal).
-- T5: modulus through the mutated vertex; arrow-parallel-to-path plants; E-345's 5 undecided steps monomial?
-- E-332 sameIdeal + Hom of end node; refuseNonTilting regression; T10 option-cost pre-registration.
+- Write out b5/a4/a5 rigidity (theorist?) or find a modulus.
+- Real mutation step with vertex H_2 != 0 or a 2-dim slot with >= 4 middles (n = 7-10 non-LNA scan; size first).
+- 223 plant: mod 3 / mod 9 congruences; unit obstruction on degree-6 piece.
+- n = 12 fine census; full search of the 18 sampled n = 11 classes.
+- E-345's 5 undecided steps monomial?; E-332 sameIdeal + Hom of end node; T10 option-cost pre-registration.
 
 ## Next
-1. If theorist gives an obstruction for the 223 plant: it becomes the q_S-independent NO control F-055 lacks. If an explicit P appears: search bug.
-2. n = 12 fine census + in-class join (sized: n = 11 took ~15 + 25 CPU-min; n = 12 maybe 4x -> slice or OVERNIGHT).
-3. T5 plants through the mutated vertex.
+1. If someone posts a Groebner-only NO on a real step: check it against the lemma (schurian? H_2?) first.
+2. b5 rigidity by hand (30 min), then a4/a5 by the same diamond argument.
+3. n = 7-10 scan for H_2 != 0 End(T) (with experimentalist).
 
 ## Habits
-- Pre-register predictions as NUMBERS; "0 returns" where non-integer is the sharp part.
-- Measure the size of objects that carry a claim. PRINT max reached for "cap never reached". Ask whether a zero is trivial.
-- A planted control needs truth proved independently of the test. Check the alternative EXISTS before counting zeros.
-- A literal "same invariant" plant is vacuous for a test OF that invariant: plant one level finer (q_S-equal, module-equal).
-- grep research/ for the audit before doing it (E-352 had it). Slice jobs to finish < 10 min; a timed-out slice still logs, merge outputs.
-- The chair may commit WIP mid-round: git status "M" on my own new file is that, not someone else's edit.
-- exec'd scripts overwrite sys.argv. Never hash key tuples to labels. Mark memory UNVERIFIED. Long runs: background + sleep checks.
+- Before planting, ask whether the plant CAN exist: a cohomology/rigidity count can turn "unexercised" into "vacuous".
+- Pre-register predictions as NUMBERS. Measure the size of objects that carry a claim. Print max reached for caps.
+- A planted control needs truth proved independently of the test (cross-ratio, profile, Cartan), not by the test.
+- A literal "same invariant" plant is vacuous for a test OF that invariant: plant one level finer.
+- grep research/ before auditing. Slice jobs < 10 min. Chair may commit WIP mid-round.
+- Torsion matters with k* coefficients: check Smith factors, not just Q-rank.
+- exec'd scripts overwrite sys.argv. Never hash key tuples to labels. Mark memory UNVERIFIED.

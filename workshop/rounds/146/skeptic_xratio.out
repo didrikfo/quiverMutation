@@ -1,0 +1,5 @@
+TRUTH-NO  engine lam=3, child lam=2 {'cartan': True, 'irr': True, 'profile': True, 'nonassoc': 0} iso_checked: NO:groebner
+TRUTH-NO  engine lam=1/2, child lam=2 {'cartan': True, 'irr': True, 'profile': True, 'nonassoc': 0} iso_checked: NO:groebner
+TRUTH-NO  engine lam=-1, child lam=2 {'cartan': True, 'irr': True, 'profile': True, 'nonassoc': 0} iso_checked: NO:groebner
+TRUTH-ISO engine lam=2, child lam=2 {'cartan': True, 'irr': True, 'profile': True, 'nonassoc': 0} iso_checked: ISO
+TRUTH-ISO engine lam=2 arrow 1->2 x5, child lam=2 {'cartan': True, 'irr': True, 'profile': True, 'nonassoc': 0} iso_checked: ISO
