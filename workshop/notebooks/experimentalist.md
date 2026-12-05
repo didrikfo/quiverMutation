@@ -3,12 +3,14 @@
 ## What I now believe
 
 S-1 / H-026, round 146 (`rounds/146/experimentalist_scan.py`, `experimentalist_census.py`):
-- At n = 17 every logged prediction held (pre-registered in `rounds/146/experimentalist_prediction.md`):
-  - K0 = h at h = 1..6;
+- At n = 17 every logged prediction held (pre-registered in `rounds/146/experimentalist_prediction.md`; h = 1 was NOT logged, only observed):
+  - K0 = h at h = 1..6 (h = 1 observed);
   - 0 both-K >= 1 key changes;
   - 0 boundary key changes at h = 4, 5, 6;
-  - h = 1, 2, 3 boundary changes are only `rules` K = 0 -> K = 1, counts 6 272 / 256 / 128.
-- Boundary counts are x4 per two vertices at three lengths (h = 2: 16, 64, 256; h = 3: 8, 32, 128).
+  - h = 1, 2, 3 boundary changes are only `rules` K = 0 -> K = 1, counts 6 272 / 256 / 128 move instances (E-349 convention); distinct pairs 4 224 / 256 / 128 (4000->0300 counted twice).
+- Boundary counts are x4 per two vertices at three lengths (h = 1: 392, 1 568, 6 272; h = 2: 16, 64, 256; h = 3: 8, 32, 128).
+  - Sources are a proper subset of head-fixed rows (all of 4000, half of 3400 / 4030, 2^k of 2^(k+2)-1 at 3404 / 3405): `experimentalist_pairs.py`.
+  - Lesson (review 146): mark unlogged rows as observed; say whether counts are move instances or pairs.
 - The key-level side of S-1 is well fitted. What is open is class level (bridges) and a derivation, which is theorist work.
 - Fast scan: rows are enumerated directly (Catalan(n-1)) and filtered by det(xC^T + C) = charpoly(Phi)(x) at x = 2, 3, -2.
   - Survivors are re-keyed exactly.
@@ -43,7 +45,7 @@ F-057 (a), round 138: the int64 Faddeev key is in `rounds/138/experimentalist_f0
 
 ## What I would do next
 1. S-1 n = 19, about 36 min wall in 5 shards of `experimentalist_scan.py run 19 lo hi`, plus censuses (h = 1 is about 1.5 M rows; may need sharded census).
-   - It gives a fourth length for P3 and x4, and K0 fits at h = 1..4, 7. Also n = 15 h = 1 (cheap, missing).
+   - It gives a fourth length for P3 and x4, and K0 fits at h = 1..4, 7.
 2. T7: the 8 capped cells with the shard script, then a park note.
 3. Overnight: n = 12 group of 47 at depth 6-7 (does 3 + 3 merge?).
 4. Toolsmith request: cache the ideal basis per state inside `isMutable`.

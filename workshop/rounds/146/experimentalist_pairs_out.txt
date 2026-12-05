@@ -1,0 +1,27 @@
+n=13 h=1: 16439 class rows; boundary instances 392, distinct pairs 264
+  3400->0300 rules: 64 inst / 64 pairs / mult max 1 / 64 sources / 128 rows with head 3400
+  3403->0340 rules: 8 inst / 8 pairs / mult max 1 / 8 sources / 173 rows with head 3403
+  4000->0300 rules: 256 inst / 128 pairs / mult max 2 / 128 sources / 128 rows with head 4000
+  4030->0302 rules: 64 inst / 64 pairs / mult max 1 / 64 sources / 128 rows with head 4030
+n=13 h=2: 7459 class rows; boundary instances 16, distinct pairs 16
+  3404->0350 rules: 16 inst / 16 pairs / mult max 1 / 16 sources / 63 rows with head 3404
+n=13 h=3: 5835 class rows; boundary instances 8, distinct pairs 8
+  3405->0360 rules: 8 inst / 8 pairs / mult max 1 / 8 sources / 31 rows with head 3405
+n=15 h=2: 35745 class rows; boundary instances 64, distinct pairs 64
+  3404->0350 rules: 64 inst / 64 pairs / mult max 1 / 64 sources / 255 rows with head 3404
+n=15 h=3: 26762 class rows; boundary instances 32, distinct pairs 32
+  3405->0360 rules: 32 inst / 32 pairs / mult max 1 / 32 sources / 127 rows with head 3405
+n=15 h=1: 83452 class rows; boundary instances 1568, distinct pairs 1056
+  3400->0300 rules: 256 inst / 256 pairs / mult max 1 / 256 sources / 512 rows with head 3400
+  3403->0340 rules: 32 inst / 32 pairs / mult max 1 / 32 sources / 701 rows with head 3403
+  4000->0300 rules: 1024 inst / 512 pairs / mult max 2 / 512 sources / 512 rows with head 4000
+  4030->0302 rules: 256 inst / 256 pairs / mult max 1 / 256 sources / 512 rows with head 4030
+n=17 h=2: 167487 class rows; boundary instances 256, distinct pairs 256
+  3404->0350 rules: 256 inst / 256 pairs / mult max 1 / 256 sources / 1023 rows with head 3404
+n=17 h=3: 122865 class rows; boundary instances 128, distinct pairs 128
+  3405->0360 rules: 128 inst / 128 pairs / mult max 1 / 128 sources / 511 rows with head 3405
+n=17 h=1: 402349 class rows; boundary instances 6272, distinct pairs 4224
+  3400->0300 rules: 1024 inst / 1024 pairs / mult max 1 / 1024 sources / 2048 rows with head 3400
+  3403->0340 rules: 128 inst / 128 pairs / mult max 1 / 128 sources / 2813 rows with head 3403
+  4000->0300 rules: 4096 inst / 2048 pairs / mult max 2 / 2048 sources / 2048 rows with head 4000
+  4030->0302 rules: 1024 inst / 1024 pairs / mult max 1 / 1024 sources / 2048 rows with head 4030

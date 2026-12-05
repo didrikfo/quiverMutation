@@ -1,0 +1,8 @@
+n=15 h=1 (law K0=1): 83452 class rows, 10 image keys, 10 tail keys  24s
+ image keys by K: K0 {0: 38109, 1: 2060, 2: 2480, 3: 3299, 4: 2607, 5: 1189, 6: 1026, 7: 251, 8: 163, 9: 125}; K1 {0: 16920, 1: 1025, 2: 476, 3: 557, 4: 380, 5: 163}; K2 {0: 7385}; K3 {0: 3150}; K4 {0: 1301}; K5 {0: 511}; K6 {0: 182}; K7 {0: 62}; K8 {0: 21}; K9 {0: 7}; K10 {0: 3}
+ largest K >= 1 with >= 2 image keys (K0): 1; K with 1 key above it: True
+ rules key-changing edges: both K>=1 0 | K=0 -> K>=1 1568 | K>=1 -> K=0 0 | both K=0 6736 ; boundary shapes {'3400->0300 rules': 256, '3403->0340 rules': 32, '4000->0300 rules': 1024, '4030->0302 rules': 256}, free-end K {1: 1568}, tail changed 0 | controls on both-K>=1 edges: tail-deletion label 4152, shuffled image label 27089
+ mut   key-changing edges: both K>=1 0 | K=0 -> K>=1 1568 | K>=1 -> K=0 0 | both K=0 26006 ; boundary shapes {'3400->0300 rules': 256, '3403->0340 rules': 32, '4000->0300 rules': 1024, '4030->0302 rules': 256}, free-end K {1: 1568}, tail changed 0 | controls on both-K>=1 edges: tail-deletion label 12978, shuffled image label 68491
+ der   key-changing edges: both K>=1 0 | K=0 -> K>=1 1568 | K>=1 -> K=0 0 | both K=0 26006 ; boundary shapes {'3400->0300 rules': 256, '3403->0340 rules': 32, '4000->0300 rules': 1024, '4030->0302 rules': 256}, free-end K {1: 1568}, tail changed 0 | controls on both-K>=1 edges: tail-deletion label 12978, shuffled image label 78819
+ planted boundary error at 0000000200300 (K=7): mut boundary edges touching it now key-changing: 3
+ moves leaving the key class: 0   26s

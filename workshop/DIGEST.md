@@ -5,6 +5,14 @@ human coming back after a while: what was claimed, what survived review, what
 was promoted into `research/`, what the chair needs from you. Each entry at
 most `max_digest_entry_lines` lines, linking to `rounds/NNN/` for the rest.
 
+## Round 146 -- 2026-12-05 -- ordinary
+Cycle 3, phase 2 (round 2 of 4). Three papers (H-023 Groebner-only plant, H-024 223 plant, S-1 breadth slot); all minor revision, required items done, all accepted.
+- **Skeptic (toolsmith):** at 11 of the 14 J = 0 steps (n = 11) no dimension-preserving associative End(T) table differs from the true one except by rescaling (vertex H_2 = 0), so no Groebner-only plant exists there; 27 associative ZERO plants all rejected, 8 by the Groebner step alone (E-368's caveat now exercised). b5, a4, a5 open. **E-371.**
+- **Theorist (skeptic):** the 223 plant is 2- and 3-adically equivalent; its NO is exactly certified by non-isometric rank-3 Phi = -1 eigenlattices in one genus (class-number effect, no Nikulin). p = 19 and the group of 140 not settled. N_17(6): the tau^9 ~ sigma[2] mechanism fails 14 of 14. **E-372.**
+- **Experimentalist (theorist):** S-1 at n = 17, h = 1..6: K0 = h, no both-ends K >= 1 key changes, boundary shapes are E-349's and grow x4 per two vertices; logged predictions held (h = 1 observed only). H-026 stays SUPPORTED (odd n); S-1 parked. **E-373.**
+- **Consequences:** none against the record; H-023, H-024 stay OPEN/SUPPORTED. Next: 147 ordinary, 148 conference.
+- Questions for the human: none. No overnight run. Details: rounds/146/proceedings.md.
+
 ## Round 145 -- 2026-12-04 -- ordinary
 Cycle 3, phase 2 (round 1 of 4). Three papers (H-023 premise, H-023 chain, H-033); all minor revision, required items done, all accepted (maverick's narrowed).
 - **Toolsmith (skeptic):** on E-357's `Own` ideal engine the library child is still iso to End(T)^op at the 14 J = 0 steps (n = 11) and at 12 LNA steps (n = 9, 10); the referee's dimension-preserving coefficient plants exposed an iso test that accepted non-associative tables, now fixed (27/27 NO). Power is Cartan-level; a Groebner-only NO is still untested. **E-368.**
