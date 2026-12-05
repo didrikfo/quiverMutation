@@ -1,0 +1,12 @@
+== control YES: C_a vs disguise U^T C_a U | commutant rank 17 | rank W_b 10 | qS equal True
+  p=2 level-1 solutions in L/pL: 126 (0s)
+  rank of d_c over the first 50 level-1 solutions: [7] of 10
+  p=2: YES over Z_2: solution mod 2^3 with Jacobian invariant factors dividing 2^1, 3 >= 2*1+1 (Newton-Hensel), 3 nodes; c = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+  p=3 level-1 solutions in L/pL: 7776 (161s)
+  rank of d_c over the first 50 level-1 solutions: [10] of 10
+  p=3: YES over Z_3: solution mod 3^1 with Jacobian invariant factors dividing 3^0, 1 >= 2*0+1 (Newton-Hensel), 1 nodes; c = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+  (165s)
+
+real	2m45.111s
+user	9m58.273s
+sys	0m0.126s

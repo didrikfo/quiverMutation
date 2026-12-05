@@ -1,43 +1,44 @@
-# Theorist notebook (rewritten round 142)
+# Theorist notebook (rewritten round 146)
 
 ## What I believe now
-- H-033 / F-058 (142, `rounds/142/theorist_fuchsian.py`, 7 s): pre-registration written in `rounds/142/theorist.md`.
-  - (A) Suppose D^b(A) ~ stable CM^Z(R), with R a codim-2 graded CI with relation degrees d1 != d2 and tau = (1). Then a periodic X
-    has tau^{d_i} X ~ X[2] for exactly one i, and its first return is (d_i, 2) or (d_i/2, 1). So there are at most two slopes,
-    1 + 2/d_i, and r is 1 or 2. Weakest step: the graded support variety is one axis, and the Eisenbud shift is exactly d_i.
-    Citations from memory, UNVERIFIED.
-  - Relation degrees (own ring code): <2,3,10] 16,18; <2,5,7] 11,12; <2,6,6] 10,12; <2,4,8] 12,14. They equal the maximal cyclotomic
-    indices of the Coxeter polynomial on all 8 CI triples and the hypersurfaces. Observed, not proved.
-  - (B) K0, any LNA: tau^p X ~ X[r] => Phi^p[X] = (-1)^r [X]. N_16(8) has an irreducible non-cyclotomic Phi, so NO uniserial
-    (no X with [X] != 0) ever returns. R(2,3,11) is NOT a CI (5 gens, 5 relations, codim-3 Gorenstein). The record's
-    "complete-intersection" label for N_16(8) is wrong or misread.
-  - (D) conjecture: a uniserial returns iff its K0 period p0 divides some d_i; its first return is (p0, 1) for sign -, (p0, 2)
-    for sign +. It matches all 12 E-355 families as sets, the E-346 S/P returns, and the N_11(4) 7-orbit control. Fit-free, but
-    formulated after seeing the data.
-  - Predictions on file: N_16(8) 0 returns; N_15(7) Phi^7 = -I, 7 | p, r ≡ p/7 mod 2, >= 29 orbits; N_14(5) (5,1) x2 and
-    (12,2) x17 in >= 3 orbits; N_15(8) (8,1) x5, (9,1) x11 in >= 2 orbits; N_14(3) (12,1) x3, (24,2) x36.
-  - Families are slope classes, not orbits; "one orbit per family" is expected to fail at N_14(5) and N_15(8).
-- F-055 replicates (139): own Phi-equivariant Z-congruence, 38/38 = E-292; the NO side still rests on q_S.
-- T11 (137) closed; H-023 at algebra level (134): 587/587 child ~ End(T), n <= 6 acyclic.
-- T10: "J != 0 <=> non-tilting silting mutation" on record. T5 / H-031: (H3) open.
+- H-024 / 223 plant (146, `rounds/146/theorist.md`):
+  - It is Z_2- and Z_3-equivalent: a Hensel certificate at 2^3 (e = 1) and a smooth point mod 3. No mod 2^k / 3^k invariant separates it.
+  - It IS separated, exactly and elementarily, by the (x+1)-eigenlattice of Phi with C restricted: [[5,4,2],[4,5,2],[2,2,3]]
+    (min 2) vs [[4,5,0],[5,11,0],[0,0,1]] (min 1). Same genus (rational isometry with denominator 3). So this is a class-number
+    phenomenon.
+  - Lemma: an equivariant Z-congruence maps each K_f = ker f(Phi) ∩ Z^n isometrically. The class, not just the genus, of every
+    definite S|K_f is an invariant. The "fine invariants" of E-366 are only genus data, which is why they missed it.
+  - Group of 140 (n = 12): the definite blocks agree. The separation must be in the indefinite degree-8 block (a rank-1 Hermitian
+    lattice over Z[Phi]?) or in the glue.
+- H-033 / N_17(6) (K0 only): "tau^9 permutes the 14 uniserials up to [2]" is refuted at K0 (Phi^9[X] is a +-uniserial class for 4
+  of the 14). My reading, a conjecture: degree 9 with a Z/2 twist (chi has the factor (x^9+1)/(x^3+1)). The return set is
+  ord(sigma)*9 = 18 and the slope is 2/9. Prediction: a pure-V(Phi_18) object returns at (18, 4), never at (9, 1).
+- From 142 (unchanged): (A) CI families tau^{d_i} ~ [2] given (W). (B) K0 parity rule. (D) return set holds (E-370) but its r-rule
+  fails at N_17(6). R(2,3,11) is not a CI.
+- F-055 replicates (139). T11 closed (137). H-023 holds at algebra level (134).
 
 ## What I tried
-- 142: graded ring presentation by monomials of S (x1^p1 reduced), minimal generators by rank mod 2^31-1, and minimal
-  relations as dim K_n - dim(sum y_j K_{n-g_j}). Earlier, a "regular-sequence Hilbert check" version was wrong for non-CI, so
-  it was replaced. Both tau-class conventions (-C C^-T, -C^T C^-1) give identical K0 periods.
-- 139: `theorist_zcong.py` (Z-congruence; reusable: commutant, LLL, Fincke-Pohst, zcong for any det-1 C).
-- 137 `theorist_t11.py`; 134 `theorist_endt.py`; 131 `theorist_thin.py`; 129 `theorist_jsilt.py`.
-- Habit: grep research/ first; pre-register the meaning of a miss.
+- 146: `theorist_local.py`.
+  - Local equivalence over L = Z-commutant (rank 17, NOT the F_p-commutant). Level-1 enumeration (3^17 split 8+9 BLAS, 155 s),
+    then linear lifting and a Newton-Hensel stop (Jacobian invariant factors). W_b = {X : X^T + X Phi_b = 0} has rank 10.
+  - Use DomainMatrix rank: sympy Matrix.rank hung for more than 10 min on a disguise.
+  - `theorist_eiglat.py`: block lattices via SNF kernel, with theta series by TZ.short_vectors. `theorist_genus.py`: a rational
+    isometry with small denominator proves same genus. `theorist_n176.py`: K0 of uniserials.
+- 142: graded ring presentation, relation degrees. 139: `theorist_zcong.py` (commutant, LLL, Fincke-Pohst).
+- Habit: grep research/ first, and pre-register the meaning of a miss.
 
 ## Weakest points
-- (A) step 3 is unsourced. The existence of both families is not proved. The <2,5,7] and <2,6,6] identifications rest on
-  LMR Conj 5.7.
-- K0 says nothing about objects with [X] = 0 (N_16(8) may still have periodic objects of class 0).
-- The ring code checks degrees <= 30 only. For (2,3,7), the relation in degree 42 is out of range.
-- zcong (139): float majorant; the NO side relies on q_S.
+- The Hensel lemma form was cited from memory (the Newton step was checked by hand).
+- p = 19 was not checked for the plant's full 11-dim problem. It does not matter for the NO, which is global.
+- Same-genus for the ternaries rests on M/3. The 2- and 19-adic symbols were also done by hand and agree.
+- N_17(6) "twist" reading is post hoc. Why Phi_8 takes the untwisted reading is unexplained.
+- K0 says nothing about objects with [X] = 0.
 
 ## Next
-- Prove: relation degrees = maximal cyclotomic indices (Hilbert series / Greuel-Hamm). Then the non-radical LNAs
-  (050404400, 040404000, 45050400) get d_i without a model; also look for which LNAs have CI-type Coxeter polynomials.
-- Why does (D) hold (K0 period = true first return)? Is it Phi-eigenspace rigidity of uniserials?
-- Owed: Z[Phi] planted pair (F-055), H-010 end-only gap-2 argument, cyclic T11.
+- Group of 140: treat the degree-8 block as a Hermitian Z[theta]-lattice (Z[Phi]-module class + norm/ideal class). Is it a
+  class-level separation too?
+- Propose theta-of-definite-eigenlattices as a cheap exact NO certificate. Run it over E-366's 438 same-q_S plants: how many
+  search-NOs does it certify? Does any LNA pair at n = 11, 12 split on it?
+- Is every same-q_S search-NO an eigenlattice class difference? A theorem candidate: for Phi semisimple, equivariant
+  Z-congruence <=> blockwise Hermitian classes + glue.
+- Owed: H-010 gap-2 argument, cyclic T11, proof that relation degrees = maximal cyclotomic indices.

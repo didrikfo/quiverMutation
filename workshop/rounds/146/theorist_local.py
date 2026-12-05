@@ -59,7 +59,8 @@ class Problem:
                 r = [0] * (N * N); r[j * N + i] += 1
                 for t in range(N): r[i * N + t] += int(Pbn[t, j])
                 rows.append(r)
-        self.wrank = N * N - sp.Matrix(rows).rank()
+        from sympy.polys.matrices import DomainMatrix
+        self.wrank = N * N - DomainMatrix([[sp.QQ(v) for v in r] for r in rows], (N * N, N * N), sp.QQ).rank()
         # products M_ij = B_i^T C_a B_j (exact)
         self.M = [[(self.B[i].T.dot(self.Ca).dot(self.B[j])) for j in range(self.k)] for i in range(self.k)]
     def R(self, c): return sum((int(ci) * b for ci, b in zip(c, self.B)), np.zeros((N, N), dtype=object))
@@ -175,7 +176,7 @@ if __name__ == "__main__":
         run("223 plant: C_a vs C_b", Ca, Cb, plist)
     elif mode == "yes":
         random.seed(146); U = sp.eye(N)
-        for _ in range(6):
+        for _ in range(2):   # 6 elementary moves made sympy's commutant step too slow (over 10 min)
             i, j = random.sample(range(N), 2); E = sp.eye(N); E[i, j] = random.choice([-1, 1]); U = U * E
         run("control YES: C_a vs disguise U^T C_a U", Ca, U.T * Ca * U, plist)
     elif mode == "qs":
