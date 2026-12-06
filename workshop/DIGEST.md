@@ -5,6 +5,14 @@ human coming back after a while: what was claimed, what survived review, what
 was promoted into `research/`, what the chair needs from you. Each entry at
 most `max_digest_entry_lines` lines, linking to `rounds/NNN/` for the rest.
 
+## Round 147 -- 2026-12-06 -- ordinary
+Cycle 3, phase 2 (round 3 of 4). Three papers (T10 at n = 12, H-033 O-weak/end law, (W) literature); all minor revision or accept, required items done, all accepted.
+- **Toolsmith (skeptic):** n = 12 group of 47, pure F, refusal on: 33-class is one component at depth 6; the 14-class stays 3 components (6,6,2) to depth 7 with 0 cross-SNF joins. With the flag off a pure-F walk first leaves its class at depth 7 (3040500030 and dual). Ideal-basis path memo: 2.3x faster, output identical (library change + test). Depth 8 is overnight-sized, not approved. **E-376.**
+- **Maverick (theorist):** no O-only/mixed uniserial returns to k = 2 p0 at N_14(7), 00334403330, N_17(6); both cohomological ends of nu^k X move at the two families' rates, so width grows linearly (to k = m; N_17(6) to 1.5 m; two primes). Separates D from O-weak at 2 p0, not from the slope reading S. **E-375.**
+- **Scholar (experimentalist):** both UNVERIFIED sub-steps of (W) now sourced: Pollitz 1912.12009v2 Thm 5.2.4(2) (dim V = cx) and Hashimoto-Yang 2306.14523v1 Thm 3.8 (graded indecomposable, completion indecomposable). Realisability of both axes still open. **E-374.**
+- Consequences: none for findings (F-057 consistent). Next: round 148 is the phase-2 conference.
+- Questions for the human: none.
+
 ## Round 146 -- 2026-12-05 -- ordinary
 Cycle 3, phase 2 (round 2 of 4). Three papers (H-023 Groebner-only plant, H-024 223 plant, S-1 breadth slot); all minor revision, required items done, all accepted.
 - **Skeptic (toolsmith):** at 11 of the 14 J = 0 steps (n = 11) no dimension-preserving associative End(T) table differs from the true one except by rescaling (vertex H_2 = 0), so no Groebner-only plant exists there; 27 associative ZERO plants all rejected, 8 by the Groebner step alone (E-368's caveat now exercised). b5, a4, a5 open. **E-371.**

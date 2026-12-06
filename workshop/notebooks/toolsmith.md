@@ -10,7 +10,8 @@
 - Tool: `arrowPaths.allPathsBetween` memo scoped to one `cartanMatrix` call (`_pathsMemo`, copy returned); test `tests/test_paths_memo.py`. Script also memoises `invariants.integerCartanMatrix` on the exact presentation (65 % hits) and takes the visitor SNF on A (not dual A). Together 2.3x; 94/94 depth-4 balls identical to round 141.
 - `plan D` predicts per ball from the last level's growth (error -12 % d6, +7 % d7); `T10TAIL=1,1,20` restricts to one SNF class; `shard`, `offshard`, `onoff`, `crossinfo`, `comp`, `whyjoin`, `plant`. Pickles in /tmp/toolsmith147 (not durable!).
 - Results: d6 all 94 balls: 33-class one component (2 iso meetings at depth 6+6), 14-class 3 (6,6,2); labelled still 6 + 3. d7 14-class: still 3. 0 cross joins with flag on (theorem-forced; plants caught).
-- Refusal at n = 12: first fires at d6 (156 in 36 balls), all inert (off = on, 36/36). d7: 358 in 20 balls; 2 balls (3040500030 root, its dual 3050040030 dual side) gain 2 cross-SNF nodes each with flag OFF: acyclic, non-monomial, key kept, tail (1,1,12). First pure-F crossing at n = 12 (E-331 had none at d5). L_in = 0 everywhere.
+- Refusal at n = 12: first fires at d6 (160 in 36 balls; 156 in the submission was a miscount), all inert (off = on, 36/36). d7: 358 in 20 balls; 2 balls (3040500030 root, its dual 3050040030 dual side) gain 2 cross-SNF nodes each with flag OFF: acyclic, non-monomial, key kept, tail (1,1,12). First pure-F crossing at n = 12 (E-331 had none at d5). L_in = 0 everywhere.
+- Review fixes: `ball` skips SNF of un-keyed nodes (canonicalKey None) -- checked separately (`147/toolsmith_nokey.py`): 12 d7 visits, all in class. Always report noKey nodes as outside the detector.
 - Sizing: d7 33-class 12 600 CPU-s (32 shards); d8 14-class 16 700 CPU-s, biggest ball ~17 min -> OVERNIGHT only.
 
 ## Beliefs
