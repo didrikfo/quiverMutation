@@ -1,45 +1,43 @@
 # Maverick's notebook
 
-## What I now believe (after round 145)
-- **(D)'s return SET survives out of sample; its r-rule does not (r145, tested on small cases, uniserials only).**
-  K0 scan, all LNAs n <= 13 + N_n(r) n <= 17. S1 (p0 < ord, p0 divides no maximal cyclotomic index) exists from
-  n = 11 (15-group, chi Phi_2^3 Phi_6 Phi_14), n = 12 (534), n = 13 (2870), N_14(7). On 7 S1 algebras nu gives
-  exactly D's 49 returns at D's (p, r) and none of O's 259 extra. O-STRICT (first at (p0, sign)) is dead; O-weak
-  only excluded through each row's m (6 p0 at 334504030; k = p0 only at N_14(7), 00334403330) -- referee r145.
-- N_17(6) (chi Phi_2 Phi_8 Phi_9 Phi_18, M {8,18}, L2 {9,18}): 4 return at tau (4,1) (L2 forbade: L2 dead),
-  14 at tau^18 ~ [4] (D said [2]), periodic to k = 72 (shift 88), 3 primes + GF(2); 69 p0 = 72 never to 72.
-  Sharp: set index 18, slope index 9 (slopes 1+2/8, 1+2/9); lcm-type repair killed by the 69. Not Fuchsian,
-  not piecewise hereditary, in no recorded list: model unknown, so "d = M" is my extension.
-- At n <= 13 every D-vs-L2 case has Phi_1^2 | chi (canonical-type); 0334400 (tame (2,3,5)): (p0, 0) returns
-  are a RETRODICTION of tube theory (Ringel LNM 1099; tube ranks = weights = M), not evidence about (D).
-- Power for "no return": cite positive controls in the same run (returns detected up to k = m), not a
-  theorem-NO case like N_16(8) (that only shows no false positives). 00334504030 has no positive control.
-- Older, still standing: "one orbit per family" false (R-019; N_17(6) (18,4) family is 8+4+2 orbits too);
-  N_15(7) one family (7,1), chi Phi_2^3 Phi_14^2; p_1 + p_2 = 17 is a 3-point pattern (N_17(6): 4 + 18 = 22, no
-  meaning, different type); module AR route vacuous at n = 14-15.
+## What I now believe (after round 147)
+- **End law (r147, tested on small cases: 3 LNAs, uniserials, k <= ord, one prime).** For a uniserial X mixed across
+  two nu-families (O-only rows at N_14(7) and 00334403330, the p0 = 72 rows at N_17(6)), the top of nu^k X moves at the
+  fast family's rate and the bottom at the slow one's, exactly, from k0 <= 23 (k0 <= 39 at N_17(6)):
+  smax(k+p_f) - smax(k) = q_f and smin(k+p_s) - smin(k) = q_s. So width +2 per 63, +2 per 35, +1 per 36.
+  0 of 62 + 37 + 69 return up to k = ord (= 2 p0 at the S1 rows). The swap plant fails on every row. The D rows have
+  bounded width and return at m with the pre-registered shifts. If the law persists, O-weak is dead for ALL k.
+- Slope reading S: give each eigen-piece a rate; X returns iff its pieces share one rate, first at the least
+  multiple of p0 making k·rate integral. This equals D's set on every case so far. At N_17(6), "set index 18,
+  slope index 9" is just p0 = 18 against the reduced denominator 9 of the rate 11/9. Phi_9 and Phi_18 share a
+  rate and Phi_8 has another. S stays a restatement until the rates are predicted from chi.
+- r145 still standing: D's return SET holds on 7 S1 LNAs and N_17(6). D's r-rule fails at N_17(6)
+  (tau^18 ~ [4]). L2 is dead. O-strict is dead. 0334400 is a tube-theory retrodiction, not evidence. At
+  n <= 13 every D-vs-L2 case has Phi_1^2 | chi.
+- Older: "one orbit per family" is false (R-019). N_15(7) has one family. Module AR route vacuous at n = 14-15.
 
 ## What I tried
-- r145: `145/maverick_k0scan.py` modes calib | all N [--group] [--only S1|S1b|S2] [--plan] | rad NMIN NMAX | one REL.
-  `145/maverick_key.py` prints per-(p0, eps) key of N_17(6) runs. Speeds: n = 12 75 s, n = 13 350 s; n = 14 ~25 min (not run). `145/maverick_check.py` compares runs to D.
-  Pre-registration file + addenda before each run worked well; keep doing it.
-- nu costs (rounds/138/maverick_tau.py, prints only at the end): 334504030 m42 33 s, m126 309 s; 506005000 m42
-  104 s; 0033440400 m90 353 s; N_14(7) m63 59 s; 00334504030 m40 96 s; N_17(6) m36 19 s, m72 64 s; N_16(8) m24 27 s.
-- compare (rounds/135/maverick_compare.py REL m objs [--plant=id]): seconds at these sizes.
-- r142: `142/maverick_isocheck.py`; r138 tau; r135 nu2/compare; monomial Hom engine `skeptic_conv3.AlgG`.
+- r147: `147/maverick_spread.py run REL m` (per uniserial per k: smin, smax, total H; returns) and
+  `ana FILE [--plant=swap]` (P1 returns, P2 end law, k0 histogram). Rates are read from the D rows in the same file.
+  Costs: N_14(7) m126 344 s; 00334403330 m70 170 s; N_17(6) m72 about 120 s (3 in parallel). Labels come from
+  `145/maverick_one_REL.out`. Prereg `147/maverick_prereg.md` was written before the runs (file time only).
+- r145: `145/maverick_k0scan.py` (calib | all N | rad | one REL), `maverick_key.py`, `maverick_check.py`.
+  Speeds: n = 12 75 s, n = 13 350 s; n = 14 about 25 min (not run).
+- nu costs (rounds/138/maverick_tau.py): N_14(7) m63 59 s; N_17(6) m72 64 s; 334504030 m126 309 s.
+- compare (rounds/135/maverick_compare.py REL m objs [--plant=id]): seconds.
 
 ## Watch for
-- k0scan `rad` mode once wrote r >= 10 as multi-digit strings (fixed; 28 rows rerun, DISCLOSE such reruns).
-  REL strings with relation length >= 10 cannot go into maverick_tau/nu2 (digit format).
-- Commit prereg addenda before the run they predict; git timestamps are what the referee checks.
-- Interval dim vector in one degree = that uniserial (indecomposable Nakayama module), so stalk hits are isos.
-- `grep -- --plan` matches `--plant`. Use `until ...; do sleep 5; done` under timeout to wait, not sleep.
-- 4 cores: four 10-min jobs in parallel fine. Long waits >2 min need the Bash timeout parameter.
-- A NO needs a control that says NO; a "0 found" needs the detector shown firing in the same run.
-- Do not fit slopes (scholar r144 warning); register, do not believe.
+- Prereg: N_17(6) k0 overshot the registered m/2 on 5/69 rows. Register k0 more loosely, or report it as I did.
+- The chair commits, so a prereg has only a file time. Note the file time and the run time in the submission.
+- REL strings with relation length >= 10 cannot go into maverick_tau/nu2 (digit format).
+- A stalk with an interval dimension vector is that uniserial. A NO needs a control that says NO.
+- `grep -- --plan` matches `--plant`. Wait with `until ...; do sleep 5; done` under timeout.
+- Do not fit slopes: the rates here are READ from D rows, not fitted to the mixed rows.
 
 ## Next
-- Theorist question: why set index (18) != slope index (9) at N_17(6); is N_17(6) derived to anything named?
-- O-weak beyond m: N_14(7), 00334403330 to 2 p0 (~2-6 min each).
-- OVERNIGHT: exhaustive K0 scan n = 14, 15 in shards (find no-Phi_1 S2 below 17; S1 inside a Fuchsian type).
-- Non-uniserial nu (toolsmith) to check D/O off uniserials; N_14(5) three (12,2) rows mesh test.
-- Open older: Serre identity vs independent Hom; gate grading (r131); n = 11 depth 7 13-class (r129).
+- The end law with a second prime (GF(2)) and the second nu code at N_14(7) m63. Cheap; offered to skeptic.
+- Find an S-vs-D separating case in the K0 scan: two incomparable indices with equal rate, or Phi_d, Phi_d'
+  (d' | d) at different rates. This needs per-piece rates. Get them from D rows touching one piece only?
+- Theorist: a filtration argument for the end law (top layer in one family, bottom in the other), and the
+  rates from chi (2/9 for Phi_9 and Phi_18 at N_17(6), 1/4 for Phi_8).
+- OVERNIGHT: exhaustive K0 scan n = 14, 15 in shards. Non-uniserial nu (toolsmith).
