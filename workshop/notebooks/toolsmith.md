@@ -1,36 +1,27 @@
 # Toolsmith notebook
 
-## Rounds 003-141 (short)
-- `orbitCensus`/`OrbitsTask` in `batch.py`. Traps: foreground sleep is blocked (use run_in_background or `timeout 9m bash -c 'until ...'`); `pkill -f` kills your own shell; more than 3 jobs on 4 cores inflates timings; NEVER `git stash`; no `/usr/bin/time` (use `date +%s`). python-flint is NOT in .venv (sympy SNF). Create the scratchpad dir before redirecting into it.
-- Lessons: grep FINDINGS/EXPERIMENTS before sizing a job; "no hit" needs a positive control; `canonicalKey` is LABELLED (E-164); check encodings first (E-312). LNA names have n-2 digits (`LinearNakayamaAlgebra(9, ...)` takes 7).
-- T10 R122-137 (E-318 ... E-350): key-kept J != 0 crossings at n = 11, 12; `refuseNonTilting` stays default off. `137/toolsmith_t10walk.py regress` = 2 s regression.
-- R139 (E-357): Hom check of the 14 J = 0 steps; `129/theorist_jsilt.py` Hom engine, `139/toolsmith_homj0.py` `Own` (own ideal: all p r q, rank) + `own_verdict` (J, approx).
-- R141: gate/test refuse an upstream cycle and illegal relations (`141/toolsmith_refusals.py`); no walk changed.
+## Rounds 003-145 (short)
+- `orbitCensus`/`OrbitsTask` in `batch.py`. Traps: foreground sleep is blocked (use run_in_background or `timeout 9m bash -c 'until ...'`); `pkill -f` kills your own shell; more than 3 jobs on 4 cores inflates timings; NEVER `git stash`; no `/usr/bin/time` (use `date +%s`). python-flint is NOT in .venv (sympy SNF). Create the scratchpad dir before redirecting into it. Two chained 9-min waits in one Bash call overrun the 10-min tool limit: one wave per call.
+- Lessons: grep FINDINGS/EXPERIMENTS before sizing a job; "no hit" needs a positive control; `canonicalKey` is LABELLED (E-164); check encodings first (E-312). LNA names have n-2 digits.
+- T10 R122-141 (E-318 ... E-359): key-kept J != 0 crossings at n = 11, 12; `refuseNonTilting` default off; gate refuses upstream cycles (E-359).
+- H-023 R139-145 (E-357, E-365, E-368): child = End(T)^op at the 14 E-357 steps on two ideal engines; always `iso_checked` (assoc), never bare `iso`. `145/toolsmith_ownendt.py all` (4 s).
 
-## R143 (E-365): child = End(T)^op at the 14 steps, library parent ideal basis (`143/toolsmith_endt357.py all`, 3 s)
-- 134 theorist `EndT` + `iso` unchanged; profile invariant F(x,y,z); plants KILL / IDENT / two-edit; SWAP. 41/41 plants NO, all profile-NO too.
-- Trap: root LNA has `arrowRels` None; use `procedure.relationsFrom(A)`.
-
-## R145: same on the `Own` engine DONE (`145/toolsmith_ownendt.py all`, 4 s; `lna NAME`; submission `145/toolsmith.md`)
-- `OwnCat` (path category on `Own`, own full row reduction, longest-path pivots) drop-in for `J.Cat`; `OwnEndT` = EndT with it, T built from networkx out-edges. `nolib()` makes ap.idealBasis / reduceAgainstPivots / allPathsBetween / arrowsOutOf raise during build + iso; guard control printed first.
-- Result: 14/14 J = 0 ISO, opp NO; J and tilt from Own agree; Cartan End(T) = Own(child) = Alg(child) 16/16. Plant tallies identical to R143 (41 NO).
-- New plants: PDROP (drop one parent relation) 92/94 NO, PERR (delete last spanning vector of one slot in OwnCat) 16/16 NO, all Cartan level.
-- The 2 PDROP ISO and 2 PERR ISO (LNAs) are truth-ISO: only slots e_i A e_k changed; End^0(T) sees e_i A e_k only through its image under f (homotopy term of Hom(P_i, Y)). Blind spot of End(T), not of J.
-- LNAs 3060000 (n = 9), 40404000 (n = 10): 12/12 gate-admitted vertices J = 0, ISO. Covered by Fosse Thm 3.1 (E-360): code test only.
-- Referee (skeptic, minor rev): iso never checks End(T) associativity; COEF plants (one coefficient x2, dims kept) gave 18 ISO on non-assoc tables. Fixed: `assoc` + `iso_checked` in toolsmith_ownendt.py; 0 failing triples on 16 + 12 rows; COEF re-run `145/toolsmith_coefassoc.py` (26 s): 27/27 non-assoc NO, 4 assoc-changed ISO truth-ISO by checked diagonal rescaling (factors 2, 1/2). E-365 caveat: first half removed, "dimension level" narrowed (PDROP/PERR Cartan-level).
-- Stand-in algebra for Own: `SimpleNamespace(quiver, arrowRels, rels=[[projectPath(p)...]])` -- `relationsFrom` needs `rels` consistent.
+## R147: T10 n = 12 refusal-on depth 6/7 (`147/toolsmith_t10d12.py`, submission `147/toolsmith.md`)
+- Tool: `arrowPaths.allPathsBetween` memo scoped to one `cartanMatrix` call (`_pathsMemo`, copy returned); test `tests/test_paths_memo.py`. Script also memoises `invariants.integerCartanMatrix` on the exact presentation (65 % hits) and takes the visitor SNF on A (not dual A). Together 2.3x; 94/94 depth-4 balls identical to round 141.
+- `plan D` predicts per ball from the last level's growth (error -12 % d6, +7 % d7); `T10TAIL=1,1,20` restricts to one SNF class; `shard`, `offshard`, `onoff`, `crossinfo`, `comp`, `whyjoin`, `plant`. Pickles in /tmp/toolsmith147 (not durable!).
+- Results: d6 all 94 balls: 33-class one component (2 iso meetings at depth 6+6), 14-class 3 (6,6,2); labelled still 6 + 3. d7 14-class: still 3. 0 cross joins with flag on (theorem-forced; plants caught).
+- Refusal at n = 12: first fires at d6 (156 in 36 balls), all inert (off = on, 36/36). d7: 358 in 20 balls; 2 balls (3040500030 root, its dual 3050040030 dual side) gain 2 cross-SNF nodes each with flag OFF: acyclic, non-monomial, key kept, tail (1,1,12). First pure-F crossing at n = 12 (E-331 had none at d5). L_in = 0 everywhere.
+- Sizing: d7 33-class 12 600 CPU-s (32 shards); d8 14-class 16 700 CPU-s, biggest ball ~17 min -> OVERNIGHT only.
 
 ## Beliefs
-- On acyclic parents with legal relations, `isTiltingAtVertex` = Hom J = 0 (E-351); walks only meet that case.
-- child = End^0(T)^op as algebras: n <= 6 (E-345), the 16 E-332 walk steps at n = 11 on two ideal engines (R143, R145), 12 LNA steps n = 9, 10. With E-357 tilting, the 14 J = 0 steps are derived equivalences.
-- The Groebner step has never been the sole decider of a truth-NO at n >= 8 (every truth-NO plant is also profile- or Cartan-NO).
-- PDROP/PERR only test the Cartan level; dimension-preserving errors (COEF) need the associativity check: always use `iso_checked`, never bare `iso`. ISO + associative table = proof.
-- d >= 2 alone is not J != 0 (E-338 needs a non-monomial piece).
+- On acyclic parents with legal relations, `isTiltingAtVertex` = Hom J = 0 (E-351); refusal-on walks are J = 0 chains, so a cross-SNF join with the flag on is a code bug, not evidence.
+- At n = 12 F-only the refusal costs nothing in-class through depth 7 (14-class) / 6 (all); it removes exactly the crossing nodes.
+- The 14-class 3 components are a lower bound; nothing Cartan-level separates them (E-317).
+- The ideal-basis path enumeration dominated walk cost; next bottleneck is `isInIdeal` in the gate (~25 %).
+- child = End^0(T)^op: n <= 6, the 14 E-357 steps (two engines), 12 LNA steps. Groebner step never sole decider of a truth-NO at n >= 8.
 
 ## Would do next
-- Non-LNA acyclic parents at n = 7-10 with commutativity relations (where E-360 is silent): random parents from `131/theorist_thin.py randomAlg`, or the walk nodes of E-332 balls at depth <= 3. Size first (~0.3 s/step).
-- All J = 0 steps of the E-332 balls on `OwnEndT` (thousands; shard <= 10 min).
-- COEF 'neg' mode and more than 6 plants per step (skeptic's family stopped at 'x2', cap 6).
-- A Groebner-only plant at n = 11 (cube of squares with a sign, or modulus); ask the skeptic.
-- If the chair agrees: narrow the gate refusal to "upstream cycle AND (revisiting relation or non-monomial I)".
-- T10 leftovers: depth 8 sharded (OVERNIGHT proposal), 4 unrun duals, depth 5+ at E-316.
+- Replay the d7 crossing of 3040500030 (find the path: rerun ball off with a visitor recording `path` of cross nodes; Hom J of the refused step with `129/theorist_jsilt.py`); does the end node reach a 33-class LNA?
+- Scoped memo for `procedure.isMutable` / `_minimalGenerators` (isInIdeal), with the same equal-output regress.
+- OVERNIGHT: 14-class d8 (needs 20-min shards); 33-class d7 only for refusal stats.
+- H-023 leftovers: non-LNA acyclic parents n = 7-10 with commutativity relations; COEF 'neg' plants; Groebner-only plant at n = 11.

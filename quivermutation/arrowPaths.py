@@ -151,7 +151,28 @@ def allPathsBetween(quiver, sourceVertex, targetVertex):
     revisit a vertex, so on a quiver with a cycle this enumerates the simple
     paths and stops.  Two parallel arrows give two paths, which is the whole
     point -- `relationAlgebra.allPathsBetween` gives one.
+
+    Inside `cartanMatrix` the answers are memoised for that one quiver (the
+    same pairs are asked ~15 times per entry by `idealSpanningSet`); a copy of
+    the list is returned, so callers see exactly what they saw before.
     """
+    memo = _pathsMemo
+    if memo is not None and memo[0] is quiver:
+        pair = (sourceVertex, targetVertex)
+        paths = memo[1].get(pair)
+        if paths is None:
+            paths = memo[1][pair] = _allPathsBetween(quiver, sourceVertex, targetVertex)
+        return list(paths)
+    return _allPathsBetween(quiver, sourceVertex, targetVertex)
+
+
+#: (quiver, {(source, target): paths}) while `cartanMatrix` runs, else None.
+#: Keyed on the quiver *object*, and only set for the duration of one call
+#: during which the quiver is not changed, so it cannot go stale (round 147).
+_pathsMemo = None
+
+
+def _allPathsBetween(quiver, sourceVertex, targetVertex):
     if sourceVertex == targetVertex:
         return [()]
     found = []
@@ -504,10 +525,15 @@ def cartanMatrix(quiver, relations, exact = True):
     index = {vertex: position for position, vertex in enumerate(vertices)}
     size = len(vertices)
     matrix = [[0] * size for _ in range(size)]
-    for sourceVertex in vertices:
-        for targetVertex in vertices:
-            matrix[index[targetVertex]][index[sourceVertex]] = dimension(
-                quiver, relations, sourceVertex, targetVertex)
+    global _pathsMemo
+    saved, _pathsMemo = _pathsMemo, (quiver, {})
+    try:
+        for sourceVertex in vertices:
+            for targetVertex in vertices:
+                matrix[index[targetVertex]][index[sourceVertex]] = dimension(
+                    quiver, relations, sourceVertex, targetVertex)
+    finally:
+        _pathsMemo = saved
     return matrix
 
 
