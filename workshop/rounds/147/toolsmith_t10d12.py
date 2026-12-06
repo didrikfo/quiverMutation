@@ -122,9 +122,10 @@ def regress(D, K=1, M=0):
     print('regress D=%d slice %d/%d: %d balls, %d differ' % (D, M, K, n, bad))
 
 def refusing(D):
-    """(name, side, on-secs) of the depth-D flag-on balls in LOG where the refusal fired, longest first."""
+    """(name, side, on-secs) of the n = 12 depth-D flag-on balls in LOG where the refusal fired, longest first.
+    (n = 12 filter added after review: the n = 11 control record made onoff report offMissing 1 and would enter offshard.)"""
     R = [json.loads(l) for l in open(LOG)]
-    return sorted({(r['name'], r['side']): r['secs'] for r in R if r['D'] == D and r['flag'] == 'on'
+    return sorted({(r['name'], r['side']): r['secs'] for r in R if r['n'] == 12 and r['D'] == D and r['flag'] == 'on'
                    and r['nonTiltingCalls']}.items(), key=lambda x: -x[1])
 
 def offshard(D, K, cap=420):
