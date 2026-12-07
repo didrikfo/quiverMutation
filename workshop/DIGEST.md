@@ -5,6 +5,14 @@ human coming back after a while: what was claimed, what survived review, what
 was promoted into `research/`, what the chair needs from you. Each entry at
 most `max_digest_entry_lines` lines, linking to `rounds/NNN/` for the rest.
 
+## Round 148 -- 2026-12-07 -- conference
+Cycle 3, phase 2 conference. All six personas wrote positions; no new work. Phase 2 summary: cycles/003/phase-2.md.
+- **Ledger:** no hypothesis status changed, no F/R entry written. Strongest F candidate **E-371** (no Groebner-only plant at 11 of 14 steps), blocked on an independent rebuild of the cohomology step at b5/a4/a5; runner-up **E-376** (n = 12 exit at depth 7), blocked on Hom J of the exit step. Strongest R candidate: "mixed uniserial returns at 2 p0" (E-375), blocked on a second nu code.
+- **Positions:** five of six name the H-023 premise (child = End(T)^op, hypothesis J + S_i = 0, S_i never computed) as the weakest claim and the phase-3 question; outside-thread picks: T10 exit replay, realisability of the two nu axes (F-058), theta series of eigenblocks (H-024), H-010 as a rank argument.
+- **Agenda phase 3 (149-152, problem session on H-023):** theorist chain, skeptic counterexamples, scholar L4/Fosse match, toolsmith S_i and End(T) callable, experimentalist n = 7-10 ball with pre-registered plants, maverick Okuyama-Rickard; T10 exit replay in 149.
+- **Decided by the chair:** overnight depth-8 n = 12 run not approved.
+- Questions for the human: none (standing: PDFs for Rickard/Keller 3.12, Avramov-Buchweitz 2000, Nikulin, Anick, BGS, Happel).
+
 ## Round 147 -- 2026-12-06 -- ordinary
 Cycle 3, phase 2 (round 3 of 4). Three papers (T10 at n = 12, H-033 O-weak/end law, (W) literature); all minor revision or accept, required items done, all accepted.
 - **Toolsmith (skeptic):** n = 12 group of 47, pure F, refusal on: 33-class is one component at depth 6; the 14-class stays 3 components (6,6,2) to depth 7 with 0 cross-SNF joins. With the flag off a pure-F walk first leaves its class at depth 7 (3040500030 and dual). Ideal-basis path memo: 2.3x faster, output identical (library change + test). Depth 8 is overnight-sized, not approved. **E-376.**
