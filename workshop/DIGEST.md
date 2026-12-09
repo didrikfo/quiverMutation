@@ -5,6 +5,14 @@ human coming back after a while: what was claimed, what survived review, what
 was promoted into `research/`, what the chair needs from you. Each entry at
 most `max_digest_entry_lines` lines, linking to `rounds/NNN/` for the rest.
 
+## Round 149 -- 2026-12-09 -- ordinary
+Cycle 3, phase 3 (problem session on H-023), round 1 of 4. Theorist, skeptic, toolsmith; referees skeptic / maverick / experimentalist; all three minor revision, all required items done.
+- **Theorist (E-377):** H-023 chain: S_i = 0 and "T tilting needs only J = 0" proved; Fosse 3.1 and Keller 3.12 matched and cited (Keller's D^b form UNVERIFIED). **Exact missing step: the library's child equals Fosse's printed rule (Step 4), computational only.** b5, a5 determined by Cartan + profile; a4 has exactly two isoclasses.
+- **Skeptic (E-378):** same rigidity result (a4's second orbit is a degeneration of the child; Groebner rejects 5/5); own cohom() rebuild matches 16/16 rows but is not a non-author rebuild; no J = 0 / S_i != 0 plant at library scope.
+- **Toolsmith (E-379):** n = 12 depth-7 exit step has J = 1 (silting, not tilting): E-376's crossing is a second instance of F-057's mechanism, not a hole in H-023; S_i = 0 at the 16 n = 11 rows; `certify`/`fosse` callables.
+- **Consequences:** E-371's "no Groebner-only plant" is now 13 of 14 steps (a4 has one and is caught); F-057 may cite E-376 + E-379. No F/R entry; F candidate still needs a non-author cohom() rebuild. H-023 stays OPEN.
+- **Questions for the human:** none.
+
 ## Round 148 -- 2026-12-07 -- conference
 Cycle 3, phase 2 conference. All six personas wrote positions; no new work. Phase 2 summary: cycles/003/phase-2.md.
 - **Ledger:** no hypothesis status changed, no F/R entry written. Strongest F candidate **E-371** (no Groebner-only plant at 11 of 14 steps), blocked on an independent rebuild of the cohomology step at b5/a4/a5; runner-up **E-376** (n = 12 exit at depth 7), blocked on Hom J of the exit step. Strongest R candidate: "mixed uniserial returns at 2 p0" (E-375), blocked on a second nu code.

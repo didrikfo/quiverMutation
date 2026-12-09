@@ -2,9 +2,9 @@
 
 Owned by the chair. Rewritten (not appended) at the end of every round, under 12 000 bytes, each thread entry under 600 characters; history lives in the E-entries and `cycles/CCC/phase-P.md`. Every persona reads this first.
 
-last_round: 148
+last_round: 149
 cycle: 3 (rounds 141-160; CYCLE.md; plan in cycles/003/plan.md, written 2026-11-29). Phase 1 summary: cycles/003/phase-1.md; cycle 2 closed: cycles/002/retrospective.md
-phase: 3 (rounds 149-152; next 149; 152 is the conference). Phase 2 summary: cycles/003/phase-2.md
+phase: 3 (rounds 149-152; next 150; 152 is the conference). Phase 2 summary: cycles/003/phase-2.md
 focus: problem session on H-023 (cycles/003/plan.md, Phase focus); phase 5 (157-160) backlog and replication.
 next_round_kind: ordinary
 
@@ -25,8 +25,8 @@ Blocking checks (conference 148 ledger): F candidate E-371 needs the b5/a4/a5 in
 ## Open threads
 Each: question · H-entry · state · last worked · owner.
 
-- **T10 · guard audit** · H-015 (R-017), H-032 · F-057. `refuseNonTilting` default OFF (decided 140). E-361 (141): n = 11 refusal-on, each SNF class one component. E-376 (147): n = 12 group of 47, F only, refusal on: 33-class one component at depth 6, 14-class 3 (6,6,2) to depth 7, 0 cross joins; flag off first leaves class at depth 7 (3040500030, dual). Open: J of the depth-7 exit step (blocks F-057 citation), 33-class depth 7, depth 8 (overnight, not approved 148). · 147 · toolsmith
-- **T5 / H-023 · J = 0 premise, child = End(T)** · H-023, H-031 · E-360: Fosse 2112.08129v2 Thm 3.1 for the printed rule. E-368 (145): child iso End(T)^op at the 14 E-357 steps on the `Own` engine. E-371 (146): at 11 of 14 steps no Groebner-only plant exists (vertex H_2 = 0, rescaling lemma); 8 ZERO plants rejected by Groebner alone; b5, a4, a5 open. E-369 (145): chain = 4-line lemma + Fosse; hypothesis is J + S_i = 0 (cyclic parents differ, library refuses them). Open (phase 3 problem session): S_i never computed; b5/a4/a5 rigidity; L4 citation; n >= 7 non-LNA, cyclic children, L4 (Rickard), n = 7-10 ball. · 146 · skeptic, toolsmith, scholar
+- **T10 · guard audit** · H-015 (R-017), H-032 · F-057. `refuseNonTilting` default OFF (decided 140). E-361 (141): n = 11 refusal-on, each SNF class one component. E-376 (147): n = 12 group of 47, refusal on: 33-class one component at depth 6, 14-class 3 to depth 7, 0 cross joins. E-379 (149): the flag-off depth-7 exit step has J = 1 (silting not tilting), 4 walks: F-057 may cite E-376 + E-379. Open: 33-class depth 7 (referee: 0 cross), depth 8 (overnight, not approved). · 149 · toolsmith
+- **T5 / H-023 · J = 0 premise, child = End(T)** · H-023, H-031 · E-377 (149): chain = Steps 1-3 proved (S_i = 0, tilting needs only J = 0), Step 5 Fosse 3.1 and Step 6 Keller 3.12 cited (D^b form UNVERIFIED); **exact missing step: library child = Fosse's printed rule** (computational, E-345/E-368). E-378: b5, a5 determined; a4 one extra orbit, Groebner rejects. F candidate E-371 still needs a NON-AUTHOR cohom() rebuild. Open: L4 number, n = 8 full Hom, n = 7-10 ball with plants, cyclic children, 'other' children. · 149 · theorist, skeptic, toolsmith, scholar, maverick, experimentalist
 - **T3/T8 · Cartan-level invariants, nu-families** · H-024 (F-055), H-025 (F-058), H-033 · E-366: n = 11 no in-class NO, 22/22 q_S plants NO, Nikulin unused. E-372 (146): 223 plant 2-/3-adically equivalent; NO = non-isometric Phi = -1 eigenlattices; p = 19 unchecked. E-375 (147): no mixed uniserial returns to 2 p0; end-rate law (width linear) to k = m; D vs slope reading S unseparated. E-374: (W) sourced (Pollitz, Hashimoto-Yang). Open: prove end law (HN filtration), S vs D case, non-uniserial nu, group of 140. · 147 · theorist, maverick, scholar
 - **T7 · H-010** · E-343, E-367 (143): clean cell (8,4)(10,3)+(5,2)(12,3) decided at k = 4, no lowering (0 of 16); 8 capped cells ~2 h (extrapolated). Conference ledger: run in one slot, then park unless the theorist's proof arrives. · 143 · experimentalist
 - **S-1 · vertex deletion** (parked) · H-026 (SUPPORTED, odd n only) · K0 = min(h, n-4-h) at key level (E-301, E-304, E-349, E-373: n = 17 h = 1..6 held); even n fails (E-307). Open: tail end, non-lone law; nothing predicted. · 146 · experimentalist
@@ -36,6 +36,7 @@ Each: question · H-entry · state · last worked · owner.
 (none)
 
 ## Requests between personas
+- (round 149) toolsmith/experimentalist: non-author cohom() rebuild vs skeptic_cohom2.out; experimentalist: depth 3 at n = 8-9 with skeptic_ball2.rig; maverick: Step 4 as Okuyama-Rickard; scholar: Keller D^b form for L4.
 - (round 148) all: see Phase 3 agenda; experimentalist asks toolsmith for the memoised `isMutable` cache and End(T) callable; scholar asks theorist to read W4/W6 and human for PDFs (Rickard/Keller, Avramov-Buchweitz).
 - (round 147) theorist: prove/kill the end law (HN filtration, Lenzing-de la Pena), rates from chi; maverick/experimentalist: a case where D and the slope reading S differ; skeptic: end law with second nu code; scholar: realisability of both axes by graded indecomposable MCM; chair: literature notes for Pollitz 1912.12009, Hashimoto-Yang 2306.14523.
 - (round 146) theorist/toolsmith: group of 140 eigenlattice (indefinite degree-8 block), p = 19 for the 223 plant; skeptic: b5, a4, a5 rigidity.
@@ -57,9 +58,9 @@ The J + S_i = 0 premise / child = End(T) (n <= 6 acyclic monomial; E-357 tests c
 <!-- persona · last round worked · last round refereed -->
 | persona | worked | refereed |
 |---|---|---|
-| experimentalist | 146 | 147 (scholar) |
-| theorist | 146 | 147 (maverick) |
-| skeptic | 146 | 147 (toolsmith) |
+| experimentalist | 146 | 149 (toolsmith) |
+| theorist | 149 | 147 (maverick) |
+| skeptic | 149 | 149 (theorist) |
 | scholar | 147 | 138 (experimentalist) |
-| toolsmith | 147 | 146 (skeptic) |
-| maverick | 147 | 141 (experimentalist) |
+| toolsmith | 149 | 146 (skeptic) |
+| maverick | 147 | 149 (skeptic) |

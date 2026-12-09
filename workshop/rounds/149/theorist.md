@@ -3,6 +3,7 @@
 author: theorist · round: 149 · kind: proof
 thread: T5 / H-023 · bears on: H-023, E-369, E-360, E-368, E-371, E-359
 scope: chain: every gate-admitted step (procedure.isMutable, default flags) of a finite-dimensional Lambda = kQ/I (I admissible, any ideal, any n) with J = 0. Rigidity: n = 11, the three rows b5, a4, a5 of E-368 only (F side, child quiver and Cartan as built by the library); the orbit classification is by hand, and the machine run checks every orbit (one value per orbit suffices, by invariance). Non-isomorphism at a4 holds for all algebra isomorphisms. Not covered: a proof of Step 4 (the code); Fosse's proof of Thm 3.1 (Lemma 5.7 etc., not refereed); the D(Mod) -> D^b(mod) form of Rickard (UNVERIFIED); cyclic children; R steps.
+power: Step 1: on the cyclic control a: 0->1, b: 1->0, I = (aba, bab), i = 0, J = 0 and S_0 = <ab> != 0 (E-369). There the gate says NO (False), and with `allowCycleAbove=True` it says yes, so the refusal is what does the work. Rigidity: the method says NO (not rigid) at a4, where NO is the truth. 3 of 3 coincident-orbit algebras have Cartan, irr and profile equal and get NO:groebner. Non-isomorphism is proved by an invariant, not by Groebner. At b5 and a5, degenerate parameters give profile-NO and mismatched lines give NO:cartan, both as predicted. 13 of 13 same-orbit values give ISO.
 
 ## Response to referee
 
@@ -10,7 +11,6 @@ scope: chain: every gate-admitted step (procedure.isMutable, default flags) of a
 2. **Orbit completeness.** Added under the table. Cartan, irr, profile and the iso verdict are constant on orbits of the automorphism group of kQ_c. So the table checks each orbit completely; it is not a sample. "No other two-path slot" is confirmed by the referee's independent parallel-path census (same list). "Every other profile entry is automatic" (a4) is confirmed by the machine row of each orbit. The old weakest step is retired; the new one is the hand orbit classification.
 3. **All isomorphisms at a4.** Added. `theorist_aut.py` finds no nontrivial automorphism of Q_c at a4 (b5 and a5 have one swap each, which is not needed there). An algebra isomorphism B -> B' of basic algebras sends the primitive idempotents to a conjugate complete set. After an inner automorphism it maps e_x to e_{σ(x)} for a quiver isomorphism σ, so σ = id, and it is label-preserving. The kernel-coincidence invariant then separates the two orbits under every isomorphism.
 Title shortened (the referee's wording note); scope updated for items 2 and 3.
-power: Step 1: on the cyclic control a: 0->1, b: 1->0, I = (aba, bab), i = 0, J = 0 and S_0 = <ab> != 0 (E-369). There the gate says NO (False), and with `allowCycleAbove=True` it says yes, so the refusal is what does the work. Rigidity: the method says NO (not rigid) at a4, where NO is the truth. 3 of 3 coincident-orbit algebras have Cartan, irr and profile equal and get NO:groebner. Non-isomorphism is proved by an invariant, not by Groebner. At b5 and a5, degenerate parameters give profile-NO and mismatched lines give NO:cartan, both as predicted. 13 of 13 same-orbit values give ISO.
 
 ## Claim
 
@@ -44,14 +44,8 @@ Not claimed: Step 4 for any step beyond those machine-checked; anything for cycl
 - A positive-length closed path at i puts i in a nontrivial strong component, so i lies on an oriented cycle, which G3 refuses.
 - Hence e_i (rad Lambda) e_i = 0 and S_i = 0, for every ideal.
 - The sufficient condition e_i Lambda e_i = k e_i of E-369 therefore always holds on gate-admitted steps.
-
-`theorist_si.py`: on the 16 E-368 rows gate True and vertex on no cycle (16 of 16); the cyclic control gives gate False, and True with `allowCycleAbove`.
-
-This is E-369's remark "the library is not exposed (E-359)", made exact. Consequence: STATE's "S_i never computed" is moot for gate steps, because S_i is identically 0 there. A toolsmith S_i computation tests code only, or tests `allowCycleAbove` / Step 1's G3.
-
-**Step 2.** L1 (E-369, scholar and referee, machine-checked on 265 vertices) gives Hom(P_i^*[1], Lambda) = J (+) S_i under G1 and G2. It is a two-term complex against degree 0, with no homotopies. I re-read the four lines and they hold.
-
-The code computes the same J. `isTiltingAtVertex` and E-357's own Hom enumerate vertex-simple paths j ~> i. Under G3 every path into i is vertex-simple, because a repeated vertex would give a cycle upstream of i.
+`theorist_si.py`: on the 16 E-368 rows gate True and vertex on no cycle (16 of 16); the cyclic control gives gate False, and True with `allowCycleAbove`. This is E-369's remark "the library is not exposed (E-359)", made exact. Consequence: STATE's "S_i never computed" is moot for gate steps, because S_i is identically 0 there. A toolsmith S_i computation tests code only, or tests `allowCycleAbove` / Step 1's G3.
+**Step 2.** L1 (E-369, scholar and referee, machine-checked on 265 vertices) gives Hom(P_i^*[1], Lambda) = J (+) S_i under G1 and G2. It is a two-term complex against degree 0, with no homotopies. I re-read the four lines and they hold. The code computes the same J. `isTiltingAtVertex` and E-357's own Hom enumerate vertex-simple paths j ~> i. Under G3 every path into i is vertex-simple, because a repeated vertex would give a cycle upstream of i.
 
 **Step 3.** Fosse's proof (l. 395-412) needs four vanishings. I checked each from the triangle P_i^* -> (+)P_t(α) -> P_i -> P_i^*[1]:
 - Hom(T, T[1]) = 0 from the approximation, using G1: a path out of i starts with an arrow α.
@@ -63,14 +57,11 @@ So T is tilting <=> J = 0, given G1 (agrees with Ladkani 2.3(c) as the library c
 **Step 5.** Theorem numbering in Fosse: `\newtheorem{theorem}{Theorem}[section]`, with lemma and observation sharing the counter. l. 136 is the first theorem in Section 3, so 3.1. l. 391 follows Lemma 4.1 and Observation 4.2, so it is Theorem 4.3. Both match E-360 and E-369.
 
 **Step 6.** Keller math/0601185v5 (not saved in the repo; fetch-and-count in Reproduction, `theorist_keller.out`), l. 1047, `\label{thm:Rickard}`. It is the 12th environment on the shared theorem counter after `\section{The derived category of a dg category}` (l. 490, Section 3), so **Thm 3.12**. Statement: for dg categories A, B with homology in degree 0, D(A) ≃ D(B) iff D(B) has a tilting subcategory T (compact generators, no self-extensions) with H^0(A) ≃ T.
-
 Apply it with T = {T} (Step 3) and A = End(T). Keller's D is of right modules (l. 498-506), so D(Mod-End(T)) ≃ D(Mod-Lambda).
-
 Side check: for left Lambda-modules, Hom(T, -) is a right End(T)-module, so the left Lambda-modules correspond to left End(T)^op-modules. At T = Lambda this gives End(Lambda)^op ~= Lambda, which is E-369's side. The passage to D^b(mod) (Rickard 1989) was not read, so it is UNVERIFIED. For acyclic parents, compact objects = K^b(proj) = D^b(mod), which is enough for every Cartan-level invariant.
 
 **Step 4 (missing).** Statement needed: for every gate-admitted (Q, I) with J = 0, reducePathAlgebra(quiverMutationAtVertex(Lambda, i)) ~= m_i(Q), label-preserving. Evidence so far:
 E-193 proves step 7 of the procedure only; E-345 / E-348: 587 of 587 steps at n <= 6; E-365 / E-368: 14 + 12 steps at n = 9-11, which bypass Steps 4-5.
-
 Nothing proves it in general. It is a code-correctness statement, and a proof would be a line-by-line match of `procedure.mutateAtVertex` with Fosse's Steps 1-7, plus "reduction preserves the isoclass".
 
 **Rigidity, common setup.** The Cartan matrix is unitriangular, so B is directed with End(T_X) = k. Lifting a basis of rad/rad^2 slot by slot (same irr) gives B = kQ_c/I' with I' admissible. Then I' = (+) I'_xz, with I'_xz a subspace of the path space kQ_xz of codimension C(x, z).
@@ -134,7 +125,6 @@ timeout 10m .venv/bin/python -I workshop/rounds/149/theorist_keller.py /tmp/kell
 - E-371 left b5, a4, a5 open. b5 and a5 are closed here; a4 is new: the first truth-NO on a real step's data that only the Groebner step decides. E-371's real-step NO:groebner plants were all profile-NO.
 
 ## Code changed
-
 None in `quivermutation/`. New: `workshop/rounds/149/theorist_rigid.py`, `theorist_si.py`, `theorist_dump.py`, `theorist_aut.py`, `theorist_keller.py` (+ `.out`). No tests run, because no library file was touched.
 
 ## Next
