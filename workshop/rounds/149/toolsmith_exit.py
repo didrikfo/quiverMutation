@@ -45,6 +45,7 @@ def find(name, side, D):
 
 def replay():
     import theorist_jsilt as J
+    sys.path.insert(0, 'workshop/rounds/149'); import toolsmith_si as S
     from quivermutation import mutation
     seen = set()
     for line in open(PATHS):
@@ -60,9 +61,14 @@ def replay():
             ch = J.child_of(X, k); t0 = time.time()
             res = J.test(X, k, ch)
             print('  d%d %-4s SNF %s -> %s  ' % (d, st, e141.snfOf(X)[-3:], e141.snfOf(ch)[-3:]), end='')
-            J.show('', res); print('      (%.0f s)' % (time.time() - t0), flush=True)
+            J.show('', res); f = S.fosse(X, k)
+            print('      own engine (149/toolsmith_si.py): J %d S_i %d dim e_kLe_k %d (%.0f s)' % (f['J'], f['S'], f['eii'], time.time() - t0), flush=True)
+            if d == len(r['path']):   # the exit step: End(T) certificate (149/toolsmith_si.py certify)
+                c = S.certify(X, k, ch)
+                print('      certify(exit step): certified %s (J %d S %d) End^0(T) vs child: %s, vs child^op: %s, nonassoc %d' % (
+                    c['certified'], c['J'], c['S'], c['iso'], c['iso_opp'].split(':')[0], c['nonassoc']), flush=True)
             X = ch
-        B = pathAlgebra.dualPathAlgebra(X) if r['side'] == 'dual' else X
+        B =pathAlgebra.dualPathAlgebra(X) if r['side'] == 'dual' else X
         print('  end node canonicalKey == recorded:', repr(fingerprint.canonicalKey(B)) == r['key'])
 
 if __name__ == '__main__':

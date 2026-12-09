@@ -190,7 +190,7 @@ def lib(f, *a):
 
 def random_cyclic(rnd):
     """random connected quiver on 3-4 vertices containing a 2- or 3-cycle through 0; relations: 1-3 random paths of length
-    2-3 (monomial) or one commutativity pair; kept only if finite-dimensional (stable truncation, N <= 12)."""
+    2-3 (monomial) or one commutativity pair; kept only if finite-dimensional (stable truncation, N <= 8)."""
     n = rnd.randint(3, 4); L = rnd.randint(2, 3)
     cyc = list(range(L)); arrows = [(cyc[j], cyc[(j + 1) % L]) for j in range(L)]
     for v in range(L, n): arrows.append((rnd.randrange(v), v) if rnd.random() < 0.6 else (v, rnd.randrange(v)))
@@ -219,7 +219,7 @@ def cyclic(nr=300, seed=149):
     for t in range(nr):
         A = random_cyclic(rnd)
         if any(len(p) < 2 for r in procedure.relationsFrom(A) for p in r): continue
-        N = loewy_N(A, 4, 12)
+        N = loewy_N(A, 4, 8)
         if N is None: continue
         fd += 1
         oncyc = set(v for c in nx.simple_cycles(nx.DiGraph(A.quiver)) for v in c)
@@ -229,7 +229,7 @@ def cyclic(nr=300, seed=149):
             if dd['hom_direct'] != f['hom'] or (dd['J_ref'], dd['S_ref']) != (f['J'], f['S']): bad += 1
             g = lib(mutation.mutationIsPossibleAtVertex, A, i); ti = lib(mutation.isTiltingAtVertex, A, i)
             tab[('J=0' if f['J'] == 0 else 'J>0', 'S=0' if f['S'] == 0 else 'S>0', 'gate %s' % g, 'isTilting %s' % ti)] += 1
-            if f['J'] == 0 and f['S'] > 0 and g is True and shown < 1:
+            if f['J'] == 0 and f['S'] > 0 and shown < 1:
                 shown += 1
                 print('(ii) example cyclic parent: arrows', sorted(A.quiver.edges(keys=True)), 'relations',
                       [{tuple(e[2] for e in p): str(c) for p, c in r.items()} for r in procedure.relationsFrom(A)],
@@ -278,6 +278,6 @@ def cert():
 if __name__ == '__main__':
     m = sys.argv[1] if len(sys.argv) > 1 else 'all'; t0 = time.time()
     if m in ('si', 'all'): print('controls pass:', controls()); si()
-    if m in ('cyclic', 'all'): cyclic()
+    if m in ('cyclic', 'all'): cyclic(int(sys.argv[2]) if len(sys.argv) > 2 and sys.argv[2].isdigit() else 300)
     if m in ('cert', 'all'): cert()
     print('time %.0f s' % (time.time() - t0))

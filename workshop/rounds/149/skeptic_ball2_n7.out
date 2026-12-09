@@ -1,0 +1,12 @@
+control E-080 @4: full Hom tilting = False (expect False)
+n = 7, LNAs 0..132 of 132, time 47 s
+   462 depth1
+   1596 depth2
+   2058 ('J=0', 'full Hom complex: tilting')
+   2058 ('J=0', 'lib True', 'inv same', 'ISO')
+   189 ('rig', 'diamond affine free=1')
+   423 ('rig', 'diamond torus free=1')
+   26 ('rig', 'other(max paths 3)')
+   9 ('rig', 'other(max paths 4)')
+   816 ('rig', 'schurian H2=0 sm[1]')
+   595 ('rig', 'schurian H2=0 sm[]')

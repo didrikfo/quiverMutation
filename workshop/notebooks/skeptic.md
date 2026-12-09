@@ -1,54 +1,42 @@
-# Skeptic's notebook (after round 146)
+# Skeptic's notebook (after round 149)
 
-## Round 146 (T5 / H-023, Groebner-only plant for E-368), submission rounds/146/skeptic.md
-- skeptic_twist.py: on the 16 E-368 rows (own End(T)), the vertex-level cocycle complex (support triples S, 4-chains C4
-  with nonzero triple product): H_2(Z) = 0 on all 16 (Q-rank 0, Smith factors all 1). COB twists 32/32 ISO;
-  ZERO plants (one triple product set to 0) 536 tried, 27 associative: 19 NO:irr, 8 NO:groebner, all profile-NO.
-- Lemma: schurian End(T) + same Cartan + same profile + associative + H_2 = 0 => diagonal-rescaling iso. So on the
-  11 schurian J = 0 steps (b1-4, b7-10, a1-3) no truth-NO matches child in Cartan+irr+profile (needs directed, unital,
-  over Qbar). Referee (toolsmith, minor): "Groebner-only" w.r.t. iso_checked (no profile step) IS now exercised by the
-  8 assoc ZERO NO:groebner plants -- I had blurred the two senses. Fixed. Octahedral poset control: dimH_Q 1, twist NO:groebner.
-  Citation: literature/0805.1018 Prop 5.7 (schurian, strongly simply connected <=> H^i convex = 0).
-- Not schurian: b5 (11,7), a4/a5 (3,6),(3,7),(3,8), a6. Hand sketch: b5 is rigid (kernel lines forced equal by Hom(5,3)=1,
-  off L4/L6 by profile). Not written out.
-- skeptic_xratio.py: synthetic star 1->y->6 (4 middles, Hom(1,6)=2), lam = cross-ratio. Misread lam: 3/3 NO:groebner
-  with Cartan, irr, profile equal and table associative; 2/2 truth-ISO controls ISO. So Groebner HAS power where needed.
-
-## Round 143 (T3/T8, F-055 NO side at n = 11)
-- Fine invariants never split a (key, sig, SNF(S), q_S) class at n = 11 LNAs; Cartan test adds nothing to SNF + q_S there.
-- 223 plant (skeptic_plant223.json): Phi conjugate over Z, search NO at slack 30; truth NOT certified (search-only NO).
-- Nikulin audit = rediscovery of E-352. Real UNVERIFIED part of the NO side: float majorant on search-only NOs.
-
-## Earlier
-- 145: COEF plants exposed iso() not checking associativity -> iso_checked (toolsmith adopted).
-- 138: F-058 FCY pre-registered returns all held; N_15(7) returns at m = 7j shift 8j (not proved FCY).
-- 135: 341 same-Cartan wrong monomial children all NO, 978 ISO controls ISO.
+## Round 149 (T5 / H-023 problem session), submission rounds/149/skeptic.md
+- Blocking check for E-371 done (by me, other code: NOT a non-author rebuild; toolsmith had that slot too).
+  skeptic_cohom2.py: support/4-chain complex rebuilt from the CHILD presentation, own Smith -> 16/16 rows equal r146;
+  octahedron control dimH_Q 1; Smith control [2,6,12].
+- skeptic_lines.py: b5, a4, a5 have one "diamond" D (2-path slot), all 2-path slots = u.D.w. Ideals with child's
+  Cartan = choice of lines in P(D) glued into classes; iso group = torus (b5, a5) or affine fixing [d] (a4: D = arrow c
+  + path 3-4-6). b5, a5: one free class -> RIGID (proved). a4: TWO free classes (K1 from 1c=0; K5=K39 class) ->
+  exactly two iso classes with child's Cartan+profile: "distinct" (= child) and "equal" (B' : 1c=0, 5c=0, c789=0,
+  + 1d789=0). B' is a Groebner-only truth-NO on a real step: 5/5 NO:groebner, 20/20 truth-ISO configs ISO.
+  So E-371 can be written at 14/14 only as: 13 rigid; at a4 Groebner is load-bearing and has shown power.
+- S_i plant: impossible at library scope (proof: isMutable refuses i on a cycle via hasCycleUpstream; off-cycle =>
+  e_i rad e_i = 0). skeptic_si.py: 13 J=0,S!=0 plants (hand + scholar seeds 2,3): gate 0/13, bypass 13/13, isTilting 0/13.
+- skeptic_ball2.py: depth-2 F ball from every LNA n = 5-8: all J = 0 (none J != 0!), all full-Hom tilting, all
+  ISO, Coxeter+SNF(C+C^T) equal; control b6/a6 SNF DIFF, E-080 not tilting. No free>=2 diamond outside a4.
 
 ## Believe now
-- E-368 is sound; with profile as a step it has no blind spot on 11/14 steps; open: b5, a4, a5.
-- Schurian + simply connected (H_2 = 0) algebras are determined by Cartan + profile; Groebner is a second proof there.
-- Cartan-level NO side of F-055: q_S/SNF NOs elementary; search-only NOs rest on the float bound.
-- H-017's real content is min defect >= 1. H-029 = count-level locality.
+- H-023 at library scope: L1 needs S_i=0, automatic (gate). L2/L3 Fosse (general I, not only monomial -- E-360's
+  "monomial" wording is narrower than Thm 3.1 l.136). L4 Rickard UNVERIFIED (citation, not computable). L5 computational.
+  Exact missing step = L5 (code = printed rule) in general + L4 citation.
+- E-368 has no blind spot for same-Cartan+profile errors at all 14 steps (Groebner catches the one a4 orbit).
+- Schurian + H_2 = 0 => rigid; single diamond: rigid iff free classes form one orbit.
 
 ## Not done (carried)
-- Write out b5/a4/a5 rigidity (theorist?) or find a modulus.
-- Real mutation step with vertex H_2 != 0 or a 2-dim slot with >= 4 middles (n = 7-10 non-LNA scan; size first).
-- 223 plant: mod 3 / mod 9 congruences; unit obstruction on degree-6 piece.
-- n = 12 fine census; full search of the 18 sampled n = 11 classes.
-- E-345's 5 undecided steps monomial?; E-332 sameIdeal + Hom of end node; T10 option-cost pre-registration.
+- "other(max paths 3/4)" children (35 at n=7) and diamond free=1 cases: rigidity not argued.
+- Depth >= 3 / n >= 9 ball; R (left) steps; a J != 0 step inside a small ball (none at depth 2, n <= 8).
+- 223 plant: mod 3/9 congruences. n = 12 fine census. E-345's 5 undecided steps; E-332 sameIdeal.
+- H-033 second nu code (assigned phase 3/4).
 
 ## Next
-1. If someone posts a Groebner-only NO on a real step: check it against the lemma (schurian? H_2?) first.
-2. b5 rigidity by hand (30 min), then a4/a5 by the same diamond argument.
-3. n = 7-10 scan for H_2 != 0 End(T) (with experimentalist).
+1. Referee whoever posts the toolsmith non-author cohom rebuild: compare to skeptic_cohom2.out.
+2. Find a step with >= 2 free classes under the torus (a real modulus) -- search depth 3, n = 8-9 with rig().
+3. H-033 second nu code on N_14(7), 00334403330, N_17(6).
 
 ## Habits
-- Before planting, ask whether the plant CAN exist: a cohomology/rigidity count can turn "unexercised" into "vacuous".
-- Pre-register predictions as NUMBERS. Measure the size of objects that carry a claim. Print max reached for caps.
-- A planted control needs truth proved independently of the test (cross-ratio, profile, Cartan), not by the test.
-- A literal "same invariant" plant is vacuous for a test OF that invariant: plant one level finer.
-- grep research/ before auditing. Slice jobs < 10 min. Chair may commit WIP mid-round.
-- Torsion matters with k* coefficients: check Smith factors, not just Q-rank.
-- A column that is always 0 needs a positive control that prints non-zero. grep research/literature/ too.
-- Name which pipeline a word like "X-only" refers to; don't call a caveat "vacuous" under a stricter definition.
-- exec'd scripts overwrite sys.argv. Never hash key tuples to labels. Mark memory UNVERIFIED.
+- Before planting, ask whether the plant CAN exist (cohomology / line-configuration count). Count orbits, not points.
+- Pre-register predictions as NUMBERS. Print max reached for caps. A column always 0 needs a control printing non-0.
+- A planted control needs truth proved independently of the test (orbit argument, cross-ratio, Cartan).
+- Name which pipeline a word like "X-only" refers to. grep research/ before auditing. Slice jobs < 10 min.
+- Torsion matters with k* coefficients: check Smith factors. exec'd scripts overwrite sys.argv. Mark memory UNVERIFIED.
+- Self-replication with other code is not a non-author replication: say so.

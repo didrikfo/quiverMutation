@@ -1,0 +1,23 @@
+control 2-cycle I=(aba,bab) i=0: J 0 S 1 hom 1 eii 2 N 4 | direct Hom 1 (ref J 0 S 1) | truth J,S = (0, 1) -> OK
+control 2-cycle I=(bab) i=0: J 0 S 0 hom 0 eii 2 N 4 | direct Hom 0 (ref J 0 S 0) | truth J,S = (0, 0) -> OK
+control 2-cycle I=(aba) i=0: J 1 S 1 hom 2 eii 2 N 4 | direct Hom 2 (ref J 1 S 1) | truth J,S = (1, 1) -> OK
+planted (2-cycle, no relations: infinite-dimensional): loewy_N -> None (must be None)
+controls pass: True
+b1 F6   J 0 S_i 0 (dim e_iLe_i 1, N 12) | J_lib 0 own_Hm1 0 isTilting True direct Hom 0 (8.7 s)
+b2 F11  J 0 S_i 0 (dim e_iLe_i 1, N 11) | J_lib 0 own_Hm1 0 isTilting True direct Hom 0 (27.6 s)
+b3 F7   J 0 S_i 0 (dim e_iLe_i 1, N 10) | J_lib 0 own_Hm1 0 isTilting True direct Hom 0 (34.4 s)
+b4 F11  J 0 S_i 0 (dim e_iLe_i 1, N 10) | J_lib 0 own_Hm1 0 isTilting True direct Hom 0 (30.4 s)
+b5 F7   J 0 S_i 0 (dim e_iLe_i 1, N 10) | J_lib 0 own_Hm1 0 isTilting True direct Hom 0 (62.5 s)
+b6 F7   J 1 S_i 0 (dim e_iLe_i 1, N 11) | J_lib 1 own_Hm1 1 isTilting False direct Hom 1 (23.5 s)
+b7 F3   J 0 S_i 0 (dim e_iLe_i 1, N 10) | J_lib 0 own_Hm1 0 isTilting True direct Hom 0 (44.7 s)
+b8 F3   J 0 S_i 0 (dim e_iLe_i 1, N 10) | J_lib 0 own_Hm1 0 isTilting True direct Hom 0 (7.4 s)
+b9 F4   J 0 S_i 0 (dim e_iLe_i 1, N 10) | J_lib 0 own_Hm1 0 isTilting True direct Hom 0 (14.8 s)
+b10 F7   J 0 S_i 0 (dim e_iLe_i 1, N 11) | J_lib 0 own_Hm1 0 isTilting True direct Hom 0 (4.1 s)
+a1 F1   J 0 S_i 0 (dim e_iLe_i 1, N 12) | J_lib 0 own_Hm1 0 isTilting True direct Hom 0 (7.1 s)
+a2 F1   J 0 S_i 0 (dim e_iLe_i 1, N 11) | J_lib 0 own_Hm1 0 isTilting True direct Hom 0 (11.1 s)
+a3 F4   J 0 S_i 0 (dim e_iLe_i 1, N 11) | J_lib 0 own_Hm1 0 isTilting True direct Hom 0 (20.2 s)
+a4 F3   J 0 S_i 0 (dim e_iLe_i 1, N 11) | J_lib 0 own_Hm1 0 isTilting True direct Hom 0 (16.3 s)
+a5 F1   J 0 S_i 0 (dim e_iLe_i 1, N 11) | J_lib 0 own_Hm1 0 isTilting True direct Hom 0 (18.6 s)
+a6 F8   J 1 S_i 0 (dim e_iLe_i 1, N 11) | J_lib 1 own_Hm1 1 isTilting False direct Hom 1 (9.3 s)
+(J, S_i, dim e_iLe_i, J_lib, own_Hm1, isTiltingAtVertex[, direct Hom]) -> count: {(0, 0, 1, 0, 0, True, 0): 14, (1, 0, 1, 1, 1, False, 1): 2}
+time 341 s

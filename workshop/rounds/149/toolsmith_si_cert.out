@@ -1,0 +1,18 @@
+b1 F6   certified True iso ISO opp NO nonassoc 0
+b2 F11  certified True iso ISO opp NO nonassoc 0
+b3 F7   certified True iso ISO opp NO nonassoc 0
+b4 F11  certified True iso ISO opp NO nonassoc 0
+b5 F7   certified True iso ISO opp NO nonassoc 0
+b6 F7   certified False iso ISO opp NO nonassoc 0
+b7 F3   certified True iso ISO opp NO nonassoc 0
+b8 F3   certified True iso ISO opp NO nonassoc 0
+b9 F4   certified True iso ISO opp NO nonassoc 0
+b10 F7   certified True iso ISO opp NO nonassoc 0
+a1 F1   certified True iso ISO opp NO nonassoc 0
+a2 F1   certified True iso ISO opp NO nonassoc 0
+a3 F4   certified True iso ISO opp NO nonassoc 0
+a4 F3   certified True iso ISO opp NO nonassoc 0
+a5 F1   certified True iso ISO opp NO nonassoc 0
+a6 F8   certified False iso ISO opp NO nonassoc 0
+(kind, certified, iso) -> count: {('cert', True, 'ISO'): 14, ('cert', False, 'ISO'): 2, ('SWAP', False, 'NO'): 16}
+time 1 s
