@@ -62,7 +62,7 @@ So T is tilting <=> J = 0, given G1 (agrees with Ladkani 2.3(c) as the library c
 
 **Step 5.** Theorem numbering in Fosse: `\newtheorem{theorem}{Theorem}[section]`, with lemma and observation sharing the counter. l. 136 is the first theorem in Section 3, so 3.1. l. 391 follows Lemma 4.1 and Observation 4.2, so it is Theorem 4.3. Both match E-360 and E-369.
 
-**Step 6.** Keller math/0601185v5 (e-print fetched to the scratchpad, not added to `research/literature/`), l. 1047, `\label{thm:Rickard}`. It is the 12th theorem-counter environment in Section 3, so **Thm 3.12**. Statement: for dg categories A, B with homology in degree 0, D(A) ≃ D(B) iff D(B) has a tilting subcategory T (compact generators, no self-extensions) with H^0(A) ≃ T.
+**Step 6.** Keller math/0601185v5 (not saved in the repo; fetch-and-count in Reproduction, `theorist_keller.out`), l. 1047, `\label{thm:Rickard}`. It is the 12th environment on the shared theorem counter after `\section{The derived category of a dg category}` (l. 490, Section 3), so **Thm 3.12**. Statement: for dg categories A, B with homology in degree 0, D(A) ≃ D(B) iff D(B) has a tilting subcategory T (compact generators, no self-extensions) with H^0(A) ≃ T.
 
 Apply it with T = {T} (Step 3) and A = End(T). Keller's D is of right modules (l. 498-506), so D(Mod-End(T)) ≃ D(Mod-Lambda).
 
@@ -96,9 +96,11 @@ Nothing proves it in general. It is a code-correctness statement, and a proof wo
 - Write m = [1:μ] and l1 = [1:ν]. The label-preserving automorphisms of kQ_c are the torus together with β -> bβ + tγδ. They act on (μ, ν) by the same affine map μ -> (gμ + t)/b, which is 2-transitive on A^1.
 - So there are two orbits: μ ≠ ν (the truth, μ = 1, ν = 0) and μ = ν. The case μ = ν is realised by adding αγδw, so that C(1,9) = 0.
 
-Iso invariant: whether ker(Hom(1,3)·-) = ker(-·Hom(6,9)) inside Hom(3,6). A label-preserving iso scales the 1-dim spaces Hom(1,3) and Hom(6,9), so it preserves both kernels. The truth has <β> ≠ <β + γδ>; the second orbit has them equal.
+Iso invariant: whether ker(Hom(1,3)·-) = ker(-·Hom(6,9)) inside Hom(3,6). A label-preserving iso scales the 1-dim spaces Hom(1,3) and Hom(6,9), so it preserves both kernels. Q_c at a4 has no nontrivial automorphism (`theorist_aut.out`), so up to an inner automorphism every algebra isomorphism is label-preserving, and the invariant applies to all of them. The truth has <β> ≠ <β + γδ>; the second orbit has them equal.
 
-**Weakest step:** "every other profile entry is automatic" (a4) and "no other two-path slot" (all three). Both are read off `theorist_dump.out` by hand. The machine run below confirms them on the sampled values only.
+**Orbit completeness.** Cartan, irr, profile and the iso verdict are invariant under automorphisms of kQ_c. So, given the classification, one value per orbit is a complete check. The table covers every orbit; same-orbit extras test the orbit computation only. "No other two-path slot" matches the referee's independent parallel-path census.
+
+**Weakest step:** the hand classification of the orbits (the action of the automorphism group on the lines).
 
 | row | values | Cartan | profile | verdict |
 |---|---|---|---|---|
@@ -119,6 +121,9 @@ The true own-engine End(T) is associative at all three rows, with Cartan and pro
 timeout 10m .venv/bin/python -W ignore workshop/rounds/149/theorist_rigid.py    # 2.3 s -> theorist_rigid.out
 timeout 10m .venv/bin/python -W ignore workshop/rounds/149/theorist_si.py       # 1.3 s -> theorist_si.out
 timeout 10m .venv/bin/python -W ignore workshop/rounds/149/theorist_dump.py     # 1.4 s -> theorist_dump.out
+timeout 10m .venv/bin/python -W ignore workshop/rounds/149/theorist_aut.py      # <1 s -> theorist_aut.out
+mkdir -p /tmp/keller && curl -sSL https://arxiv.org/e-print/math/0601185v5 | gunzip > /tmp/keller/k.tex
+timeout 10m .venv/bin/python -I workshop/rounds/149/theorist_keller.py /tmp/keller/k.tex   # -> theorist_keller.out
 ```
 
 ## Prior record
@@ -130,7 +135,7 @@ timeout 10m .venv/bin/python -W ignore workshop/rounds/149/theorist_dump.py     
 
 ## Code changed
 
-None in `quivermutation/`. New: `workshop/rounds/149/theorist_rigid.py`, `theorist_si.py`, `theorist_dump.py` (+ `.out`). No tests run, because no library file was touched.
+None in `quivermutation/`. New: `workshop/rounds/149/theorist_rigid.py`, `theorist_si.py`, `theorist_dump.py`, `theorist_aut.py`, `theorist_keller.py` (+ `.out`). No tests run, because no library file was touched.
 
 ## Next
 
