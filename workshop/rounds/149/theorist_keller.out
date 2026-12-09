@@ -1,0 +1,4 @@
+sha256 3cfffa81adc14922092c44b7bd5c4334484395551470652e4821618d9fdb884b
+shared counter envs: ['conjecture', 'corollary', 'definition', 'lemma', 'proposition', 'remark', 'theorem']
+thm:Rickard at l. 1047; section 3 starts l. 490: \section{The derived category of a dg category}
+counter envs in section 3 up to here: 12 -> Thm 3.12
