@@ -1,0 +1,30 @@
+=== a4 F3  diamond (3, 6)  D=[[(3, 4), (4, 6)], [(3, 6)]]  middles [4]  group: affine fixing the length-2 path
+own Cartan == End(T) Cartan: True | own profile == End(T) profile: True
+2-path slots: 24; dim W: {1: 10, 2: 11, 0: 3}
+  line class {'slots': [(1, 6), (1, 7), (1, 8)], 'point': ['0', '1'], 'marked': []}
+  line class {'slots': [(3, 9), (3, 10), (5, 6), (5, 7), (5, 8), (5, 9), (5, 10)], 'point': ['1', '1'], 'marked': []}
+  free classes: 2
+  config ((2,), (False, False))  free points [('0', '1'), ('0', '1')]  same Cartan+profile  truth NO  iso(Eo, B) = NO:groebner
+  config ((1, 1), (False, False))  free points [('0', '1'), ('1', '1')]  same Cartan+profile  truth ISO  iso(Eo, B) = ISO
+  same-Cartan+profile configurations tested: 25 (first of each type printed)
+=== a5 F1  diamond (3, 6)  D=[[(3, 1), (1, 6)], [(3, 4), (4, 6)]]  middles [1, 4]  group: torus
+own Cartan == End(T) Cartan: True | own profile == End(T) profile: True
+2-path slots: 18; dim W: {2: 8, 0: 3, 1: 7}
+  line class {'slots': [(3, 9), (3, 10), (5, 6), (5, 7), (5, 8), (5, 9), (5, 10)], 'point': ['1', '1'], 'marked': []}
+  free classes: 1
+  config ((1,), (False,))  free points [('1', '1')]  same Cartan+profile  truth ISO  iso(Eo, B) = ISO
+  same-Cartan+profile configurations tested: 4 (first of each type printed)
+=== b5 F7  diamond (11, 7)  D=[[(11, 4), (4, 7)], [(11, 6), (6, 7)]]  middles [4, 6]  group: torus
+own Cartan == End(T) Cartan: True | own profile == End(T) profile: True
+2-path slots: 20; dim W: {2: 14, 1: 5, 0: 1}
+  line class {'slots': [(5, 2), (5, 3), (5, 7), (11, 2), (11, 3)], 'point': ['1', '1'], 'marked': []}
+  free classes: 1
+  config ((1,), (False,))  free points [('1', '1')]  same Cartan+profile  truth ISO  iso(Eo, B) = ISO
+  same-Cartan+profile configurations tested: 4 (first of each type printed)
+('a4', 'profile differs') 11
+('a4', 'truth ISO', 'ISO') 20
+('a4', 'truth NO', 'NO:groebner') 5
+('a5', 'profile differs') 2
+('a5', 'truth ISO', 'ISO') 4
+('b5', 'profile differs') 2
+('b5', 'truth ISO', 'ISO') 4

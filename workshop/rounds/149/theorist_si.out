@@ -1,0 +1,18 @@
+cyclic control (J = 0, S_0 = <ab>): gate False | gate with allowCycleAbove=True True
+b1 F6 gate True  vertex on a cycle False
+b2 F11 gate True  vertex on a cycle False
+b3 F7 gate True  vertex on a cycle False
+b4 F11 gate True  vertex on a cycle False
+b5 F7 gate True  vertex on a cycle False
+b6 F7 gate True  vertex on a cycle False
+b7 F3 gate True  vertex on a cycle False
+b8 F3 gate True  vertex on a cycle False
+b9 F4 gate True  vertex on a cycle False
+b10 F7 gate True  vertex on a cycle False
+a1 F1 gate True  vertex on a cycle False
+a2 F1 gate True  vertex on a cycle False
+a3 F4 gate True  vertex on a cycle False
+a4 F3 gate True  vertex on a cycle False
+a5 F1 gate True  vertex on a cycle False
+a6 F8 gate True  vertex on a cycle False
+rows with gate False or vertex on a cycle: 0

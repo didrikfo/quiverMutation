@@ -1,0 +1,27 @@
+=== b5 F7 k=7  End(T) own: assoc-fail 0, Cartan(End T) = child True, profile(End T) = child True
+  truth lam=1                      Cartan True  profile True  verdict ISO            (0.0 s)
+  lam=2                            Cartan True  profile True  verdict ISO            (0.0 s)
+  lam=-3                           Cartan True  profile True  verdict ISO            (0.0 s)
+  lam=1/2                          Cartan True  profile True  verdict ISO            (0.0 s)
+  degenerate lam=0                 Cartan True  profile False verdict NO:groebner    (0.0 s)
+  degenerate lam=inf               Cartan True  profile False verdict NO:groebner    (0.0 s)
+  mismatch 1|2                     Cartan False profile False verdict NO:cartan      (0.0 s)
+=== a4 F3 k=3  End(T) own: assoc-fail 0, Cartan(End T) = child True, profile(End T) = child True
+  truth mu=1 nu=0                  Cartan True  profile True  verdict ISO            (0.1 s)
+  mu=2 nu=0                        Cartan True  profile True  verdict ISO            (0.0 s)
+  mu=1 nu=5                        Cartan True  profile True  verdict ISO            (0.0 s)
+  mu=-1 nu=3                       Cartan True  profile True  verdict ISO            (0.0 s)
+  mu=0 nu=1                        Cartan True  profile True  verdict ISO            (0.0 s)
+  COINCIDENT mu=nu=1               Cartan True  profile True  verdict NO:groebner    (0.0 s)
+  COINCIDENT mu=nu=0 (monomial)    Cartan True  profile True  verdict NO:groebner    (0.0 s)
+  COINCIDENT mu=nu=3               Cartan True  profile True  verdict NO:groebner    (0.0 s)
+  degenerate mu=inf                Cartan True  profile False verdict NO:groebner    (0.0 s)
+  degenerate nu=inf                Cartan True  profile False verdict NO:groebner    (0.0 s)
+=== a5 F1 k=1  End(T) own: assoc-fail 0, Cartan(End T) = child True, profile(End T) = child True
+  truth lam=1                      Cartan True  profile True  verdict ISO            (0.0 s)
+  lam=2                            Cartan True  profile True  verdict ISO            (0.0 s)
+  lam=-1/3                         Cartan True  profile True  verdict ISO            (0.0 s)
+  degenerate lam=0                 Cartan True  profile False verdict NO:groebner    (0.0 s)
+  degenerate lam=inf               Cartan True  profile False verdict NO:groebner    (0.0 s)
+  mismatch 1|2                     Cartan False profile False verdict NO:cartan      (0.0 s)
+time 1 s
