@@ -1,1 +1,7 @@
 (i) E-357 walk nodes: 107 gate-admitted steps, 0 cyclic legal children
+(ii) 50 random draws, 29 finite-dimensional cyclic parents; own engine vs direct Hom mismatches: 0
+    (J, S_i, gate, isTiltingAtVertex) at on-cycle vertices -> count:
+       45 ('J=0', 'S=0', 'gate False', 'isTilting False')
+       9 ('J>0', 'S=0', 'gate False', 'isTilting False')
+       22 ('J>0', 'S>0', 'gate False', 'isTilting False')
+time 406 s

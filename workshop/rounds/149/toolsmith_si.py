@@ -12,7 +12,9 @@ small enough (cyclic parent, controls), and J is compared with round 129's J_lib
 acyclic parents.
 
   si       S_i, J, Hom at the 14 J = 0 steps of E-357 (walks b, a of 143/toolsmith_endt357.py) + controls
-  cyclic   one cyclic parent reached by the library from those walks: every vertex with an out-arrow
+  cyclic [NR]  (i) cyclic children on the E-357 walk nodes (none), (ii) NR random finite-dimensional cyclic parents (3-4
+               vertices, seed 149): J, S_i, direct Hom, library gate and isTiltingAtVertex at every on-cycle vertex
+               (50 draws ~7 min)
   cert     End(T) certificate callable `certify(A, k)` on the 14 steps (and its planted-error control)
 usage: timeout 10m .venv/bin/python -W ignore workshop/rounds/149/toolsmith_si.py si|cyclic|cert|all
 """
@@ -153,8 +155,9 @@ def controls():
         A = two(rels); f = fosse(A, 0); d = hom_direct(A, 0, f['N'])
         ok = (f['J'], f['S']) == truth and f['hom'] == d['hom_direct'] and (f['J'], f['S']) == (d['J_ref'], d['S_ref'])
         print('control 2-cycle I=(%s) i=0: J %d S %d hom %d eii %d N %d | direct Hom %d (ref J %d S %d) | truth J,S = %s -> %s'
+              ' | library gate %s isTiltingAtVertex %s'
               % (','.join(rels), f['J'], f['S'], f['hom'], f['eii'], f['N'], d['hom_direct'], d['J_ref'], d['S_ref'], truth,
-                 'OK' if ok else 'FAIL'))
+                 'OK' if ok else 'FAIL', lib(mutation.mutationIsPossibleAtVertex, A, 0), lib(mutation.isTiltingAtVertex, A, 0)))
         out.append(ok)
     print('planted (2-cycle, no relations: infinite-dimensional): loewy_N ->', loewy_N(two([]), 4, 12), '(must be None)')
     return all(out)
