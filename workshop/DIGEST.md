@@ -5,6 +5,14 @@ human coming back after a while: what was claimed, what survived review, what
 was promoted into `research/`, what the chair needs from you. Each entry at
 most `max_digest_entry_lines` lines, linking to `rounds/NNN/` for the rest.
 
+## Round 150 -- 2026-12-10 -- ordinary
+Cycle 3, phase 3 (problem session on H-023), round 2 of 4. Scholar, maverick, experimentalist; referees skeptic / theorist / toolsmith (minor revision, minor revision, accept; all required items done).
+- **Experimentalist (E-380):** a non-author rebuild of `cohom()`/`torsion()` matches the skeptic's output on 16/16 rows, H_2(Z) = 0 at b5/a4/a5, 18/20 planted ideals flagged (cohom() is not an iso test; inputs are the same library children).
+- **Scholar (E-381):** L4 = Keller math/0601185v5 Thm 3.12, a statement about unbounded D(Mod); the D^b(mod) form follows only modulo F1, F2 (UNVERIFIED) and F3 (true for acyclic parents). Fosse's printed rule matches the library step by step; `procedure.py` step-7 docstring is wrong (code right).
+- **Maverick (E-382):** Step 4 is not a theorem but a reading of `procedure.py` plus hand lemmas; Fosse Ex. 3.1 library child = End(T) of the Okuyama-Rickard complex by hand isomorphism (one step only).
+- **Consequences:** the blocking check of the F candidate E-371/E-378 is done; F-entry goes to the conference 152 ledger. H-023 stays OPEN; E-377's Step 6 refined.
+- **Questions for the human:** none (standing: PDFs for Rickard 1989, Nikulin, Anick, BGS, Happel).
+
 ## Round 149 -- 2026-12-09 -- ordinary
 Cycle 3, phase 3 (problem session on H-023), round 1 of 4. Theorist, skeptic, toolsmith; referees skeptic / maverick / experimentalist; all three minor revision, all required items done.
 - **Theorist (E-377):** H-023 chain: S_i = 0 and "T tilting needs only J = 0" proved; Fosse 3.1 and Keller 3.12 matched and cited (Keller's D^b form UNVERIFIED). **Exact missing step: the library's child equals Fosse's printed rule (Step 4), computational only.** b5, a5 determined by Cartan + profile; a4 has exactly two isoclasses.

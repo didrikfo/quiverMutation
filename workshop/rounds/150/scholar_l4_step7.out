@@ -1,0 +1,4 @@
+Fosse Sect.3 example, i = 3, printed step-7 relation h.rbar = 0 (3*,6,7)
+   gate True | truth child: ZERO (as printed) | planted no-tail step 7: NONZERO (NO, plant caught)
+Fosse Sect.6 A_{6,3}, i = 1, printed step-7 relation 1* -> 4 -> 5 = 0
+   gate True | truth child: ZERO (as printed) | planted no-tail step 7: NONZERO (NO, plant caught)

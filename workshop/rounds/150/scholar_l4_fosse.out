@@ -1,0 +1,9 @@
+Fosse l.136 contains '\\label{theorem:mainResult}': YES
+Fosse l.137 contains 'We assume that $\\Hom_\\Lambda(P_i^*[1], \\Lambda)=0$ for all $i\\neq 0$': YES
+Fosse l.152 contains 'A minimal relation $r\\colon i\\dashrightarrow k$ is replaced by an arrow': YES
+Fosse l.165 contains 'collection of (linear combinations of) paths $t(r)\\rightarrow l$': YES
+Fosse l.132 contains 'For each nonzero path ending in vertex $i$, there must be at least one arrow out of $i$': YES
+Fosse l.873 contains 'by step 4 the relation $1\\dashrightarrow 4$ becomes an arrow': YES
+Fosse l.873 contains 'by step 7 we get a relation $1^*\\dashrightarrow 5$': YES
+Fosse l.758 contains 'minimal relations in $Q$ starting in $i$': YES
+procedure.py docstring contains 'The paper states the case where every `s_P` is trivial': YES

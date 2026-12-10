@@ -1,0 +1,28 @@
+claim l.1047 = 3.12 (thm:Rickard): source has theorem 3.12 -> MATCH
+claim l.799 = 3.7 (compact iff per): source has corollary 3.7 -> MATCH
+claim l.739 = 3.4 (characterization of compact objects): source has theorem 3.4 -> MATCH
+claim l.1047 = 3.11 (PLANTED wrong number): source has theorem 3.12 -> NO MATCH
+Section 3 = l. 490-1200
+  Section 3 occurrences of \\cd\^b          0
+  Section 3 occurrences of \\cd\(\\ca\)     31
+  Section 3 occurrences of \\per            4
+  Section 3 occurrences of proj\b           0
+  Section 3 occurrences of projective       7
+  Section 3 occurrences of \\mod\b          0
+  Section 3 occurrences of \\Mod\b          7
+  Section 3 occurrences of K\^b             0
+  Section 3 occurrences of finite\s+global  1
+  Section 3 occurrences of right\s+dg       2
+  whole paper: 'proj' 0, '\cd^b' 8, 'K^b' 0
+  whole paper finite\s+global                            4 at l. [907, 1779, 1873, 2016]
+  whole paper global\s+dimension                         4 at l. [908, 1780, 1873, 2016]
+  whole paper bounded\s+derived                          6 at l. [223, 885, 889, 906, 964, 1136]
+  whole paper bounded\s+complexes\s+of\s+projective      1 at l. [1332]
+  whole paper homotopy\s+category\s+of\s+bounded         0 at l. []
+  whole paper finite[- \t\n]+dimensional                 16 at l. [213, 907, 1069, 1777, 1779, 1804, 1828, 1842, 1872, 2016, 2185, 2387, 2484, 2519, 2524, 2953]
+  whole paper noetherian                                 0 at l. []
+  whole paper coherent                                   10 at l. [216, 871, 879, 885, 890, 895, 912, 1539, 2336, 2671]
+PDF 'Theorem 3.12 (Rickard'                                                FOUND
+PDF 'Corollary 3.7. An object of D(A) is compact iff it lies in per(A)'    FOUND
+PDF 'Theorem 3.4 (Characterization of compact objects'                     FOUND
+PDF 'Theorem 3.11 (Rickard'                                                MISSING

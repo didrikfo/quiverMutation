@@ -1,0 +1,11 @@
+gate at 3: True
+J paths: []
+child arrows: [(1, 2), (2, 4), (2, 5), (3, 6), (4, 3), (5, 3), (6, 7)]
+  relation: {((1, 2), (2, 4)): 1}
+  relation: {((1, 2), (2, 5)): 1}
+  relation: {((3, 6), (6, 7)): 1}
+  relation: {((2, 4), (4, 3)): 1, ((2, 5), (5, 3)): 1}
+library child vs hand End(T):      MATCH 
+P1 step-7 relation dropped:        NO [(2, 7, 1, 0), (4, 7, 1, 0), (5, 7, 1, 0), (3, 7, 1, 0)]
+P2 Fosse printed (signs as printed): MATCH 
+P2 arrows: [(1, 2), (2, 4), (2, 5), (3, 6), (4, 3), (5, 3), (6, 7)] relations: 4

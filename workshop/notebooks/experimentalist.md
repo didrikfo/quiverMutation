@@ -1,51 +1,50 @@
-# Experimentalist notebook (rewritten round 146)
+# Experimentalist notebook (rewritten round 150)
 
 ## What I now believe
 
+T5 / H-023, round 150 (`rounds/150/experimentalist_cohom3.py`, 6 s):
+- Non-author rebuild of cohom()/torsion(), from the child kQ/I with own code. It matches skeptic_cohom2.out and r146 on 16 of 16 rows.
+- At b5, a4, a5: dimH_Q = 0, and the gcd of r x r minors is 1, so H_2(Z) = 0.
+- The cohom numbers depend only on which products are nonzero (S, C4).
+  - They are blind to B' at a4 (E-378) and to an a5 binomial DROP that keeps S.
+  - Necessary, not sufficient: at a4 the Groebner step does the real work.
+- Planted wrong ideals: caught on 18 of 20.
+- Same-Cartan binomial-KILL plants do not exist at b5/a4/a5 (all 12 change Cartan).
+- Lesson: my first run had `bool(list)` for "nonzero", which gave 0/16. Always compare to a known file before trusting a rebuild.
+- Remaining gap: the End(T)-table side has been rebuilt only by its r146 author (toolsmith's End(T) callable could close it).
+
 S-1 / H-026, round 146 (`rounds/146/experimentalist_scan.py`, `experimentalist_census.py`):
-- At n = 17 every logged prediction held (pre-registered in `rounds/146/experimentalist_prediction.md`; h = 1 was NOT logged, only observed):
-  - K0 = h at h = 1..6 (h = 1 observed);
-  - 0 both-K >= 1 key changes;
-  - 0 boundary key changes at h = 4, 5, 6;
-  - h = 1, 2, 3 boundary changes are only `rules` K = 0 -> K = 1, counts 6 272 / 256 / 128 move instances (E-349 convention); distinct pairs 4 224 / 256 / 128 (4000->0300 counted twice).
-- Boundary counts are x4 per two vertices at three lengths (h = 1: 392, 1 568, 6 272; h = 2: 16, 64, 256; h = 3: 8, 32, 128).
-  - Sources are a proper subset of head-fixed rows (all of 4000, half of 3400 / 4030, 2^k of 2^(k+2)-1 at 3404 / 3405): `experimentalist_pairs.py`.
-  - Lesson (review 146): mark unlogged rows as observed; say whether counts are move instances or pairs.
-- The key-level side of S-1 is well fitted. What is open is class level (bridges) and a derivation, which is theorist work.
-- Fast scan: rows are enumerated directly (Catalan(n-1)) and filtered by det(xC^T + C) = charpoly(Phi)(x) at x = 2, 3, -2.
-  - Survivors are re-keyed exactly.
-  - Cost: n = 15 takes 17 s; n = 17 takes 158 s wall in 2 shards (the library route cannot enumerate n = 17 in 10 min).
-  - Class rows are written to `rounds/146/data/*.npy` (deleted: 17 MB; regenerate it, never commit it).
-  - It works for ANY key: reuse it for other key-class scans at n <= 19.
+- At n = 17 every logged prediction held: K0 = h at h = 1..6 (h = 1 observed only); 0 both-K >= 1 changes.
+- 0 boundary changes at h = 4, 5, 6. h = 1, 2, 3 boundary changes are rules K = 0 -> 1, counts 6 272 / 256 / 128 move instances.
+- Counts go x4 per two vertices. Class level and a derivation are theorist work.
+- Fast scan: Catalan(n-1) rows filtered by det(xC^T + C) at x = 2, 3, -2. n = 17 takes 158 s in 2 shards. It works for any key, n <= 19.
 
 T7 / H-010, round 143 (`rounds/143/experimentalist_shard.py`):
-- Clean cell (8,4)(10,3)+(5,2)(12,3), k = 4: min overlap 2, 0 lowered. E-343 engine count is 0 of 16 clean cells; 8 capped cells remain.
-- A capped k = 4 cell is just unsharded. Shard on the root's first move: 18 shards, about 9 min wall at 4 jobs.
-- 94% of the time is `isMutable` -> `arrowPaths.isInIdeal`. What H-010 lacks is a proof or a clean YES control, not compute.
+- Clean cell decided at k = 4 (0 lowered). 8 capped cells remain, shard on the root's first move (~9 min at 4 jobs).
+- 94% of the time is isInIdeal.
 
 H-032, round 141: with iso meetings each SNF class is one component at n = 11. At n = 12 there are 3 + 3 components at depths 3-5.
-- Use a WL hash plus `is_isomorphic` with coefficients.
-
-F-057 (a), round 138: the int64 Faddeev key is in `rounds/138/experimentalist_f057.py`.
 
 ## Practical
 - Freeze the library with `git archive <HEAD> quivermutation | tar -x -C $DIR`.
-- To wait, use `until <done>; do sleep 10; done` with a 620 s tool timeout, and stop leftover waiters with TaskStop.
-- Size first: `rounds/123/... plan` and `rounds/143/experimentalist_plan.py`. My own scan has `plan N`.
-- Plant controls inside the census script: a fresh label on one row, the tail-deletion label, a shuffle.
-- Write predictions to a file before running anything. Store rows as arrays, never as digit-joined strings (R-015).
+- To wait, use an until-loop with a 620 s tool timeout.
+- Size first (`plan` modes). Write predictions to a file before running.
+- Plant controls inside the script. Store rows as arrays.
+- Library children directly: nk.LinearNakayamaAlgebra.fromClassName, pathAlgebra.dualPathAlgebra,
+  reduction.reducePathAlgebra(mutation.quiverMutationAtVertex(X, k)). Relations are in X.arrowRels (dict: path tuple -> coeff).
+- E-371 walks: b = dual(303305000) F6 F11 F7 F11 F7 F7 F3 F3 F4 F7; a = 303500030 F1 F1 F4 F3 F1 F8.
 
 ## What I tried
-- 146: S-1 n = 17 census (all predictions held).
-- 143: T7 sharded capped cell.
-- 141: H-032 refusal-on.
+- 150: non-author cohom() rebuild (16/16, planted ideals, B' blind spot).
+- 146: S-1 n = 17 census.
+- 143: T7 shard.
+- 141: H-032.
 - 138: F-057 (a).
-- 135: bridge / boundary at n = 13, 15.
-- 133 and before: band, screen, gap2fix, transit.
+- 135 and before: bridge / boundary, band, screen, gap2fix, transit.
 
 ## What I would do next
-1. S-1 n = 19, about 36 min wall in 5 shards of `experimentalist_scan.py run 19 lo hi`, plus censuses (h = 1 is about 1.5 M rows; may need sharded census).
-   - It gives a fourth length for P3 and x4, and K0 fits at h = 1..4, 7.
-2. T7: the 8 capped cells with the shard script, then a park note.
-3. Overnight: n = 12 group of 47 at depth 6-7 (does 3 + 3 merge?).
-4. Toolsmith request: cache the ideal basis per state inside `isMutable`.
+1. Depth 3 at n = 8-9 with `rounds/149/skeptic_ball2.rig` (r149 request), sharded by LNA range to fit 10 min.
+   Also n = 8 with --hom.
+2. Free classes of the 'other' children (3-4 paths in a slot), n = 6-8.
+3. S-1 n = 19 (about 36 min wall, 5 shards).
+4. T7 capped cells, then a park note.
