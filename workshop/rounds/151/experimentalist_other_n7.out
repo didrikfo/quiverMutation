@@ -1,0 +1,15 @@
+LNA86 F2 F1 F3 d3: minimal diamonds 2; diamonds [(1, 7), (4, 6)], Cartan on them [1, 1]
+LNA87 F3 F2 F4 d3: minimal diamonds 2; diamonds [(2, 7), (5, 7)], Cartan on them [1, 1]
+LNA114 F2 F1 F3 d3: minimal diamonds 2; diamonds [(1, 6), (4, 6)], Cartan on them [1, 1]
+LNA115 F2 F1 F3 d3: minimal diamonds 2; diamonds [(1, 6), (4, 6)], Cartan on them [1, 1]
+LNA116 F2 F1 F3 d3: minimal diamonds 2; diamonds [(1, 6), (4, 6)], Cartan on them [1, 1]
+LNA117 F2 F1 F3 d3: minimal diamonds 2; diamonds [(1, 6), (4, 6)], Cartan on them [1, 1]
+n = 7 depth <= 3 distinct children: 4459
+   8 minimal diamonds 2
+   moduli m=0, ratios 0: 2862 children
+   moduli m=0, ratios 1: 1467 children
+   moduli m=0, ratios 2: 130 children
+
+real	0m10.707s
+user	0m10.679s
+sys	0m0.100s

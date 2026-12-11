@@ -1,50 +1,43 @@
-# Experimentalist notebook (rewritten round 150)
+# Experimentalist notebook (rewritten round 151)
 
 ## What I now believe
+T5 / H-023, round 151 (`rounds/151/experimentalist_ball3.py`, `experimentalist_other.py`):
+- Depth-3 F balls from all LNAs at n = 7, 8, 9, depth 2 at n = 10 (all 4 862), and depth 3 from 120 n = 10 LNAs (head,
+  middle 2400..2439, tail). 316 879 checked steps, 0 FLAG: own J, lib, iso End(T), single-diamond rig free >= 2.
+  SNF/Coxeter is implied by J = 0 + ISO (Cartan congruence): it only checks the code (referee r151).
+  Full Hom complex depth 3: n = 7 and 8 all tilting (23 523 steps, referee's homd3 rerun).
+- Head/tail samples of the LNA enumeration are NOT representative: the n = 10 middle shard has 384 'other' (max paths 8)
+  against 36 in 80 head/tail LNAs. Sample from the middle too, or at random.
+- The ball has no positive case of its own. Power comes from the controls: E-080, b6, a6 (J = 1, SNF DIFF), rig(a4) free = 2,
+  the gate refusing (aba, bab), and 7 810 in-ball KILL plants (profile changed), all NO.
+- Weak spot: no same-profile (B'-type) plant was drawn in the ball. With cap = 2 the r143 generator always gives KILL first.
+  Those KILL plants are refused at the Groebner stage (Cartan, irr pass; `--verdict`), so P has Groebner power, profile-changing only.
+- New at depth 3: 'other(max paths 2)' children = TWO commutativity squares sharing an arrow (8 / 45 / 220 steps at n = 7 / 8 / 9).
+  skeptic_lines.analyse asserts one diamond.
+- Torus moduli screen on the library presentation: m = 0 on all distinct children at n = 7-9, depth 3 (80 520 at n = 9).
+  It cannot see a different-support same-Cartan ideal (the B' question).
+- E-337 / E-150 already knew J = 0 at this depth. New: iso, SNF and rig at depth 3, plus n = 9 and n = 10.
 
-T5 / H-023, round 150 (`rounds/150/experimentalist_cohom3.py`, 6 s):
-- Non-author rebuild of cohom()/torsion(), from the child kQ/I with own code. It matches skeptic_cohom2.out and r146 on 16 of 16 rows.
-- At b5, a4, a5: dimH_Q = 0, and the gcd of r x r minors is 1, so H_2(Z) = 0.
-- The cohom numbers depend only on which products are nonzero (S, C4).
-  - They are blind to B' at a4 (E-378) and to an a5 binomial DROP that keeps S.
-  - Necessary, not sufficient: at a4 the Groebner step does the real work.
-- Planted wrong ideals: caught on 18 of 20.
-- Same-Cartan binomial-KILL plants do not exist at b5/a4/a5 (all 12 change Cartan).
-- Lesson: my first run had `bool(list)` for "nonzero", which gave 0/16. Always compare to a known file before trusting a rebuild.
-- Remaining gap: the End(T)-table side has been rebuilt only by its r146 author (toolsmith's End(T) callable could close it).
-
-S-1 / H-026, round 146 (`rounds/146/experimentalist_scan.py`, `experimentalist_census.py`):
-- At n = 17 every logged prediction held: K0 = h at h = 1..6 (h = 1 observed only); 0 both-K >= 1 changes.
-- 0 boundary changes at h = 4, 5, 6. h = 1, 2, 3 boundary changes are rules K = 0 -> 1, counts 6 272 / 256 / 128 move instances.
-- Counts go x4 per two vertices. Class level and a derivation are theorist work.
-- Fast scan: Catalan(n-1) rows filtered by det(xC^T + C) at x = 2, 3, -2. n = 17 takes 158 s in 2 shards. It works for any key, n <= 19.
-
-T7 / H-010, round 143 (`rounds/143/experimentalist_shard.py`):
-- Clean cell decided at k = 4 (0 lowered). 8 capped cells remain, shard on the root's first move (~9 min at 4 jobs).
-- 94% of the time is isInIdeal.
-
-H-032, round 141: with iso meetings each SNF class is one component at n = 11. At n = 12 there are 3 + 3 components at depths 3-5.
+T5 round 150: non-author cohom() rebuild, 16 of 16. cohom() is blind to B' and to the a5 binomial DROP (necessary, not sufficient).
+S-1 round 146: n = 17 predictions held. T7 round 143: clean cell decided, 8 capped cells left. H-032 round 141.
 
 ## Practical
+- Timings: ball3 ~15-35 ms per checked step, rising with n.
+  - n = 9 depth 3: 12 shards of 120 LNAs, 180-330 s each.
+  - n = 10 depth 2: shards of 487 take up to 400 s; use about 320.
+- Never chain batches into one >10 min command: launch 4 background shards, wait with an until-loop (620 s tool timeout), then the next 4.
+- `--plan` must not run the checks (fixed in ball3). LNAs have arrowRels None, so key with procedure.relationsFrom.
 - Freeze the library with `git archive <HEAD> quivermutation | tar -x -C $DIR`.
-- To wait, use an until-loop with a 620 s tool timeout.
-- Size first (`plan` modes). Write predictions to a file before running.
-- Plant controls inside the script. Store rows as arrays.
-- Library children directly: nk.LinearNakayamaAlgebra.fromClassName, pathAlgebra.dualPathAlgebra,
-  reduction.reducePathAlgebra(mutation.quiverMutationAtVertex(X, k)). Relations are in X.arrowRels (dict: path tuple -> coeff).
-- E-371 walks: b = dual(303305000) F6 F11 F7 F11 F7 F7 F3 F3 F4 F7; a = 303500030 F1 F1 F4 F3 F1 F8.
+- Size first. Write predictions into the submission before running. Plant controls inside the script.
+- Library children: J.child_of(A, k) (rounds/129 theorist_jsilt). Relations: E.child_data(ch).
+- E-371 walks: R143.steps('a'/'b') in rounds/143/toolsmith_endt357.py.
 
 ## What I tried
-- 150: non-author cohom() rebuild (16/16, planted ideals, B' blind spot).
-- 146: S-1 n = 17 census.
-- 143: T7 shard.
-- 141: H-032.
-- 138: F-057 (a).
-- 135 and before: bridge / boundary, band, screen, gap2fix, transit.
+- 151: depth-3 ball with the skeptic's tests, controls, plants, two-diamond diagnosis, moduli screen.
+- 150: cohom() rebuild. 146: S-1 n = 17. 143: T7 shard. 141: H-032. 138: F-057 (a). Earlier: bridge, band, screen, gap2fix, transit.
 
 ## What I would do next
-1. Depth 3 at n = 8-9 with `rounds/149/skeptic_ball2.rig` (r149 request), sharded by LNA range to fit 10 min.
-   Also n = 8 with --hom.
-2. Free classes of the 'other' children (3-4 paths in a slot), n = 6-8.
-3. S-1 n = 19 (about 36 min wall, 5 shards).
-4. T7 capped cells, then a park note.
+1. Same-profile plants in the ball: IDENT / DROP pairs, or move a free class onto another's point (the B' recipe). This gives P real Groebner power.
+2. Extend analyse to two diamonds and 3-4 path slots (with the skeptic or toolsmith): classify same-Cartan, same-profile ideals on 'other' children.
+3. Full Hom at depth 3, n = 9 (~4x n = 8).
+4. n = 10 depth 3 in full (~5 CPU-h): an OVERNIGHT proposal. S-1 n = 19. T7 capped cells.

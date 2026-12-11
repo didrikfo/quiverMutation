@@ -1,0 +1,11 @@
+C1 E-080 @4: gate True
+FLAG C1 E-080 {'J': 1, 'lib': False, 'inv': 'DIFF(cox False snf False)'}
+C2 b6 F7: gate True
+FLAG C2 b6 {'J': 1, 'lib': False, 'inv': 'DIFF(cox True snf False)'}
+C2 a6 F8: gate True
+FLAG C2 a6 {'J': 1, 'lib': False, 'inv': 'DIFF(cox True snf False)'}
+C3 rig(a4 child) = diamond affine free=2 NONRIGID? (expect diamond affine free=2 NONRIGID?)
+C3b rig(a5 child) = diamond torus free=1 (expect diamond torus free=1)
+C4 (aba, bab) @0: J = 0 S = 1 gate = False gate(allowCycleAbove) = True (expect J 0, S 1, gate False)
+   1 ('J!=0', 'lib False', 'inv DIFF(cox False snf False)', '-')
+   2 ('J!=0', 'lib False', 'inv DIFF(cox True snf False)', '-')

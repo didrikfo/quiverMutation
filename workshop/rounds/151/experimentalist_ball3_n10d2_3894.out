@@ -1,0 +1,13 @@
+n = 10, LNAs 3894..4218 of 4862, depth 2, checks from depth 1, plant every 25, time 267 s
+   1713 depth1 steps (walk)
+   1713 depth1 steps checked
+   8601 depth2 steps (walk)
+   8601 depth2 steps checked
+   10314 ('J=0', 'lib True', 'inv same', 'ISO')
+   286 ('plant', 'KILL', 'profNO', 'NO')
+   1875 ('rig', 'diamond affine free=1')
+   3020 ('rig', 'diamond torus free=1')
+   223 ('rig', 'other(max paths 3)')
+   373 ('rig', 'other(max paths 4)')
+   4269 ('rig', 'schurian H2=0 sm[1]')
+   554 ('rig', 'schurian H2=0 sm[]')

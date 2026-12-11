@@ -43,16 +43,22 @@ of `i*` is `rbar` followed by a path `s: k_r ~~> v` in the new quiver, and the
 procedure sends it to `(r / alpha) s` for each `alpha` out of `i`.  So a
 combination `sum_P eps_P P` of paths `i* ~~> v` is a relation iff, for every
 `alpha`, `sum_P eps_P (r_P / alpha) s_P` lies in `I` -- a linear condition on the
-`eps_P` over the rationals, whose solution space is a kernel.  The paper states
-the case where every `s_P` is trivial; taking the kernel over all paths out of
-`i*` gives that case and the longer ones together.
+`eps_P` over the rationals, whose solution space is a kernel.  This is the
+paper's step 7 as printed, tails included: its coefficients `eps_r` are
+"(linear combinations of) paths t(r) -> l" (arXiv:2112.08129v2, l. 165), which
+are the `s_P`, and its own example (l. 873, `1* -> 4 -> 5`) uses a tail of
+length one.  Code and print agree; dropping the tails loses printed relations
+(research E-381, E-382 L-b; `tests/test_procedure.py`).
 
 The tail `s_P` is a path of the **new** quiver and the condition is about the
 **old** one, so it is read back arrow by arrow before the membership test: a
 carried arrow is itself, and a composite `alpha beta` is the two old arrows
 `beta` then `alpha`.  A tail out of `i*` that never returns to `i*` contains no
 flip and no `rbar` after the first, so it is always one or the other and the
-reading is total.  `_inOldQuiver` is it.
+reading is total.  `_inOldQuiver` is it.  Under the refusal of a cyclic D(i)
+in `mutateAtVertex` a tail has no composite either (one would need a path
+`k_r ~~> h -> i`, a cycle through `i`), so the tails are exactly the old paths
+`k_r ~~> v` (research E-382 L-b).
 
 Cyclic quivers are still out of scope: step 3's cyclic case is not implemented
 (research F-002), and the LNA search stops at the first cycle.

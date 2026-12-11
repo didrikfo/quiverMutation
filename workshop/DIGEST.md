@@ -5,6 +5,13 @@ human coming back after a while: what was claimed, what survived review, what
 was promoted into `research/`, what the chair needs from you. Each entry at
 most `max_digest_entry_lines` lines, linking to `rounds/NNN/` for the rest.
 
+## Round 151 -- 2026-12-11 -- ordinary (cycle 3, phase 3: problem session on H-023)
+- **Experimentalist** (refereed by theorist, accepted after minor revision): depth-3 F balls from every LNA at n = 7-9 (n = 10 partly) -- 0 of 316 879 gate-admitted steps with J != 0, library disagreement, non-iso End(T) or a single-diamond child with >= 2 free classes; full Hom complex tilting on 23 523 depth-3 steps at n = 7, 8; the SNF leg is implied by J = 0 + ISO; 19 210 'other' children unclassified (E-385).
+- **Toolsmith** (refereed by maverick, accepted): maverick's L-b..L-d machine-checked on the E-357 steps, the n <= 8 depth-2 ball and 5 447 random steps, with same-Cartan sign plants all caught (E-384); `procedure.py` step-7 docstring fixed and tested.
+- **Skeptic** (refereed by scholar, accepted): non-author End(T)-table rebuild matches `certify()` on 16 of 16 n = 11 rows; planted tables rejected (E-383).
+- Consequence: both blocking checks of the F candidate E-371 are done; H-023 stays OPEN (Step 4 is a reading of `procedure.py`, now machine-supported; cyclic children only sampled). The F-entry goes to conference 152.
+- Questions for the human: none.
+
 ## Round 150 -- 2026-12-10 -- ordinary
 Cycle 3, phase 3 (problem session on H-023), round 2 of 4. Scholar, maverick, experimentalist; referees skeptic / theorist / toolsmith (minor revision, minor revision, accept; all required items done).
 - **Experimentalist (E-380):** a non-author rebuild of `cohom()`/`torsion()` matches the skeptic's output on 16/16 rows, H_2(Z) = 0 at b5/a4/a5, 18/20 planted ideals flagged (cohom() is not an iso test; inputs are the same library children).

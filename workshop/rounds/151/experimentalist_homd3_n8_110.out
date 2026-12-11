@@ -1,0 +1,12 @@
+control E-080 @4 tilting = False (expect False)
+n = 8, LNAs 110..220 of 429, depth 3, checks from depth 3, plant every 25, time 131 s
+   420 depth1 steps (walk)
+   1654 depth2 steps (walk)
+   4799 depth3 steps (walk)
+   4799 depth3 steps checked
+   461 dup algebra (not re-expanded)
+{'tilting True': 4799}
+
+real	2m12.849s
+user	0m52.657s
+sys	0m0.123s

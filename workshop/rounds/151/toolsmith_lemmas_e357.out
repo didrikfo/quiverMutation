@@ -1,0 +1,42 @@
+b1 F6 J=0 Lemma H True {'row ok': 10, 'col ok': 10} | LD iso | LC True ideals | bad {}
+b2 F11 J=0 Lemma H True {'row ok': 10, 'col ok': 10} | LD iso | LC True ideals | bad {}
+b3 F7 J=0 Lemma H True {'row ok': 10, 'col ok': 10} | LD iso | LC True ideals | bad {}
+b4 F11 J=0 Lemma H True {'row ok': 10, 'col ok': 10} | LD iso | LC True ideals | bad {}
+b5 F7 J=0 Lemma H True {'row ok': 10, 'col ok': 10} | LD iso | LC True ideals | bad {}
+b6 F7 J>0 Lemma H True {'row ok': 10, 'col ok': 10} | LD iso | LC None no redundant relation available | bad {}
+b7 F3 J=0 Lemma H True {'row ok': 10, 'col ok': 10} | LD iso | LC None no redundant relation available | bad {}
+b8 F3 J=0 Lemma H True {'row ok': 10, 'col ok': 10} | LD iso | LC None no redundant relation available | bad {}
+b9 F4 J=0 Lemma H True {'row ok': 10, 'col ok': 10} | LD iso | LC True ideals | bad {}
+b10 F7 J=0 Lemma H True {'row ok': 10, 'col ok': 10} | LD iso | LC None no redundant relation available | bad {}
+a1 F1 J=0 Lemma H True {'row ok': 10, 'col ok': 10} | LD iso | LC True ideals | bad {}
+a2 F1 J=0 Lemma H True {'row ok': 10, 'col ok': 10} | LD iso | LC True ideals | bad {}
+a3 F4 J=0 Lemma H True {'row ok': 10, 'col ok': 10} | LD iso | LC True ideals | bad {}
+a4 F3 J=0 Lemma H True {'row ok': 10, 'col ok': 10} | LD iso | LC True ideals | bad {}
+a5 F1 J=0 Lemma H True {'row ok': 10, 'col ok': 10} | LD iso | LC True ideals | bad {}
+a6 F8 J>0 Lemma H True {'row ok': 10, 'col ok': 10} | LD iso | LC None no redundant relation available | bad {}
+key: ('plant', NAME, D, V).  V = the check's verdict on a planted violation (NO wanted; 'missed' = a miss).
+  D says whether a dimension-only check would also have said NO: 'dims change' / 'arrows change' = yes (the plant
+  is dimension-detectable, so it gives no element-level power); 'same dims' / 'same Cartan' = no (element-level
+  power); 'Cartan changes' = dimension-detectable sign plant.  LD-sign keeps both algebras and changes only the map f.
+  ('key', 'ROW-notail fired / ROW-drop fired ...', (a, b)) counts acyclic-child steps by which of the two fired.
+      11  ('J=0', 'LC', 'YES')
+       3  ('J=0', 'LC', 'n/a')
+      14  ('J=0', 'ROW+COL (Lemma H)', 'YES')
+      14  ('J=0', 'acyclic child', 'LD', 'iso')
+       2  ('J>0', 'LC', 'n/a')
+       2  ('J>0', 'ROW+COL (Lemma H)', 'YES')
+       2  ('J>0', 'acyclic child', 'LD', 'iso')
+       7  ('key', 'ROW-notail fired / ROW-drop fired at this step', (False, False))
+       9  ('key', 'ROW-notail fired / ROW-drop fired at this step', (True, True))
+      12  ('plant', 'COL-drop', 'dims change', 'NO')
+       1  ('plant', 'COL-sign', 'Cartan changes', 'NO')
+       1  ('plant', 'COL-sign', 'same Cartan', 'NO')
+      12  ('plant', 'LC-plant', 'arrows change', 'NO')
+      16  ('plant', 'LD-drop', 'dims change', 'NO')
+      10  ('plant', 'LD-sign', 'same dims', 'NO')
+       9  ('plant', 'ROW-drop', 'dims change', 'NO')
+      15  ('plant', 'ROW-false', 'dims change', 'NO')
+       9  ('plant', 'ROW-notail', 'dims change', 'NO')
+       2  ('plant', 'ROW-sign', 'Cartan changes', 'NO')
+       1  ('plant', 'ROW-sign', 'same Cartan', 'NO')
+time 1 s

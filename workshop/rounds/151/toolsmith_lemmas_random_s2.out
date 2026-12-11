@@ -1,0 +1,236 @@
+random: 400 draws, seed 2
+cyclic child draw0 @0 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw3 @1 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw4 @1 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw6 @1 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw7 @1 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw9 @0 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw10 @0 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw11 @1 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw12 @1 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw14 @0 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw17 @0 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw19 @2 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw21 @1 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw23 @0 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw29 @1 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw30 @0 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw30 @1 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw31 @0 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw31 @1 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw32 @0 LD iso substitutions 3 on a cycle 1 self-referential 0
+cyclic child draw34 @1 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw34 @2 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw36 @1 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw40 @1 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw44 @1 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw44 @2 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw47 @1 LD iso substitutions 3 on a cycle 3 self-referential 0
+cyclic child draw48 @2 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw49 @1 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw52 @0 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw53 @1 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw54 @0 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw56 @0 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw59 @2 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw64 @0 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw65 @0 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw68 @0 LD iso substitutions 3 on a cycle 3 self-referential 0
+cyclic child draw69 @0 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw70 @1 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw71 @0 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw72 @0 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw77 @2 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw78 @0 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw79 @1 LD iso substitutions 3 on a cycle 3 self-referential 0
+cyclic child draw80 @0 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw82 @0 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw83 @0 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw83 @1 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw83 @2 LD iso substitutions 3 on a cycle 2 self-referential 0
+cyclic child draw84 @1 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw88 @1 LD iso substitutions 3 on a cycle 3 self-referential 0
+cyclic child draw97 @1 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw99 @0 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw100 @0 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw100 @2 LD iso substitutions 3 on a cycle 3 self-referential 0
+cyclic child draw103 @1 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw105 @2 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw106 @0 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw110 @0 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw111 @3 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw112 @1 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw119 @1 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw121 @0 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw121 @2 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw123 @1 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw126 @0 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw130 @2 LD iso substitutions 3 on a cycle 3 self-referential 0
+cyclic child draw132 @1 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw133 @0 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw134 @1 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw136 @1 LD iso substitutions 3 on a cycle 3 self-referential 0
+cyclic child draw137 @0 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw138 @0 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw139 @2 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw140 @2 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw142 @0 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw148 @0 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw148 @2 LD iso substitutions 3 on a cycle 3 self-referential 0
+cyclic child draw149 @1 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw150 @3 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw153 @0 LD iso substitutions 3 on a cycle 3 self-referential 0
+cyclic child draw156 @0 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw159 @1 LD iso substitutions 3 on a cycle 3 self-referential 0
+cyclic child draw164 @2 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw165 @0 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw167 @1 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw168 @1 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw168 @2 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw169 @3 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw170 @2 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw174 @1 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw176 @2 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw178 @0 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw180 @1 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw181 @2 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw182 @2 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw183 @0 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw185 @2 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw186 @0 LD iso substitutions 2 on a cycle 1 self-referential 0
+cyclic child draw187 @0 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw190 @1 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw191 @1 LD iso substitutions 3 on a cycle 3 self-referential 0
+cyclic child draw193 @0 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw193 @1 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw194 @0 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw196 @0 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw198 @1 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw199 @1 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw202 @0 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw206 @0 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw206 @1 LD iso substitutions 2 on a cycle 1 self-referential 0
+cyclic child draw209 @0 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw210 @0 LD iso substitutions 3 on a cycle 3 self-referential 0
+cyclic child draw211 @1 LD iso substitutions 3 on a cycle 3 self-referential 0
+cyclic child draw212 @3 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw213 @0 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw216 @1 LD iso substitutions 2 on a cycle 1 self-referential 0
+cyclic child draw218 @0 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw219 @2 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw220 @0 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw222 @0 LD iso substitutions 3 on a cycle 3 self-referential 0
+cyclic child draw223 @3 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw226 @2 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw227 @0 LD iso substitutions 3 on a cycle 3 self-referential 0
+cyclic child draw230 @2 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw231 @0 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw233 @2 LD iso substitutions 3 on a cycle 1 self-referential 0
+cyclic child draw236 @1 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw237 @1 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw238 @0 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw242 @1 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw243 @3 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw246 @1 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw247 @2 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw248 @0 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw249 @2 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw250 @1 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw251 @2 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw254 @1 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw257 @0 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw259 @1 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw260 @1 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw261 @1 LD iso substitutions 3 on a cycle 3 self-referential 0
+cyclic child draw264 @2 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw265 @3 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw266 @0 LD iso substitutions 1 on a cycle 1 self-referential 0
+notail void draw268 @1 arrows differ | rels out of k*: [{((1, 3, 0), (3, 4, 1)): 1, ((1, 3, 0), (3, 4, 0)): -1}]
+cyclic child draw273 @0 LD iso substitutions 3 on a cycle 3 self-referential 0
+cyclic child draw277 @2 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw280 @0 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw280 @3 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw284 @2 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw287 @1 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw288 @1 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw289 @0 LD iso substitutions 3 on a cycle 3 self-referential 0
+cyclic child draw293 @0 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw294 @1 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw296 @2 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw298 @0 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw299 @1 LD iso substitutions 3 on a cycle 3 self-referential 0
+cyclic child draw300 @1 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw301 @0 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw303 @1 LD iso substitutions 3 on a cycle 3 self-referential 0
+cyclic child draw306 @0 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw307 @1 LD iso substitutions 3 on a cycle 2 self-referential 0
+cyclic child draw310 @0 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw318 @0 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw320 @1 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw323 @0 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw326 @1 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw327 @0 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw329 @2 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw335 @1 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw337 @0 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw339 @1 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw342 @1 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw343 @0 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw344 @1 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw345 @0 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw347 @1 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw349 @0 LD iso substitutions 3 on a cycle 1 self-referential 0
+cyclic child draw350 @0 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw358 @0 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw359 @0 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw360 @2 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw361 @2 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw368 @1 LD iso substitutions 3 on a cycle 3 self-referential 0
+cyclic child draw370 @0 LD iso substitutions 3 on a cycle 3 self-referential 0
+cyclic child draw371 @0 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw372 @2 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw373 @1 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw376 @0 LD iso substitutions 3 on a cycle 3 self-referential 0
+cyclic child draw378 @1 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw381 @0 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw382 @1 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw387 @2 LD iso substitutions 2 on a cycle 2 self-referential 0
+cyclic child draw389 @0 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw390 @1 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw395 @1 LD iso substitutions 1 on a cycle 1 self-referential 0
+cyclic child draw399 @0 LD iso substitutions 3 on a cycle 3 self-referential 0
+key: ('plant', NAME, D, V).  V = the check's verdict on a planted violation (NO wanted; 'missed' = a miss).
+  D says whether a dimension-only check would also have said NO: 'dims change' / 'arrows change' = yes (the plant
+  is dimension-detectable, so it gives no element-level power); 'same dims' / 'same Cartan' = no (element-level
+  power); 'Cartan changes' = dimension-detectable sign plant.  LD-sign keeps both algebras and changes only the map f.
+  ('key', 'ROW-notail fired / ROW-drop fired ...', (a, b)) counts acyclic-child steps by which of the two fired.
+    1164  gate-admitted
+      75  ('J=0', 'LC', 'YES')
+     862  ('J=0', 'LC', 'n/a')
+     937  ('J=0', 'ROW+COL (Lemma H)', 'YES')
+     937  ('J=0', 'acyclic child', 'LD', 'iso')
+     208  ('J=0', 'cyclic child', 'LD', 'iso')
+       9  ('J=0', 'cyclic child', 'substitutions with an endpoint on a cycle (outside L-d scope)', 0)
+     107  ('J=0', 'cyclic child', 'substitutions with an endpoint on a cycle (outside L-d scope)', 1)
+      68  ('J=0', 'cyclic child', 'substitutions with an endpoint on a cycle (outside L-d scope)', 2)
+      24  ('J=0', 'cyclic child', 'substitutions with an endpoint on a cycle (outside L-d scope)', 3)
+       2  ('J=0', 'cyclic: no stable truncation <= 12 or > 3000 paths: skipped')
+      17  ('J>0', 'LC', 'n/a')
+      17  ('J>0', 'ROW+COL (Lemma H)', 'YES')
+      17  ('J>0', 'acyclic child', 'LD', 'iso')
+     952  ('key', 'ROW-notail fired / ROW-drop fired at this step', (False, False))
+       1  ('key', 'ROW-notail fired / ROW-drop fired at this step', (False, True))
+       1  ('key', 'ROW-notail fired / ROW-drop fired at this step', (True, True))
+     459  ('plant', 'COL-drop', 'dims change', 'NO')
+       3  ('plant', 'COL-sign', 'Cartan changes', 'NO')
+     285  ('plant', 'COL-sign', 'same Cartan', 'NO')
+       8  ('plant', 'COL-sign', 'void: same ideal (truth YES)')
+     456  ('plant', 'LC-plant', 'arrows change', 'NO')
+     912  ('plant', 'LD-drop', 'dims change', 'NO')
+     389  ('plant', 'LD-sign', 'same dims', 'NO')
+      11  ('plant', 'LD-sign', 'same dims', 'YES: the flipped map is also a certified isomorphism (plant void)')
+       2  ('plant', 'ROW-drop', 'dims change', 'NO')
+     255  ('plant', 'ROW-false', 'dims change', 'NO')
+       1  ('plant', 'ROW-notail', 'dims change', 'NO')
+       1  ('plant', 'ROW-sign', 'same Cartan', 'NO')
+time 25 s

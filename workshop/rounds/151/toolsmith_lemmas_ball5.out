@@ -1,0 +1,23 @@
+n = 5, LNAs 0..14 of 14
+key: ('plant', NAME, D, V).  V = the check's verdict on a planted violation (NO wanted; 'missed' = a miss).
+  D says whether a dimension-only check would also have said NO: 'dims change' / 'arrows change' = yes (the plant
+  is dimension-detectable, so it gives no element-level power); 'same dims' / 'same Cartan' = no (element-level
+  power); 'Cartan changes' = dimension-detectable sign plant.  LD-sign keeps both algebras and changes only the map f.
+  ('key', 'ROW-notail fired / ROW-drop fired ...', (a, b)) counts acyclic-child steps by which of the two fired.
+      35  depth1
+      85  depth2
+      49  ('J=0', 'LC', 'YES')
+      71  ('J=0', 'LC', 'n/a')
+     120  ('J=0', 'ROW+COL (Lemma H)', 'YES')
+     120  ('J=0', 'acyclic child', 'LD', 'iso')
+     103  ('key', 'ROW-notail fired / ROW-drop fired at this step', (False, False))
+      17  ('key', 'ROW-notail fired / ROW-drop fired at this step', (True, True))
+      71  ('plant', 'COL-drop', 'dims change', 'NO')
+      63  ('plant', 'LC-plant', 'arrows change', 'NO')
+     112  ('plant', 'LD-drop', 'dims change', 'NO')
+      53  ('plant', 'LD-sign', 'same dims', 'NO')
+      17  ('plant', 'ROW-drop', 'dims change', 'NO')
+      56  ('plant', 'ROW-false', 'dims change', 'NO')
+      17  ('plant', 'ROW-notail', 'dims change', 'NO')
+       1  ('plant', 'ROW-sign', 'same Cartan', 'NO')
+time 2 s

@@ -1,0 +1,17 @@
+n = 8, LNAs 0..110 of 429, depth 3, checks from depth 1, plant every 25, time 100 s
+   371 depth1 steps (walk)
+   371 depth1 steps checked
+   1316 depth2 steps (walk)
+   1316 depth2 steps checked
+   3318 depth3 steps (walk)
+   3318 depth3 steps checked
+   402 dup algebra (not re-expanded)
+   5005 ('J=0', 'lib True', 'inv same', 'ISO')
+   61 ('plant', 'KILL', 'profNO', 'NO')
+   362 ('rig', 'diamond affine free=1')
+   833 ('rig', 'diamond torus free=1')
+   1 ('rig', 'other(max paths 2)')
+   33 ('rig', 'other(max paths 3)')
+   6 ('rig', 'other(max paths 4)')
+   2290 ('rig', 'schurian H2=0 sm[1]')
+   1480 ('rig', 'schurian H2=0 sm[]')

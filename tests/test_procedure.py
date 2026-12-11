@@ -332,6 +332,74 @@ def test_step_seven_finds_the_relation_the_old_implementation_missed():
         assert not ap.isInIdeal(quiver, others, theOne), name
 
 
+# Fosse's two printed step-7 relations with a tail (2112.08129v2, Sect. 3 and
+# Sect. 6, l. 873): (arrows, relations, vertex, the printed path that is zero).
+_PRINTED_TAILS = [
+    ([(1, 2), (2, 3), (3, 4), (3, 5), (4, 6), (5, 6), (6, 7)],
+     [[(1, 2, 3)], [(3, 4, 6), (3, 5, 6)], [(4, 6, 7)], [(5, 6, 7)]], 3, [3, 6, 7]),
+    ([(1, 2), (2, 3), (3, 4), (4, 5), (5, 6)],
+     [[(1, 2, 3, 4)], [(2, 3, 4, 5)], [(3, 4, 5, 6)]], 1, [1, 4, 5]),
+]
+
+
+def _printedPathIsZero(arrows, rels, vertex, printed):
+    quiver, relations = pr.reduce(*pr.mutateAtVertex(
+        path_algebra(arrows, rels).quiver, pr.relationsFrom(path_algebra(arrows, rels)), vertex))
+    return ap.isInIdeal(quiver, relations, ap.combination([ap.liftPath(quiver, printed)]))
+
+
+def test_step_seven_docstring_matches_the_code_tails_are_the_papers(monkeypatch):
+    """The module docstring on step 7 says what the code does (E-381, E-382).
+
+    Until round 151 it said the paper's step 7 has trivial tails only; the
+    paper's eps_r are paths t(r) -> l, and the code takes those tails.  Pinned
+    three ways: the sentence is gone; the code derives both printed relations
+    with a tail; and a step 7 restricted to tail-free paths (the misreading)
+    loses them, so this test can fail.
+    """
+    assert "every `s_P` is trivial" not in pr.__doc__
+    assert "l. 165" in pr.__doc__
+    for arrows, rels, vertex, printed in _PRINTED_TAILS:
+        assert _printedPathIsZero(arrows, rels, vertex, printed), printed
+    real = pr._pathsOutOfMutatedVertex
+    monkeypatch.setattr(pr, "_pathsOutOfMutatedVertex",
+                        lambda q, i, t: [p for p in real(q, i, t) if len(p) == 1])
+    for arrows, rels, vertex, printed in _PRINTED_TAILS:
+        assert not _printedPathIsZero(arrows, rels, vertex, printed), printed
+
+
+@pytest.mark.parametrize("length", [5, 6])
+def test_step_seven_tails_are_carried_arrows_only(monkeypatch, length):
+    """The docstring: under the cyclic-D(i) refusal a tail has no composite.
+
+    Every tail step 7 reads back is checked to read arrow for arrow (a
+    composite reads as two old arrows), at every gate-admitted vertex of every
+    LNA of the length and of each child (two steps).
+    """
+    real = pr._inOldQuiver
+    seen = collections.Counter()
+
+    def checked(path, oldArrow):
+        read = real(path, oldArrow)
+        assert len(read) == len(path), (path, read)
+        seen['tails'] += 1
+        seen['long'] += len(path) > 0
+        return read
+
+    monkeypatch.setattr(pr, "_inOldQuiver", checked)
+    for algebra in nk.LinearNakayamaAlgebra.allOfLength(length):
+        for k1 in sorted(algebra.quiver.nodes):
+            if not quiet(qm.mutationIsPossibleAtVertex, algebra, k1):
+                continue
+            child = quiet(qm.reducePathAlgebra, quiet(qm.quiverMutationAtVertex, algebra, k1))
+            if not nx.is_directed_acyclic_graph(child.quiver):
+                continue
+            for k2 in sorted(child.quiver.nodes):
+                if quiet(qm.mutationIsPossibleAtVertex, child, k2):
+                    quiet(qm.quiverMutationAtVertex, child, k2)
+    assert seen['long'] > 0
+
+
 def test_reduce_against_pivots_is_a_normal_form():
     """Congruent combinations have the same residue (research E-087).
 
