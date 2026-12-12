@@ -5,6 +5,19 @@ See [`README.md`](README.md) for conventions.
 
 ---
 
+## F-059 — At the n = 11 J = 0 steps of E-357 (14 steps, two F-side walks; 16 End(T) table rows) the library child is isomorphic to End(T)^op, rebuilt on a second ideal engine and by two non-author rebuilds of the Cartan/cohomology and End(T)-table tests; no dimension-preserving Groebner-only plant exists at 11 of 14 steps and the one other a4 orbit is rejected by Groebner; this is the n = 11 check of H-023's Step 4, not a proof of it
+*2026-12-12* · *workshop round 152 (conference ledger), chair; evidence refereed in rounds 145-151 (E-368 theorist-side, E-371, E-377/E-378 refereed by skeptic/maverick, E-380 experimentalist, E-383 skeptic, E-384 toolsmith, E-385 experimentalist)*
+
+Evidence: E-365, E-368, E-371, E-377, E-378, E-380, E-383 (main); machine support at wider range E-384, E-385; matched literature E-360, E-369, E-381. H-023 stays OPEN.
+
+**The claim, at its scope.** At the 14 J = 0 gate-admitted steps of E-357 (n = 11, pure F, two walks) the library child is isomorphic as an algebra to End(T)^op, with End(T) rebuilt on the `Own` ideal engine and the table checked associative (E-368); S_i = 0 at all 16 rows (E-379). On 11 of the 14 steps no associative unital End(T) table with the true Cartan matrix and profile differs from the true one except by a diagonal rescaling, so no dimension-preserving Groebner-only plant exists there (E-371); b5 and a5 are determined by Cartan + profile, a4 has exactly one other orbit B', a degeneration of the child, rejected by Groebner (E-378). A non-author rebuild of `cohom()`/`torsion()` reproduces the earlier output on 16 of 16 rows (E-380); a non-author End(T)-table rebuild reproduces `certify()`'s Hom dimensions on 16 of 16 rows and its multiplication table exactly up to a change of basis, with planted tables rejected (E-383).
+
+**What it does not say.** Not Step 4 for all gate-admitted steps: Step 4 (library child = Fosse's printed rule) is a reading of `procedure.py` plus hand lemmas (E-382), machine-checked on F steps of the n <= 8 depth-2 ball and 5 447 random acyclic steps (E-384) and with 0 of 316 879 failures on depth-3 balls n = 7-9 (E-385). Open at the conference: cyclic children (finite-dimensionality of paths through i*; sampled only, 1 038 children), the 19 210 'other' children of E-385, R steps, n >= 10 at depth >= 3, any same-profile wrong ideal of the B' type outside n = 11 (the ball's plants were all profile-changing). The rebuilds share the library children as inputs. The D^b(mod) form of Keller 3.12 holds only modulo F1, F2 (UNVERIFIED as citations) and F3 (E-381). cohom() is a necessary test, not an isomorphism test.
+
+Reproduce: see the commands in E-368, E-380, E-383 (`workshop/rounds/150/`, `151/skeptic_endtab.py`).
+
+---
+
 ## F-058 — Periodic Coxeter transformation does not imply fractionally Calabi-Yau for LNAs: kA_15/rad^3, kA_15/rad^8, kA_14/rad^5, N_14(4), N_14(6) and three n = 10-11 groups are not FCY, by a finite two-shift certificate confirmed by two independent nu implementations (n = 14-15 scope; uniserial-only groups on one prime plus char 0)
 *2026-11-23* · *workshop round 136 (conference ledger), chair; evidence refereed in rounds 134 (scholar, refereed by maverick) and 135 (maverick, refereed by scholar)*
 
@@ -28,6 +41,8 @@ Evidence: E-332, E-333, E-334, E-323, E-324, E-318, E-338; companion R-017.
 **What it does not say.** Not that the key guard is useless: the guard-kept walks of every recorded LNA-to-LNA merge at n <= 10 contain no J != 0 step, and that zero is forced by thin balls (E-321, E-338), so it is no evidence either way. No F-only crossing at n = 12 depth 5 (E-331, no power). The end node of (a) is compared as quiver and Cartan matrix; the `sameIdeal` check is done (E-354: the end node is presented by exactly the monomial ideal of 403033030; key, SNF tails and the 13 + 59 split rebuilt independently), the Hom check of the nine J = 0 steps is done (E-357, round 139: tilting by three computations, 0 disagreements, forced by E-351). The cost of `refuseNonTilting` on non-thin balls (does it lose joins?) is untested. Nothing at n >= 13.
 
 Reproduce: `timeout 10m .venv/bin/python -W ignore workshop/rounds/129/maverick_libwalk.py 11 6 303500030` (E-332); `.venv/bin/python -W ignore workshop/rounds/129/theorist_jsilt.py all` (E-333); E-323 and E-334 commands in their entries.
+
+**Update (round 152 ledger).** E-376 + E-379: at n = 12 (group of 47, pure F, flag off) the depth-7 step that leaves SNF class 3040500030 (and its dual 3050040030) has J = 1 (silting, not tilting), a second instance of this mechanism; with `refuseNonTilting` on the 14-class stays 3 components to depth 7 with 0 cross joins (n = 12, depth <= 7).
 
 ---
 

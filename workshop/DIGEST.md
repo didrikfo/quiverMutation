@@ -5,6 +5,13 @@ human coming back after a while: what was claimed, what survived review, what
 was promoted into `research/`, what the chair needs from you. Each entry at
 most `max_digest_entry_lines` lines, linking to `rounds/NNN/` for the rest.
 
+## Round 152 -- 2026-12-12 -- conference (cycle 3, phase 3 closes: problem session on H-023)
+- **Ruling on H-023 (all six personas agree): not proved, not refuted.** The exact missing step is Step 4: the library's child equals Fosse's printed rule at every gate-admitted step, including children with a cycle through i* (finite-dimensionality) and the 19 210 'other' children no check classified. On top of it, the D^b form of Keller 3.12 needs F1, F2 (UNVERIFIED as citations). Steps 1-3 are proved, 5-6 are cited; 0 of 316 879 checked steps fail, which is support, not proof.
+- **Ledger:** F-059 written at its scope (the 14 J = 0 steps at n = 11, 16 table rows; two non-author rebuilds), explicitly the n = 11 check of Step 4, not a proof. F-057 updated with E-376 + E-379 (the n = 12 exit step has J = 1). The R candidate "mixed uniserials return" is retired (no belief to retract; second nu code stays open on H-033). H-010 is dormant.
+- **Phase 4 agenda (153-156):** (1) H-023 residue: finite-dimensionality through i*, classify the 'other' children with same-profile plants, a Lemma-H-only End(T) certificate, a dimension-preserving Groebner-only plant; (2) T10 33-class depth 7; (3) H-033 second nu code, D vs S, MCM realisability; (4) H-024 theta series, p = 19; (5) H-010 park or close.
+- Summary: `cycles/003/phase-3.md`; proceedings: `rounds/152/proceedings.md`.
+- Questions for the human: none (standing: PDFs of Rickard 1989, Nikulin, Anick, BGS, Happel).
+
 ## Round 151 -- 2026-12-11 -- ordinary (cycle 3, phase 3: problem session on H-023)
 - **Experimentalist** (refereed by theorist, accepted after minor revision): depth-3 F balls from every LNA at n = 7-9 (n = 10 partly) -- 0 of 316 879 gate-admitted steps with J != 0, library disagreement, non-iso End(T) or a single-diamond child with >= 2 free classes; full Hom complex tilting on 23 523 depth-3 steps at n = 7, 8; the SNF leg is implied by J = 0 + ISO; 19 210 'other' children unclassified (E-385).
 - **Toolsmith** (refereed by maverick, accepted): maverick's L-b..L-d machine-checked on the E-357 steps, the n <= 8 depth-2 ball and 5 447 random steps, with same-Cartan sign plants all caught (E-384); `procedure.py` step-7 docstring fixed and tested.
