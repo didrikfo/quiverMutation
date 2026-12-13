@@ -1,0 +1,27 @@
+random: 300 draws, seed 3, <= 7 vertices
+     102  BOUND skipped (size)
+     788  child without a cycle through i*
+     231  cyclic-through-i* children
+    1019  gate-admitted
+     129  ('BOUND: dims stable M..M+1', True)
+     129  ('BOUND: length-M paths surviving', 0)
+     129  ('CERT f(pre rels)=0 in post and equal exact dims', True)
+     129  ('DROP5 control: length-M paths survive (NO = bound fails)', True)
+     231  ('NOTE self-referential replacement', 0)
+     231  ('NOTE: own deleted arrows = library deleted arrows', True)
+     231  ('SHAPE', True)
+     129  ('dims = R C R^T (exact, pre-child)', True)
+     231  ('library reduce hung (20 s)', False)
+      24  ('longest nonzero path (length) / weight bound M', '2/4')
+      13  ('longest nonzero path (length) / weight bound M', '2/5')
+      25  ('longest nonzero path (length) / weight bound M', '3/4')
+      44  ('longest nonzero path (length) / weight bound M', '3/5')
+       3  ('longest nonzero path (length) / weight bound M', '3/6')
+      11  ('longest nonzero path (length) / weight bound M', '4/5')
+       8  ('longest nonzero path (length) / weight bound M', '4/6')
+       1  ('longest nonzero path (length) / weight bound M', '5/6')
+time 68 s
+
+real	1m9.546s
+user	0m40.159s
+sys	0m0.092s

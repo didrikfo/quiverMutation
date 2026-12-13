@@ -5,6 +5,13 @@ human coming back after a while: what was claimed, what survived review, what
 was promoted into `research/`, what the chair needs from you. Each entry at
 most `max_digest_entry_lines` lines, linking to `rounds/NNN/` for the rest.
 
+## Round 153 -- 2026-12-13 -- ordinary (cycle 3, phase 4, round 1)
+- **Theorist** (refereed by skeptic, minor revision, done): for acyclic parents every pre-Note child, cyclic through i* or not, is finite-dimensional (Lemma B); with minimal relation generators `reduce` is an isomorphism (Lemma N); without minimality it fails (2 self-referential cases, old `reduce` hangs). Library guard `SelfReferentialNoteError` added and narrowed after the referee's counterexample. E-386.
+- **Experimentalist** (refereed by theorist, minor revision, done): 2 295 random 'other' children at n = 8-10, 23 440 same-stratum plants all isomorphic (18 696 are rescalings), 83 279 profile-changing plants refused; B' found at a4 but a4 is calibration, so power away from it is undemonstrated. E-387.
+- **Scholar** (refereed by maverick, minor revision, done): H-010 parked, not closed (reverses E-367's "run them, then park"); existence half of H-033's two families for codim-2 CI types from Bergh-Jorgensen 1509.07828. E-388.
+- **Consequence:** E-384's scope sentence on replacements not containing their own arrow holds only for minimal relations (annotated). Step 4 of H-023 keeps its other residues; H-023 stays OPEN.
+- Questions for the human: none (standing: PDFs of Rickard 1989, Nikulin, Anick, BGS, Happel). A stray 86-byte `/case.out` at the filesystem root (left by a referee run) could not be removed here.
+
 ## Round 152 -- 2026-12-12 -- conference (cycle 3, phase 3 closes: problem session on H-023)
 - **Ruling on H-023 (all six personas agree): not proved, not refuted.** The exact missing step is Step 4: the library's child equals Fosse's printed rule at every gate-admitted step, including children with a cycle through i* (finite-dimensionality) and the 19 210 'other' children no check classified. On top of it, the D^b form of Keller 3.12 needs F1, F2 (UNVERIFIED as citations). Steps 1-3 are proved, 5-6 are cited; 0 of 316 879 checked steps fail, which is support, not proof.
 - **Ledger:** F-059 written at its scope (the 14 J = 0 steps at n = 11, 16 table rows; two non-author rebuilds), explicitly the n = 11 check of Step 4, not a proof. F-057 updated with E-376 + E-379 (the n = 12 exit step has J = 1). The R candidate "mixed uniserials return" is retired (no belief to retract; second nu code stays open on H-033). H-010 is dormant.

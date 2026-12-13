@@ -1,0 +1,8 @@
+wide n = 8, 0..1000, minmx 0: children 188, 141 s
+   188 ('child iso_checked', 'ISO')
+   188 ('child profile == End(T) profile', True)
+   0 candidates rejected by repair (an ideal slot too large)
+   18535 candidates generated
+   0 steps capped
+   188 ('child class', 'NONE FOUND (stratum candidates all iso)')
+  stratum by first move: {('RECOE', 'ISO (proved iso)'): 1520, ('PAIR', 'ISO (proved iso)'): 3629, ('SWAP', 'ISO (proved iso)'): 45, ('EXTEN', 'ISO (proved iso)'): 11, ('TRIP', 'ISO (proved iso)'): 1118, ('IDENT', 'ISO (proved iso)'): 43, ('DROP', 'ISO (proved iso)'): 6}

@@ -658,6 +658,56 @@ def reduce(quiver, relations):
     return quiver, normalise(_minimalGenerators(quiver, relations))
 
 
+class SelfReferentialNoteError(ValueError):
+    """A Note replacement contains its own arrow, so the substitution is not an isomorphism.
+
+    Every substitution `reduce` performs is a Tietze move (an isomorphism of
+    algebras) exactly when the replacement avoids the arrow it replaces; this
+    error is raised instead of returning a result that may not be isomorphic
+    (workshop round 153).  It needs an oriented cycle through an endpoint of
+    the arrow, so it cannot occur on an acyclic quiver, and by the round-153
+    Lemma N it does not occur after `mutateAtVertex` of an acyclic parent whose
+    relations are a minimal generating set.
+
+    This is a behaviour change on cyclic inputs, not only the removal of a hang.
+    Before the guard, `substituteArrow` looped when another relation contained
+    the arrow, and otherwise the self-referential relation was simply dropped
+    with the arrow.  That drop was correct when `a w^N` lies in the ideal (for
+    `a = a x y` with `x y x = 0`, `a = a (x y)^2 = 0`) and wrong otherwise (for
+    `a = a b a` alone, `a b` is an idempotent and the drop loses dimension).
+    The one case that is decided here is the monomial one handled by
+    `_aCycleKillsTheArrow`; every other self-referential replacement raises.
+    """
+
+
+def _aCycleKillsTheArrow(arrow, replacement, others):
+    """Whether `arrow = c (arrow w)` (or `c (w arrow)`) forces `arrow` into the ideal.
+
+    Only the case where the replacement is one path `arrow w` with `w` a cycle
+    avoiding `arrow`, and some *monomial* relation among `others` is a subpath of
+    `arrow w^N`: then `arrow = c^N arrow w^N` lies in the ideal, the ideals
+    `(arrow - c arrow w, others)` and `(arrow, others)` agree, and the arrow can
+    be set to zero exactly.  Symmetrically for `w arrow`.  Sufficient, not
+    necessary: anything else returns False and the caller raises.
+    """
+    if len(replacement) != 1:
+        return False
+    (path,) = replacement
+    if path[0] == arrow and arrow not in path[1:]:
+        cycle, before = path[1:], True
+    elif path[-1] == arrow and arrow not in path[:-1]:
+        cycle, before = path[:-1], False
+    else:
+        return False
+    monomials = [next(iter(r)) for r in others if len(r) == 1]
+    if not cycle or not monomials:
+        return False
+    longest = max(len(m) for m in monomials)
+    power = cycle * (longest // len(cycle) + 2)
+    word = (arrow,) + power if before else power + (arrow,)
+    return any(word[n:n + len(m)] == m for m in monomials for n in range(len(word) - len(m) + 1))
+
+
 def _substituteOutAnArrow(quiver, relations):
     """One pass of the Note, or None when no relation has a path of one arrow."""
     for index, relation in enumerate(relations):
@@ -668,6 +718,15 @@ def _substituteOutAnArrow(quiver, relations):
         coefficient = relation[singles[0]]
         rest = {p: c for p, c in relation.items() if p != singles[0]}
         replacement = ap.scale(rest, Fraction(-1, 1) / coefficient) if rest else {}
+        if any(arrow in path for path in replacement):
+            # Not a Tietze move (workshop round 153, theorist).  The one case
+            # decided exactly: a monomial relation kills `arrow w^N`, so the
+            # arrow is zero in the algebra.
+            others = relations[:index] + relations[index + 1:]
+            if not _aCycleKillsTheArrow(arrow, replacement, others):
+                raise SelfReferentialNoteError(
+                    "the Note would replace {0} by a combination containing it".format(arrow))
+            replacement = {}
 
         newQuiver = nx.MultiDiGraph(quiver)
         if newQuiver.has_edge(*arrow):

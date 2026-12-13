@@ -185,6 +185,42 @@ def test_the_note_after_step_seven_substitutes_rather_than_deletes():
     assert ap.projectToPathSets(reduced) == [[[1, 2, 3, 4, 5]]]
 
 
+def test_the_note_refuses_a_replacement_containing_its_own_arrow():
+    """`a = a b c` (a 2-cycle on 1, 2) is not a Tietze move: raise, do not loop or drop."""
+    quiver = nx.MultiDiGraph()
+    a, b, c = quiver.add_edge(1, 2), quiver.add_edge(2, 1), quiver.add_edge(1, 2)
+    a, b, c = (1, 2, a), (2, 1, b), (1, 2, c)
+    relations = [ap.combination([((a,), 1), ((a, b, c), -1)]),
+                 ap.combination([((b, c, b), 1), ((b, a, b), 1)])]
+    with pytest.raises(pr.SelfReferentialNoteError):
+        pr.reduce(quiver, relations)
+
+
+def test_the_note_refuses_where_the_old_drop_was_wrong():
+    """`a = a b a` alone: `a b` is idempotent, so dropping `a` loses dimension.  Raise."""
+    quiver = nx.MultiDiGraph()
+    a, b = (1, 2, quiver.add_edge(1, 2)), (2, 1, quiver.add_edge(2, 1))
+    with pytest.raises(pr.SelfReferentialNoteError):
+        pr.reduce(quiver, [ap.combination([((a,), 1), ((a, b, a), -1)])])
+
+
+def test_the_note_sets_an_arrow_to_zero_when_a_monomial_kills_its_cycle():
+    """`a = a x y` with `x y x = 0`: `a = a (x y)^2 = 0`, so the answer is kQ/(a, x y x).
+
+    This is the self-referential case the old drop got right (referee, round
+    153); the guard decides it exactly instead of raising.
+    """
+    quiver = nx.MultiDiGraph()
+    a = (1, 2, quiver.add_edge(1, 2))
+    x = (2, 3, quiver.add_edge(2, 3))
+    y = (3, 2, quiver.add_edge(3, 2))
+    relations = [ap.combination([((a,), 1), ((a, x, y), -1)]),
+                 ap.combination([((x, y, x), 1)])]
+    reducedQuiver, reduced = pr.reduce(quiver, relations)
+    assert sorted(reducedQuiver.edges()) == [(2, 3), (3, 2)]
+    assert [sorted(r) for r in reduced] == [[(x, y, x)]]
+
+
 def test_minimality_is_decided_over_the_ideal_not_by_containment():
     """A relation the others imply is dropped even with no path in common.
 

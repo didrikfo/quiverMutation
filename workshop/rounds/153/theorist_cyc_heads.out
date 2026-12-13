@@ -1,0 +1,17 @@
+seed 1 draw 290 (case c) | gate True | cycle through 0* True | own Note self-ref 1
+   guarded reduce raised SelfReferentialNoteError
+   HEAD reduce still running at the 30 s alarm (hang)
+   reduce(parent) first: 3 relations (was 4), self-ref 0
+   guarded reduce on that child returned
+seed 2 draw 258 | gate True | cycle through 0* True | own Note self-ref 1
+   guarded reduce raised SelfReferentialNoteError
+   HEAD reduce still running at the 30 s alarm (hang)
+   reduce(parent) first: 3 relations (was 4), self-ref 0
+   guarded reduce on that child returned
+a,x,y example, HEAD reduce: arrows [(2, 3), (3, 2)], relations [[[2, 3, 2, 3]]]
+a,x,y example, guarded reduce: arrows [(2, 3), (3, 2)], relations [[[2, 3, 2, 3]]]
+a = a b a alone: guarded reduce raised (the old drop was wrong here)
+
+real	1m0.857s
+user	1m0.976s
+sys	0m0.090s

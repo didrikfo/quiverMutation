@@ -1,0 +1,23 @@
+CONTROL a4 F3  maxpaths 2  rels 5  delta0 10  child ISO  cands 7  stratum 5  {'ISO (proved iso)': 3, 'profile differs': 2, 'NO, certified (delta +1)': 2}  B-PRIME (certified non-iso same-profile ideal)  [0.3 s]
+       PAIR:KILL+KILL+REPAIR NO, certified (delta +1) d=11 d0=10 [{((3, 6, 0), (6, 7, 0), (7, 8, 0), (8, 9, 0)): 1}, {((5, 3, 0), (3, 6, 0)): 1}, {((1, 3, 0), (3, 4, 0), (4, 6, 0), (6, 7, 0), (7, 8, 0), (8, 9, 0)): Fraction(1, 1), ((1, 3, 0), (3, 6, 0), (6, 7, 0), (7, 8, 0), (8, 9, 0)): Fraction(1, 1)}]
+   expected: B-PRIME (E-377/E-378: exactly one other orbit B', a degeneration) | got: B-PRIME (certified non-iso same-profile ideal)
+CONTROL a5 F1  maxpaths 2  rels 4  delta0 10  child ISO  cands 4  stratum 2  {'ISO (proved iso)': 2, 'profile differs': 2}  NONE FOUND (stratum candidates all iso)  [0.1 s]
+   expected: NONE FOUND (E-377: determined by Cartan + profile) | got: NONE FOUND (stratum candidates all iso)
+CONTROL b5 F7  maxpaths 2  rels 6  delta0 10  child ISO  cands 4  stratum 2  {'ISO (proved iso)': 2, 'profile differs': 2}  NONE FOUND (stratum candidates all iso)  [0.2 s]
+   expected: NONE FOUND (E-377: determined by Cartan + profile) | got: NONE FOUND (stratum candidates all iso)
+delta: commutative square 3 (hand: 4 arrow scalings, 1 constraint -> 3) | zero square 4 (hand: 4) | Kronecker 4 (hand: gl2 = 4)
+   15 candidates generated
+   518 candidates rejected by repair (an ideal slot too large)
+   0 steps capped
+   1 ('child class', 'B-PRIME (certified non-iso same-profile ideal)')
+   2 ('child class', 'NONE FOUND (stratum candidates all iso)')
+   3 ('child iso_checked', 'ISO')
+   3 ('child profile == End(T) profile', True)
+   1 ('stratum plant', 'IDENT', 'ISO (proved iso)', '')
+   1 ('stratum plant', 'PAIR:KILL+KILL+REPAIR', 'NO, certified', 'NO:groebner')
+   1 ('stratum plant', 'PAIR:KILL+KILL+REPAIR(mono)', 'NO, certified', 'NO:groebner')
+   6 ('stratum plant', 'PAIR:RECOEF+RECOEF', 'ISO (proved iso)', '')
+
+real	0m1.561s
+user	0m1.672s
+sys	0m0.124s

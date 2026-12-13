@@ -1,0 +1,7 @@
+gate True
+cycle through 0* True
+own Note self-referential steps 1
+reduce raised SelfReferentialNoteError: the Note would replace (0, 4, 0) by a combination containing it
+minimal parent: 3 relations (was 4)
+minimal parent: self-ref 0
+minimal parent: reduce returned

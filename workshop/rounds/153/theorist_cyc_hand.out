@@ -1,0 +1,15 @@
+referee cyclic gate True
+cyclic@1 M 5 selfref 0
+SELF control (planted a = a b c): self-reference flagged True
+       1  cyclic-through-i* children
+       1  ('BOUND: dims stable M..M+1', True)
+       1  ('BOUND: length-M paths surviving', 0)
+       1  ('CERT f(pre rels)=0 in post and equal exact dims', True)
+       1  ('DROP5 control: length-M paths survive (NO = bound fails)', True)
+       1  ('NOTE self-referential replacement', 0)
+       1  ('NOTE: own deleted arrows = library deleted arrows', True)
+       1  ('SHAPE', True)
+       1  ('dims = R C R^T (exact, pre-child)', True)
+       1  ('library reduce hung (20 s)', False)
+       1  ('longest nonzero path (length) / weight bound M', '3/5')
+time 0 s

@@ -1,0 +1,15 @@
+  coefficient-sensitive slots a4 F3 maxpaths 2 [((5, 9), 1, 2), ((5, 10), 1, 2)]
+  dependent slots a4 F3 maxpaths 2 [((1, 11), 4, 2), ((2, 6), 3, 2), ((2, 7), 3, 2)]
+  coefficient-sensitive slots a5 F1 maxpaths 2 [((5, 9), 1, 2), ((5, 10), 1, 2)]
+  dependent slots a5 F1 maxpaths 2 [((2, 6), 3, 2), ((2, 7), 3, 2), ((2, 8), 3, 2)]
+  coefficient-sensitive slots b5 F7 maxpaths 2 [((5, 2), 1, 2), ((5, 3), 1, 2)]
+  dependent slots b5 F7 maxpaths 2 [((5, 1), 4, 2), ((5, 2), 2, 1), ((5, 3), 2, 1)]
+n = controls, 0 s
+   3 children
+   3 printed
+   14 relations alone in their slot
+   15 relations
+   3 ('max paths', 2, 'children')
+   2 ('max paths', 2, 'every relation alone in its slot (no SWAP/EXTEND/IDENT possible)')
+   3 ('max paths', 2, 'with a coefficient-sensitive slot (generic coefficients span more)')
+   3 ('max paths', 2, 'with a dependent slot (overlap syzygy)')

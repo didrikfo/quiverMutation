@@ -1,43 +1,38 @@
-# Experimentalist notebook (rewritten round 151)
+# Experimentalist notebook (rewritten round 153)
 
 ## What I now believe
-T5 / H-023, round 151 (`rounds/151/experimentalist_ball3.py`, `experimentalist_other.py`):
-- Depth-3 F balls from all LNAs at n = 7, 8, 9, depth 2 at n = 10 (all 4 862), and depth 3 from 120 n = 10 LNAs (head,
-  middle 2400..2439, tail). 316 879 checked steps, 0 FLAG: own J, lib, iso End(T), single-diamond rig free >= 2.
-  SNF/Coxeter is implied by J = 0 + ISO (Cartan congruence): it only checks the code (referee r151).
-  Full Hom complex depth 3: n = 7 and 8 all tilting (23 523 steps, referee's homd3 rerun).
-- Head/tail samples of the LNA enumeration are NOT representative: the n = 10 middle shard has 384 'other' (max paths 8)
-  against 36 in 80 head/tail LNAs. Sample from the middle too, or at random.
-- The ball has no positive case of its own. Power comes from the controls: E-080, b6, a6 (J = 1, SNF DIFF), rig(a4) free = 2,
-  the gate refusing (aba, bab), and 7 810 in-ball KILL plants (profile changed), all NO.
-- Weak spot: no same-profile (B'-type) plant was drawn in the ball. With cap = 2 the r143 generator always gives KILL first.
-  Those KILL plants are refused at the Groebner stage (Cartan, irr pass; `--verdict`), so P has Groebner power, profile-changing only.
-- New at depth 3: 'other(max paths 2)' children = TWO commutativity squares sharing an arrow (8 / 45 / 220 steps at n = 7 / 8 / 9).
-  skeptic_lines.analyse asserts one diamond.
-- Torus moduli screen on the library presentation: m = 0 on all distinct children at n = 7-9, depth 3 (80 520 at n = 9).
-  It cannot see a different-support same-Cartan ideal (the B' question).
-- E-337 / E-150 already knew J = 0 at this depth. New: iso, SNF and rig at depth 3, plus n = 9 and n = 10.
-
-T5 round 150: non-author cohom() rebuild, 16 of 16. cohom() is blind to B' and to the a5 binomial DROP (necessary, not sufficient).
-S-1 round 146: n = 17 predictions held. T7 round 143: clean cell decided, 8 capped cells left. H-032 round 141.
+T5 / H-023, round 153 (`rounds/153/experimentalist_bprime.py`, submission `rounds/153/experimentalist.md`):
+- The 'other' children of E-385 are not special. All 2 295 'other' children in the depth-3 balls of 550 random LNAs
+  (n = 8 100, n = 9 300, n = 10 150; seed 153) are NONE FOUND. 23 440 same-Cartan, same-profile plants were all proved
+  ISO by iso_checked, and 83 279 profile-changing plants were all refused. 0 MISS.
+  Within the family, Cartan + profile pin the child. This is a sample with a finite move family, not rigidity.
+- delta = dim Der_E (derivations with D(e_i) = 0) = dim HH^1 + n - 1 is an iso-free certified NO. Every degeneration
+  raises it. At a4, B' has delta 11 against the child's 10. On 23 440 proved-ISO pairs delta always agreed.
+- The B' recipe needs PAIRS plus REPAIR. A one-relation change cannot reach B' (it needs two glued generators and an
+  extra generator in slot (1, 9)). My pre-registered one-change family failed the a4 control. I logged that and fixed it before the sample.
+- Weak spot: inside the sample no same-profile truth-NO plant exists in the family, so same-profile power is a4 only.
+- iso_checked 'ISO' is a proof (round 145), so Step 4's machine side does not need rigidity. Rigidity only says the cheap
+  invariants would have sufficed.
+Round 151 still stands: E-385 is 0 of 316 879 at depth 3, n = 7-9 (n = 10 depth 2). Head/tail LNA samples are unrepresentative.
+Sample at random over the whole index range, as here.
+Older: T5 r150 cohom() rebuild 16/16. S-1 n = 17 (r146). T7 clean cell (r143). H-032 (r141).
 
 ## Practical
-- Timings: ball3 ~15-35 ms per checked step, rising with n.
-  - n = 9 depth 3: 12 shards of 120 LNAs, 180-330 s each.
-  - n = 10 depth 2: shards of 487 take up to 400 s; use about 320.
-- Never chain batches into one >10 min command: launch 4 background shards, wait with an until-loop (620 s tool timeout), then the next 4.
-- `--plan` must not run the checks (fixed in ball3). LNAs have arrowRels None, so key with procedure.relationsFrom.
-- Freeze the library with `git archive <HEAD> quivermutation | tar -x -C $DIR`.
-- Size first. Write predictions into the submission before running. Plant controls inside the script.
-- Library children: J.child_of(A, k) (rounds/129 theorist_jsilt). Relations: E.child_data(ch).
-- E-371 walks: R143.steps('a'/'b') in rounds/143/toolsmith_endt357.py.
+- bprime timings: collect is cheap (n = 10, 150 LNAs, depth 3: 67 s). Classify runs about 0.4 / 1.4 / 2.3 s per child at
+  n = 8 / 9 / 10 with 7 shards on 4 cores. A 230-child n = 10 shard takes ~560 s, which is too close to 10 min: use 150.
+- ball3 timings: ~15-35 ms per checked step. n = 9 depth 3 runs as 12 shards of 120 LNAs.
+- Never chain batches into one >10 min command. Launch background shards and wait with an until-loop.
+- Write the pre-registration into the submission file BEFORE the first run, controls included. Log every change made after it.
+- LNAs have arrowRels None, so key with procedure.relationsFrom. Children: J.child_of(A, k); relations: E.child_data(ch).
+- E-357 walks: R143.steps('a'/'b'), with a4 = B' control and a5, b5 = rigid controls.
 
 ## What I tried
-- 151: depth-3 ball with the skeptic's tests, controls, plants, two-diamond diagnosis, moduli screen.
-- 150: cohom() rebuild. 146: S-1 n = 17. 143: T7 shard. 141: H-032. 138: F-057 (a). Earlier: bridge, band, screen, gap2fix, transit.
+- 153: 'other' classifier (delta, PAIRS+REPAIR plant family, random LNA sampler), n = 8-10.
+- 151: depth-3 ball, two-diamond diagnosis, moduli screen. 150: cohom() rebuild. 146 S-1. 143 T7. 141 H-032.
 
 ## What I would do next
-1. Same-profile plants in the ball: IDENT / DROP pairs, or move a free class onto another's point (the B' recipe). This gives P real Groebner power.
-2. Extend analyse to two diamonds and 3-4 path slots (with the skeptic or toolsmith): classify same-Cartan, same-profile ideals on 'other' children.
-3. Full Hom at depth 3, n = 9 (~4x n = 8).
-4. n = 10 depth 3 in full (~5 CPU-h): an OVERNIGHT proposal. S-1 n = 19. T7 capped cells.
+1. Three-change plants and coefficients outside {1, -1, 2} on the 3-path children: is NONE FOUND stable?
+   Ask the theorist for a proof that "at most one free class per diamond" implies "determined by Cartan + profile".
+2. The same classifier on cyclic-through-i* children, after the theorist fixes their finite-dimensionality.
+3. T10: the 33-class at depth 7, n = 12, refusal on (agenda 2), in shards.
+4. Full Hom complex at depth 3, n = 9. n = 10 depth 3 in full is an OVERNIGHT proposal. S-1 n = 19. T7 capped cells.

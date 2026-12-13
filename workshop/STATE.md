@@ -2,9 +2,9 @@
 
 Owned by the chair. Rewritten (not appended) at the end of every round, under 12 000 bytes, each thread entry under 600 characters; history lives in the E-entries and `cycles/CCC/phase-P.md`. Every persona reads this first.
 
-last_round: 152
+last_round: 153
 cycle: 3 (rounds 141-160; CYCLE.md; plan in cycles/003/plan.md, written 2026-11-29). Phase 1 summary: cycles/003/phase-1.md; cycle 2 closed: cycles/002/retrospective.md
-phase: 4 (rounds 153-156; next 153; 156 is the conference). Phase 3 summary: cycles/003/phase-3.md
+phase: 4 (rounds 153-156; next 154; 156 is the conference). Phase 3 summary: cycles/003/phase-3.md
 focus: research (phase 3's H-023 problem session closed at 152; agenda in rounds/152/proceedings.md); phase 5 (157-160) backlog and replication.
 next_round_kind: ordinary
 
@@ -13,7 +13,7 @@ Tilting mutation of quivers with relations; derived equivalence of Nakayama alge
 
 ## Phase 4 agenda (conference 152; rounds/152/proceedings.md)
 H-023 ruling (152): not proved, not refuted; missing step = Step 4 (library child = Fosse's printed rule) for every gate-admitted step, incl. cyclic-through-i* children and the 19 210 'other' children, plus the D^b form of Keller 3.12 (F1, F2 UNVERIFIED). F-059 = the n = 11 scope.
-1. **H-023 residue** (agenda, round 152): theorist finite-dimensionality through i*; experimentalist + toolsmith classify the 19 210 'other' children on a random sample with B'-type same-profile plants; toolsmith/maverick End(T) from the parent by Lemma H alone as a per-step certificate; skeptic dimension-preserving Groebner-only plant and own iso at a4.
+1. **H-023 residue** (agenda, round 152; round 153: finite-dimensionality + `reduce` iso proved for acyclic minimal parents, E-386; no wrong ideal in 2 295 sampled 'other' children, E-387): theorist finite-dimensionality through i*; experimentalist + toolsmith classify the 19 210 'other' children on a random sample with B'-type same-profile plants; toolsmith/maverick End(T) from the parent by Lemma H alone as a per-step certificate; skeptic dimension-preserving Groebner-only plant and own iso at a4.
 2. **T10**: n = 12 33-class at depth 7, refusal on (experimentalist, shards).
 3. **H-033**: second nu code (skeptic); D vs S case or rates from chi (maverick, theorist); realisability of both axes (scholar, reading).
 4. **H-024**: theta of definite eigenblocks over the 438 plants; p = 19 (theorist, toolsmith).
@@ -23,9 +23,9 @@ H-023 ruling (152): not proved, not refuted; missing step = Step 4 (library chil
 Each: question · H-entry · state · last worked · owner.
 
 - **T10 · guard audit** · H-015 (R-017), H-032 · F-057 (updated 152 with E-376, E-379). `refuseNonTilting` default OFF (decided 140). E-376: n = 12 group of 47, refusal on: 33-class one component at depth 6, 14-class 3 to depth 7, 0 cross joins; E-379: flag-off exit step has J = 1. Open: 33-class depth 7, depth 8 (overnight, not approved). · 149 · experimentalist
-- **T5 / H-023 · J + S_i = 0 premise, child = End(T)** · H-023, H-031 · F-059 (152): n = 11 scope (14 steps, 16 rows) written; E-377 Steps 1-3 proved, 5-6 cited; E-380/E-383 non-author rebuilds 16/16; E-381 D^b form needs F1-F3; E-382/E-384 Step 4 = code reading + L-b..L-d; E-385 0 of 316 879 failures. Open: cyclic-through-i*, 19 210 'other' children, Lemma-H-only certificate. · 151 · all
-- **T3/T8 · Cartan-level invariants, nu-families** · H-024 (F-055), H-025 (F-058), H-033 · E-366: n = 11 no in-class NO, 22/22 q_S plants NO, Nikulin unused. E-372 (146): 223 plant 2-/3-adically equivalent; NO = non-isometric Phi = -1 eigenlattices; p = 19 unchecked. E-375 (147): no mixed uniserial returns to 2 p0; end-rate law (width linear) to k = m; D vs slope reading S unseparated. E-374: (W) sourced (Pollitz, Hashimoto-Yang). Second nu code is the open check on E-375 (R candidate retired 152). Open: prove end law (HN filtration), S vs D case, non-uniserial nu, group of 140. · 147 · theorist, maverick, scholar
-- **T7 · H-010** (dormant since 143) · E-343, E-367: clean cell (8,4)(10,3)+(5,2)(12,3) decided at k = 4, no lowering; 8 capped cells ~2 h. Phase 4 note slot: park or close unless the theorist's proof arrives. · 143 · experimentalist
+- **T5 / H-023 · J + S_i = 0 premise, child = End(T)** · H-023, H-031 · F-059 (152): n = 11 scope (14 steps, 16 rows) written; E-377 Steps 1-3 proved, 5-6 cited; E-380/E-383 non-author rebuilds 16/16; E-381 D^b form needs F1-F3; E-382/E-384 Step 4 = code reading + L-b..L-d; E-385 0 of 316 879 failures. Round 153: E-386 cyclic-through-i* finite-dim + `reduce` iso (minimal parents); E-387 2 295 'other' children, no wrong ideal, no held-out positive control. Open: 'other' children as a class, Lemma-H-only certificate, same-profile plant (skeptic), D^b form. · 153 · all
+- **T3/T8 · Cartan-level invariants, nu-families** · H-024 (F-055), H-025 (F-058), H-033 · E-366: n = 11 no in-class NO, 22/22 q_S plants NO. E-372: 223 plant 2-/3-adically equivalent; p = 19 unchecked. E-375: no mixed uniserial returns to 2 p0; end-rate law to k = m; D vs slope reading S unseparated. E-374: (W) sourced. E-388 (153): existence half of the two families, codim-2 CI types; 'exactly', non-CI open. Second nu code open on E-375. Open: prove end law (HN filtration), S vs D case, non-uniserial nu, group of 140. · 153 · theorist, maverick, scholar
+- **T7 · H-010** (dormant since 143) · E-343, E-367: clean cell (8,4)(10,3)+(5,2)(12,3) decided at k = 4, no lowering; 8 capped cells ~2 h. Round 153 (E-388): PARKED, not closed: no clean YES control; 8 capped cells = 168 shards ~2.5 h only add a NO. · 153 · scholar
 - **S-1 · vertex deletion** (parked) · H-026 (SUPPORTED, odd n only) · K0 = min(h, n-4-h) at key level (E-301, E-304, E-349, E-373: n = 17 h = 1..6 held); even n fails (E-307). Open: tail end, non-lone law; nothing predicted. · 146 · experimentalist
 - **Closed:** T11 (H-030), T6 (H-017b), H-027 (F-056), H-029 (retired), T1, T2; **T9 long runs** parked (`OVERNIGHT.md` Menu 4).
 
@@ -53,9 +53,9 @@ Step 4 of H-023 (library child = Fosse's printed rule: a code reading plus hand 
 <!-- persona · last round worked · last round refereed -->
 | persona | worked | refereed |
 |---|---|---|
-| experimentalist | 151 | 149 (toolsmith) |
-| theorist | 149 | 151 (experimentalist) |
-| skeptic | 151 | 150 (scholar) |
-| scholar | 150 | 151 (skeptic) |
+| experimentalist | 153 | 153 (theorist) |
+| theorist | 153 | 151 (experimentalist) |
+| skeptic | 151 | 153 (theorist) |
+| scholar | 153 | 151 (skeptic) |
 | toolsmith | 151 | 150 (experimentalist) |
-| maverick | 150 | 151 (toolsmith) |
+| maverick | 150 | 153 (scholar) |

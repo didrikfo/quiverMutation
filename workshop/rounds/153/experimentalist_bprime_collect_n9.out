@@ -1,0 +1,1 @@
+n = 9: 300 random LNAs (seed 153; deciles Counter({9: 37, 3: 34, 8: 33, 1: 30, 4: 30, 2: 29, 7: 29, 0: 28, 6: 27, 5: 23})), depth 3, steps walked {1: 1343, 2: 5981, 3: 18614}, distinct other children 1194, 76 s -> workshop/rounds/153/experimentalist_bprime_sample_n9.json

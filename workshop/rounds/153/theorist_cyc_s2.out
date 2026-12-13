@@ -1,0 +1,28 @@
+random: 300 draws, seed 2, <= 7 vertices
+!! draw 258 @0 SelfReferentialNoteError: arrows [(0, 4), (0, 1), (1, 4), (1, 3), (3, 4), (4, 5), (2, 4), (0, 4), (4, 5), (2, 3)] rels [{((0, 1, 0), (1, 4, 0), (4, 5, 1)): 1, ((0, 4, 0), (4, 5, 1)): 2}, {((0, 1, 0), (1, 4, 0), (4, 5, 0)): 1, ((0, 4, 0), (4, 5, 1)): 1}, {((0, 1, 0), (1, 3, 0)): 1}, {((0, 1, 0), (1, 4, 0)): 1, ((0, 1, 0), (1, 3, 0), (3, 4, 0)): 1}]
+     138  BOUND skipped (size)
+     776  child without a cycle through i*
+     243  cyclic-through-i* children
+    1019  gate-admitted
+     105  ('BOUND: dims stable M..M+1', True)
+     105  ('BOUND: length-M paths surviving', 0)
+     105  ('CERT f(pre rels)=0 in post and equal exact dims', True)
+       7  ('DROP5 control: length-M paths survive (NO = bound fails)', False)
+      98  ('DROP5 control: length-M paths survive (NO = bound fails)', True)
+     242  ('NOTE self-referential replacement', 0)
+       1  ('NOTE self-referential replacement', 1)
+     242  ('NOTE: own deleted arrows = library deleted arrows', True)
+     243  ('SHAPE', True)
+     105  ('dims = R C R^T (exact, pre-child)', True)
+       1  ('error', 'SelfReferentialNoteError', 'the Note would replace (0, 5, 0) by a combination containing')
+     242  ('library reduce hung (20 s)', False)
+      15  ('longest nonzero path (length) / weight bound M', '2/4')
+      14  ('longest nonzero path (length) / weight bound M', '2/5')
+      14  ('longest nonzero path (length) / weight bound M', '3/4')
+      51  ('longest nonzero path (length) / weight bound M', '3/5')
+       1  ('longest nonzero path (length) / weight bound M', '3/6')
+       6  ('longest nonzero path (length) / weight bound M', '4/5')
+       2  ('longest nonzero path (length) / weight bound M', '4/6')
+       1  ('longest nonzero path (length) / weight bound M', '4/7')
+       1  ('longest nonzero path (length) / weight bound M', '5/7')
+time 49 s

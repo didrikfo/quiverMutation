@@ -1,0 +1,28 @@
+  dependent slots 0 maxpaths 4 [((1, 8), 3, 2), ((1, 9), 4, 2), ((2, 8), 3, 2)]
+  dependent slots 1 maxpaths 3 [((1, 6), 2, 1), ((1, 8), 3, 2), ((1, 9), 7, 3)]
+  dependent slots 2 maxpaths 3 [((1, 6), 3, 2), ((1, 7), 5, 3), ((1, 8), 5, 3)]
+n = 9, 107 s
+   1194 children
+   3 printed
+   6478 relations alone in their slot
+   6655 relations
+   51 ('max paths', 2, 'children')
+   51 ('max paths', 2, 'every relation alone in its slot (no SWAP/EXTEND/IDENT possible)')
+   0 ('max paths', 2, 'with a coefficient-sensitive slot (generic coefficients span more)')
+   47 ('max paths', 2, 'with a dependent slot (overlap syzygy)')
+   807 ('max paths', 3, 'children')
+   693 ('max paths', 3, 'every relation alone in its slot (no SWAP/EXTEND/IDENT possible)')
+   0 ('max paths', 3, 'with a coefficient-sensitive slot (generic coefficients span more)')
+   759 ('max paths', 3, 'with a dependent slot (overlap syzygy)')
+   308 ('max paths', 4, 'children')
+   274 ('max paths', 4, 'every relation alone in its slot (no SWAP/EXTEND/IDENT possible)')
+   0 ('max paths', 4, 'with a coefficient-sensitive slot (generic coefficients span more)')
+   307 ('max paths', 4, 'with a dependent slot (overlap syzygy)')
+   25 ('max paths', 5, 'children')
+   24 ('max paths', 5, 'every relation alone in its slot (no SWAP/EXTEND/IDENT possible)')
+   0 ('max paths', 5, 'with a coefficient-sensitive slot (generic coefficients span more)')
+   25 ('max paths', 5, 'with a dependent slot (overlap syzygy)')
+   3 ('max paths', 6, 'children')
+   3 ('max paths', 6, 'every relation alone in its slot (no SWAP/EXTEND/IDENT possible)')
+   0 ('max paths', 6, 'with a coefficient-sensitive slot (generic coefficients span more)')
+   3 ('max paths', 6, 'with a dependent slot (overlap syzygy)')

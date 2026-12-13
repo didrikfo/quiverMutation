@@ -1,0 +1,32 @@
+  dependent slots 0 maxpaths 3 [((1, 10), 3, 2), ((3, 7), 4, 3), ((3, 10), 5, 3)]
+  dependent slots 1 maxpaths 3 [((1, 2), 2, 1), ((1, 5), 2, 1), ((1, 8), 5, 2)]
+  dependent slots 2 maxpaths 4 [((1, 9), 3, 2), ((1, 10), 4, 2), ((2, 9), 3, 2)]
+n = 10, 296 s
+   913 children
+   3 printed
+   5507 relations alone in their slot
+   5639 relations
+   25 ('max paths', 2, 'children')
+   25 ('max paths', 2, 'every relation alone in its slot (no SWAP/EXTEND/IDENT possible)')
+   0 ('max paths', 2, 'with a coefficient-sensitive slot (generic coefficients span more)')
+   25 ('max paths', 2, 'with a dependent slot (overlap syzygy)')
+   521 ('max paths', 3, 'children')
+   461 ('max paths', 3, 'every relation alone in its slot (no SWAP/EXTEND/IDENT possible)')
+   0 ('max paths', 3, 'with a coefficient-sensitive slot (generic coefficients span more)')
+   515 ('max paths', 3, 'with a dependent slot (overlap syzygy)')
+   340 ('max paths', 4, 'children')
+   287 ('max paths', 4, 'every relation alone in its slot (no SWAP/EXTEND/IDENT possible)')
+   0 ('max paths', 4, 'with a coefficient-sensitive slot (generic coefficients span more)')
+   340 ('max paths', 4, 'with a dependent slot (overlap syzygy)')
+   19 ('max paths', 5, 'children')
+   17 ('max paths', 5, 'every relation alone in its slot (no SWAP/EXTEND/IDENT possible)')
+   0 ('max paths', 5, 'with a coefficient-sensitive slot (generic coefficients span more)')
+   19 ('max paths', 5, 'with a dependent slot (overlap syzygy)')
+   7 ('max paths', 6, 'children')
+   7 ('max paths', 6, 'every relation alone in its slot (no SWAP/EXTEND/IDENT possible)')
+   0 ('max paths', 6, 'with a coefficient-sensitive slot (generic coefficients span more)')
+   7 ('max paths', 6, 'with a dependent slot (overlap syzygy)')
+   1 ('max paths', 8, 'children')
+   1 ('max paths', 8, 'every relation alone in its slot (no SWAP/EXTEND/IDENT possible)')
+   0 ('max paths', 8, 'with a coefficient-sensitive slot (generic coefficients span more)')
+   1 ('max paths', 8, 'with a dependent slot (overlap syzygy)')
