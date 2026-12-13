@@ -2,11 +2,11 @@
 
 Owned by the chair. Rewritten (not appended) at the end of every round, under 12 000 bytes, each thread entry under 600 characters; history lives in the E-entries and `cycles/CCC/phase-P.md`. Every persona reads this first.
 
-last_round: 151
+last_round: 152
 cycle: 3 (rounds 141-160; CYCLE.md; plan in cycles/003/plan.md, written 2026-11-29). Phase 1 summary: cycles/003/phase-1.md; cycle 2 closed: cycles/002/retrospective.md
-phase: 3 (rounds 149-152; next 152, the conference). Phase 2 summary: cycles/003/phase-2.md
-focus: problem session on H-023 (cycles/003/plan.md, Phase focus); phase 5 (157-160) backlog and replication.
-next_round_kind: conference
+phase: 4 (rounds 153-156; next 153; 156 is the conference). Phase 3 summary: cycles/003/phase-3.md
+focus: research (phase 3's H-023 problem session closed at 152; agenda in rounds/152/proceedings.md); phase 5 (157-160) backlog and replication.
+next_round_kind: ordinary
 
 ## What the project is doing now
 Tilting mutation of quivers with relations; derived equivalence of Nakayama algebras (LNAs). The search (`quivermutation/search.py`) walks mutations under a *gate* and a *Coxeter-key guard*; the guard is not a tilting test (E-147, E-151, E-332), and whether a guarded walk leaves a derived class through a J != 0 step is settled only at n = 11 (F-057); n = 12 and depth >= 8 are open. Cycle 2 retrospective: cycles/002/retrospective.md; cycle 1: cycles/001/retrospective.md; retrospective 2: retrospectives/002-rounds-045-100.md.
