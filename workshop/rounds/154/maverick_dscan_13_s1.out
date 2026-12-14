@@ -1,0 +1,8 @@
+all[70000:140000] n=13: {'alg': 70000, 'multiM': 5133, 'unis': 568295, 'D_ne_Sw': 0, 'exc': 0, 'D_ne_Spc': 4691, 'sharedonly': 42, 'alg_DneSpc': 2139, 'alg_so': 42, 'LnotTrue': 0, 'epsPair': 0, 'xpairs_phi1': 48756, 'xnonzero_phi1': 0, 'xc_phi1': 39146, 'cp_phi1': 0, 'cn_phi1': 0, 'xpairs': 6432, 'xnonzero': 0, 'xc': 3398, 'cp': 327488, 'cn': 99306, 'alg_x_phi1': 892, 'alg_xc_phi1': 892, 'alg_x': 401, 'alg_xc': 280}  (183.7 s)
+   xtype [(2, 3), (10, 1), (14, 1)]: algs 280, cross pairs sharing a piece 3398, chi!=0 (all cross pairs) 0
+   D_ne_Spc  20330330300 I={1: 4, 2: 3, 3: 1, 5: 1} U6-7 p0=2 eps=+1 T=[1, 2] D=1 Sw=1 Spc=0
+   D_ne_Spc  20330330302 I={1: 4, 2: 3, 3: 1, 5: 1} U6-7 p0=2 eps=+1 T=[1, 2] D=1 Sw=1 Spc=0
+   D_ne_Spc  20330330400 I={1: 4, 2: 3, 3: 1, 5: 1} U6-7 p0=2 eps=+1 T=[1, 2] D=1 Sw=1 Spc=0
+   so        22303345000 I={1: 2, 2: 3, 4: 1, 18: 1} U8-9 p0=2 eps=+1 T=[1, 2] D=1 Sw=1 Spc=1
+   so        22303455000 I={1: 2, 2: 3, 4: 1, 18: 1} U8-10 p0=2 eps=+1 T=[1, 2] D=1 Sw=1 Spc=1
+   so        22303505000 I={1: 2, 2: 3, 4: 1, 18: 1} U8-11 p0=2 eps=+1 T=[1, 2] D=1 Sw=1 Spc=1

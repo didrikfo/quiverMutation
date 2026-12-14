@@ -1,0 +1,21 @@
+HIT n11 LNA 303500030 moves F1F1F3F4  diamond free=3  same-profile degenerations 11, certified non-iso 5  [('g=id w=[0, -2, 1, 0, 2, 0, 0, 1, 2, 0, -1]', 11, 10), ('g=id w=[1, 1, -1, 0, -1, 2, -2, -1, -2, 1, -1]', 11, 10)]
+HIT n11 LNA 303500030 moves F1F1F4F3  diamond free=2  same-profile degenerations 4, certified non-iso 1  [('g=id w=[0, 0, 0, 0, 2, 0, 0, -2, 0, 0, 0]', 11, 10)]
+HIT n11 LNA 303500030 moves F1F3F4F1  diamond free=2  same-profile degenerations 4, certified non-iso 1  [('g=id w=[0, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0]', 11, 10)]
+HIT n11 LNA 303500030 moves F4F4F8F9  other  same-profile degenerations 8, certified non-iso 4  [('g=id w=[1, -2, 0, -1, -1, 1, 2, 1, -1, 0, -2, 0]', 11, 10), ('g=id w=[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0]', 11, 10)]
+HIT n11 LNA 303500030 moves F4F4F9F8  other  same-profile degenerations 3, certified non-iso 1  [('g=id w=[1, -2, 2, -1, 2, 0, 0, 0, -2, -2, 2, -1]', 11, 10)]
+HIT n11 LNA 303500030 moves F4F8F9F4  diamond free=2  same-profile degenerations 4, certified non-iso 1  [('g=id w=[0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0]', 11, 10)]
+n = 11, 1 roots (seed 0), depth 4, tries 40, 35 s
+   3 HIT children (diamond free=2, certified True)
+   1 HIT children (diamond free=3, certified True)
+   2 HIT children (other, certified True)
+   122 children diamond free=1
+   3 children diamond free=2
+   1 children diamond free=3
+   74 children other
+   61 children schurian
+   938 degenerations
+   34 same-profile degenerations
+   6 steps d1
+   34 steps d2
+   117 steps d3
+   343 steps d4

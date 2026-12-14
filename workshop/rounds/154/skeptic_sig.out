@@ -1,0 +1,98 @@
+11:303500030 F1F1F3F4  diamond |Q0| 11 |Q1| 11  rels 6  binomial term lengths [[4, 4], [2, 2]]  delta 10
+11:303500030 F1F1F4F3  diamond |Q0| 11 |Q1| 11  rels 5  binomial term lengths [[4, 5], [2, 3]]  delta 10
+11:303500030 F1F3F4F1  diamond |Q0| 11 |Q1| 11  rels 5  binomial term lengths [[4, 5], [2, 3]]  delta 10
+11:303500030 F4F8F9F4  diamond |Q0| 11 |Q1| 11  rels 6  binomial term lengths [[2, 3]]  delta 10
+10:1664 F2F2F4F5       diamond |Q0| 10 |Q1| 10  rels 6  binomial term lengths [[2, 2]]  delta 9
+10:1664 F2F2F5F4       diamond |Q0| 10 |Q1| 10  rels 5  binomial term lengths [[2, 3]]  delta 9
+10:1664 F2F4F5F2       diamond |Q0| 10 |Q1| 10  rels 5  binomial term lengths [[2, 3]]  delta 9
+10:2154 F1F1F3F4       diamond |Q0| 10 |Q1| 10  rels 8  binomial term lengths [[2, 2], [2, 2]]  delta 9
+10:2154 F1F1F4F3       diamond |Q0| 10 |Q1| 10  rels 7  binomial term lengths [[2, 3], [2, 3]]  delta 9
+10:2154 F1F3F4F1       diamond |Q0| 10 |Q1| 10  rels 7  binomial term lengths [[2, 3], [2, 3]]  delta 9
+11:303500030 F4F4F8F9  other   |Q0| 11 |Q1| 12  rels 7  binomial term lengths [[2, 2], [2, 2]]  delta 10
+11:303500030 F4F4F9F8  other   |Q0| 11 |Q1| 12  rels 6  binomial term lengths [[2, 2], [2, 3]]  delta 10
+10:505 F3F3F5F6        other   |Q0| 10 |Q1| 11  rels 8  binomial term lengths [[2, 2], [2, 2], [2, 2]]  delta 9
+10:505 F3F5F6F3        other   |Q0| 10 |Q1| 11  rels 7  binomial term lengths [[2, 3], [2, 3], [2, 2]]  delta 9
+10:3173 F1F1F5F6       other   |Q0| 10 |Q1| 11  rels 8  binomial term lengths [[2, 2], [2, 3]]  delta 9
+10:3173 F1F1F6F5       other   |Q0| 10 |Q1| 11  rels 7  binomial term lengths [[2, 2], [2, 4]]  delta 9
+10:3984 F3F3F6F7       other   |Q0| 10 |Q1| 11  rels 7  binomial term lengths [[2, 2], [2, 3]]  delta 9
+10:3984 F3F3F7F6       other   |Q0| 10 |Q1| 11  rels 6  binomial term lengths [[2, 2], [2, 4]]  delta 9
+11:6656 F2F2F6F7       other   |Q0| 11 |Q1| 12  rels 7  binomial term lengths [[2, 2], [2, 4]]  delta 10
+11:6656 F2F2F7F6       other   |Q0| 11 |Q1| 12  rels 6  binomial term lengths [[2, 2], [2, 5]]  delta 10
+11:12694 F4F4F7F8      other   |Q0| 11 |Q1| 12  rels 8  binomial term lengths [[2, 2], [2, 3]]  delta 10
+11:12694 F4F4F8F7      other   |Q0| 11 |Q1| 12  rels 7  binomial term lengths [[2, 2], [2, 4]]  delta 10
+== diamond 10
+(0) quiver + Cartan up to relabelling (algebra invariant): 7 classes
+    ['11:303500030 F1F1F3F4']
+    ['11:303500030 F1F1F4F3', '11:303500030 F1F3F4F1']
+    ['11:303500030 F4F8F9F4']
+    ['10:1664 F2F2F4F5']
+    ['10:1664 F2F2F5F4', '10:1664 F2F4F5F2']
+    ['10:2154 F1F1F3F4']
+    ['10:2154 F1F1F4F3', '10:2154 F1F3F4F1']
+(a) whole child up to relabelling: 7 classes
+    ['11:303500030 F1F1F3F4']
+    ['11:303500030 F1F1F4F3', '11:303500030 F1F3F4F1']
+    ['11:303500030 F4F8F9F4']
+    ['10:1664 F2F2F4F5']
+    ['10:1664 F2F2F5F4', '10:1664 F2F4F5F2']
+    ['10:2154 F1F1F3F4']
+    ['10:2154 F1F1F4F3', '10:2154 F1F3F4F1']
+(b) binomial core up to relabelling: 6 classes
+    ['11:303500030 F1F1F3F4']
+    ['11:303500030 F1F1F4F3', '11:303500030 F1F3F4F1']
+    ['11:303500030 F4F8F9F4', '10:1664 F2F2F5F4', '10:1664 F2F4F5F2']
+    ['10:1664 F2F2F4F5']
+    ['10:2154 F1F1F3F4']
+    ['10:2154 F1F1F4F3', '10:2154 F1F3F4F1']
+(c) binomial core shape (term lengths, endpoints): 6 classes
+    ['11:303500030 F1F1F3F4']
+    ['11:303500030 F1F1F4F3', '11:303500030 F1F3F4F1']
+    ['11:303500030 F4F8F9F4', '10:1664 F2F2F5F4', '10:1664 F2F4F5F2']
+    ['10:1664 F2F2F4F5']
+    ['10:2154 F1F1F3F4']
+    ['10:2154 F1F1F4F3', '10:2154 F1F3F4F1']
+== other 12
+(0) quiver + Cartan up to relabelling (algebra invariant): 12 classes
+    ['11:303500030 F4F4F8F9']
+    ['11:303500030 F4F4F9F8']
+    ['10:505 F3F3F5F6']
+    ['10:505 F3F5F6F3']
+    ['10:3173 F1F1F5F6']
+    ['10:3173 F1F1F6F5']
+    ['10:3984 F3F3F6F7']
+    ['10:3984 F3F3F7F6']
+    ['11:6656 F2F2F6F7']
+    ['11:6656 F2F2F7F6']
+    ['11:12694 F4F4F7F8']
+    ['11:12694 F4F4F8F7']
+(a) whole child up to relabelling: 12 classes
+    ['11:303500030 F4F4F8F9']
+    ['11:303500030 F4F4F9F8']
+    ['10:505 F3F3F5F6']
+    ['10:505 F3F5F6F3']
+    ['10:3173 F1F1F5F6']
+    ['10:3173 F1F1F6F5']
+    ['10:3984 F3F3F6F7']
+    ['10:3984 F3F3F7F6']
+    ['11:6656 F2F2F6F7']
+    ['11:6656 F2F2F7F6']
+    ['11:12694 F4F4F7F8']
+    ['11:12694 F4F4F8F7']
+(b) binomial core up to relabelling: 6 classes
+    ['11:303500030 F4F4F8F9']
+    ['11:303500030 F4F4F9F8', '10:3173 F1F1F5F6', '10:3984 F3F3F6F7', '11:12694 F4F4F7F8']
+    ['10:505 F3F3F5F6']
+    ['10:505 F3F5F6F3']
+    ['10:3173 F1F1F6F5', '10:3984 F3F3F7F6', '11:6656 F2F2F6F7', '11:12694 F4F4F8F7']
+    ['11:6656 F2F2F7F6']
+(c) binomial core shape (term lengths, endpoints): 6 classes
+    ['11:303500030 F4F4F8F9']
+    ['11:303500030 F4F4F9F8', '10:3173 F1F1F5F6', '10:3984 F3F3F6F7', '11:12694 F4F4F7F8']
+    ['10:505 F3F3F5F6']
+    ['10:505 F3F5F6F3']
+    ['10:3173 F1F1F6F5', '10:3984 F3F3F7F6', '11:6656 F2F2F6F7', '11:12694 F4F4F8F7']
+    ['11:6656 F2F2F7F6']
+
+real	0m13.729s
+user	0m13.241s
+sys	0m0.619s

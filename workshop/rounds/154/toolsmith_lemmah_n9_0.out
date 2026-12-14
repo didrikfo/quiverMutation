@@ -1,0 +1,9 @@
+guard control: library relationsFrom raises inside nolib() -- ok
+n = 9, LNAs 0..120 of 1430, depth 3
+      415  depth1 steps (walk)
+     1517  depth2 steps (walk)
+     3984  depth3 steps (walk)
+      466  dup algebra (not re-expanded)
+     5916  ('acyclic child', 'YES', 'acyclic')
+       27  ('other child (E-385 unclassified)', 'YES')
+certificate time 53 s, total 152 s

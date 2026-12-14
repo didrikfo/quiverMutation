@@ -1,0 +1,27 @@
+HIT n10 LNA 505 moves F3F3F5F6  other  same-profile degenerations 5, certified non-iso 1  [('g=(6, 9)->+-1[(6, 9)] w=[-1, 2, 1, -2, 1, 2, 1, -2, -1, 1, -2]', 10, 9)]
+HIT n10 LNA 505 moves F3F5F6F3  other  same-profile degenerations 4, certified non-iso 1  [('g=id w=[0, 0, 0, -1, 0, 0, 0, 0, 0, 0, 0]', 10, 9)]
+HIT n10 LNA 1664 moves F2F2F4F5  diamond free=3  same-profile degenerations 10, certified non-iso 4  [('g=id w=[1, -2, 2, 1, -2, 2, -2, 2, -1, -2]', 10, 9), ('g=id w=[-2, -2, -2, 1, 2, -2, 0, 2, -1, -2]', 10, 9)]
+HIT n10 LNA 1664 moves F2F2F5F4  diamond free=2  same-profile degenerations 4, certified non-iso 1  [('g=id w=[-2, -1, 0, 2, 0, 2, 2, 0, -2, -1]', 10, 9)]
+HIT n10 LNA 1664 moves F2F4F5F2  diamond free=2  same-profile degenerations 4, certified non-iso 1  [('g=id w=[1, 1, -2, 2, 2, 1, -2, -1, 2, 0]', 10, 9)]
+HIT n10 LNA 2154 moves F1F1F3F4  diamond free=3  same-profile degenerations 9, certified non-iso 4  [('g=id w=[-2, 1, 1, 1, 0, -1, -2, 2, 0, -1]', 10, 9), ('g=id w=[-2, -2, -2, -2, -1, -2, 0, -2, 0, 1]', 10, 9)]
+HIT n10 LNA 2154 moves F1F1F4F3  diamond free=2  same-profile degenerations 3, certified non-iso 1  [('g=id w=[0, 0, 0, -2, 2, 0, 0, 0, 0, 0]', 10, 9)]
+HIT n10 LNA 2154 moves F1F3F4F1  diamond free=2  same-profile degenerations 3, certified non-iso 1  [('g=id w=[1, -2, 0, -2, -1, -2, 0, 0, -2, 0]', 10, 9)]
+HIT n10 LNA 3173 moves F1F1F5F6  other  same-profile degenerations 3, certified non-iso 1  [('g=id w=[0, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0]', 10, 9)]
+HIT n10 LNA 3173 moves F1F1F6F5  other  same-profile degenerations 2, certified non-iso 1  [('g=id w=[0, 0, 0, 0, 0, 0, -1, 0, 0, 0, -2]', 10, 9)]
+HIT n10 LNA 3984 moves F3F3F6F7  other  same-profile degenerations 4, certified non-iso 1  [('g=id w=[-2, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0]', 10, 9)]
+HIT n10 LNA 3984 moves F3F3F7F6  other  same-profile degenerations 2, certified non-iso 1  [('g=id w=[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2]', 10, 9)]
+n = 10, 25 roots (seed 154), depth 4, tries 40, 228 s
+   4 HIT children (diamond free=2, certified True)
+   2 HIT children (diamond free=3, certified True)
+   6 HIT children (other, certified True)
+   2765 children diamond free=1
+   4 children diamond free=2
+   2 children diamond free=3
+   702 children other
+   2527 children schurian
+   11674 degenerations
+   56 same-profile degenerations
+   134 steps d1
+   703 steps d2
+   2435 steps d3
+   7441 steps d4

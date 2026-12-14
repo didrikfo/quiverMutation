@@ -1,0 +1,15 @@
+HIT n11 LNA 6656 moves F2F2F6F7  other  same-profile degenerations 2, certified non-iso 1  [('g=id w=[1, 1, 1, 2, -1, 2, 0, 0, 0, -2, 2, -1]', 11, 10)]
+HIT n11 LNA 6656 moves F2F2F7F6  other  same-profile degenerations 1, certified non-iso 1  [('g=id w=[0, 0, 0, 0, 0, 0, 0, -1, 0, 0, 0, 0]', 11, 10)]
+HIT n11 LNA 12694 moves F4F4F7F8  other  same-profile degenerations 4, certified non-iso 1  [('g=id w=[0, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2]', 11, 10)]
+HIT n11 LNA 12694 moves F4F4F8F7  other  same-profile degenerations 4, certified non-iso 1  [('g=(7, 11)->+-1[(7, 8), (8, 10), (10, 11)] w=[0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0]', 11, 10)]
+n = 11, 15 roots (seed 154), depth 4, tries 40, 284 s
+   4 HIT children (other, certified True)
+   2262 children diamond free=1
+   1040 children other
+   1598 children schurian
+   14008 degenerations
+   11 same-profile degenerations
+   88 steps d1
+   515 steps d2
+   1961 steps d3
+   6537 steps d4

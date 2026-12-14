@@ -1,49 +1,47 @@
-# Skeptic's notebook (after round 151)
+# Skeptic's notebook (after round 154)
 
-## Round 151 (T5 / H-023), submission rounds/151/skeptic.md
-- Non-author End(T)-TABLE rebuild (E-380 said only the author had one). skeptic_endtab.py: own path cat (shortest-path
-  pivots), T^+_k, chain maps / homotopy, table; calls toolsmith_si.certify only to get the table under test.
-- 16/16 E-357 rows (b1-b10, a1-a6, incl. J=1 b6, a6): dims = cartanEnd; my Cartan = child Cartan (orientation C, not
-  C^T); unit, assoc 0; basis-free invariants (comp ranks, rad2, rad3) SAME; TRANSPORT (toolsmith's basis chain maps
-  re-coordinatised in my quotient, Phi invertible, structure constants carried exactly) SAME 16/16. 7 s total.
-- Plants on toolsmith's table: ASSOC 16/16 NO; COMP (zero one product, assoc kept: invisible to certify's assoc gate)
-  15/15 NO via composition rank (b8 has no such plant); SCALE (isomorphic) INV SAME 16/16, TRAN NO 16/16 (correct).
-  PDROP parent relation: 92/94 dims DIFF, 2 EQ (parent changed, End dims coincide).
-- Honest limits: same recipe and var layout as round-134 EndT (I read it); inputs shared (library walk, children,
-  relationsFrom). Not rebuilt: iso (Groebner) to child, opp verdict, J, S_i, H[m].
-- Response to scholar's review (minor revision): transport now returns NO:chain (was an assert crash);
-  CHAIN control 16/16 diag + 5/5 offdiag; homotopy span nonzero on 12/16 rows but quotient visible only at
-  b5 (5->7), a3 (3->4) => TRAN tests homotopy invariance on 2 rows only (HSHIFT SAME there). PDROP 92/94 = E-368's
-  count, a control, not power. skeptic_endtab_ctrl.py / .out.
+## Round 154 (T5 / H-023, agenda 1d), submission rounds/154/skeptic.md
+- Held-out positive for E-387 built as FLAT DEGENERATIONS of the child's ideal: I' = in_w(g I) (w integer arrow
+  weights, g = id or one unipotent a -> a + lam q). Same Cartan automatically (asserted); keep same profile; truth =
+  delta = dim Der_E (E-387's derE) differs => certified non-iso. skeptic_degen.py; a4's B' found first try (untuned).
+- Depth <= 3: 0 same-profile degenerations on all 2 295 E-387 children (~20 000 degenerations, sparse and dense w).
+  Typical 'other' child = two diamonds with one binomial each; every limit of a binomial is a monomial (profile).
+- Depth 4: skeptic_hunt.py (random LNAs seed 154: n = 10 25 LNAs, n = 11 15 LNAs, + 303500030) -> 21 children != a4
+  with certified same-profile degenerations, 12 of them 'other' (max paths 3-4), 9 single diamonds free=2/3. All of
+  the form F_a F_a F_b F_c (up to order). ~10 distinct signatures (3984 / 6656 / 12694 identical counts).
+- E-387 classify_step (frozen, imported) says B-PRIME on 21/21 (+a4); iso_checked NO:groebner on 39/39 (+a4's 1);
+  child ISO 22/22. So E-387's power caveat answered; but "Cartan + profile pin down 'other' children" fails at depth 4.
+- Audit 1d: idealBasis span == own span 1 278/1 278 slot checks on child + plant; 3 995 idealBasis and 910 _nullSpace
+  calls inside library child computation match own code. Planted dim-preserving corruptions caught 16/16 (+4 no-op
+  full-slot corruptions correctly unflagged), _nullSpace 4/4. Code read: echelon + normal form correct. Nothing to fix.
 
 ## Believe now
-- H-023 at library scope: L1 S_i=0 automatic (gate). L2/L3 Fosse. L4 Keller 3.12 matched (E-381). L5 / Step 4 =
-  reading of procedure.py (E-382). At n = 11 the End(T) table is now second-sourced; `iso` is the last author-only
-  piece of certify, and it is load-bearing at a4 (two isoclasses with child's Cartan+profile; B' found round 149).
-- Schurian + H_2 = 0 => rigid; single diamond: rigid iff free classes form one orbit. b5, a5 rigid; a4 two classes.
-- Basis-free invariants catch non-isomorphic plants that keep Hom dims AND associativity (composition rank) --
-  stronger than certify's assoc gate for that kind.
+- Step 4 has no counterexample anywhere checked; but at depth 4 dims + profile do NOT determine the child: any
+  proof or certificate of Step 4 must see the ideal itself (Groebner / Lemma H), not Cartan + profile.
+- H-023 at library scope: L1 S_i=0 automatic (gate); L2/L3 Fosse; L4 Keller 3.12 (D^b form needs F1, F2); L5/Step 4
+  code reading (E-382) + samples. End(T) table second-sourced at n = 11 (E-383); `iso` still author-only code.
+- Schurian + H_2 = 0 => rigid; single diamond: rigid iff free classes form one orbit (a4: two classes, affine group).
+- Library ideal linear algebra (idealBasis, _rowReduce, reduceAgainstPivots, _nullSpace) is correct over Q.
 
 ## Not done (carried)
-- Own iso: my table -> child presentation (arrow images in rad \ rad^2, relations, surjective). Most needed at a4.
-- n = 12 exit steps (E-379), n = 9-10 LNA rows of E-368 through skeptic_endtab (needs a steps() for them).
-- "other(max paths 3/4)" children (35 at n=7) and diamond free=1 cases: rigidity not argued.
-- Depth >= 3 / n >= 9 ball; R (left) steps; a J != 0 step inside a small ball.
-- 223 plant mod 3/9; n = 12 fine census; E-345's 5 undecided; E-332 sameIdeal; H-033 second nu code.
+- Frequency of B'-type children at depth 4 (capped hunt: 16 of 6 775 random non-schurian children); depth 5; R steps.
+- Why depth 4 and F_a F_a F_b F_c: a structural reason (double mutation at a vertex creates a second free class?).
+- Own iso (Groebner-free) at a4 and at the 21 new steps: second source for the one load-bearing author-only piece.
+- n = 12 exit steps (E-379); 223 plant mod 3/9; E-345's 5 undecided; E-332 sameIdeal; H-033 second nu code
+  (N_14(7), 00334403330, N_17(6)) -- still mine on the agenda, not started.
 
 ## Next
-1. Own iso check at a4 (and the 14): reuse EndTab.M; search arrow images over rad/rad^2 reps, Groebner-free if
-   possible (linear solve after fixing torus) -- would make certify fully second-sourced except J, S_i.
-2. Referee whatever uses certify in the n = 7-10 ball: ask for transport against skeptic_endtab.EndTab.
-3. Step with >= 2 free classes under the torus (a real modulus): depth 3, n = 8-9 with rig().
+1. Own iso check on the 22 depth-4 steps (arrow images over rad/rad^2, linear solve after fixing torus); these are
+   now the cases where Groebner is load-bearing, so second-sourcing iso matters most there.
+2. Referee anything that argues Step 4 via Cartan/profile/rigidity: point to rounds/154 depth-4 hits.
+3. H-033 second nu code (owed since 148).
 
 ## Habits
-- Before planting, ask whether the plant CAN exist. Count orbits, not points.
+- Before planting, ask whether the plant CAN exist. Count orbits, not points. A flat limit is a cheap way to make
+  same-dimension plants with a certificate (delta jumps on proper degenerations).
 - Pre-register predictions as NUMBERS. Print max reached for caps. A column always 0 needs a control printing non-0.
-- A planted control needs truth proved independently of the test. Include an isomorphic plant (truth SAME) to show
-  a basis-free test is not over-strict.
-- Comparing two tables: transport through the stated basis vectors beats invariants; do both.
+- A planted control needs truth proved independently of the test; include no-op plants (truth SAME) and count them.
+- When a sample says "none", look one step outside its range (depth, n) before believing a law: here depth 4.
+- Count signatures, not steps: identical counts across LNAs mean one configuration recurring.
 - Name which pipeline a word like "X-only" refers to. grep research/ before auditing. Slice jobs < 10 min.
-- Self-replication with other code is not non-author replication; same recipe + shared inputs: say so.
-- A control must print a verdict, not abort. Count where a quotient is actually exercised (homotopy on 2/16).
 - Other personas edit the library mid-round: check `git status`/diff before trusting a run.

@@ -1,0 +1,34 @@
+all n=5: {'alg': 14, 'multiM': 0, 'unis': 163, 'D_ne_Sw': 0, 'exc': 0, 'D_ne_Spc': 0, 'sharedonly': 0, 'alg_DneSpc': 0, 'alg_so': 0, 'LnotTrue': 0, 'xpairs': 0, 'xnonzero': 0, 'xc': 0, 'cp': 0, 'cn': 0}  (0.1 s)
+all n=6: {'alg': 42, 'multiM': 1, 'unis': 626, 'D_ne_Sw': 0, 'exc': 0, 'D_ne_Spc': 1, 'sharedonly': 0, 'alg_DneSpc': 1, 'alg_so': 0, 'LnotTrue': 0, 'xpairs': 0, 'xnonzero': 0, 'xc': 0, 'cp': 0, 'cn': 0, 'xpairs_phi1': 6, 'xnonzero_phi1': 0, 'alg_x_phi1': 1, 'xc_phi1': 6, 'cp_phi1': 0, 'cn_phi1': 0, 'alg_xc_phi1': 1}  (0.2 s)
+   D_ne_Spc  3030 I={1: 2, 2: 2, 3: 1} U3-4 p0=2 eps=+1 T=[1, 2] D=1 Sw=1 Spc=0
+all n=7: {'alg': 132, 'multiM': 7, 'unis': 2213, 'D_ne_Sw': 0, 'exc': 0, 'D_ne_Spc': 3, 'sharedonly': 0, 'alg_DneSpc': 3, 'alg_so': 0, 'LnotTrue': 0, 'xpairs': 0, 'xnonzero': 0, 'xc': 0, 'cp': 0, 'cn': 0, 'xpairs_phi1': 24, 'xnonzero_phi1': 0, 'xc_phi1': 24, 'cp_phi1': 0, 'cn_phi1': 0, 'alg_x_phi1': 3, 'alg_xc_phi1': 3}  (0.7 s)
+   D_ne_Spc  34400 I={1: 2, 2: 1, 3: 2} U3-4 p0=2 eps=+1 T=[1, 2] D=1 Sw=1 Spc=0
+   D_ne_Spc  40400 I={1: 2, 2: 1, 3: 2} U3-5 p0=2 eps=+1 T=[1, 2] D=1 Sw=1 Spc=0
+   D_ne_Spc  44030 I={1: 2, 2: 1, 3: 2} U4-5 p0=2 eps=+1 T=[1, 2] D=1 Sw=1 Spc=0
+all n=8: {'alg': 429, 'multiM': 68, 'unis': 6140, 'D_ne_Sw': 0, 'exc': 0, 'D_ne_Spc': 74, 'sharedonly': 0, 'alg_DneSpc': 50, 'alg_so': 0, 'LnotTrue': 0, 'xpairs': 0, 'xnonzero': 0, 'xc': 0, 'cp': 0, 'cn': 0, 'xpairs_phi1': 520, 'xnonzero_phi1': 0, 'xc_phi1': 520, 'cp_phi1': 0, 'cn_phi1': 0, 'alg_x_phi1': 49, 'alg_xc_phi1': 49}  (0.9 s)
+   D_ne_Spc  005000 I={1: 2, 2: 2, 3: 1, 4: 1} U2-5 p0=3 eps=+1 T=[1, 3] D=1 Sw=1 Spc=0
+   D_ne_Spc  033030 I={1: 2, 2: 2, 5: 1} U5-6 p0=2 eps=+1 T=[1, 2] D=1 Sw=1 Spc=0
+   D_ne_Spc  033300 I={1: 2, 2: 2, 3: 1, 4: 1} U4-5 p0=3 eps=+1 T=[1, 3] D=1 Sw=1 Spc=0
+all n=9: {'alg': 1430, 'multiM': 297, 'unis': 8139, 'D_ne_Sw': 0, 'exc': 0, 'D_ne_Spc': 193, 'sharedonly': 0, 'alg_DneSpc': 114, 'alg_so': 0, 'LnotTrue': 0, 'xpairs': 0, 'xnonzero': 0, 'xc': 0, 'cp': 0, 'cn': 0, 'xpairs_phi1': 1936, 'xnonzero_phi1': 0, 'xc_phi1': 1936, 'cp_phi1': 0, 'cn_phi1': 0, 'alg_x_phi1': 114, 'alg_xc_phi1': 114}  (3.1 s)
+   D_ne_Spc  0050400 I={1: 2, 2: 1, 3: 1, 5: 1} U2-5 p0=3 eps=+1 T=[1, 3] D=1 Sw=1 Spc=0
+   D_ne_Spc  0333330 I={1: 2, 2: 1, 3: 1, 5: 1} U4-5 p0=3 eps=+1 T=[1, 3] D=1 Sw=1 Spc=0
+   D_ne_Spc  0334030 I={1: 2, 2: 1, 3: 1, 5: 1} U4-5 p0=3 eps=+1 T=[1, 3] D=1 Sw=1 Spc=0
+all n=10: {'alg': 4862, 'multiM': 226, 'unis': 22341, 'D_ne_Sw': 0, 'exc': 0, 'D_ne_Spc': 461, 'sharedonly': 0, 'alg_DneSpc': 169, 'alg_so': 0, 'LnotTrue': 0, 'xpairs': 18, 'xnonzero': 0, 'xc': 0, 'cp': 198, 'cn': 78, 'xpairs_phi1': 5810, 'xnonzero_phi1': 0, 'alg_x_phi1': 169, 'xc_phi1': 5726, 'cp_phi1': 0, 'cn_phi1': 0, 'alg_xc_phi1': 169, 'alg_x': 1}  (7.1 s)
+   D_ne_Spc  00033030 I={1: 2, 2: 2, 7: 1} U7-8 p0=2 eps=+1 T=[1, 2] D=1 Sw=1 Spc=0
+   D_ne_Spc  00233030 I={1: 2, 2: 2, 7: 1} U7-8 p0=2 eps=+1 T=[1, 2] D=1 Sw=1 Spc=0
+   D_ne_Spc  00330030 I={1: 2, 2: 2, 7: 1} U6-8 p0=2 eps=+1 T=[1, 2] D=1 Sw=1 Spc=0
+all n=11: {'alg': 16796, 'multiM': 1846, 'unis': 84793, 'D_ne_Sw': 0, 'exc': 0, 'D_ne_Spc': 1800, 'sharedonly': 131, 'alg_DneSpc': 998, 'alg_so': 131, 'LnotTrue': 0, 'xpairs': 1728, 'xnonzero': 0, 'xc': 0, 'cp': 27964, 'cn': 9927, 'xpairs_phi1': 32028, 'xnonzero_phi1': 0, 'xc_phi1': 31328, 'cp_phi1': 0, 'cn_phi1': 0, 'alg_x_phi1': 970, 'alg_xc_phi1': 970, 'alg_x': 83}  (39.7 s)
+   D_ne_Spc  000334400 I={1: 2, 2: 1, 3: 1, 7: 1} U7-8 p0=2 eps=+1 T=[1, 2] D=1 Sw=1 Spc=0
+   D_ne_Spc  000334400 I={1: 2, 2: 1, 3: 1, 7: 1} U10-10 p0=3 eps=+1 T=[1, 3] D=1 Sw=1 Spc=0
+   D_ne_Spc  000340400 I={1: 2, 2: 1, 3: 1, 7: 1} U7-9 p0=2 eps=+1 T=[1, 2] D=1 Sw=1 Spc=0
+   so        003345000 I={1: 2, 2: 3, 3: 1, 4: 1, 6: 1} U6-7 p0=2 eps=+1 T=[1, 2] D=1 Sw=1 Spc=1
+   so        003455000 I={1: 2, 2: 3, 3: 1, 4: 1, 6: 1} U6-8 p0=2 eps=+1 T=[1, 2] D=1 Sw=1 Spc=1
+   so        003505000 I={1: 2, 2: 3, 3: 1, 4: 1, 6: 1} U6-9 p0=2 eps=+1 T=[1, 2] D=1 Sw=1 Spc=1
+all n=12: {'alg': 58786, 'multiM': 5598, 'unis': 569430, 'D_ne_Sw': 0, 'exc': 0, 'D_ne_Spc': 8418, 'sharedonly': 54, 'alg_DneSpc': 3387, 'alg_so': 54, 'LnotTrue': 0, 'xpairs': 23942, 'xnonzero': 0, 'xc': 3604, 'cp': 343587, 'cn': 114557, 'xpairs_phi1': 125678, 'xnonzero_phi1': 4, 'alg_x_phi1': 2580, 'xc_phi1': 124370, 'cp_phi1': 0, 'cn_phi1': 0, 'alg_xc_phi1': 2580, 'alg_x': 1011, 'alg_xc': 319}  (120.4 s)
+   D_ne_Spc  0000033030 I={1: 2, 2: 2, 3: 1, 9: 1} U9-10 p0=2 eps=+1 T=[1, 2] D=1 Sw=1 Spc=0
+   D_ne_Spc  0000233030 I={1: 2, 2: 2, 3: 1, 9: 1} U9-10 p0=2 eps=+1 T=[1, 2] D=1 Sw=1 Spc=0
+   D_ne_Spc  0000330030 I={1: 2, 2: 2, 3: 1, 9: 1} U8-10 p0=2 eps=+1 T=[1, 2] D=1 Sw=1 Spc=0
+   so        3003345000 I={1: 2, 2: 4, 4: 1, 10: 1} U7-8 p0=2 eps=+1 T=[1, 2] D=1 Sw=1 Spc=1
+   so        3003455000 I={1: 2, 2: 4, 4: 1, 10: 1} U7-9 p0=2 eps=+1 T=[1, 2] D=1 Sw=1 Spc=1
+   so        3003505000 I={1: 2, 2: 4, 4: 1, 10: 1} U7-10 p0=2 eps=+1 T=[1, 2] D=1 Sw=1 Spc=1
+   xn_phi1   3033033030 I={1: 4, 2: 4, 5: 1}

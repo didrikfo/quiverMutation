@@ -707,3 +707,5 @@ the folded offsets are equal-size singleton orbits. E-061.
 **X_a** — SNF(aC + C^T) = coker(Phi - a) of the Cartan matrix C with Coxeter matrix Phi; a Z-congruence invariant (X_1 = SNF(S)). Gives no partition finer than SNF(S) on LNAs n = 8..12 except X_2 at 5 groups (E-324).
 
 **two-shift certificate** — finite exact proof that a finite-dimensional algebra is not fractionally Calabi-Yau: at one power m of the Nakayama functor nu, two objects X, Y return as nu^m X ~ X[c], nu^m Y ~ Y[c'] with c != c'; then nu^a ~ [b] would force c a = c' a (E-346).
+
+- **S_pc / S_w** (H-033, E-391): readings of the nu-return rule from the K0 eigen-pieces. S_pc: each primary piece carries one rate (false at N_16(7)); S_w: shared pieces are wildcards (equals D by an identity, not independent evidence).

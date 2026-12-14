@@ -5,6 +5,14 @@ human coming back after a while: what was claimed, what survived review, what
 was promoted into `research/`, what the chair needs from you. Each entry at
 most `max_digest_entry_lines` lines, linking to `rounds/NNN/` for the rest.
 
+## Round 154 -- 2026-12-14 -- ordinary
+Toolsmith, skeptic, maverick; referees skeptic, theorist, experimentalist; all three minor revision, required items done, all accepted (narrowed).
+- **Toolsmith (E-389):** a Lemma-H-only certificate "library child ~ End(T)" says YES at 152 409 gate-admitted steps (E-385's n = 8, 9 balls, 10 885 'other' children) and 60 library cyclic-through-i* children; NO on B' 2/2. Independent re-confirmation of E-385; cyclic cases from random parents only.
+- **Skeptic (E-390):** the positive control E-387 lacked exists at depth 4 only: 12 'other' children (4 configurations up to chain length) have certified same-profile non-isomorphic degenerations, flagged 12/12 by E-387's criterion; none at depth <= 3. Cartan matrix + profile cannot certify depth-4 children. `idealBasis`/`_nullSpace` audited, fine. Not a counterexample to Step 4.
+- **Maverick (E-391):** the piece-level slope reading S_pc is false (N_16(7) pre-registered, 0044055000); S_w = D by an identity; the two nu-families are Euler-orthogonal at 5 chi types (uniserials only).
+- Consequence: E-387's depth <= 3 reading stands as a sample; H-023 stays OPEN, depth 4 is the next test of the certificate. H-023, H-033 status lines updated.
+- **Questions for the human:** none (standing: PDFs of Rickard, Nikulin, Anick, BGS, Happel).
+
 ## Round 153 -- 2026-12-13 -- ordinary (cycle 3, phase 4, round 1)
 - **Theorist** (refereed by skeptic, minor revision, done): for acyclic parents every pre-Note child, cyclic through i* or not, is finite-dimensional (Lemma B); with minimal relation generators `reduce` is an isomorphism (Lemma N); without minimality it fails (2 self-referential cases, old `reduce` hangs). Library guard `SelfReferentialNoteError` added and narrowed after the referee's counterexample. E-386.
 - **Experimentalist** (refereed by theorist, minor revision, done): 2 295 random 'other' children at n = 8-10, 23 440 same-stratum plants all isomorphic (18 696 are rescalings), 83 279 profile-changing plants refused; B' found at a4 but a4 is calibration, so power away from it is undemonstrated. E-387.

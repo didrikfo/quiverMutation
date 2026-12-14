@@ -1,0 +1,8 @@
+guard control: library relationsFrom raises inside nolib() -- ok
+Fosse Ex. 3.1 @3 acyclic child {'verdict': 'YES', 'why': 'acyclic', 'dimE': 18, 'endkk': 1} 0.00 s
+referee r150 a(g+g')@1 acyclic child {'verdict': 'YES', 'why': 'acyclic', 'dimE': 7, 'endkk': 1} 0.00 s
+referee r150 cyclic@1 (hand: total dim 14, End(P_1*) = 2) cyclic through k* {'verdict': 'YES', 'why': 'cyclic: all paths of length 5 in I_c (membership, terms <= 7)', 'dimE': 14, 'endkk': 2} 0.00 s
+        2  ('acyclic child', 'YES', 'acyclic')
+        1  ('cyclic through k*', 'YES', 'cyclic: all paths of length 5 in I_c (membership, terms <= 7)')
+        1  ('cyclic through k*', 'dim End(P_k*) =', 2)
+certificate time 0 s, total 0 s

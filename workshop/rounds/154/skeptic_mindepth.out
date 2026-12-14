@@ -1,0 +1,26 @@
+11 303500030 F1F1F3F4 min depth (4, [1, 1, 3, 4])
+11 303500030 F1F1F4F3 min depth (4, [1, 1, 4, 3])
+11 303500030 F1F3F4F1 min depth (4, [1, 3, 4, 1])
+11 303500030 F4F4F8F9 min depth (4, [4, 4, 8, 9])
+11 303500030 F4F4F9F8 min depth (4, [4, 4, 9, 8])
+11 303500030 F4F8F9F4 min depth (4, [4, 8, 9, 4])
+10 505 F3F3F5F6 min depth (4, [3, 3, 5, 6])
+10 505 F3F5F6F3 min depth (4, [3, 5, 6, 3])
+10 1664 F2F2F4F5 min depth (4, [2, 2, 4, 5])
+10 1664 F2F2F5F4 min depth (4, [2, 2, 5, 4])
+10 1664 F2F4F5F2 min depth (4, [2, 4, 5, 2])
+10 2154 F1F1F3F4 min depth (4, [1, 1, 3, 4])
+10 2154 F1F1F4F3 min depth (4, [1, 1, 4, 3])
+10 2154 F1F3F4F1 min depth (4, [1, 3, 4, 1])
+10 3173 F1F1F5F6 min depth (4, [1, 1, 5, 6])
+10 3173 F1F1F6F5 min depth (4, [1, 1, 6, 5])
+10 3984 F3F3F6F7 min depth (4, [3, 3, 6, 7])
+10 3984 F3F3F7F6 min depth (4, [3, 3, 7, 6])
+11 6656 F2F2F6F7 min depth (4, [2, 2, 6, 7])
+11 6656 F2F2F7F6 min depth (4, [2, 2, 7, 6])
+11 12694 F4F4F7F8 min depth (4, [4, 4, 7, 8])
+11 12694 F4F4F8F7 min depth (4, [4, 4, 8, 7])
+
+real	0m24.419s
+user	0m24.137s
+sys	0m0.325s

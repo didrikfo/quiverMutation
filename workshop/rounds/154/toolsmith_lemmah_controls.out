@@ -1,0 +1,27 @@
+guard control: library relationsFrom raises inside nolib() -- ok
+b1 F6 acyclic child {'verdict': 'YES', 'why': 'acyclic', 'dimE': 36, 'endkk': 1} 0.00 s
+b2 F11 acyclic child {'verdict': 'YES', 'why': 'acyclic', 'dimE': 34, 'endkk': 1} 0.00 s
+b3 F7 acyclic child {'verdict': 'YES', 'why': 'acyclic', 'dimE': 36, 'endkk': 1} 0.00 s
+b4 F11 acyclic child {'verdict': 'YES', 'why': 'acyclic', 'dimE': 40, 'endkk': 1} 0.00 s
+b5 F7 acyclic child {'verdict': 'YES', 'why': 'acyclic', 'dimE': 42, 'endkk': 1} 0.00 s
+b6 F7 acyclic child {'verdict': 'YES', 'why': 'acyclic', 'dimE': 37, 'endkk': 1} 0.00 s
+b7 F3 acyclic child {'verdict': 'YES', 'why': 'acyclic', 'dimE': 33, 'endkk': 1} 0.00 s
+b8 F3 acyclic child {'verdict': 'YES', 'why': 'acyclic', 'dimE': 31, 'endkk': 1} 0.00 s
+b9 F4 acyclic child {'verdict': 'YES', 'why': 'acyclic', 'dimE': 31, 'endkk': 1} 0.00 s
+b10 F7 acyclic child {'verdict': 'YES', 'why': 'acyclic', 'dimE': 34, 'endkk': 1} 0.00 s
+a1 F1 acyclic child {'verdict': 'YES', 'why': 'acyclic', 'dimE': 40, 'endkk': 1} 0.00 s
+a2 F1 acyclic child {'verdict': 'YES', 'why': 'acyclic', 'dimE': 42, 'endkk': 1} 0.00 s
+a3 F4 acyclic child {'verdict': 'YES', 'why': 'acyclic', 'dimE': 43, 'endkk': 1} 0.00 s
+a4 F3 acyclic child {'verdict': 'YES', 'why': 'acyclic', 'dimE': 50, 'endkk': 1} 0.00 s
+a5 F1 acyclic child {'verdict': 'YES', 'why': 'acyclic', 'dimE': 52, 'endkk': 1} 0.00 s
+a6 F8 acyclic child {'verdict': 'YES', 'why': 'acyclic', 'dimE': 45, 'endkk': 1} 0.00 s
+a4: 2 B' candidates found and certified against Lemma H End(T)
+        2  ('a4 same-Cartan same-profile candidate', "B' (delta 11 vs 10: not isomorphic, truth NO)", 'NO', 'REL: a child relation is not 0 in End(T)')
+        3  ('a4 same-Cartan same-profile candidate', 'same stratum, delta equal (truth open)', 'NO', 'REL: a child relation is not 0 in End(T)')
+        1  ('a4 same-Cartan same-profile candidate', 'same stratum, delta equal (truth open)', 'YES', 'acyclic')
+       16  ('acyclic child', 'YES', 'acyclic')
+       16  ('plant DROP', 'Cartan changes', 'NO')
+        5  ('plant SIGN', 'Cartan changes', 'NO')
+        9  ('plant SIGN', 'same Cartan', 'NO')
+       16  ('plant SWAP', 'NO')
+certificate time 0 s, total 1 s

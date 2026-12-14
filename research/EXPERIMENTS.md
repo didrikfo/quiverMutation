@@ -6,6 +6,36 @@ nothing, which are recorded precisely so they are not repeated. See
 
 ---
 
+## E-391 — H-033 / T3-T8: D and the piece-level slope reading S_pc part ways (N_16(7) pre-registered, nu at two primes; 0044055000; 3 recorded LNAs); S_w (shared pieces as wildcards) = D on 3.1 M periodic uniserials of every LNA n <= 13 and N_n(r) n = 10-17 by an identity, not independent evidence; the two families are Euler-orthogonal at 5 chi types only (uniserials only)
+*2026-12-14* · **`workshop/rounds/154/maverick.md` (`maverick_pieces.py`, `maverick_dscan.py`, `maverick_iter.py`, `maverick_prereg.md`)** · *workshop round 154, maverick, refereed by experimentalist (minor revision, all required items done)*
+
+Scope: uniserial modules only; nu runs at N_16(7) (91 uniserials, GF(2^31-1) and GF(2)) and 0044055000 (50 uniserials, one prime); 3 recorded algebras re-read; K0 scans exact; Euler-orthogonality tested at 5 chi types (n = 12: 319 algebras, n = 13: 2 116 algebras / 43 568 ordered pairs, N_n(r)); the Euler test was formed post hoc on 5 algebras. A line-level reading S' is not separated from D by any module tested.
+Result: S_pc (one rate per primary K0 piece) is false: at N_16(7) both nu-families touch the Phi_2 piece and both return (pre-registered S_pc said NO; D said YES to exactly the 21 that returned); also at 0044055000 and 3 recorded LNAs. S_w agrees with D by the identity "D != S_w iff eps = -1, some m in M has L/2 | m, no m in M has L | m" (eps/p0 pairing checked on every row), so "0 exceptions" is not separate evidence. Cross-family chi = 0 on every tested pair that shares the Phi_2 piece (0 failures); baseline for non-returners 31 of 414 line tests.
+Consequence: H-033's D rule stands where tested; slope readings by piece are out. Not an R-entry (S_pc was never recorded as a belief).
+Reproduce: see Reproduction in the submission, e.g. `.venv/bin/python workshop/rounds/154/maverick_pieces.py 77777777700000 --plant`; `timeout 10m .venv/bin/python workshop/rounds/154/maverick_dscan.py all 10 --show 3`.
+
+---
+
+## E-390 — H-023 Step 4 / T5: a held-out positive control for E-387 exists among 'other' children at depth 4 only: in depth-4 F balls of 40 random LNAs (n = 10, 11) plus a4's root, 12 'other' library children (12 non-isomorphic algebras, 6 binomial cores, 4 up to chain length) have certified same-Cartan same-profile non-isomorphic flat degenerations and E-387's frozen criterion flags all 12; 9 more are free diamonds (a4's mechanism); none at depth <= 3 in E-387's 2 295 children
+*2026-12-14* · **`workshop/rounds/154/skeptic.md` (`skeptic_degen.py`, `skeptic_hunt.py`, `skeptic_audit.py`, `skeptic_mindepth.py`, `skeptic_sig.py`)** · *workshop round 154, skeptic, refereed by theorist (minor revision, all 4 items done)*
+
+Scope: acyclic F steps, default gate; one-parameter flat limits only (40-80 random weight/substitution tries per child, sparse); depth <= 4 balls of 25 random n = 10 and 15 random n = 11 LNAs plus 303500030; 40 of 21 658 LNAs; R steps, depth >= 5, n >= 12 not covered. Held-out power is claimed on the 12 'other' children; the 9 diamonds are a4's calibrated mechanism. All 22 hits at minimum depth 4 (BFS).
+Result: E-387's criterion says B-PRIME on 12/12 held-out children (non-isomorphism certified by delta = dim Der_E, iso-free); iso_checked refuses 40/40 certified plants (NO:groebner). Every child is still isomorphic to End(T): no counterexample to Step 4. Cartan matrix and profile alone cannot certify a depth-4 child; the Groebner leg is load-bearing. `idealBasis` (16/16 span-changing corruptions caught) and `_nullSpace` (4/4) audited: nothing to fix. Depth <= 3 "no wrong ideal" (E-387) is a sampled statement.
+Consequence: any proof of Step 4 that uses "child determined by dimensions and profile" fails at depth 4; E-387's depth <= 3 reading unaffected.
+Reproduce: `timeout 10m .venv/bin/python workshop/rounds/154/skeptic_degen.py controls --family`; further commands in the submission's Reproduction.
+
+---
+
+## E-389 — H-023 Step 4 / T5: a per-step certificate "library child is isomorphic to End(T)" with End(T) built from the parent by Lemma H alone says YES at all 152 409 gate-admitted steps of E-385's n = 8, 9 depth-3 balls (10 885 'other' children) and at 60 library children with a cycle through i* (plus 1 050 `child_of`-refused cyclic children, certified as reduce(mutateAtVertex), not search steps); NO on a4's B' (2/2)
+*2026-12-14* · **`workshop/rounds/154/toolsmith.md` (`toolsmith_lemmah.py`)** · *workshop round 154, toolsmith, refereed by skeptic (minor revision, all 3 items done)*
+
+Scope: F side, acyclic parents, default flags; E-385's n = 8, 9 depth-3 balls (step counts match E-385: 27 900 and 124 509), E-357's 16 n = 11 rows, 3 hand cases; cyclic children from random parents only (the LNA balls have none); not n = 7, 10, R steps, depth >= 4. NO means "not certified by this arrow map", not non-isomorphism. The k*-column homotopy code is never exercised on a cyclic child. Engine plants cited from the referee's uncommitted script.
+Result: the certificate (REL, SURJ, DIM checks, library routines blocked while it runs) agrees with E-385 by an independent route on the acyclic balls (no new fact) and covers the cyclic-through-i* library steps for the first time (60). Soundness controls: B' NO 2/2; no engine plant that changed the computation gave YES.
+Consequence: Step 4 at depth <= 3, n = 8, 9 now has two independent certificates; depth >= 4 (where E-390 shows Cartan/profile are insufficient) is the next test.
+Reproduce: `timeout 10m .venv/bin/python -W ignore workshop/rounds/154/toolsmith_lemmah.py controls`; ball shards in the submission.
+
+---
+
 ## E-388 — H-010 / T7 parked, not closed (record review, first-move counts of the 8 capped cells: 168 shards, about 2.5 h); and H-033 realisability: for codim-2 graded complete intersections over an algebraically closed k, each Eisenbud axis is carried by a graded indecomposable MCM module (Bergh-Jorgensen 1509.07828v1 Cor 5.2 plus a direct-sum step), complete-intersection Fuchsian types only
 *2026-12-13* · **`workshop/rounds/153/scholar.md` (`scholar_mcm.py`)** · *workshop round 153, scholar, refereed by maverick (minor revision, all 4 items done)*
 
