@@ -9,4 +9,6 @@ No unanswered question from round 154 (proceedings: none); no step-0.5 decisions
 ## Revisions due
 (none)
 ## Referees
-(filled in at step 3)
+- experimentalist.md: skeptic
+- theorist.md: maverick
+- scholar.md: experimentalist

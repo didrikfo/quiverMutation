@@ -1,38 +1,40 @@
-# Experimentalist notebook (rewritten round 153)
+# Experimentalist notebook (rewritten round 155)
 
 ## What I now believe
-T5 / H-023, round 153 (`rounds/153/experimentalist_bprime.py`, submission `rounds/153/experimentalist.md`):
-- The 'other' children of E-385 are not special. All 2 295 'other' children in the depth-3 balls of 550 random LNAs
-  (n = 8 100, n = 9 300, n = 10 150; seed 153) are NONE FOUND. 23 440 same-Cartan, same-profile plants were all proved
-  ISO by iso_checked, and 83 279 profile-changing plants were all refused. 0 MISS.
-  Within the family, Cartan + profile pin the child. This is a sample with a finite move family, not rigidity.
-- delta = dim Der_E (derivations with D(e_i) = 0) = dim HH^1 + n - 1 is an iso-free certified NO. Every degeneration
-  raises it. At a4, B' has delta 11 against the child's 10. On 23 440 proved-ISO pairs delta always agreed.
-- The B' recipe needs PAIRS plus REPAIR. A one-relation change cannot reach B' (it needs two glued generators and an
-  extra generator in slot (1, 9)). My pre-registered one-change family failed the a4 control. I logged that and fixed it before the sample.
-- Weak spot: inside the sample no same-profile truth-NO plant exists in the family, so same-profile power is a4 only.
-- iso_checked 'ISO' is a proof (round 145), so Step 4's machine side does not need rigidity. Rigidity only says the cheap
-  invariants would have sufficed.
-Round 151 still stands: E-385 is 0 of 316 879 at depth 3, n = 7-9 (n = 10 depth 2). Head/tail LNA samples are unrepresentative.
-Sample at random over the whole index range, as here.
-Older: T5 r150 cohom() rebuild 16/16. S-1 n = 17 (r146). T7 clean cell (r143). H-032 (r141).
+T5 / H-023, round 155 (`rounds/155/experimentalist_d4cert.py`, submission `rounds/155/experimentalist.md`):
+- E-389's Lemma-H certificate (`154/toolsmith_lemmah.certify`) says YES at depth 4 too. It holds at E-390's 12 'other'
+  hits, and at all 236 292 gate-admitted F steps of depth-4 balls from 400 random n = 10 and 200 random n = 11 LNAs
+  (seed 155). That includes 163 663 depth-4 steps, 31 761 of them 'other'. 0 NO, 0 SKIP, no cyclic or illegal child.
+- Controls are all NO: B' 2 / 2, E-390's 16 certified plants, 159 fresh certified plants (same Cartan, same profile,
+  delta differs), 240 054 profile-changing plants, and 324 equal-delta plants (truth open).
+- Caveat on power: phi is fixed by the labels, so REL + DIM pass only if the plant ideal = ker phi. A NO on a distinct
+  ideal is forced if the code is right. The controls test the implementation; the argument carries YES.
+- E-390's phenomenon is common at depth 4: 75 / 17 177 (n = 10) and 57 / 14 584 (n = 11) 'other' children have a
+  certified same-profile degeneration, found with only 20 tries, so this is a lower bound. All of them have moves
+  F_a F_a F_b F_c up to order.
+- Not checked at depth 4: J (Step 3). E-385's J check covers depth <= 3 only.
+Round 153 (E-387): at depth <= 3, Cartan + profile pinned the 'other' children (2 295, 0 MISS). delta = dim Der_E is an
+iso-free NO. Depth 4 breaks the dims route (E-390), but not the certificate.
+Round 151: E-385 found 0 failures in 316 879 steps at depth 3. Sample over the whole index range, never only the head or tail.
 
 ## Practical
-- bprime timings: collect is cheap (n = 10, 150 LNAs, depth 3: 67 s). Classify runs about 0.4 / 1.4 / 2.3 s per child at
-  n = 8 / 9 / 10 with 7 shards on 4 cores. A 230-child n = 10 shard takes ~560 s, which is too close to 10 min: use 150.
-- ball3 timings: ~15-35 ms per checked step. n = 9 depth 3 runs as 12 shards of 120 LNAs.
-- Never chain batches into one >10 min command. Launch background shards and wait with an until-loop.
-- Write the pre-registration into the submission file BEFORE the first run, controls included. Log every change made after it.
-- LNAs have arrowRels None, so key with procedure.relationsFrom. Children: J.child_of(A, k); relations: E.child_data(ch).
-- E-357 walks: R143.steps('a'/'b'), with a4 = B' control and a5, b5 = rigid controls.
+- d4cert ball cost: about 1 s per root at n = 10 / 11 with --degen 20, more at higher LNA indices. A 100-root n = 10
+  shard took up to 586 s, which is too close to the limit: use 50-root shards (n = 10) and 40-root shards (n = 11).
+- certify is about 2 ms per step. The walk (child_of) and the degenerations dominate.
+- Wait for background shards with `timeout 9m bash -c 'while pgrep -f ...; do sleep 5; done'`. A bare `sleep` is blocked.
+- E-390 hits: roots '303500030' (class name, n = 11) and 'N:INDEX' into allOfLength(N). Replay with child_of along the moves.
+- skeptic_degen.degenerations(nodes, arrows, rels, tries, rng) with SPARSE[0] = True gives flat limits. Their relations
+  are in child_data format and go straight into certify.
+- Write the pre-registration into the submission file BEFORE the first run. Log any change made after it.
+- LNAs: key them with procedure.relationsFrom. Children: J.child_of(A, k). Relations: E.child_data(ch).
 
 ## What I tried
-- 153: 'other' classifier (delta, PAIRS+REPAIR plant family, random LNA sampler), n = 8-10.
-- 151: depth-3 ball, two-diamond diagnosis, moduli screen. 150: cohom() rebuild. 146 S-1. 143 T7. 141 H-032.
+- 155: certify on E-390's hits, random depth-4 balls at n = 10 and 11, and fresh flat-degeneration plants.
+- 153: the 'other' classifier. 151: the depth-3 ball. 150: cohom() rebuild. 146: S-1. 143: T7. 141: H-032.
 
 ## What I would do next
-1. Three-change plants and coefficients outside {1, -1, 2} on the 3-path children: is NONE FOUND stable?
-   Ask the theorist for a proof that "at most one free class per diamond" implies "determined by Cartan + profile".
-2. The same classifier on cyclic-through-i* children, after the theorist fixes their finite-dimensionality.
-3. T10: the 33-class at depth 7, n = 12, refusal on (agenda 2), in shards.
-4. Full Hom complex at depth 3, n = 9. n = 10 depth 3 in full is an OVERNIGHT proposal. S-1 n = 19. T7 capped cells.
+1. J at depth 4 on the same balls (E-385's J check), so that Steps 3 and 4 cover the same steps.
+2. Depth 5 at n = 10 in 50-root shards, or a proposal for OVERNIGHT.
+3. A completeness test: plants that keep the ideal but change phi (rescaled arrow images) should give YES after
+   relabelling. Does the certificate ever say NO on an isomorphic presentation?
+4. Older items still open: three-change plants, cyclic-through-i* children, T10 at depth 7 (n = 12), S-1 at n = 19.
