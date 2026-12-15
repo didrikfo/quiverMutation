@@ -139,6 +139,33 @@ def window(rel, K, Xs, plant=False):
             X[0], X[1], ok, tot, K, w[0], w[K // 2], w[K]), flush=True)
 
 
+def envelope(rel, K, pq):
+    """Lemma U certificate: m(a) = min_i lo(nu^a S_i), Mx(a) = max_i hi(nu^a S_i) (cohomological degrees).
+    pq = [(p_f, q_f), (p_s, q_s)].  Certificate at a: m(a) >= -s_max a and Mx(a) <= -s_min a."""
+    from fractions import Fraction as Fr
+    alg = NU["Alg"](rel); NU["ALG"] = alg; NU["NV"] = alg.n
+    sl = sorted(Fr(q, p) for p, q in pq); smin, smax = sl[0], sl[-1]
+    Z = {i: NU["minimise"](NU["replace"](NU["stalk"]((i, i)), alg)) for i in range(1, alg.n + 1)}
+    print("REL %s n=%d slopes %s, %s; a, m(a) + s_max a, Mx(a) + s_min a (certificate: first >= 0, second <= 0)" % (
+        rel, alg.n, smin, smax), flush=True)
+    first = {}; ext_lo = []; ext_hi = []
+    for a in range(1, K + 1):
+        lo, hi = [], []
+        for i in Z:
+            Z[i] = NU["nu"](Z[i]); ds = {t for (_, t) in NU["cohom"](Z[i])}
+            lo.append(min(ds)); hi.append(max(ds))
+        cl, ch = min(lo) + smax * a, max(hi) + smin * a
+        ext_lo.append(cl); ext_hi.append(ch)
+        if cl >= 0 and "lo" not in first: first["lo"] = a
+        if ch <= 0 and "hi" not in first: first["hi"] = a
+        if a % 5 == 0 or a == K or (cl >= 0 and ch <= 0):
+            print("  a=%3d  %8s  %8s%s" % (a, cl, ch, "   CERTIFIED BOTH" if cl >= 0 and ch <= 0 else ""), flush=True)
+    print("  first a with lo certificate:", first.get("lo"), " hi certificate:", first.get("hi"))
+    print("  over 1 <= a <= %d: m(a) + s_max a in [%s, %s], Mx(a) + s_min a in [%s, %s] (bounded offsets = end law for"
+          " the simples, hence by Lemma U a bounded-offset envelope for every object, on this window)" % (
+              K, min(ext_lo), max(ext_lo), min(ext_hi), max(ext_hi)))
+
+
 if __name__ == "__main__":
     a = sys.argv[1:]
     plant = "--plant" in a
@@ -150,3 +177,7 @@ if __name__ == "__main__":
         rel, K = a[1], int(a[2])
         Xs = [tuple(int(v) for v in s.split("-")) for s in a[3:]]
         window(rel, K, Xs, plant)
+    elif a[0] == "envelope":
+        rel, K = a[1], int(a[2])
+        pq = [tuple(int(v) for v in x.split(",")) for x in a[3:5]]
+        envelope(rel, K, pq)

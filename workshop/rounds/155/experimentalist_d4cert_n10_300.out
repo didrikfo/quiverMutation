@@ -2,3 +2,18 @@ guard control: library relationsFrom raises inside nolib() -- ok
 n = 10, 4862 LNAs total, sample 400 (seed 155), roots 300..400: [3662, 3665, 3671, 3691, 3716, 3717, 3721, 3736, 3739, 3748, 3759, 3767, 3777, 3783, 3794, 3827, 3850, 3856, 3859, 3869, 3872, 3881, 3882, 3888, 3891, 3903, 3905, 3930, 3938, 3960, 3971, 3972, 3982, 3985, 3988, 3991, 4029, 4030, 4032, 4033, 4043, 4044, 4070, 4085, 4089, 4094, 4096, 4104, 4118, 4139, 4149, 4150, 4151, 4167, 4171, 4182, 4197, 4198, 4224, 4265, 4270, 4282, 4283, 4290, 4304, 4318, 4319, 4321, 4357, 4383, 4389, 4393, 4397, 4402, 4405, 4407, 4411, 4418, 4420, 4421, 4422, 4436, 4442, 4467, 4488, 4507, 4521, 4526, 4530, 4531, 4547, 4551, 4556, 4579, 4583, 4595, 4623, 4626, 4645, 4661]
   held-out plant(s) at LNA3938 F3F3F5F6: {('profile differs (same Cartan)', 'NO', 'REL: a child relation is not 0 in End(T)'): 4, ('same profile, delta differs (truth NO)', 'NO', 'REL: a child relation is not 0 in End(T)'): 2, ('same profile, delta equal (truth open)', 'NO', 'REL: a child relation is not 0 in End(T)'): 5}
   held-out plant(s) at LNA3938 F3F3F6F5: {('profile differs (same Cartan)', 'NO', 'REL: a child relation is not 0 in End(T)'): 8, ('same profile, delta differs (truth NO)', 'NO', 'REL: a child relation is not 0 in End(T)'): 1, ('same profile, delta equal (truth open)', 'NO', 'REL: a child relation is not 0 in End(T)'): 3}
+      547  ('d1', 'acyclic', 'YES', '')
+     2681  ('d2', 'acyclic', 'YES', '')
+      108  ('d2', 'other', 'YES', '')
+     8372  ('d3', 'acyclic', 'YES', '')
+      778  ('d3', 'other', 'YES', '')
+    27224  ('d4 other: plant', 'profile differs (same Cartan)', 'NO', 'REL: a child relation is not 0 in End(T)')
+        3  ('d4 other: plant', 'same profile, delta differs (truth NO)', 'NO', 'REL: a child relation is not 0 in End(T)')
+       10  ('d4 other: plant', 'same profile, delta equal (truth open)', 'NO', 'REL: a child relation is not 0 in End(T)')
+    23365  ('d4', 'acyclic', 'YES', '')
+     3646  ('d4', 'other', 'YES', '')
+      547  ('steps (walk)', 'd1')
+     2789  ('steps (walk)', 'd2')
+     9150  ('steps (walk)', 'd3')
+    27011  ('steps (walk)', 'd4')
+certificate time 90 s, total 433 s
