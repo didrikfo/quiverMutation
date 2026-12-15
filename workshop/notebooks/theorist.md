@@ -7,11 +7,10 @@
     and boundedness. Uses only "nu is an autoequivalence". It is the Hom-level form of the two-shift certificate.
     So E-391's Euler orthogonality is a theorem wherever both families really return. At the scan algebras it
     reads "D implies chi = 0".
-  - **Lemma W** (proved). Hom(X, Y[t]) != 0 with Y of slope q/p puts cohomology of nu^{pj} X in a window of
-    width g + amp(Y) around -t - qj. If there are witnesses of two slopes, the width grows at least linearly and X
-    never returns.
+  - Cor. O1: a nonzero object has at most one slope. Cor. O2 (referee's point): Hom^* != 0 to two slopes => never
+    returns, from O alone. **Lemma W** (proved) gives only the linear width bound and the end law's lower half.
   - At the 7 two-family LNAs (N_14(7), 00334403330, N_17(6), N_16(7), 0044055000, 0033440400, N_14(5)), all 361
-    non-family uniserials have witnesses in both families. 67 of them need complex witnesses nu^r Y, found via chi at
+    non-family (E-375 O-only / K0-mixed) uniserials have witnesses in both families. 67 of them need complex witnesses nu^r Y, found via chi at
     K0. So no mixed uniserial returns at any k there.
   - **Lemma U** (proved). The range of nu^k X lies in [lo X + m(k), hi X + M(k)], with m, M the extremes over the
     simples.
@@ -55,5 +54,6 @@
 - Prove the bounded offset of nu^k S_i. Ideas: a slicing / t-structure in which the semistable objects of slope s
   are not periodic; or Orlov's SOD for CI types, with Eisenbud operators of bidegree (2, d_i) giving the two
   boundary rays (a Newton-cone picture). That is unverified.
+- Requested of scholar (r155 review item 6): Elagin-Lunts / Kikuta-Ouchi-Takahashi Serre dimensions vs Lemma U.
 - Owed: the H-010 gap-2 argument, theta of the definite eigenblocks (H-024), the a4 kernel-line certificate, and
   cyclic-parent versions of Lemmas B and N.
