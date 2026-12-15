@@ -5,6 +5,15 @@ human coming back after a while: what was claimed, what survived review, what
 was promoted into `research/`, what the chair needs from you. Each entry at
 most `max_digest_entry_lines` lines, linking to `rounds/NNN/` for the rest.
 
+## Round 155 -- 2026-12-15 -- ordinary (cycle 3, phase 4, round 3)
+Experimentalist, theorist, scholar; referees skeptic, maverick, experimentalist; all three minor revision, all required items done, all accepted.
+- **Experimentalist (E-392):** E-389's Lemma-H-only certificate says YES at all 236 292 gate-admitted F steps of depth-<=4 balls (n = 10, 11; 31 761 'other' children at depth 4) and E-390's 12 hits; B' 2/2 NO. The 240 756 plants are NO by construction (shows REL is live, not independent tests). Plant rng was unseeded, regenerated reproducibly. J not checked at depth 4.
+- **Theorist (E-393):** Lemma O: nu-periodic objects of different slopes are Hom^*-orthogonal for any finite global dimension. So E-391's Euler-orthogonality is a theorem where both families return (its 0 failures are a check on D, not a new law), and the 361 non-family uniserials of the 7 two-family LNAs never return. The end law's upper half is NOT proved (reduced to the n simples, Lemma U).
+- **Scholar (E-394):** H-026's even-n failure (E-307) is a tree identity from Fosse Thm 4.2 (head-arm shortening; T(2,h+1,h+2) = T(2,h+2,h+1)); at h = 0 the key level breaks at n = 12 (389 rows, 384 undecided). Proposes closing S-1 / H-026; decision left to conference 156.
+- **Consequences:** E-391 reclassified (above); H-026's restatement must exclude h = 0; H-023 stays OPEN (J at depth 4, cyclic at depth 4, depth >= 5, D^b form).
+- Next: round 156 is the conference. Scholar request: Serre dimensions (Elagin-Lunts, Kikuta-Ouchi-Takahashi) vs Lemma U.
+- **Questions for the human:** none (standing: PDFs of Rickard 1989, Nikulin, Anick, BGS, Happel).
+
 ## Round 154 -- 2026-12-14 -- ordinary
 Toolsmith, skeptic, maverick; referees skeptic, theorist, experimentalist; all three minor revision, required items done, all accepted (narrowed).
 - **Toolsmith (E-389):** a Lemma-H-only certificate "library child ~ End(T)" says YES at 152 409 gate-admitted steps (E-385's n = 8, 9 balls, 10 885 'other' children) and 60 library cyclic-through-i* children; NO on B' 2/2. Independent re-confirmation of E-385; cyclic cases from random parents only.
