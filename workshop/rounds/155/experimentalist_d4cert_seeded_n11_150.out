@@ -1,0 +1,15 @@
+guard control: library relationsFrom raises inside nolib() -- ok
+n = 11, 16796 LNAs total, sample 200 (seed 155), roots 150..175: [13042, 13046, 13054, 13148, 13153, 13185, 13240, 13322, 13373, 13503, 13596, 13645, 13776, 13893, 13903, 14024, 14035, 14048, 14089, 14099, 14118, 14134, 14151, 14203, 14265]
+      152  ('d1', 'acyclic', 'YES', '')
+      832  ('d2', 'acyclic', 'YES', '')
+       34  ('d2', 'other', 'YES', '')
+     2790  ('d3', 'acyclic', 'YES', '')
+      235  ('d3', 'other', 'YES', '')
+     7344  ('d4 other: plant', 'profile differs (same Cartan)', 'NO', 'REL: a child relation is not 0 in End(T)')
+     8036  ('d4', 'acyclic', 'YES', '')
+     1031  ('d4', 'other', 'YES', '')
+      152  ('steps (walk)', 'd1')
+      866  ('steps (walk)', 'd2')
+     3025  ('steps (walk)', 'd3')
+     9067  ('steps (walk)', 'd4')
+certificate time 34 s, total 175 s

@@ -1,0 +1,20 @@
+guard control: library relationsFrom raises inside nolib() -- ok
+n = 11, 16796 LNAs total, sample 200 (seed 155), roots 0..25: [17, 66, 80, 125, 156, 325, 425, 476, 495, 576, 599, 613, 724, 772, 784, 820, 939, 1037, 1072, 1133, 1450, 1491, 1591, 1681, 2008]
+  held-out plant(s) at LNA772 F4F4F8F7: {('profile differs (same Cartan)', 'NO', 'REL: a child relation is not 0 in End(T)'): 8, ('same profile, delta differs (truth NO)', 'NO', 'REL: a child relation is not 0 in End(T)'): 1, ('same profile, delta equal (truth open)', 'NO', 'REL: a child relation is not 0 in End(T)'): 3}
+  held-out plant(s) at LNA1681 F3F3F5F6: {('profile differs (same Cartan)', 'NO', 'REL: a child relation is not 0 in End(T)'): 6, ('same profile, delta differs (truth NO)', 'NO', 'REL: a child relation is not 0 in End(T)'): 3, ('same profile, delta equal (truth open)', 'NO', 'REL: a child relation is not 0 in End(T)'): 3}
+  held-out plant(s) at LNA1681 F3F3F6F5: {('profile differs (same Cartan)', 'NO', 'REL: a child relation is not 0 in End(T)'): 10, ('same profile, delta differs (truth NO)', 'NO', 'REL: a child relation is not 0 in End(T)'): 1, ('same profile, delta equal (truth open)', 'NO', 'REL: a child relation is not 0 in End(T)'): 2}
+      107  ('d1', 'acyclic', 'YES', '')
+      462  ('d2', 'acyclic', 'YES', '')
+        4  ('d2', 'other', 'YES', '')
+     1331  ('d3', 'acyclic', 'YES', '')
+       39  ('d3', 'other', 'YES', '')
+     1375  ('d4 other: plant', 'profile differs (same Cartan)', 'NO', 'REL: a child relation is not 0 in End(T)')
+        5  ('d4 other: plant', 'same profile, delta differs (truth NO)', 'NO', 'REL: a child relation is not 0 in End(T)')
+       12  ('d4 other: plant', 'same profile, delta equal (truth open)', 'NO', 'REL: a child relation is not 0 in End(T)')
+     3306  ('d4', 'acyclic', 'YES', '')
+      191  ('d4', 'other', 'YES', '')
+      107  ('steps (walk)', 'd1')
+      466  ('steps (walk)', 'd2')
+     1370  ('steps (walk)', 'd3')
+     3497  ('steps (walk)', 'd4')
+certificate time 15 s, total 65 s

@@ -1,0 +1,37 @@
+guard control: library relationsFrom raises inside nolib() -- ok
+n = 10, 4862 LNAs total, sample 400 (seed 155), roots 200..250: [2651, 2669, 2704, 2707, 2711, 2731, 2734, 2754, 2756, 2760, 2776, 2782, 2785, 2814, 2820, 2836, 2840, 2853, 2861, 2865, 2868, 2881, 2882, 2897, 2916, 2922, 2938, 2942, 2945, 2951, 2955, 2980, 2992, 2999, 3008, 3013, 3016, 3035, 3067, 3082, 3089, 3128, 3140, 3141, 3151, 3156, 3157, 3172, 3194, 3198]
+  held-out plant(s) at LNA2814 F1F1F4F5: {('profile differs (same Cartan)', 'NO', 'REL: a child relation is not 0 in End(T)'): 10, ('same profile, delta equal (truth open)', 'NO', 'REL: a child relation is not 0 in End(T)'): 1, ('same profile, delta differs (truth NO)', 'NO', 'REL: a child relation is not 0 in End(T)'): 1}
+  held-out plant(s) at LNA2814 F1F1F5F4: {('profile differs (same Cartan)', 'NO', 'REL: a child relation is not 0 in End(T)'): 8, ('same profile, delta differs (truth NO)', 'NO', 'REL: a child relation is not 0 in End(T)'): 1, ('same profile, delta equal (truth open)', 'NO', 'REL: a child relation is not 0 in End(T)'): 1}
+  held-out plant(s) at LNA2916 F1F1F4F5: {('profile differs (same Cartan)', 'NO', 'REL: a child relation is not 0 in End(T)'): 11, ('same profile, delta differs (truth NO)', 'NO', 'REL: a child relation is not 0 in End(T)'): 1, ('same profile, delta equal (truth open)', 'NO', 'REL: a child relation is not 0 in End(T)'): 2}
+  held-out plant(s) at LNA2916 F1F1F5F4: {('profile differs (same Cartan)', 'NO', 'REL: a child relation is not 0 in End(T)'): 10, ('same profile, delta differs (truth NO)', 'NO', 'REL: a child relation is not 0 in End(T)'): 1, ('same profile, delta equal (truth open)', 'NO', 'REL: a child relation is not 0 in End(T)'): 2}
+  held-out plant(s) at LNA2922 F1F1F5F4: {('profile differs (same Cartan)', 'NO', 'REL: a child relation is not 0 in End(T)'): 7, ('same profile, delta differs (truth NO)', 'NO', 'REL: a child relation is not 0 in End(T)'): 1}
+  held-out plant(s) at LNA2938 F1F1F4F5: {('profile differs (same Cartan)', 'NO', 'REL: a child relation is not 0 in End(T)'): 11, ('same profile, delta differs (truth NO)', 'NO', 'REL: a child relation is not 0 in End(T)'): 3, ('same profile, delta equal (truth open)', 'NO', 'REL: a child relation is not 0 in End(T)'): 1}
+  held-out plant(s) at LNA2938 F1F1F5F4: {('profile differs (same Cartan)', 'NO', 'REL: a child relation is not 0 in End(T)'): 9, ('same profile, delta differs (truth NO)', 'NO', 'REL: a child relation is not 0 in End(T)'): 1, ('same profile, delta equal (truth open)', 'NO', 'REL: a child relation is not 0 in End(T)'): 1}
+  held-out plant(s) at LNA2942 F1F1F4F5: {('profile differs (same Cartan)', 'NO', 'REL: a child relation is not 0 in End(T)'): 8, ('same profile, delta differs (truth NO)', 'NO', 'REL: a child relation is not 0 in End(T)'): 2, ('same profile, delta equal (truth open)', 'NO', 'REL: a child relation is not 0 in End(T)'): 1}
+  held-out plant(s) at LNA2942 F1F1F5F4: {('profile differs (same Cartan)', 'NO', 'REL: a child relation is not 0 in End(T)'): 11, ('same profile, delta differs (truth NO)', 'NO', 'REL: a child relation is not 0 in End(T)'): 1, ('same profile, delta equal (truth open)', 'NO', 'REL: a child relation is not 0 in End(T)'): 1}
+  held-out plant(s) at LNA2945 F1F1F4F5: {('profile differs (same Cartan)', 'NO', 'REL: a child relation is not 0 in End(T)'): 15, ('same profile, delta differs (truth NO)', 'NO', 'REL: a child relation is not 0 in End(T)'): 1}
+  held-out plant(s) at LNA2945 F1F1F5F4: {('profile differs (same Cartan)', 'NO', 'REL: a child relation is not 0 in End(T)'): 13, ('same profile, delta differs (truth NO)', 'NO', 'REL: a child relation is not 0 in End(T)'): 1, ('same profile, delta equal (truth open)', 'NO', 'REL: a child relation is not 0 in End(T)'): 2}
+  held-out plant(s) at LNA2951 F1F1F4F5: {('profile differs (same Cartan)', 'NO', 'REL: a child relation is not 0 in End(T)'): 12, ('same profile, delta differs (truth NO)', 'NO', 'REL: a child relation is not 0 in End(T)'): 1}
+  held-out plant(s) at LNA2951 F1F4F5F1: {('profile differs (same Cartan)', 'NO', 'REL: a child relation is not 0 in End(T)'): 7, ('same profile, delta differs (truth NO)', 'NO', 'REL: a child relation is not 0 in End(T)'): 1, ('same profile, delta equal (truth open)', 'NO', 'REL: a child relation is not 0 in End(T)'): 2}
+  held-out plant(s) at LNA2955 F1F1F4F5: {('profile differs (same Cartan)', 'NO', 'REL: a child relation is not 0 in End(T)'): 13, ('same profile, delta differs (truth NO)', 'NO', 'REL: a child relation is not 0 in End(T)'): 2}
+  held-out plant(s) at LNA3089 F1F1F5F6: {('same profile, delta differs (truth NO)', 'NO', 'REL: a child relation is not 0 in End(T)'): 1, ('profile differs (same Cartan)', 'NO', 'REL: a child relation is not 0 in End(T)'): 8, ('same profile, delta equal (truth open)', 'NO', 'REL: a child relation is not 0 in End(T)'): 2}
+  held-out plant(s) at LNA3089 F1F1F6F5: {('profile differs (same Cartan)', 'NO', 'REL: a child relation is not 0 in End(T)'): 9, ('same profile, delta equal (truth open)', 'NO', 'REL: a child relation is not 0 in End(T)'): 1, ('same profile, delta differs (truth NO)', 'NO', 'REL: a child relation is not 0 in End(T)'): 1}
+  held-out plant(s) at LNA3128 F4F4F7F8: {('profile differs (same Cartan)', 'NO', 'REL: a child relation is not 0 in End(T)'): 5, ('same profile, delta differs (truth NO)', 'NO', 'REL: a child relation is not 0 in End(T)'): 3, ('same profile, delta equal (truth open)', 'NO', 'REL: a child relation is not 0 in End(T)'): 2}
+  held-out plant(s) at LNA3128 F4F4F8F7: {('same profile, delta differs (truth NO)', 'NO', 'REL: a child relation is not 0 in End(T)'): 1, ('profile differs (same Cartan)', 'NO', 'REL: a child relation is not 0 in End(T)'): 7, ('same profile, delta equal (truth open)', 'NO', 'REL: a child relation is not 0 in End(T)'): 1}
+  held-out plant(s) at LNA3172 F1F1F5F6: {('profile differs (same Cartan)', 'NO', 'REL: a child relation is not 0 in End(T)'): 10, ('same profile, delta differs (truth NO)', 'NO', 'REL: a child relation is not 0 in End(T)'): 1, ('same profile, delta equal (truth open)', 'NO', 'REL: a child relation is not 0 in End(T)'): 2}
+  held-out plant(s) at LNA3172 F1F1F6F5: {('profile differs (same Cartan)', 'NO', 'REL: a child relation is not 0 in End(T)'): 8, ('same profile, delta differs (truth NO)', 'NO', 'REL: a child relation is not 0 in End(T)'): 1, ('same profile, delta equal (truth open)', 'NO', 'REL: a child relation is not 0 in End(T)'): 1}
+      257  ('d1', 'acyclic', 'YES', '')
+     1117  ('d2', 'acyclic', 'YES', '')
+      180  ('d2', 'other', 'YES', '')
+     3494  ('d3', 'acyclic', 'YES', '')
+     1093  ('d3', 'other', 'YES', '')
+    33486  ('d4 other: plant', 'profile differs (same Cartan)', 'NO', 'REL: a child relation is not 0 in End(T)')
+       26  ('d4 other: plant', 'same profile, delta differs (truth NO)', 'NO', 'REL: a child relation is not 0 in End(T)')
+       31  ('d4 other: plant', 'same profile, delta equal (truth open)', 'NO', 'REL: a child relation is not 0 in End(T)')
+    10456  ('d4', 'acyclic', 'YES', '')
+     4292  ('d4', 'other', 'YES', '')
+      257  ('steps (walk)', 'd1')
+     1297  ('steps (walk)', 'd2')
+     4587  ('steps (walk)', 'd3')
+    14748  ('steps (walk)', 'd4')
+certificate time 46 s, total 345 s
