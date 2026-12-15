@@ -18,7 +18,7 @@ usage (repo root):
   timeout 10m .venv/bin/python -W ignore workshop/rounds/155/experimentalist_d4cert.py hits
   timeout 10m .venv/bin/python -W ignore workshop/rounds/155/experimentalist_d4cert.py ball 10 60 155 0 15 [--degen 20]
 """
-import sys, time, random, collections, warnings
+import sys, time, random, collections, warnings, zlib
 sys.path.insert(0, '.'); sys.path.insert(0, 'workshop/rounds/154'); sys.path.insert(0, 'workshop/rounds/153')
 warnings.simplefilter('ignore')
 import networkx as nx
@@ -104,7 +104,7 @@ def ball(n, nr, seed, lo, hi, depth, plan, degen):
                         out[('d%d' % d, kind, r['verdict'], r.get('why', '') if r['verdict'] != 'YES' else '')] += 1
                         if r['verdict'] != 'YES': print('  NOT YES: LNA%d %s F%d %s' % (li, tg, k, r), flush=True)
                         if degen and d == depth and kind == 'other':
-                            res = degen_controls(A, k, ch, degen, random.Random(hash((li, tg, k)) % 10 ** 9), out, 'd4 other: plant')
+                            res = degen_controls(A, k, ch, degen, random.Random(zlib.crc32(repr((li, tg, k)).encode())), out, 'd4 other: plant')
                             if any('truth NO' in c[0] for c in res):
                                 print('  held-out plant(s) at LNA%d %sF%d: %s' % (li, tg, k, dict(res)), flush=True)
                 if ch is not None and nx.is_directed_acyclic_graph(ch.quiver) and d < depth: go(ch, d + 1, tg + 'F%d' % k)
