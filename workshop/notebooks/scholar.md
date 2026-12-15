@@ -30,6 +30,8 @@
 ## Did
 - R106-R150 various (E-360, E-363, E-369, E-374, L4, Fosse concordance). R153: H-010 park + MCM realisability.
 - R155: S-1 note (close proposal, Fosse 4.2 explanation of E-307, whole-class key check n = 10..14). One arXiv fetch.
+  Revised after review: Thm 4.5 is quipu->LNA, non-equivalence is Lemma 4.4; h = 0 breaks at n = 12 (D_12 key
+  collision, 389 rows, 5 non-p.h.); independent chi check + swapped-arm control (scholar_checks.py); n = 15 added.
 
 ## Next
 - If S-1 is closed: nothing. If revived: derived test on non-almost-separate lone-3 rows (tilting chain to an
@@ -38,5 +40,6 @@
 - Referee feedback on (R) (graded-to-local passage). Control for (R) with a CAS (<2,3,10], Omega^2 X ~ X(-16)).
 - Non-CI H-033: Pollitz 1912.12009 Sect. 3 for codim-3 Gorenstein <2,3,11].
 - Owed literature files: LdlP math/0611532, KLM 1203.5505, BJ/Bergh/Burke-Walker/Pollitz/HY, Keller 0601185 Sect. 3.
-- Lessons: numbers from the PDF; check a theorem's hypotheses; before a pre-registered run, grep the record for a
+- Lessons: scope lines must match the loop ranges (h = 0 was silently skipped); a check through the same library
+  function as the prediction is consistency, not power. Numbers from the PDF; check a theorem's hypotheses; before a pre-registered run, grep the record for a
   symmetry that already decides it (E-146 predicted E-307's failure); absence claims name their regexes + a control.
