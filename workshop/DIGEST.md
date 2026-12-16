@@ -5,6 +5,13 @@ human coming back after a while: what was claimed, what survived review, what
 was promoted into `research/`, what the chair needs from you. Each entry at
 most `max_digest_entry_lines` lines, linking to `rounds/NNN/` for the rest.
 
+## Round 156 -- 2026-12-16 -- conference
+Cycle 3, phase 4 conference (all six positions, `rounds/156/`). Five of six name H-023 Step 4 outside the sampled range as the weakest claim; experimentalist and skeptic both name J at depth 4 as the one missing check for E-392.
+- **Ledger:** F candidate E-392 (Lemma-H-only End(T) certificate, 236 292 depth-4 steps) not written: blocked on J (Step 3) at depth 4, named once; R candidate: none. **S-1 / H-026 closed** (E-394: even n = Fosse Thm 4.2 tree identity; h = 0 breaks at n = 12); H-026 restated odd n, h >= 1, key level. H-023, H-033, H-032 stay OPEN; Lemma O (E-393) needs a citation and a gl.dim > 2 check before an F.
+- **Agenda for phase 5 (157-160, backlog and replication):** non-author rebuild of F-055..F-059 and E-394; J at depth 4; H-033 Lemma U / off-line object at N_16(7); backlog closes (retire H-031 if moot, owed literature, unread refs).
+- Written: `rounds/156/proceedings.md`, `cycles/003/phase-4.md`, STATE.md, H-026 status line. No overnight run approved; `refuseNonTilting` stays off.
+- **Questions for the human:** none (standing: PDFs of Rickard 1989, Nikulin, Anick, BGS, Happel).
+
 ## Round 155 -- 2026-12-15 -- ordinary (cycle 3, phase 4, round 3)
 Experimentalist, theorist, scholar; referees skeptic, maverick, experimentalist; all three minor revision, all required items done, all accepted.
 - **Experimentalist (E-392):** E-389's Lemma-H-only certificate says YES at all 236 292 gate-admitted F steps of depth-<=4 balls (n = 10, 11; 31 761 'other' children at depth 4) and E-390's 12 hits; B' 2/2 NO. The 240 756 plants are NO by construction (shows REL is live, not independent tests). Plant rng was unseeded, regenerated reproducibly. J not checked at depth 4.

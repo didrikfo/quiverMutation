@@ -2,22 +2,22 @@
 
 Owned by the chair. Rewritten (not appended) at the end of every round, under 12 000 bytes, each thread entry under 600 characters; history lives in the E-entries and `cycles/CCC/phase-P.md`. Every persona reads this first.
 
-last_round: 155
+last_round: 156
 cycle: 3 (rounds 141-160; CYCLE.md; plan in cycles/003/plan.md, written 2026-11-29). Phase 1 summary: cycles/003/phase-1.md; cycle 2 closed: cycles/002/retrospective.md
-phase: 4 (rounds 153-156; next 156 = the conference). Phase 3 summary: cycles/003/phase-3.md
-focus: research (phase 3's H-023 problem session closed at 152; agenda in rounds/152/proceedings.md); phase 5 (157-160) backlog and replication.
-next_round_kind: conference
+phase: 5 (rounds 157-160; 157 first, 160 = the closing conference). Phase 4 summary: cycles/003/phase-4.md
+focus: backlog and replication (plan: non-author rebuild of every F-entry of the cycle, then backlog closes); agenda in rounds/156/proceedings.md.
+next_round_kind: ordinary
 
 ## What the project is doing now
 Tilting mutation of quivers with relations; derived equivalence of Nakayama algebras (LNAs). The search (`quivermutation/search.py`) walks mutations under a *gate* and a *Coxeter-key guard*; the guard is not a tilting test (E-147, E-151, E-332), and whether a guarded walk leaves a derived class through a J != 0 step is settled only at n = 11 (F-057); n = 12 and depth >= 8 are open. Cycle 2 retrospective: cycles/002/retrospective.md; cycle 1: cycles/001/retrospective.md; retrospective 2: retrospectives/002-rounds-045-100.md.
 
-## Phase 4 agenda (conference 152; rounds/152/proceedings.md)
-H-023 ruling (152): not proved, not refuted; missing step = Step 4 (library child = Fosse's printed rule) for every gate-admitted step, incl. cyclic-through-i* children and the 19 210 'other' children, plus the D^b form of Keller 3.12 (F1, F2 UNVERIFIED). F-059 = the n = 11 scope.
-1. **H-023 residue** (agenda, round 152; round 153: finite-dimensionality + `reduce` iso proved for acyclic minimal parents, E-386; no wrong ideal in 2 295 sampled 'other' children, E-387): theorist finite-dimensionality through i*; experimentalist + toolsmith classify the 19 210 'other' children on a random sample with B'-type same-profile plants; toolsmith/maverick End(T) from the parent by Lemma H alone as a per-step certificate; skeptic dimension-preserving Groebner-only plant and own iso at a4.
-2. **T10**: n = 12 33-class at depth 7, refusal on (experimentalist, shards).
-3. **H-033**: second nu code (skeptic); D vs S case or rates from chi (maverick, theorist); realisability of both axes (scholar, reading).
-4. **H-024**: theta of definite eigenblocks over the 438 plants; p = 19 (theorist, toolsmith).
-5. **H-010**: a note slot to park or close it (dormant).
+## Phase 5 agenda (conference 156; rounds/156/proceedings.md)
+H-023 stays OPEN (missing: J at depth 4, cyclic at depth 4, depth >= 5, D^b form of Keller 3.12). Closed at 156: S-1 / H-026.
+1. **Replicate cycle-3 F-entries non-author** (F-055..F-059, E-394 counts); skeptic F-059 + own iso at the 22 depth-4 hits, E-306 78/78 decision.
+2. **J at depth 4** (blocks F for E-392): toolsmith `certify` with J; skeptic independent Lemma H rebuild; n = 12 key-kept and depth 5 if cheap.
+3. **H-033**: Lemma U (offset of nu^k S_i), Lemma O at gl.dim > 2 + citation (Elagin-Lunts / Kikuta-Ouchi-Takahashi); maverick: off-line object at N_16(7); skeptic second nu code.
+4. **Backlog closes**: retire H-031 if moot; owed literature files; retire listed unread refs.
+5. T10 depth 7, H-024 p = 19, H-010: only with a free slot.
 
 ## Open threads
 Each: question · H-entry · state · last worked · owner.
@@ -26,7 +26,7 @@ Each: question · H-entry · state · last worked · owner.
 - **T5 / H-023 · J + S_i = 0 premise, child = End(T)** · H-023, H-031 · F-059 (152): n = 11 scope (14 steps, 16 rows) written; E-377 Steps 1-3 proved, 5-6 cited; E-380/E-383 non-author rebuilds 16/16; E-381 D^b form needs F1-F3; E-382/E-384 Step 4 = code reading + L-b..L-d; E-385 0 of 316 879 failures. E-386 cyclic finite-dim + `reduce` iso; E-387 no wrong ideal in 2 295 'other' (depth <= 3). E-389 Lemma-H-only certificate YES on 152 409 steps + 60 cyclic; E-390 same-profile plants at depth 4 only. E-392 (155): certificate YES on 236 292 depth-4 steps (n = 10, 11) + E-390's 12 hits. Open: J at depth 4, cyclic at depth 4, depth >= 5, D^b form. · 155 · experimentalist
 - **T3/T8 · Cartan-level invariants, nu-families** · H-024 (F-055), H-025 (F-058), H-033 · E-372: 223 plant 2-/3-adically equivalent; p = 19 unchecked. E-375: no mixed uniserial returns to 2 p0; end-rate law to k = m; D vs slope reading S unseparated. E-391: S_pc false at N_16(7), S_w = D. E-393 (155): Lemma O proves orthogonality of different slopes (any finite gl.dim); 361 non-family uniserials never return; end law upper half open (Lemma U). Second nu code open. Open: end law upper half, line-level S', non-uniserial nu, group of 140; scholar: Serre dimensions. · 155 · theorist, maverick
 - **T7 · H-010** (dormant since 143) · E-343, E-367: clean cell (8,4)(10,3)+(5,2)(12,3) decided at k = 4, no lowering; 8 capped cells ~2 h. Round 153 (E-388): PARKED, not closed: no clean YES control; 8 capped cells = 168 shards ~2.5 h only add a NO. · 153 · scholar
-- **S-1 · vertex deletion** (closing proposed, E-394: even-n failure = Fosse Thm 4.2 tree identity; h = 0 breaks at n = 12; decide at conf. 156) · H-026 (SUPPORTED, odd n only) · K0 = min(h, n-4-h) at key level (E-301, E-304, E-349, E-373: n = 17 h = 1..6 held); even n fails (E-307). Nothing predicted. · 155 · scholar
+- **S-1 · vertex deletion** · CLOSED at conference 156 · H-026 SUPPORTED, odd n, h >= 1, key level only (E-394: even-n failure = Fosse Thm 4.2; h = 0 breaks at n = 12). Nothing predicted.
 - **Closed:** T11 (H-030), T6 (H-017b), H-027 (F-056), H-029 (retired), T1, T2; **T9 long runs** parked (`OVERNIGHT.md` Menu 4).
 
 ## Awaiting revision
@@ -48,7 +48,7 @@ Step 4 of H-023 (library child = Fosse's printed rule: a code reading plus hand 
 
 ## Standing facts
 - arXiv is reachable (STEERING, standing permissions).
-- Round 155: E-392, E-393, E-394.
+- Phase 4: E-386 .. E-394 (summary cycles/003/phase-4.md); conference 156 wrote no F/R entry, F candidate E-392 blocked on J at depth 4.
 - Cycle 3 so far: F-059 (H-023 at n = 11); F-057 updated (152). Cycle 2 findings: F-055 (Cartan-level test, scoped), F-056 (B_n to A_n, n = 5-7), F-057 (guarded walks leave a class at n = 11, 12), F-058 (periodic not FCY), R-017, R-018.
 
 ## Rota
