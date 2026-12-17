@@ -1,0 +1,15 @@
+n = 11, 16796 LNAs total, sample 200 (seed 155), roots 25..50: [2037, 2107, 2133, 2138, 2305, 2321, 2348, 2641, 2704, 2830, 2859, 2943, 2963, 3198, 3255, 3280, 3298, 3344, 3414, 3464, 3688, 3711, 3834, 3850, 3854]
+       25  time J
+       43  time cert
+      137  ('d1', 'acyclic', 'cert YES', 'J=0', 'S=0', 'lib tilting True', 'FULL YES')
+      732  ('d2', 'acyclic', 'cert YES', 'J=0', 'S=0', 'lib tilting True', 'FULL YES')
+        9  ('d2', 'other', 'cert YES', 'J=0', 'S=0', 'lib tilting True', 'FULL YES')
+     2428  ('d3', 'acyclic', 'cert YES', 'J=0', 'S=0', 'lib tilting True', 'FULL YES')
+      110  ('d3', 'other', 'cert YES', 'J=0', 'S=0', 'lib tilting True', 'FULL YES')
+     6692  ('d4', 'acyclic', 'cert YES', 'J=0', 'S=0', 'lib tilting True', 'FULL YES')
+      658  ('d4', 'other', 'cert YES', 'J=0', 'S=0', 'lib tilting True', 'FULL YES')
+      137  ('steps (walk)', 'd1')
+      741  ('steps (walk)', 'd2')
+     2538  ('steps (walk)', 'd3')
+     7350  ('steps (walk)', 'd4')
+certificate time 0 s, total 154 s

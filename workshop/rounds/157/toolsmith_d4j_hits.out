@@ -1,0 +1,16 @@
+  303500030 F4F4F8F9 d4 F9: cert YES (acyclic) J 0 S 0 isTilting True -> FULL YES
+  303500030 F4F4F9F8 d4 F8: cert YES (acyclic) J 0 S 0 isTilting True -> FULL YES
+  10:505 F3F3F5F6 d4 F6: cert YES (acyclic) J 0 S 0 isTilting True -> FULL YES
+  10:505 F3F5F6F3 d4 F3: cert YES (acyclic) J 0 S 0 isTilting True -> FULL YES
+  10:3173 F1F1F5F6 d4 F6: cert YES (acyclic) J 0 S 0 isTilting True -> FULL YES
+  10:3173 F1F1F6F5 d4 F5: cert YES (acyclic) J 0 S 0 isTilting True -> FULL YES
+  10:3984 F3F3F6F7 d4 F7: cert YES (acyclic) J 0 S 0 isTilting True -> FULL YES
+  10:3984 F3F3F7F6 d4 F6: cert YES (acyclic) J 0 S 0 isTilting True -> FULL YES
+  11:6656 F2F2F6F7 d4 F7: cert YES (acyclic) J 0 S 0 isTilting True -> FULL YES
+  11:6656 F2F2F7F6 d4 F6: cert YES (acyclic) J 0 S 0 isTilting True -> FULL YES
+  11:12694 F4F4F7F8 d4 F8: cert YES (acyclic) J 0 S 0 isTilting True -> FULL YES
+  11:12694 F4F4F8F7 d4 F7: cert YES (acyclic) J 0 S 0 isTilting True -> FULL YES
+        0  time J
+        0  time cert
+       12  ('d4', 'E-390 hit', 'cert YES', 'J=0', 'S=0', 'lib tilting True', 'FULL YES')
+certificate time 0 s, total 9 s

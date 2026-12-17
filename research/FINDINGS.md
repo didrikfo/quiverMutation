@@ -5,6 +5,19 @@ See [`README.md`](README.md) for conventions.
 
 ---
 
+## F-060 — H-023 at n = 10, 11 (random sample, depth <= 4, F side, acyclic parents): at all 236 304 gate-admitted steps of 600 random LNAs' balls J = 0 and the Lemma-H-only End(T) certificate says YES; non-author isomorphism rebuild only at 37 steps, non-author J on a 3 746-step sample; n = 12 key group of 47 to depth 4 (51 338 steps) and depth 5 of its 14-class (31 118) likewise
+*2026-12-17* · *workshop round 157 (chair); evidence E-389, E-392, E-395, E-396, refereed rounds 154-157*
+
+Evidence: E-392 (certificate), E-396 (J, same steps and n = 12), E-395 (non-author isomorphism). H-023 stays OPEN.
+
+**The claim, at its scope.** On E-392's depth-<=4 F balls (400 random n = 10, 200 random n = 11 LNAs, seed 155; 236 292 steps) and E-390's 12 hits, no step has J != 0 and the certificate (library child = End(T) from Lemma H alone) says YES; the J test gives J = 1 and NO on the 7 known non-tilting steps. The same J = 0 holds at 51 338 depth-4 steps of the n = 12 key group of 47 and 31 118 depth-5 steps of its 14-class. A non-author rebuild reproduces the isomorphism on 37 distinct steps (22 depth-4 hits plus F-059's rows, E-395); a non-author J agrees on a 3 746-step sample.
+
+**What it does not say.** Not a proof of H-023 and not every depth-4 step: the End(T) certificate and the J engines are toolsmith/experimentalist code at most steps (the two J engines apply the same criterion); R steps, cyclic children, depth >= 5 at n = 10, 11 and depth >= 6 at n = 12 are unchecked; the D^b form of Keller 3.12 needs F1, F2 (UNVERIFIED) and F3; S_k = 0 is trivial at acyclic parents. Acyclic parents only.
+
+Reproduce: see E-392, E-395, E-396.
+
+---
+
 ## F-059 — At the n = 11 J = 0 steps of E-357 (14 steps, two F-side walks; 16 End(T) table rows) the library child is isomorphic to End(T)^op, rebuilt on a second ideal engine and by two non-author rebuilds of the Cartan/cohomology and End(T)-table tests; no dimension-preserving Groebner-only plant exists at 11 of 14 steps and the one other a4 orbit is rejected by Groebner; this is the n = 11 check of H-023's Step 4, not a proof of it
 *2026-12-12* · *workshop round 152 (conference ledger), chair; evidence refereed in rounds 145-151 (E-368 theorist-side, E-371, E-377/E-378 refereed by skeptic/maverick, E-380 experimentalist, E-383 skeptic, E-384 toolsmith, E-385 experimentalist)*
 

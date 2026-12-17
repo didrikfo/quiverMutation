@@ -1,0 +1,132 @@
+REL 77777777700000 chains 590, distinct cone classes 220508 (judge cross-checked on 300), off D-yes pairs (A, B, parity) 120  (7s)
+  the chains in these pairs, by their own verdict: {None: 62, ('onl', (2, 3, 6, 12)): 52, ('onl', (2, 6, 12)): 6} (A); {('onl', (2, 3, 6, 12)): 52, None: 62, ('onl', (2, 6, 12)): 6} (B)
+  by T: {(2, 14): 116, (2, 3, 6, 12): 4} ; all cone classes by verdict: {None: 218256, 'onl': 2220, 'off': 32}
+pairs tried 476 (with shifts), Hom_K != 0: 0, cones that are bricks: 0  (7s)
+gen2 stage 1: 60000 random chain pairs, Hom != 0: 4754, indecomposable cones (>1 term) 2122; brick verdicts {None: 2074, ('onl', (3, 6, 12)): 38, ('onl', (2, 3, 6, 12)): 8, ('onl', (6, 12)): 1, ('onl', (2, 14)): 12, ('onl', (3, 12)): 4, ('onl', (14,)): 5, ('onl', (12,)): 1, ('onl', (2, 6, 12)): 4}  (13s)
+gen2 stage 2: (brick, chain, shift, direction) with an off-line D-yes cone class: 3710 (distinct classes now 2394184)
+    stage-2 cone: brick ((8, 12, 15), (4, 7, 13, 14), 0), chain (3, 7, 11, 14) [0] dir 0, dim Hom 1, dim End 3, indecomposable False
+    stage-2 cone: brick ((3, 8, 13, 16), (2, 4, 9), 0), chain (2, 8, 14, 16) [1] dir 0, dim Hom 1, dim End 3, indecomposable False
+    stage-2 cone: brick ((8, 12, 15), (4, 7, 13, 14), 0), chain (2, 7, 12, 14) [0] dir 0, dim Hom 1, dim End 2, indecomposable False
+    stage-2 cone: brick ((8, 12, 15), (4, 7, 13, 14), 0), chain (3, 7, 12, 14) [0] dir 0, dim Hom 1, dim End 2, indecomposable False
+    stage-2 cone: brick ((5, 8, 13), (2, 4, 10), 0), chain (6, 10, 15) [1] dir 1, dim Hom 1, dim End 3, indecomposable False
+    stage-2 cone: brick ((3, 6), (2, 4, 9, 12, 16), 0), chain (3, 7, 11, 16) [1] dir 0, dim Hom 1, dim End 3, indecomposable False
+    stage-2 cone: brick ((4, 8, 13, 15), (2, 5, 9, 14, 16), 0), chain (6, 8, 14, 16) [1] dir 1, dim Hom 1, dim End 3, indecomposable False
+    stage-2 cone: brick ((5, 11, 12), (3, 8, 10, 15), 0), chain (3, 7, 11, 15) [0] dir 1, dim Hom 1, dim End 2, indecomposable False
+    stage-2 cone: brick ((4, 8, 13, 15), (2, 5, 9, 14, 16), 0), chain (5, 8, 14, 16) [1] dir 1, dim Hom 1, dim End 2, indecomposable False
+    stage-2 cone: brick ((9, 14, 16), (7, 12, 16), 0), chain (5, 10, 14) [0] dir 0, dim Hom 1, dim End 2, indecomposable False
+    stage-2 cone: brick ((5, 8, 13), (2, 4, 10), 0), chain (5, 10, 15) [1] dir 1, dim Hom 1, dim End 2, indecomposable False
+    stage-2 cone: brick ((8, 10, 15), (3, 9, 13), 0), chain (3, 9, 11) [0] dir 1, dim Hom 1, dim End 2, indecomposable False
+    stage-2 cone: brick ((3, 6), (2, 4, 9, 12, 16), 0), chain (2, 7, 11, 16) [1] dir 0, dim Hom 1, dim End 4, indecomposable False
+    stage-2 cone: brick ((8, 12, 15), (4, 7, 13, 14), 0), chain (2, 6, 12, 13) [0] dir 0, dim Hom 1, dim End 3, indecomposable False
+    stage-2 cone: brick ((7, 12, 15), (4, 9, 13), 0), chain (2, 7, 11) [0] dir 0, dim Hom 1, dim End 3, indecomposable False
+    stage-2 cone: brick ((3, 6), (2, 4, 9, 12, 16), 0), chain (2, 7, 12, 16) [1] dir 0, dim Hom 1, dim End 3, indecomposable False
+    stage-2 cone: brick ((4, 5, 11, 12), (2, 3, 9, 12), 0), chain (3, 7, 11) [1] dir 0, dim Hom 1, dim End 2, indecomposable False
+    stage-2 cone: brick ((8, 12, 15), (4, 7, 13, 14), 0), chain (2, 6, 11, 13) [0] dir 0, dim Hom 1, dim End 4, indecomposable False
+    stage-2 cone: brick ((9, 14), (1, 7, 12), -1), chain (1, 5, 10, 14) [-1] dir 0, dim Hom 1, dim End 2, indecomposable False
+    stage-2 cone: brick ((8, 10), (3, 8, 13, 15), 0), chain (3, 9, 11) [0] dir 1, dim Hom 1, dim End 3, indecomposable False
+    stage-2 cone: brick ((8, 10), (3, 8, 13, 15), 0), chain (3, 8, 11) [0] dir 1, dim Hom 1, dim End 2, indecomposable False
+    stage-2 cone: brick ((3, 6), (2, 4, 9, 12, 16), 0), chain (3, 7, 12, 16) [1] dir 0, dim Hom 1, dim End 2, indecomposable False
+    stage-2 cone: brick ((8, 10), (3, 8, 13, 15), 0), chain (3, 8, 12) [0] dir 1, dim Hom 1, dim End 2, indecomposable False
+    stage-2 cone: brick ((8, 12, 15), (4, 7, 13, 14), 0), chain (2, 7, 11, 14) [0] dir 0, dim Hom 1, dim End 3, indecomposable False
+    stage-2 cone: brick ((8, 10, 15), (3, 9, 13), 0), chain (3, 9, 12) [0] dir 1, dim Hom 1, dim End 2, indecomposable False
+    stage-2 cone: brick ((8, 12, 15), (4, 7, 13, 14), 0), chain (3, 5, 11, 13) [0] dir 0, dim Hom 2, dim End 3, indecomposable False
+    stage-2 cone: brick ((4, 8, 13, 15), (2, 5, 9, 14, 16), 0), chain (6, 9, 14, 16) [1] dir 1, dim Hom 1, dim End 3, indecomposable False
+    stage-2 cone: brick ((5, 11, 12), (3, 8, 10, 15), 0), chain (3, 7, 12, 15) [0] dir 1, dim Hom 1, dim End 3, indecomposable False
+    stage-2 cone: brick ((5, 10, 13), (2, 8, 13, 16), 0), chain (3, 7, 12, 16) [0] dir 1, dim Hom 1, dim End 3, indecomposable False
+    stage-2 cone: brick ((8, 12, 15), (1, 4, 9, 13), -1), chain (1, 2, 8, 12) [-1] dir 0, dim Hom 1, dim End 2, indecomposable False
+    stage-2 cone: brick ((4, 8, 13, 16), (2, 6, 9), 0), chain (6, 9, 15, 16) [1] dir 1, dim Hom 1, dim End 2, indecomposable False
+    stage-2 cone: brick ((8, 10), (3, 8, 13, 15), 0), chain (3, 9, 12) [0] dir 1, dim Hom 1, dim End 3, indecomposable False
+    stage-2 cone: brick ((3, 8, 13, 16), (2, 4, 9), 0), chain (3, 8, 14, 16) [1] dir 0, dim Hom 1, dim End 2, indecomposable False
+    stage-2 cone: brick ((5, 11, 12), (3, 8, 10, 15), 0), chain (3, 5, 11, 13) [0] dir 1, dim Hom 1, dim End 2, indecomposable False
+    stage-2 cone: brick ((5, 11, 12), (3, 8, 10, 15), 0), chain (3, 6, 11, 13) [0] dir 1, dim Hom 1, dim End 2, indecomposable False
+    stage-2 cone: brick ((4, 8, 13, 15), (2, 5, 9, 14, 16), 0), chain (6, 9, 15, 16) [1] dir 1, dim Hom 1, dim End 4, indecomposable False
+    stage-2 cone: brick ((5, 11, 12), (3, 8, 10, 15), 0), chain (3, 6, 12, 13) [0] dir 1, dim Hom 1, dim End 3, indecomposable False
+    stage-2 cone: brick ((4, 8, 13, 15), (2, 5, 9, 14, 16), 0), chain (5, 9, 14, 16) [1] dir 1, dim Hom 1, dim End 2, indecomposable False
+    stage-2 cone: brick ((8, 12, 15), (4, 7, 13, 14), 0), chain (2, 5, 11, 13) [0] dir 0, dim Hom 2, dim End 3, indecomposable False
+    stage-2 cone: brick ((4, 5, 11, 12), (2, 3, 9, 12), 0), chain (2, 7, 11) [1] dir 0, dim Hom 1, dim End 3, indecomposable False
+    stage-2 cone: brick ((8, 12, 15), (4, 7, 13, 14), 0), chain (3, 6, 11, 13) [0] dir 0, dim Hom 1, dim End 4, indecomposable False
+    stage-2 cone: brick ((7, 12, 15), (4, 9, 13), 0), chain (2, 7, 12) [0] dir 0, dim Hom 1, dim End 2, indecomposable False
+    stage-2 cone: brick ((8, 12, 15), (4, 7, 13, 14), 0), chain (3, 6, 12, 13) [0] dir 0, dim Hom 1, dim End 3, indecomposable False
+    stage-2 cone: brick ((8, 12, 15), (1, 4, 9, 13), -1), chain (1, 2, 8, 11) [-1] dir 0, dim Hom 1, dim End 3, indecomposable False
+    stage-2 cone: brick ((5, 11, 12), (3, 8, 10, 15), 0), chain (3, 7, 12, 14) [0] dir 1, dim Hom 1, dim End 3, indecomposable False
+    stage-2 cone: brick ((4, 8, 13, 15), (2, 5, 9, 14, 16), 0), chain (5, 9, 15, 16) [1] dir 1, dim Hom 1, dim End 3, indecomposable False
+    stage-2 cone: brick ((5, 11, 12), (3, 8, 10, 15), 0), chain (3, 7, 11, 14) [0] dir 1, dim Hom 1, dim End 2, indecomposable False
+    stage-2 cone: brick ((5, 10, 13), (2, 8, 13, 16), 0), chain (2, 7, 12, 16) [0] dir 1, dim Hom 1, dim End 2, indecomposable False
+gen2 stage 2: tried 3710, Hom != 0: 48, off-line D-yes INDECOMPOSABLES: 0  (83s)
+dimEnd control: chain (1, 2) -> 1 (expect 1)
+is_indec control: 40 direct sums A + B[1] of two chains, called indecomposable: 0 (expect 0)
+Euler control: 0 random chain pairs, sum (-1)^i dim Hom(A, B[i]) != chi(A, B) on 0
+  brick cone(A=1-5-9-12 -> B=5-9-12 [1]) class onl T=(3, 6, 12) p0=12; terms {-4: 0, -3: 0, -2: 0, -1: 1}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (83s)
+  brick cone(A=5-10-14 -> B=5-8-14-15 [0]) class onl T=(2, 3, 6, 12) p0=12; terms {-3: 1, -2: 1, -1: 1, 0: 0}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (83s)
+  brick cone(A=2-8-9-15 -> B=1-7-10 [1]) class onl T=(3, 6, 12) p0=12; terms {-4: 1, -3: 2, -2: 2, -1: 2}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (84s)
+  brick cone(A=1-7-8 -> B=8-13 [2]) class onl T=(6, 12) p0=12; terms {-3: 1, -2: 1, -1: 1}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (85s)
+  brick cone(A=2-4-9-15-16 -> B=8-10-16 [2]) class onl T=(3, 6, 12) p0=12; terms {-5: 0, -4: 1, -3: 2, -2: 2, -1: 1}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (86s)
+  brick cone(A=2-7-9-15-16 -> B=8-13 [2]) class onl T=(3, 6, 12) p0=12; terms {-5: 1, -4: 1, -3: 2, -2: 2, -1: 1}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (87s)
+  brick cone(A=2-7-11 -> B=2-5-11-12 [0]) class onl T=(2, 3, 6, 12) p0=12; terms {-3: 1, -2: 1, -1: 1, 0: 0}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (87s)
+  brick cone(A=3-5-10-15 -> B=3-5-10-14 [0]) class onl T=(2, 14) p0=7; terms {-4: 1, -3: 1, -2: 0, -1: 0, 0: 0}; returns <= 84: [(7, 8), (14, 16), (21, 24)]  (87s)
+  brick cone(A=4-7-13-15 -> B=7-10-15 [1]) class onl T=(3, 6, 12) p0=12; terms {-4: 0, -3: 1, -2: 1, -1: 1}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (88s)
+  brick cone(A=2-7-10-16 -> B=2-4-10-13 [0]) class onl T=(3, 12) p0=12; terms {-4: 1, -3: 1, -2: 1, -1: 1, 0: 0}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (88s)
+  brick cone(A=2-7-9-14-16 -> B=1-7-8-14-15 [0]) class onl T=(3, 6, 12) p0=12; terms {-5: 1, -4: 1, -3: 1, -2: 1, -1: 1, 0: 1}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (89s)
+  brick cone(A=4-6-12 -> B=4-6-12-13 [0]) class onl T=(3, 6, 12) p0=12; terms {-3: 1, -2: 0, -1: 0, 0: 0}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (89s)
+  brick cone(A=1-6-10 -> B=6-7-13-16 [1]) class onl T=(3, 6, 12) p0=12; terms {-4: 1, -3: 2, -2: 1, -1: 1}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (89s)
+  brick cone(A=15-16 -> B=5-8-12-16 [-2]) class onl T=(3, 6, 12) p0=12; terms {-2: 0, -1: 1, 0: 1, 1: 1, 2: 1}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (90s)
+  brick cone(A=1-3-9-13-16 -> B=1-3-9-10-16 [0]) class onl T=(3, 6, 12) p0=12; terms {-5: 0, -4: 1, -3: 1, -2: 0, -1: 0, 0: 0}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (90s)
+  brick cone(A=1-4-9-13 -> B=9-13 [2]) class onl T=(3, 6, 12) p0=12; terms {-4: 0, -3: 0, -2: 1, -1: 1}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (90s)
+  brick cone(A=1-3-9-13 -> B=1-2-8-13 [0]) class onl T=(14,) p0=7; terms {-4: 0, -3: 1, -2: 2, -1: 1, 0: 0}; returns <= 84: [(7, 8), (14, 16), (21, 24)]  (91s)
+  brick cone(A=1-6-9-13-16 -> B=6-9-13-16 [1]) class onl T=(3, 6, 12) p0=12; terms {-5: 0, -4: 0, -3: 0, -2: 0, -1: 1}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (91s)
+  brick cone(A=1-3-8-11 -> B=3-8-11 [1]) class onl T=(3, 6, 12) p0=12; terms {-4: 0, -3: 0, -2: 0, -1: 1}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (91s)
+  brick cone(A=4-9-13-16 -> B=2-5-10-12 [0]) class onl T=(12,) p0=6; terms {-4: 1, -3: 2, -2: 2, -1: 2, 0: 1}; returns <= 84: [(6, 7), (12, 14), (18, 21)]  (92s)
+  brick cone(A=3-7-13-16 -> B=3-4-10-16 [0]) class onl T=(3, 6, 12) p0=12; terms {-4: 0, -3: 1, -2: 2, -1: 1, 0: 0}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (93s)
+  brick cone(A=4-10 -> B=1-7 [0]) class onl T=(3, 6, 12) p0=12; terms {-2: 1, -1: 2, 0: 1}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (93s)
+  brick cone(A=2-4-9-13 -> B=7-10 [2]) class onl T=(2, 3, 6, 12) p0=12; terms {-4: 1, -3: 2, -2: 2, -1: 1}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (94s)
+  brick cone(A=1-7-10-15 -> B=7-10-15 [1]) class onl T=(3, 6, 12) p0=12; terms {-4: 0, -3: 0, -2: 0, -1: 1}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (94s)
+  brick cone(A=13-16 -> B=1-7 [-1]) class onl T=(3, 6, 12) p0=12; terms {-2: 1, -1: 1, 0: 1, 1: 1}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (95s)
+  brick cone(A=4-10-13 -> B=2-8-9-15 [0]) class onl T=(3, 6, 12) p0=12; terms {-3: 2, -2: 2, -1: 2, 0: 1}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (96s)
+  brick cone(A=2-4-9-12 -> B=5-10-13 [2]) class onl T=(3, 6, 12) p0=12; terms {-4: 2, -3: 2, -2: 2, -1: 1}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (97s)
+  brick cone(A=4-7-12-15 -> B=7-12-15 [1]) class onl T=(3, 6, 12) p0=12; terms {-4: 0, -3: 0, -2: 0, -1: 1}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (97s)
+  brick cone(A=1-6-8-13-15 -> B=1-5-8-13-15 [0]) class onl T=(2, 14) p0=7; terms {-5: 0, -4: 0, -3: 0, -2: 1, -1: 1, 0: 0}; returns <= 84: [(7, 8), (14, 16), (21, 24)]  (97s)
+  brick cone(A=7-12 -> B=1-5-8-13-15 [-1]) class onl T=(3, 6, 12) p0=12; terms {-3: 1, -2: 2, -1: 2, 0: 1, 1: 1}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (98s)
+  brick cone(A=2-7-11-15 -> B=2-6-11-13 [0]) class onl T=(14,) p0=7; terms {-4: 1, -3: 1, -2: 1, -1: 1, 0: 0}; returns <= 84: [(7, 8), (14, 16), (21, 24)]  (98s)
+  brick cone(A=6-10-14 -> B=5-10-14 [0]) class onl T=(2, 14) p0=7; terms {-3: 0, -2: 0, -1: 1, 0: 1}; returns <= 84: [(7, 8), (14, 16), (21, 24)]  (98s)
+  brick cone(A=1-4 -> B=4-7 [1]) class onl T=(3, 6, 12) p0=12; terms {-2: 1, -1: 1}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (99s)
+  brick cone(A=3-5-11-16 -> B=3-5-11-13 [0]) class onl T=(3, 6, 12) p0=12; terms {-4: 1, -3: 1, -2: 0, -1: 0, 0: 0}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (99s)
+  brick cone(A=4-10-13 -> B=4-8-13-15 [0]) class onl T=(2, 3, 6, 12) p0=12; terms {-3: 1, -2: 1, -1: 1, 0: 0}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (99s)
+  brick cone(A=5-9-12 -> B=2-7-10 [0]) class onl T=(3, 12) p0=12; terms {-3: 1, -2: 2, -1: 2, 0: 1}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (100s)
+  brick cone(A=1-4-9 -> B=1-2-8-13-15 [0]) class onl T=(3, 12) p0=12; terms {-4: 1, -3: 2, -2: 2, -1: 1, 0: 0}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (101s)
+  brick cone(A=2-3-9-10-16 -> B=3-5-10-12 [1]) class onl T=(3, 6, 12) p0=12; terms {-5: 1, -4: 1, -3: 1, -2: 1, -1: 1}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (101s)
+  brick cone(A=1-6-8-14 -> B=6-8-14 [1]) class onl T=(3, 6, 12) p0=12; terms {-4: 0, -3: 0, -2: 0, -1: 1}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (101s)
+  brick cone(A=4-6-12-16 -> B=3-5-10-16 [0]) class onl T=(2, 14) p0=7; terms {-4: 0, -3: 1, -2: 2, -1: 2, 0: 1}; returns <= 84: [(7, 8), (14, 16), (21, 24)]  (102s)
+  brick cone(A=4-7-13 -> B=1-7-13 [0]) class onl T=(3, 6, 12) p0=12; terms {-3: 0, -2: 0, -1: 1, 0: 1}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (102s)
+  brick cone(A=1-5-10-13 -> B=5-10-13 [1]) class onl T=(3, 6, 12) p0=12; terms {-4: 0, -3: 0, -2: 0, -1: 1}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (102s)
+  brick cone(A=4-7-12-16 -> B=5-7-13 [1]) class onl T=(2, 3, 6, 12) p0=12; terms {-4: 1, -3: 2, -2: 2, -1: 2}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (103s)
+  brick cone(A=1-5-10-15 -> B=5-10-15 [1]) class onl T=(3, 6, 12) p0=12; terms {-4: 0, -3: 0, -2: 0, -1: 1}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (103s)
+  brick cone(A=13-15 -> B=5-7 [-1]) class onl T=(2, 14) p0=7; terms {-2: 1, -1: 1, 0: 1, 1: 1}; returns <= 84: [(7, 8), (14, 16), (21, 24)]  (104s)
+  brick cone(A=9-10 -> B=2-4-10-13 [-1]) class onl T=(2, 6, 12) p0=12; terms {-2: 1, -1: 1, 0: 1, 1: 1}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (104s)
+  brick cone(A=7-9 -> B=9-10-16 [1]) class onl T=(3, 6, 12) p0=12; terms {-3: 1, -2: 1, -1: 1}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (105s)
+  brick cone(A=6-10-15 -> B=6-10-14 [0]) class onl T=(2, 14) p0=7; terms {-3: 1, -2: 1, -1: 0, 0: 0}; returns <= 84: [(7, 8), (14, 16), (21, 24)]  (105s)
+  brick cone(A=10-16 -> B=1-7-13 [-1]) class onl T=(3, 6, 12) p0=12; terms {-2: 1, -1: 2, 0: 1, 1: 1}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (105s)
+  brick cone(A=2-5-9-13-16 -> B=5-7-13-16 [1]) class onl T=(2, 3, 6, 12) p0=12; terms {-5: 0, -4: 0, -3: 1, -2: 1, -1: 1}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (106s)
+  brick cone(A=1-4-10-16 -> B=1-4-8-13-15 [0]) class onl T=(2, 6, 12) p0=12; terms {-4: 2, -3: 2, -2: 1, -1: 0, 0: 0}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (106s)
+  brick cone(A=4-7 -> B=5-8-12-15 [1]) class onl T=(3, 6, 12) p0=12; terms {-4: 1, -3: 1, -2: 2, -1: 2}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (107s)
+  brick cone(A=1-4-8-11-15 -> B=1-3-8-10-15 [0]) class onl T=(2, 14) p0=7; terms {-5: 0, -4: 1, -3: 1, -2: 1, -1: 1, 0: 0}; returns <= 84: [(7, 8), (14, 16), (21, 24)]  (107s)
+  brick cone(A=1-7-9-15 -> B=1-7-9-15-16 [0]) class onl T=(3, 6, 12) p0=12; terms {-4: 1, -3: 0, -2: 0, -1: 0, 0: 0}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (108s)
+  brick cone(A=1-6-10-16 -> B=1-6-8-13-15 [0]) class onl T=(2, 6, 12) p0=12; terms {-4: 2, -3: 2, -2: 1, -1: 0, 0: 0}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (108s)
+  brick cone(A=7-13-15 -> B=1-5-8-12-16 [-1]) class onl T=(3, 6, 12) p0=12; terms {-3: 2, -2: 2, -1: 2, 0: 1, 1: 1}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (109s)
+  brick cone(A=1-7 -> B=1-7-10-16 [0]) class onl T=(3, 6, 12) p0=12; terms {-3: 1, -2: 1, -1: 0, 0: 0}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (109s)
+  brick cone(A=3-9-15 -> B=3-9-14 [0]) class onl T=(2, 14) p0=7; terms {-3: 1, -2: 1, -1: 0, 0: 0}; returns <= 84: [(7, 8), (14, 16), (21, 24)]  (110s)
+  brick cone(A=11-12 -> B=5-7-13-14 [0]) class onl T=(2, 14) p0=7; terms {-3: 1, -2: 2, -1: 2, 0: 1}; returns <= 84: [(7, 8), (14, 16), (21, 24)]  (110s)
+  brick cone(A=1-4-9-15 -> B=1-4-9-14 [0]) class onl T=(2, 14) p0=7; terms {-4: 1, -3: 1, -2: 0, -1: 0, 0: 0}; returns <= 84: [(7, 8), (14, 16), (21, 24)]  (110s)
+  brick cone(A=2-3-9-10 -> B=3-5-10-12 [1]) class onl T=(3, 6, 12) p0=12; terms {-4: 1, -3: 1, -2: 1, -1: 1}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (111s)
+  brick cone(A=2-7-9-15-16 -> B=8-10 [2]) class onl T=(3, 6, 12) p0=12; terms {-5: 1, -4: 1, -3: 2, -2: 2, -1: 1}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (111s)
+  brick cone(A=1-5-8-14 -> B=1-5-8-14-16 [0]) class onl T=(3, 6, 12) p0=12; terms {-4: 1, -3: 0, -2: 0, -1: 0, 0: 0}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (112s)
+  brick cone(A=4-6 -> B=4-5-11-12 [0]) class onl T=(14,) p0=7; terms {-3: 1, -2: 2, -1: 1, 0: 0}; returns <= 84: [(7, 8), (14, 16), (21, 24)]  (112s)
+  brick cone(A=1-7-9-15 -> B=1-7-8-14 [0]) class onl T=(14,) p0=7; terms {-4: 1, -3: 2, -2: 1, -1: 0, 0: 0}; returns <= 84: [(7, 8), (14, 16), (21, 24)]  (113s)
+  brick cone(A=10-12 -> B=1-5 [-1]) class onl T=(2, 3, 6, 12) p0=12; terms {-2: 1, -1: 1, 0: 1, 1: 1}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (113s)
+  brick cone(A=7-9-15 -> B=1-2-8-13 [-1]) class onl T=(3, 12) p0=12; terms {-3: 1, -2: 2, -1: 2, 0: 1, 1: 1}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (114s)
+  brick cone(A=1-6-12-16 -> B=1-5-11-16 [0]) class onl T=(14,) p0=7; terms {-4: 0, -3: 1, -2: 2, -1: 1, 0: 0}; returns <= 84: [(7, 8), (14, 16), (21, 24)]  (114s)
+  brick cone(A=3-6-10-15 -> B=2-6-10-15 [0]) class onl T=(2, 14) p0=7; terms {-4: 0, -3: 0, -2: 0, -1: 1, 0: 1}; returns <= 84: [(7, 8), (14, 16), (21, 24)]  (114s)
+  brick cone(A=13-15 -> B=4-10-15 [-1]) class onl T=(3, 6, 12) p0=12; terms {-2: 0, -1: 1, 0: 1, 1: 1}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (115s)
+  brick cone(A=3-7-12-15 -> B=3-7-11-15 [0]) class onl T=(2, 14) p0=7; terms {-4: 0, -3: 1, -2: 1, -1: 0, 0: 0}; returns <= 84: [(7, 8), (14, 16), (21, 24)]  (115s)
+  brick cone(A=8-10-15 -> B=1-4-10-13 [-1]) class onl T=(2, 3, 6, 12) p0=12; terms {-3: 1, -2: 1, -1: 1, 0: 1, 1: 1}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (116s)
+  brick cone(A=4-10-16 -> B=4-8-13-15 [0]) class onl T=(2, 6, 12) p0=12; terms {-3: 2, -2: 2, -1: 1, 0: 0}; returns <= 84: [(12, 14), (24, 28), (36, 42)]  (116s)
+nu-iterated 73 of 73 found objects; returned within K = 84: 73; (p0, first return (k, shift)): {(12, (12, 14)): 55, (7, (7, 8)): 17, (6, (6, 7)): 1}

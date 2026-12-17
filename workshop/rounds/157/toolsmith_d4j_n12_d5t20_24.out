@@ -1,0 +1,21 @@
+3040500030 root: 2098 distinct steps, 71 s
+3040500030 dual: 2057 distinct steps, 72 s
+3050040030 root: 2057 distinct steps, 70 s
+3050040030 dual: 2105 distinct steps, 74 s
+       24  time J
+       35  time cert
+       28  ('d1', 'acyclic', 'cert YES', 'J=0', 'S=0', 'lib tilting True', 'FULL YES')
+      172  ('d2', 'acyclic', 'cert YES', 'J=0', 'S=0', 'lib tilting True', 'FULL YES')
+        8  ('d2', 'other', 'cert YES', 'J=0', 'S=0', 'lib tilting True', 'FULL YES')
+      548  ('d3', 'acyclic', 'cert YES', 'J=0', 'S=0', 'lib tilting True', 'FULL YES')
+      116  ('d3', 'other', 'cert YES', 'J=0', 'S=0', 'lib tilting True', 'FULL YES')
+     1318  ('d4', 'acyclic', 'cert YES', 'J=0', 'S=0', 'lib tilting True', 'FULL YES')
+      668  ('d4', 'other', 'cert YES', 'J=0', 'S=0', 'lib tilting True', 'FULL YES')
+     2940  ('d5', 'acyclic', 'cert YES', 'J=0', 'S=0', 'lib tilting True', 'FULL YES')
+     2519  ('d5', 'other', 'cert YES', 'J=0', 'S=0', 'lib tilting True', 'FULL YES')
+       28  ('steps (walk)', 'd1')
+      180  ('steps (walk)', 'd2')
+      664  ('steps (walk)', 'd3')
+     1986  ('steps (walk)', 'd4')
+     5459  ('steps (walk)', 'd5')
+certificate time 0 s, total 287 s

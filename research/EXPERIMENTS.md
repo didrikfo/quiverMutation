@@ -6,6 +6,36 @@ nothing, which are recorded precisely so they are not repeated. See
 
 ---
 
+## E-395 — H-023 Step 4 / T5: non-author replication of the library child = End(T) isomorphism at 37 distinct steps (22 depth-4 hit steps of E-390/E-392, n = 10, 11, and F-059's 16 n = 11 rows): exact certificate from the skeptic's own code, YES on all; 201 degenerations NO, planted bugs caught; E-306 78/78 retired unreproduced
+*2026-12-17* · **`workshop/rounds/157/skeptic.md` (`skeptic_iso.py`, `skeptic_binctl.py`)** · *workshop round 157, skeptic, refereed by experimentalist (minor revision, all 3 items done)*
+
+Scope: 37 distinct steps (a4 is both the calibration hit and E-357 row a4), F side, acyclic parents; library children and the parent's relations are shared inputs. Not covered: any other depth-4 step, J at depth 4, cyclic children, R steps, depth >= 5, n >= 12.
+Result: End(T) built from the skeptic's own K^b table code (not Lemma H); arrow map searched, exact check of relations, span mod rad^2 and dimension. YES on all 22 hit steps and the 16 rows. Controls: 201 flat degenerations (34 same-profile) NO 201/201; planted bug "skip span" flips 90 to YES (caught); 380 automorphism-relabelled children YES 380/380; the binomial-dropping bug is not caught by the degeneration plants but is caught at verifier level by perturbed-point plants (188/188 rejected by the real verifier, accepted by the bug; the referee's 113/113 reproduced). The E-357 rows had truth-YES plants only; NO-power there is borrowed from the 22-step controls. Side result: all 62 degenerations of the skeptic's generator with the child's derivation dimension are isomorphic to the child (E-392 had left these open). E-306's 78/78: retired (nothing in the record cites it, it tests only the meet iso, its pickle is gone).
+Consequence: F-059 loses its "iso check is author-only" caveat at its scope and the 22 depth-4 hits; it is neither widened nor narrowed.
+Reproduce: `timeout 10m .venv/bin/python workshop/rounds/157/skeptic_iso.py` (see the submission's Reproduction for the five modes).
+
+---
+
+## E-396 — H-023 / T5, T10: J = 0 and the Lemma-H-only certificate say YES at all 236 292 depth-<=4 F steps of E-392 (n = 10, 11) and E-390's 12 hits (0 J != 0, 0 NO); the same at 51 338 key-kept n = 12 depth-4 steps (key group of 47) and 31 118 depth-5 steps of its 14-class; 7/7 known J = 1 steps give NO
+*2026-12-17* · **`workshop/rounds/157/toolsmith.md` (`toolsmith_d4j*.py`)** · *workshop round 157, toolsmith, refereed by skeptic (minor revision, 3 items done by wording)*
+
+Scope: E-392's exact balls (400 random n = 10, 200 random n = 11 LNAs, seed 155) plus E-390's 12 hits; n = 12 key group of 47 only (library search, key guard on, `refuseNonTilting` off), depth 4 (94 balls) and depth 5 for the 14-class; acyclic parents (S_k = 0 holds trivially there and is not tested). J engines: two toolsmith implementations (`fosse`, `isTiltingAtVertex`, the latter added in round 125, E-323) that apply the same criterion; non-author J (skeptic's review, no `arrowPaths` code) agrees on a 3 746-step sample (n = 10, 11, 12) and gives J = 1 on all 7 controls. End(T) certificate: toolsmith code; non-author only at the 22 hit steps (E-395). Not covered: R steps at n = 10, 11, depth >= 5 at n = 10, 11, depth >= 6 at n = 12 (where E-379's J = 1 step lives), other n = 12 groups.
+Result: J != 0 at no step; combined YES 236 304, NO 0. Controls: E-357 b6 F7 and a6 F8, E-080 @4 and E-379's four depth-7 exit steps all J = 1, verdict NO 7/7 (the certify leg alone says YES there by design: it tests End(T) = child, not tilting).
+Consequence: H-023's J = 0 premise is checked, not assumed, at depth 4 on this sample (E-392's open point). The non-author J is sampled only.
+Reproduce: see the submission's Reproduction (`workshop/rounds/157/toolsmith_d4j.py controls|exits|hits`, shard scripts `toolsmith_d4j_shards.sh`, `toolsmith_d4j_n12*.sh`).
+
+---
+
+## E-397 — H-033 / T3-T8: D vs S_w is K0 arithmetic: no class at N_16(7) separates them, nor at any algebra with n <= 13 when Phi is semisimple on the pieces of T (degree bound 6, 10, 15 -> 14); no off-line D-yes indecomposable among 590 chains and 2 122 cones built at N_16(7); E-391's chi types re-run independently on six algebras, all match
+*2026-12-17* · **`workshop/rounds/157/maverick.md` (`maverick_offline.py`, `maverick_cones.py`, `maverick_fphi.py`)** · *workshop round 157, maverick, refereed by theorist (minor revision, 4 items done)*
+
+Scope: (1) a proof for any class where Phi is semisimple on the pieces it touches; a separating class needs chi of degree >= 14 (phi(6)+phi(10)+phi(15)), so E-391's 0 on 3.1 M uniserials is forced for n <= 13; the n = 5-13 and N_n(r) n = 14-24 index scans are consistency checks (semisimplicity not checked in the latter). (2) At N_16(7), Lemma O (E-393) with f = Phi_3 Phi_6 Phi_12 puts the Phi_2 part of any nu-periodic object on its family's line (`maverick_fphi.py`, exact). (3) Construction search, N_16(7) only: all 590 chains of projectives, cones of generic chain maps (one random map per cone, GF(2^31-1)); 476 first-generation off-line D-yes cone classes are classes of direct sums only, 0 off-line D-yes indecomposables, all 296 D-yes indecomposables return. Not "none exists".
+Power: (3) has no positive control for off-line objects (none known); the pipeline finds 168 on-line D-yes bricks that all return.
+Consequence: D and S_w cannot be separated by any object at N_16(7); the only live separation is D vs the line reading S'. Closes the "separate D from S_w with a complex" half of H-033; H-033 stays OPEN.
+Reproduce: the seven commands in the submission's Reproduction (`workshop/rounds/157/maverick_*.py`).
+
+---
+
 ## E-392 — H-023 Step 4 / T5: E-389's Lemma-H-only certificate says YES at all 236 292 gate-admitted F steps of depth-<=4 balls (400 random LNAs n = 10, 200 n = 11, seed 155) and at E-390's 12 'other' hit children, 0 NO; B' 2/2 NO; the 240 756 same-dimension plants are NO by construction (REL is live, one fact, not 240 756 independent tests) -- n = 10, 11, depth <= 4, F side only, J not checked at depth 4
 *2026-12-15* · **`workshop/rounds/155/experimentalist.md` (`experimentalist_d4cert.py`)** · *workshop round 155, experimentalist, refereed by skeptic (minor revision, all 3 items done)*
 

@@ -5,6 +5,15 @@ human coming back after a while: what was claimed, what survived review, what
 was promoted into `research/`, what the chair needs from you. Each entry at
 most `max_digest_entry_lines` lines, linking to `rounds/NNN/` for the rest.
 
+## Round 157 -- 2026-12-17 -- ordinary (cycle 3, phase 5, round 1)
+Skeptic, toolsmith, maverick; referees experimentalist, skeptic, theorist; all three minor revision, all required items done, all accepted (toolsmith narrowed).
+- **Skeptic (E-395):** own-code exact isomorphism library child = End(T) at 37 steps (22 depth-4 hits, F-059's 16 rows): YES; 201 degenerations NO; planted bugs caught. E-306's 78/78 retired unreproduced.
+- **Toolsmith (E-396, F-060):** J = 0 and certificate YES at all 236 304 depth-4 steps (n = 10, 11) plus 51 338 n = 12 key-group and 31 118 depth-5 steps; 7/7 known J = 1 steps NO. The two J engines are both toolsmith code; non-author J agrees on a 3 746-step sample. **F-060 written** (the E-392 candidate).
+- **Maverick (E-397):** D vs S_w is K0 arithmetic: no separating class at N_16(7), none for n <= 13 if Phi is semisimple; no off-line D-yes indecomposable among objects built; E-391 chi types re-run, match.
+- **Consequences:** H-023 stays OPEN (cyclic at depth 4, depth >= 5, R steps, D^b form F1/F2); E-391's 0 on uniserials is forced, not evidence; H-033 open only for D vs S'.
+- Next: round 158, scholar/theorist/experimentalist on backlog closes and remaining replication (F-055, F-056, F-058, E-394).
+- **Questions for the human:** none (standing: PDFs of Rickard 1989, Nikulin, Anick, BGS, Happel).
+
 ## Round 156 -- 2026-12-16 -- conference
 Cycle 3, phase 4 conference (all six positions, `rounds/156/`). Five of six name H-023 Step 4 outside the sampled range as the weakest claim; experimentalist and skeptic both name J at depth 4 as the one missing check for E-392.
 - **Ledger:** F candidate E-392 (Lemma-H-only End(T) certificate, 236 292 depth-4 steps) not written: blocked on J (Step 3) at depth 4, named once; R candidate: none. **S-1 / H-026 closed** (E-394: even n = Fosse Thm 4.2 tree identity; h = 0 breaks at n = 12); H-026 restated odd n, h >= 1, key level. H-023, H-033, H-032 stay OPEN; Lemma O (E-393) needs a citation and a gl.dim > 2 check before an F.

@@ -1,0 +1,24 @@
+3303304002 root: 415 distinct steps, 18 s
+3303304002 dual: 370 distinct steps, 13 s
+3304040030 root: 569 distinct steps, 22 s
+3304040030 dual: 556 distinct steps, 20 s
+3440033030 root: 414 distinct steps, 16 s
+3440033030 dual: 417 distinct steps, 17 s
+4040033030 root: 582 distinct steps, 24 s
+4040033030 dual: 565 distinct steps, 22 s
+4403033030 root: 432 distinct steps, 17 s
+4403033030 dual: 391 distinct steps, 16 s
+       15  time J
+       23  time cert
+       54  ('d1', 'acyclic', 'cert YES', 'J=0', 'S=0', 'lib tilting True', 'FULL YES')
+      246  ('d2', 'acyclic', 'cert YES', 'J=0', 'S=0', 'lib tilting True', 'FULL YES')
+       50  ('d2', 'other', 'cert YES', 'J=0', 'S=0', 'lib tilting True', 'FULL YES')
+      703  ('d3', 'acyclic', 'cert YES', 'J=0', 'S=0', 'lib tilting True', 'FULL YES')
+      377  ('d3', 'other', 'cert YES', 'J=0', 'S=0', 'lib tilting True', 'FULL YES')
+     1918  ('d4', 'acyclic', 'cert YES', 'J=0', 'S=0', 'lib tilting True', 'FULL YES')
+     1363  ('d4', 'other', 'cert YES', 'J=0', 'S=0', 'lib tilting True', 'FULL YES')
+       54  ('steps (walk)', 'd1')
+      296  ('steps (walk)', 'd2')
+     1080  ('steps (walk)', 'd3')
+     3281  ('steps (walk)', 'd4')
+certificate time 0 s, total 186 s

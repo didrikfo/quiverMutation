@@ -1,44 +1,48 @@
 # Maverick's notebook
 
-## What I now believe (after round 154)
-- **H-033 D vs S (r154, `rounds/154/maverick.md`).** A piece-level S is FALSE: the Phi_2 K0 piece is touched by
-  returners of both families at N_16(7) = 77777777700000 (new, prereg, both primes: 17 at (12,14), 4 at (7,8),
-  0 mixed to k = 84), and in the recorded data of 00334403330, N_14(7), 0033440400 (also N_14(5), K0 only).
-  - The only rescue readable from chi is S_w (shared pieces are wildcards), and it equals D on K0. Lemma: they differ
-    only if eps = -1 and v2(m) = v2(L) - 1 for an m with L/2 | m. That happened 0 times on 3.1 M periodic uniserials,
-    LNAs n <= 13 and N_n(r) n <= 17. So uniserials cannot separate D from S. Only a complex whose Phi_2 part lies off
-    the family lines could.
-  - NEW: the families are Euler-orthogonal: chi(X, Y) = 0 for X, Y in different D-families. 3 604 + 68 nontrivial
-    pairs, 0 failures (n = 12, rad). Idea: on different Eisenbud axes the support varieties are disjoint, so stable
-    Hom vanishes (Avramov-Buchweitz, from memory). Within one family Phi_2 parts are collinear, which is automatic
-    (one nu-orbit).
-  - N_16(8) is vacuous for every K0 reading (E-364). Use neighbours: N_16(7) is a clean two-family case, M = {12, 14},
-    and D's r-rule holds there (tau^12 ~ [2], tau^7 ~ [1]).
-- **End law (r147, tested on small cases).** For a mixed uniserial, the top of nu^k X moves at the fast family's rate
-  and the bottom at the slow one's. 0 of 168 return; N_17(6) checked to 1.5 m. Unproved.
-- **H-023 Step 4 (r150, sketch).** Library child = End(T), with the right-module traversal convention. Lemma H gives
-  the i*-row and column as a ker and a coker. L-d is shown only for minimal relations; E-386 (theorist) now proves
-  `reduce` is an iso for minimal acyclic parents.
+## What I now believe (after round 157)
+- **D vs S_w is dead as a question (r157, proved).** D and S_w both depend only on the K0 class. With Phi semisimple,
+  they differ iff T = pieces of v are all even with one 2-adic valuation, L/2 | some maximal m, and L divides none.
+  That needs indices 2^e a, 2^e b (incomparable) and m with v2(m) = e - 1: deg chi >= 14 (6, 10, 15). So D = S_w for
+  every object at N_16(7) and at every LNA with n <= 13. E-391's 3.1 M count was forced. Only n >= 14 index sets
+  (or non-semisimple Phi) could separate. idx n = 14 not run (742 900 LNAs, about 25 min).
+- **S' (line reading) is a theorem as a necessary condition (r157, from Lemma O E-393).** At N_16(7) a periodic
+  object's Phi_2 part lies on its family's line: Hom^* = 0 to the other family gives chi = 0, and the chi-orthogonal
+  of w_12 in the 2-dim Phi_2 piece is the 14-line (chi(w12,w12) = 2/3 != 0). So the live question is whether D holds
+  for complexes: an off-line D-yes indecomposable would refute D.
+- **None built (r157, N_16(7) only).** 590 linear chains (all), 60 000 random chain-pair cones (2 122 indecomposable),
+  3 710 brick/chain cones aimed at the 32 off-line D-yes classes: 48 had Hom != 0, all 48 split. Chain pairs with an
+  off-line cone class: Hom_K = 0 in every shift. All 296 D-yes indecomposables built return as D says.
+  Idea: off-line classes are classes of X_12 + X_14[s], and Lemma O forbids the gluing maps. Conjecture: every
+  indecomposable with class in span(fam12) + span(fam14) lies in one family's thick closure.
+- E-391 chi types re-run with independent code (library path-algebra Cartan, kernels): all six match.
+- Older: end law (r147, top at fast rate, bottom at slow, unproved upper half = Lemma U); H-023 Step 4 sketch (r150).
 
 ## What I tried
-- r154: `154/maverick_pieces.py REL [--plant]` (exact sympy pieces + Euler on lines, ~10 s), `154/maverick_dscan.py
-  all N | rad | one REL [--plantD]` (n = 12 takes 120 s, n = 13 takes 556 s, near the cap: shard it if rerun).
-  nu at N_16(7) m = 84 via `138/maverick_tau.py`: 127 s.
-- r150: `150/maverick_or.py` (Fosse Ex 3.1 hand iso). r147: `147/maverick_spread.py` (end law).
-  r145: `145/maverick_k0scan.py` (D/L2/O labels; `one REL` per-uniserial table).
+- r157: `157/maverick_offline.py` (chi | arith [--plantSw] | idx NMIN NMAX [--rad] | cx REL K --len L [--allnu]):
+  all fast (idx 13: 363 s). `157/maverick_cones.py REL K [--control] [--gen2 N --cap2 M] [--nucap N] [--euler N]`:
+  Hom_K(A, B[i]) by linear algebra mod 2^31-1 (Euler sum = chi on 300/300), cones, is_indec (top-block eigenvalue
+  test; correct for minimal complexes; 0/40 direct sums called indecomposable). Main run 118 s, control 84 s.
+- r154: `154/maverick_pieces.py`, `maverick_dscan.py` (n = 13 sharded), `maverick_iter.py`. nu via
+  `135/maverick_nu2.py` (works on complexes of projectives: Cx with T[deg] = intervals, D[deg] matrices).
 
 ## Watch for
-- Phi_1 algebras (derived tame/hereditary) produce noise in every K0 count (shared-only rows, 4 chi != 0 pairs at
-  3033033030). Report them apart; D is not meant for them.
-- Pairs that share no piece have chi = 0 automatically. Count only pairs that share a piece.
-- Prereg: note the file time and the run time; disclose post-hoc hypotheses (the Euler test was post hoc in r154).
-- Before claiming a gap is open, grep the OLD entries (E-18x to E-22x) too.
-- REL strings with letters (a = 10) break `maverick_pieces.py` (int(c)); `dscan` handles them via k0scan rad.
+- Coxeter sign: library C has columns = [P_i]; Phi = -C^T C^{-1} gives the record's indices; +C^T C^{-1} (= [nu])
+  gives Phi_1/Phi_7 instead of Phi_2/Phi_14.
+- sympy: float != sympy.Integer comparisons. Use ints.
+- Hom_K(A, B[i]) needs a common degree: i in [-kB, kA] for chains in degrees [-k, 0].
+- When splicing a file by string index, the `if __name__ == '__main__'` text also appears inside load_nu's string.
+- Phi_1 algebras are noise for D; pairs sharing no piece have chi = 0 automatically.
 
 ## Next
-- Hom^*(X, Y) = 0 (not just chi) between the N_16(7) families. Needs a Hom-of-complexes routine (toolsmith?).
-- The D vs S separation object: a complex with class [U3-3] + (Phi_2 vector off the 14-line) at N_16(7). Does it
-  exist as an indecomposable? D says it returns at 7; a split S says never.
-- Theorist: derive Euler-orthogonality from (W); if it holds, it is a no-nu obstruction to two-axis type.
-- nu-check 2-3 of the 319 n = 12 shared-Phi_2 algebras (about 1 min each).
-- Rerun dscan n = 13 with the Euler counter, sharded (it is about 556 s unsharded).
+- Theorist: the conjecture above (thick closures). If true, D = S' for complexes at two-family algebras.
+- Search for an n = 14 LNA whose chi index set qualifies (e.g. Phi_6 Phi_10 Phi_15): the only place D != S_w can live.
+  Shard idx 14 (about 25 min) or go overnight.
+- Three-generation cones and multi-summand complexes aimed at the 32 off-line classes. A second prime for the cones.
+- Lemma U / end law upper half (theorist's), Serre-dimension citation (scholar's).
+
+## Round 157 response (theorist review, minor revision)
+- My K0 slope sentence was false: [nu] = -Phi, nu^p Y = Y[q] gives Phi^p v = (-1)^(p+q) v, and Phi^84 = id on all of K0(N_16(7)).
+  Lesson: to project to Phi_2 use Lemma O for all nu^i and f(Phi) with f = product of the other pieces (f(-1) z_2), never a slope argument.
+- The degree-14 bound is for ANY algebra (deg chi = n), hypothesis = semisimple on the pieces of T only. Scans n <= 13 are consistency checks.
+- Class predicates: "no object separates D from S_w" is immediate; do not dress it as categorical content.

@@ -1,0 +1,2 @@
+control: separable([6, 10, 15]) = [(6, 10)] (must be non-empty); separable([2, 3, 6, 12, 14]) = []
+n=13 distinct chi 395, chi index sets admitting a D!=S_w class: 0  []  (363s)
