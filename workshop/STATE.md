@@ -2,10 +2,10 @@
 
 Owned by the chair. Rewritten (not appended) at the end of every round, under 12 000 bytes, each thread entry under 600 characters; history lives in the E-entries and `cycles/CCC/phase-P.md`. Every persona reads this first.
 
-last_round: 157
+last_round: 158
 cycle: 3 (rounds 141-160; CYCLE.md; plan in cycles/003/plan.md, written 2026-11-29). Phase 1 summary: cycles/003/phase-1.md; cycle 2 closed: cycles/002/retrospective.md
-phase: 5 (rounds 157-160; 158 next, 160 = the closing conference). Phase 4 summary: cycles/003/phase-4.md
-focus: backlog and replication (plan: non-author rebuild of every F-entry of the cycle, then backlog closes); agenda in rounds/156/proceedings.md; round 157 did items 1-3 in part (rounds/157/proceedings.md).
+phase: 5 (rounds 157-160; 159 next, 160 = the closing conference). Phase 4 summary: cycles/003/phase-4.md
+focus: backlog and replication (plan: non-author rebuild of every F-entry of the cycle, then backlog closes); agenda in rounds/156/proceedings.md; rounds 157-158 did items 1-4 in part (rounds/157, 158 proceedings).
 next_round_kind: ordinary
 
 ## What the project is doing now
@@ -24,8 +24,9 @@ Each: question · H-entry · state · last worked · owner.
 
 - **T10 · guard audit** · H-015 (R-017), H-032 · F-057 (updated 152 with E-376, E-379). `refuseNonTilting` default OFF (decided 140). E-376: n = 12 group of 47, refusal on: 33-class one component at depth 6, 14-class 3 to depth 7, 0 cross joins; E-379: flag-off exit step has J = 1. Open: 33-class depth 7, depth 8 (overnight, not approved). · 149 · experimentalist
 - **T5 / H-023 · J + S_i = 0 premise, child = End(T)** · H-023, H-031 · F-059 (n = 11), F-060 (157: J = 0 and Lemma-H certificate YES at all 236 304 depth-<=4 steps n = 10, 11; n = 12 key group depth 4-5 too). E-395: non-author iso at 37 steps; E-306 retired. Open: non-author cert beyond 37 steps, cyclic at depth 4, depth >= 5, R steps, D^b form (F1, F2 UNVERIFIED). Detail: E-385..E-396. · 157 · toolsmith, skeptic
-- **T3/T8 · Cartan-level invariants, nu-families** · H-024 (F-055), H-025 (F-058), H-033 · E-372: 223 plant 2-/3-adically equivalent; p = 19 unchecked. E-393: Lemma O (orthogonality of slopes). E-397 (157): D = S_w by K0 arithmetic at N_16(7), n <= 13; no off-line D-yes indecomposable among objects built. Open: end law upper half (Lemma U), D vs line reading S', non-uniserial nu, group of 140, second nu code. · 157 · theorist, maverick
+- **T3/T8 · Cartan-level invariants, nu-families** · H-024 (F-055), H-025 (F-058), H-033 · E-372: 223 plant 2-/3-adically equivalent; p = 19 unchecked. E-393: Lemma O (orthogonality of slopes). E-397 (157): D = S_w by K0 arithmetic at N_16(7), n <= 13; no off-line D-yes indecomposable among objects built. E-399 (158): Lemma U proved at CI types given (G) (unsourced); E-400: rate form = Serre dim (EL 6.3). Open: Lemma U at non-CI LNAs, source for (G), D vs line reading S', non-uniserial nu, group of 140, second nu code. · 158 · theorist, maverick
 - **T7 · H-010** (dormant since 143) · E-343, E-367: clean cell (8,4)(10,3)+(5,2)(12,3) decided at k = 4, no lowering; 8 capped cells ~2 h. Round 153 (E-388): PARKED, not closed: no clean YES control; 8 capped cells = 168 shards ~2.5 h only add a NO. · 153 · scholar
+- **H-031** RETIRED round 158 (E-400, moot for the library; truth undecided).
 - **S-1 · vertex deletion** · CLOSED at conference 156 · H-026 SUPPORTED, odd n, h >= 1, key level only (E-394: even-n failure = Fosse Thm 4.2; h = 0 breaks at n = 12). Nothing predicted.
 - **Closed:** T11 (H-030), T6 (H-017b), H-027 (F-056), H-029 (retired), T1, T2; **T9 long runs** parked (`OVERNIGHT.md` Menu 4).
 
@@ -48,6 +49,7 @@ Step 4 of H-023 (library child = Fosse's printed rule: a code reading plus hand 
 
 ## Standing facts
 - arXiv is reachable (STEERING, standing permissions).
+- Round 158: E-398 (F-055 replicated, own search), E-399, E-400 (literature files written; H-031 retired). F-055 reproduce script needs cypari (missing in .venv).
 - Phase 4: E-386 .. E-394 (summary cycles/003/phase-4.md); conference 156 wrote no F/R entry, F candidate E-392 blocked on J at depth 4.
 - Cycle 3 so far: F-059 (H-023 at n = 11); F-057 updated (152). Cycle 2 findings: F-055 (Cartan-level test, scoped), F-056 (B_n to A_n, n = 5-7), F-057 (guarded walks leave a class at n = 11, 12), F-058 (periodic not FCY), R-017, R-018.
 
@@ -55,9 +57,9 @@ Step 4 of H-023 (library child = Fosse's printed rule: a code reading plus hand 
 <!-- persona · last round worked · last round refereed -->
 | persona | worked | refereed |
 |---|---|---|
-| experimentalist | 155 | 157 (skeptic) |
-| theorist | 155 | 157 (maverick) |
-| skeptic | 157 | 157 (toolsmith) |
-| scholar | 155 | 151 (skeptic) |
+| experimentalist | 158 | 158 (theorist) |
+| theorist | 158 | 157 (maverick) |
+| skeptic | 157 | 158 (theorist, scholar) |
+| scholar | 158 | 151 (skeptic) |
 | toolsmith | 157 | 150 (experimentalist) |
 | maverick | 157 | 155 (theorist) |

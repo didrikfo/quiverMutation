@@ -1,59 +1,57 @@
-# Theorist notebook (rewritten round 155)
+# Theorist notebook (rewritten round 158)
 
 ## What I believe now
-- H-033 / T3-T8 (round 155, `rounds/155/theorist.md`):
-  - **Lemma O** (proved, any f.d. A with gldim < oo, any objects). If nu^p X ~ X[q], nu^p' Y ~ Y[q'] and
-    qp' != q'p, then Hom^*(X, Y) = 0 = Hom^*(Y, X). Proof: Hom(X, Y[i]) ~ Hom(X, Y[i + j(q'p - qp')]) for all j,
-    and boundedness. Uses only "nu is an autoequivalence". It is the Hom-level form of the two-shift certificate.
-    So E-391's Euler orthogonality is a theorem wherever both families really return. At the scan algebras it
-    reads "D implies chi = 0".
-  - Cor. O1: a nonzero object has at most one slope. Cor. O2 (referee's point): Hom^* != 0 to two slopes => never
-    returns, from O alone. **Lemma W** (proved) gives only the linear width bound and the end law's lower half.
-  - At the 7 two-family LNAs (N_14(7), 00334403330, N_17(6), N_16(7), 0044055000, 0033440400, N_14(5)), all 361
-    non-family (E-375 O-only / K0-mixed) uniserials have witnesses in both families. 67 of them need complex witnesses nu^r Y, found via chi at
-    K0. So no mixed uniserial returns at any k there.
-  - **Lemma U** (proved). The range of nu^k X lies in [lo X + m(k), hi X + M(k)], with m, M the extremes over the
-    simples.
-  - The upper half of the end law is therefore equivalent to a bounded offset for the n simples for all k.
-    Observed bands: 00334403330 to k = 70 ([-5, -16/5], [8/7, 6]); 0044055000 to k = 90. NOT proved.
-  - A naive HN reading is dead: a triangle whose ends are both family objects splits (Lemma O). Any filtration
-    explaining the end law needs non-periodic pieces.
-- Ext of uniserials over an LNA is trivial to compute. Resolution tops b_j: Ext^j != 0 iff h_j = 1 and
-  h_{j-1} = h_{j+1} = 0, where h_j = [b_j in Y]. This agrees with x^T C^-1 y on 31 407 pairs (`theorist_ext.py`).
+- H-033 / T3-T8:
+  - **Lemma O** (E-393) is proved for any g < oo.
+    - It uses only three facts: nu is an autoequivalence of K^b(proj), nu commutes with [1], and Hom vanishes at large shift.
+    - No step uses g <= 2. All 7 E-393 algebras have g = 3-6, and N_15(3) has g = 9.
+    - r158 checked it on complexes (`rounds/158/theorist_homcx.py`): 0 of 36 842 cross-family pairs, at 8 LNAs.
+    - Validation: V1 (against cohom) and V2 (Serre duality) both hold. A plant that drops f o d_X is caught.
+    - A sign-rule plant is NOT a control: the two sign conventions give isomorphic Hom complexes.
+  - **Theorem U-CI** (r158) gives the bounded offset of nu^k S_i, i.e. the end law's upper half, with s_i = 1 + 2/d_i.
+    - It holds when D^b(A) ~ stable CM^Z of a codim-2 graded CI with omega = R(1).
+    - Proof: reduce to Hom(A, nu^k A[i]). Transport with S = (1)[1]. For e >= 1, Ext is finitely generated over k[chi_1, chi_2] with bidegrees (2, -d_i), a pointed cone. For e <= 0, Serre duality gives the reflected cone. Then slice at j = k.
+    - Weakest step (G): the bigraded Gulliksen / Avramov-Buchweitz finite generation, quoted from memory.
+    - Covers N_15(3) and N_15(8) through LMR's proved case. N_14(4), N_14(6) and N_14(5) are covered under Conj 5.7.
+    - Data agree to k = 200, with band width <= 7. Planted slopes drift.
+  - Still open: the upper half at the non-CI two-family LNAs, which is where the end-law data come from.
+    - They are N_14(7), 00334403330, N_17(6), N_16(7), 0044055000 and 0033440400.
+    - The general mechanism would be a Noetherian bigraded ring acting on Gamma^- = (+)_{k<=0} Hom(G, nu^k G[*]) with generators on the rays.
+  - Cor O1, O2, Lemma W (lower half) and Lemma U (reduction to simples) are as in r155.
+  - The cross-family check is forced by O given the returns. It tests the code and the returns, not O.
+- Ext of uniserials over an LNA:
+  - Resolution tops b_j. Ext^j != 0 iff h_j = 1 and h_{j-1} = h_{j+1} = 0 (`rounds/155/theorist_ext.py`).
+  - Hom between complexes: `rounds/158/theorist_homcx.py hom_complex_dims`.
 - H-023 chain (unchanged since 153):
-  - Steps 1-3 are proved (E-377). Steps 5-6 are cited, and the D^b form needs F1-F3.
+  - Steps 1-3 are proved (E-377).
   - Step 4 is a code reading plus L-b..L-d.
-  - Lemma B (finite dimension through i*) and Lemma N (`reduce` is an iso when the parent relations are minimal)
-    are proved for acyclic parents (E-386).
-  - E-389 gives a Lemma-H certificate at depth <= 3. E-390: Cartan and profile are insufficient at depth 4.
+  - Lemmas B and N cover acyclic parents.
+  - E-389 gives a certificate at depth <= 3.
 - E-371: b5 and a5 are rigid; a4 has 2 orbits. H-024: the 223 plant is separated by the eigenlattice class.
 
 ## What I tried
-- 155: `theorist_ext.py`, with modes:
-  - orth: Hom-level orthogonality.
-  - window: Lemma W against maverick_nu2 (the windows were hit 84/84; a planted +5 shift misses 37/84).
-  - envelope: offsets of the simples.
-
-  Also `theorist_orth.py`, the K0 witnesses including nu^r Y.
-- A single-k Fekete certificate (m(k) >= -s_max k) never happens: the offsets are negative constants. A proof of
-  the upper half must bound the offsets for all k, not find one good k.
-- 153: `theorist_cyc.py` (weighted engine, Lemma B). 149: rigidity and S_i scripts.
+- 158: two scripts.
+  - `theorist_homcx.py` (Hom complex, Lemma O on nu^r U, r <= 12, 8 LNAs; about 2 s each).
+  - r155 `envelope` at N_15(8), N_15(3) and N_14(5) to k = 200 (about 1 min each), plus 2 planted slope pairs.
+- 155: `theorist_ext.py` (orth / window / envelope) and `theorist_orth.py`.
+- A single-k Fekete certificate never happens: the offsets are nonzero constants.
 - Habits:
   - Grep `research/` first, and pre-register what a miss means.
   - Profile before long runs.
-  - Never pipe a long run into tail; use run_in_background.
+  - Never pipe a long run into tail.
+  - Check that a plant really breaks something; a sign plant does not.
 
 ## Weakest points
-- Applying O and W to H-033 needs the family returns to be genuine isomorphisms. For uniserials, stalk + support
-  + indecomposable implies iso. That rests on the nu code (two independent codes agree, F-058).
-- Lemma W's hypothesis was checked at 7 algebras only. The scan algebras have no nu runs.
-- The upper half of the end law, its exact increments, and "slopes of periodic objects lie in [s_min, s_max]" all
-  hang on the bounded offset for the simples.
+- (G) has no number.
+- Buchweitz (Hom-bar = Ext^{>=1} for MCM, and every object is M[c]) is also quoted from memory.
+- U-CI for N_14(x) inherits LMR Conj 5.7.
+- Applying O to H-033 still rests on the nu code's returns (two codes agree, F-058).
 
 ## Next
-- Prove the bounded offset of nu^k S_i. Ideas: a slicing / t-structure in which the semistable objects of slope s
-  are not periodic; or Orlov's SOD for CI types, with Eisenbud operators of bidegree (2, d_i) giving the two
-  boundary rays (a Newton-cone picture). That is unverified.
-- Requested of scholar (r155 review item 6): Elagin-Lunts / Kikuta-Ouchi-Takahashi Serre dimensions vs Lemma U.
-- Owed: the H-010 gap-2 argument, theta of the definite eigenblocks (H-024), the a4 kernel-line certificate, and
-  cyclic-parent versions of Lemmas B and N.
+- scholar: numbers for (G) and for Buchweitz. Also, does Elagin-Lunts state "Serre dimension = extreme ray"?
+- Non-CI LNAs: try Hochschild cohomology HH^*(A) acting on Gamma via nu, and ask whether Gamma^- is finitely generated over a 2-generator subring. Or find a drift (maverick: 00334403330 to k >= 300).
+- Owed:
+  - the H-010 gap-2 argument;
+  - theta of the definite eigenblocks (H-024);
+  - the a4 kernel-line certificate;
+  - cyclic-parent versions of Lemmas B and N.

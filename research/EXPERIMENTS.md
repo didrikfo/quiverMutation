@@ -26,6 +26,33 @@ Reproduce: see the submission's Reproduction (`workshop/rounds/157/toolsmith_d4j
 
 ---
 
+## E-400 — H-023 backlog / H-033: H-031 retired as moot for the library (no library call can meet its hypothesis); Elagin-Lunts 1901.09461v2 Lemma 6.3 is the per-object form of Lemma U, every slope lies in [lSdim, uSdim], and the end law's upper half in rate form is equivalent to uSdim = s_max, lSdim = s_min; seven literature files written; E-272's Ladkani source holds for algebraically closed k
+*2026-12-18* · **`workshop/rounds/158/scholar.md`** · *workshop round 158, scholar, refereed by skeptic (accept)*
+
+Scope: literature and code reading only. (a) `procedure.mutateAtVertex` refuses cyclic D(i) (`allowCyclic=False`, l. 323-328); the four library call sites (`mutation.py` l. 41, `procedure.py` l. 771, 773, 799) never pass `allowCyclic`; a degree-1 loop puts i on a cycle (E-279). The referee re-ran `tests/test_cyclic_warning.py` (7 passed) and the grep. H-031 stays a true-or-false statement about dg models; only its role for the library is retired. (b) EL Def. 5.3, Prop. 5.5, Lemma 6.3, Prop. 5.13, Rem. 5.10 and KOT Lemma 2.3, 4.1, Thm 4.2 matched in LaTeX by two readers. The phase-to-degree step (KOT route to a bounded lo offset from a stability condition with gldim sigma = s_max) is the author's own, checked by the referee. The bounded-offset form of the end law is in neither paper; KOT is over C. Not claimed: uSdim = s_max at any algebra. (c) Retired as unread or unneeded: 1101.3233, Bruning 5.1, math/0101145, Forre 2.6. E-272 reads Ladkani math/0702060 for arbitrary algebras but Sec. 5.2 and BHL l. 480 fix k algebraically closed; base change as E-339, no NO changes. Files: `research/literature/` EL, KOT and `round158-owed-literature-notes.md`.
+
+Reproduce: `timeout 5m .venv/bin/python -m pytest -q tests/test_cyclic_warning.py`; `grep -rnE "allowCyclic" quivermutation/`.
+
+---
+
+## E-399 — H-033 / T3-T8: Lemma U's bounded offset of nu^k S_i holds at the complete-intersection Fuchsian LNAs N_15(3), N_15(8) (via LMR's proved case) and N_14(4), N_14(5), N_14(6) (under LMR Conj 5.7), GIVEN the graded Gulliksen finiteness (G), quoted from memory with no number; the six non-CI two-family LNAs, where the end-law data come from, stay open
+*2026-12-18* · **`workshop/rounds/158/theorist.md` (`theorist_homcx.py`, `theorist_envelope`/`theorist_ext.py` r155)** · *workshop round 158, theorist, refereed by skeptic (minor revision, all items done)*
+
+Scope: a conditional proof (Serre duality in stable CM^Z R with S = (1)[1], Gulliksen finiteness over k[chi_1, chi_2], slice j = k of a pointed cone) giving lo(nu^k S) >= -s_max k - C and hi(nu^k S) <= -s_min k + C with slopes s_i = 1 + 2/d_i. The grading sign matters: [2] = (d) fixes chi_i of bidegree (2, -d_i); the opposite sign would give slopes 1 - 2/d_i. C not computed. Envelope consistency to k = 200 at N_15(8), N_15(3), N_14(5); planted wrong slope pairs drift (the script prints "bounded offsets" on planted runs too, read the spans). Complex-level check at gl.dim 3-6: 0 of 36 842 cross-family pairs with Hom^* != 0, planted wrong Hom complex caught. Lemma O has no step depending on gl.dim; this is an annotation to E-393 (whose scope already read "finite global dimension"), whose 7 algebras have g = 3 to 6. Not covered: N_14(7), 00334403330, N_17(6), N_16(7), 0044055000, 0033440400 (no known CI model), non-CI types, (G)'s source.
+
+Reproduce: `.venv/bin/python workshop/rounds/158/theorist_homcx.py <REL> 12 5` (with and without `--plant`).
+
+---
+
+## E-398 — F-055 replicated with a column-moment search that never builds the commutant: NO on 19 of 19 q_S-separated pairs, YES on 19 of 19 controls (n = 9..12, E-292's pairs only; also NO on the group-of-140 pair, search-only); 12 of the 19 NOs also follow from non-conjugacy of Phi, q_S alone carries 7
+*2026-12-18* · **`workshop/rounds/158/experimentalist.md` (`experimentalist_zcong.py`)** · *workshop round 158, experimentalist, refereed by theorist (minor revision, all items done)*
+
+Scope: n = 9..12; E-292's 19 cross pairs, 19 controls and the group-of-140 pair with its control; slack 0.5 and 5 give identical verdicts; float bound (the weakest step), not interval arithmetic; plants: 120, of which 18 undecided at a 2 000 000-vector cap; decided YES plants 67 of 80, all YES; NO-b plants (35 decided) check only false YES. Power: a false NO is guarded by the YES controls and plants, not by the known-NO pairs. Own Cartan builder asserted equal to `coxeterTables.lnaCartanMatrix` on 40 algebras. Narrows E-356's note "no q_S-independent NO control": 12 of the 19 NOs also hold because Phi_a, Phi_b are not conjugate in GL_n(Z) (already F-047 / E-259, E-265); the 5 rows of F-055 "by q_S alone" are 2 with Phi-conjugacy and 3 (n = 11 sizes 36, 242, 282) on q_S plus search. F-055's own reproduce script no longer runs in the current `.venv` (cypari missing); this replication needs no cypari. lam < 1.5 on the NO side untested.
+
+Reproduce: `timeout 10m .venv/bin/python workshop/rounds/158/experimentalist_zcong.py` (see the submission for arguments and `experimentalist_zcong.out`, `_s5.out`).
+
+---
+
 ## E-397 — H-033 / T3-T8: D vs S_w is K0 arithmetic: no class at N_16(7) separates them, nor at any algebra with n <= 13 when Phi is semisimple on the pieces of T (degree bound 6, 10, 15 -> 14); no off-line D-yes indecomposable among 590 chains and 2 122 cones built at N_16(7); E-391's chi types re-run independently on six algebras, all match
 *2026-12-17* · **`workshop/rounds/157/maverick.md` (`maverick_offline.py`, `maverick_cones.py`, `maverick_fphi.py`)** · *workshop round 157, maverick, refereed by theorist (minor revision, 4 items done)*
 

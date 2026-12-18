@@ -127,3 +127,11 @@ automaton — the sweep to do, none of it yet read:
   and of what the boundary does.
 - **Block transformations and rescaling of CA rules**, for H-008's question of
   when a family of rules parameterised by window width is one statement.
+
+**Added at round 158** (scholar; backlog close of cycle 3):
+
+| paper | what we take from it |
+|---|---|
+| [1901.09461](1901.09461-elagin-lunts-three-notions-dimension.md) — Elagin-Lunts, three notions of dimension | Def. 5.3 upper/lower Serre dimension; Lemma 6.3 generator independence = per-object form of Lemma U; slopes lie in [lSdim, uSdim] |
+| [1907.10981](1907.10981-kikuta-ouchi-takahashi-serre-dimension-stability.md) — Kikuta-Ouchi-Takahashi | Lemma 4.1 (phase step <= gldim sigma), Thm 4.2; over C |
+| [round158 notes](round158-owed-literature-notes.md) | Scherotzke 0906.4987, Ladkani math/0702060, BHL 0906.3422, KLM 1203.5505, LdlP / Lenzing; E-272's source is for algebraically closed k |

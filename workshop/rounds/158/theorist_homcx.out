@@ -1,0 +1,48 @@
+REL 777777700000 n=14 gldim=3 families [14, 18] (sizes [4, 11]) plant=False
+  validation: V1 failures 0 of 117 objects; V2 (Serre) failures 0 of 1131 pairs
+  cross-family pairs 6760, Hom^* != 0: 0 | same-family pairs 6929, Hom^* != 0: 2393, of which with a nonzero degree |m| >= 3: 1840; max |m| seen 15   (1s)
+REL 00334403330 n=13 gldim=6 families [10, 14] (sizes [1, 4]) plant=False
+  validation: V1 failures 0 of 65 objects; V2 (Serre) failures 0 of 352 pairs
+  cross-family pairs 1352, Hom^* != 0: 0 | same-family pairs 2873, Hom^* != 0: 1229, of which with a nonzero degree |m| >= 3: 832; max |m| seen 16   (1s)
+REL 666666666660000 n=17 gldim=5 families [8, 18] (sizes [4, 14]) plant=False
+  validation: V1 failures 0 of 117 objects; V2 (Serre) failures 0 of 1131 pairs
+  cross-family pairs 6760, Hom^* != 0: 0 | same-family pairs 6929, Hom^* != 0: 2473, of which with a nonzero degree |m| >= 3: 1688; max |m| seen 20   (2s)
+REL 77777777700000 n=16 gldim=5 families [12, 14] (sizes [17, 4]) plant=False
+  validation: V1 failures 0 of 117 objects; V2 (Serre) failures 0 of 1131 pairs
+  cross-family pairs 6760, Hom^* != 0: 0 | same-family pairs 6929, Hom^* != 0: 2497, of which with a nonzero degree |m| >= 3: 1800; max |m| seen 15   (2s)
+REL 0044055000 n=12 gldim=4 families [10, 18] (sizes [3, 2]) plant=False
+  validation: V1 failures 0 of 65 objects; V2 (Serre) failures 0 of 352 pairs
+  cross-family pairs 2028, Hom^* != 0: 0 | same-family pairs 2197, Hom^* != 0: 881, of which with a nonzero degree |m| >= 3: 568; max |m| seen 18   (1s)
+REL 0033440400 n=12 gldim=5 families [10, 18] (sizes [1, 4]) plant=False
+  validation: V1 failures 0 of 65 objects; V2 (Serre) failures 0 of 352 pairs
+  cross-family pairs 1352, Hom^* != 0: 0 | same-family pairs 2873, Hom^* != 0: 1094, of which with a nonzero degree |m| >= 3: 806; max |m| seen 14   (1s)
+REL 555555555000 n=14 gldim=5 families [10, 12] (sizes [2, 17]) plant=False
+  validation: V1 failures 0 of 91 objects; V2 (Serre) failures 0 of 713 pairs
+  cross-family pairs 3380, Hom^* != 0: 0 | same-family pairs 4901, Hom^* != 0: 1518, of which with a nonzero degree |m| >= 3: 1063; max |m| seen 17   (1s)
+REL 8888888000000 n=15 gldim=3 families [16, 18] (sizes [5, 11]) plant=False
+  validation: V1 failures 0 of 130 objects; V2 (Serre) failures 0 of 1452 pairs
+  cross-family pairs 8450, Hom^* != 0: 0 | same-family pairs 8450, Hom^* != 0: 2676, of which with a nonzero degree |m| >= 3: 2014; max |m| seen 16   (2s)
+REL 777777700000 n=14 gldim=3 families [14, 18] (sizes [4, 11]) plant=True
+  validation: V1 failures 0 of 117 objects; V2 (Serre) failures 378 of 1131 pairs
+  cross-family pairs 6760, Hom^* != 0: 1866 | same-family pairs 6929, Hom^* != 0: 3434, of which with a nonzero degree |m| >= 3: 2601; max |m| seen 15   (1s)
+REL 00334403330 n=13 gldim=6 families [10, 14] (sizes [1, 4]) plant=True
+  validation: V1 failures 0 of 65 objects; V2 (Serre) failures 174 of 352 pairs
+  cross-family pairs 1352, Hom^* != 0: 512 | same-family pairs 2873, Hom^* != 0: 1826, of which with a nonzero degree |m| >= 3: 1285; max |m| seen 16   (1s)
+REL 666666666660000 n=17 gldim=5 families [8, 18] (sizes [4, 14]) plant=True
+  validation: V1 failures 0 of 117 objects; V2 (Serre) failures 499 of 1131 pairs
+  cross-family pairs 6760, Hom^* != 0: 2548 | same-family pairs 6929, Hom^* != 0: 3615, of which with a nonzero degree |m| >= 3: 2488; max |m| seen 20   (2s)
+REL 77777777700000 n=16 gldim=5 families [12, 14] (sizes [17, 4]) plant=True
+  validation: V1 failures 0 of 117 objects; V2 (Serre) failures 446 of 1131 pairs
+  cross-family pairs 6760, Hom^* != 0: 1648 | same-family pairs 6929, Hom^* != 0: 3360, of which with a nonzero degree |m| >= 3: 2468; max |m| seen 15   (2s)
+REL 0044055000 n=12 gldim=4 families [10, 18] (sizes [3, 2]) plant=True
+  validation: V1 failures 0 of 65 objects; V2 (Serre) failures 214 of 352 pairs
+  cross-family pairs 2028, Hom^* != 0: 1233 | same-family pairs 2197, Hom^* != 0: 1595, of which with a nonzero degree |m| >= 3: 1135; max |m| seen 18   (1s)
+REL 0033440400 n=12 gldim=5 families [10, 18] (sizes [1, 4]) plant=True
+  validation: V1 failures 0 of 65 objects; V2 (Serre) failures 211 of 352 pairs
+  cross-family pairs 1352, Hom^* != 0: 643 | same-family pairs 2873, Hom^* != 0: 2135, of which with a nonzero degree |m| >= 3: 1480; max |m| seen 16   (1s)
+REL 555555555000 n=14 gldim=5 families [10, 12] (sizes [2, 17]) plant=True
+  validation: V1 failures 0 of 91 objects; V2 (Serre) failures 296 of 713 pairs
+  cross-family pairs 3380, Hom^* != 0: 741 | same-family pairs 4901, Hom^* != 0: 2350, of which with a nonzero degree |m| >= 3: 1687; max |m| seen 17   (1s)
+REL 8888888000000 n=15 gldim=3 families [16, 18] (sizes [5, 11]) plant=True
+  validation: V1 failures 0 of 130 objects; V2 (Serre) failures 587 of 1452 pairs
+  cross-family pairs 8450, Hom^* != 0: 2181 | same-family pairs 8450, Hom^* != 0: 3717, of which with a nonzero degree |m| >= 3: 2775; max |m| seen 16   (2s)

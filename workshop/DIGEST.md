@@ -5,6 +5,14 @@ human coming back after a while: what was claimed, what survived review, what
 was promoted into `research/`, what the chair needs from you. Each entry at
 most `max_digest_entry_lines` lines, linking to `rounds/NNN/` for the rest.
 
+## Round 158 -- 2026-12-18 -- ordinary
+Phase 5 (backlog/replication), round 2. Experimentalist, theorist, scholar; referees theorist, skeptic, skeptic.
+- **Experimentalist (E-398, accept):** F-055 replicated with own column-moment search: NO on 19/19 q_S pairs (and the group-of-140 pair), YES on 19/19 controls, n = 9..12. 12 of the 19 NOs also follow from Phi non-conjugacy (E-259/E-265), so q_S alone carries 7; E-356's "no q_S-independent control" narrows. F-055 reproduce script needs cypari, missing in `.venv`.
+- **Theorist (E-399, accept narrowed):** Lemma U's bounded offset holds at CI Fuchsian LNAs (N_15(3), N_15(8); N_14(4..6) under LMR Conj 5.7) given graded Gulliksen finiteness (G), quoted without a number. Non-CI LNAs (where the data come from) stay open. Referee caught a false sign claim (now fixed: slopes 1 + 2/d_i). Lemma O is not new (E-393).
+- **Scholar (E-400, accept):** H-031 retired as moot for the library (code reading + test), truth undecided. Elagin-Lunts Lemma 6.3 is the per-object Lemma U; rate form of the end law = uSdim = s_max, lSdim = s_min. Seven literature files written; four refs retired. E-272's Ladkani source is for algebraically closed k (no verdict changes).
+- Promoted: E-398, E-399, E-400; H-031 RETIRED; H-033 stays OPEN; literature files + GLOSSARY. No F/R entry.
+- **Questions for the human:** none.
+
 ## Round 157 -- 2026-12-17 -- ordinary (cycle 3, phase 5, round 1)
 Skeptic, toolsmith, maverick; referees experimentalist, skeptic, theorist; all three minor revision, all required items done, all accepted (toolsmith narrowed).
 - **Skeptic (E-395):** own-code exact isomorphism library child = End(T) at 37 steps (22 depth-4 hits, F-059's 16 rows): YES; 201 degenerations NO; planted bugs caught. E-306's 78/78 retired unreproduced.

@@ -711,3 +711,5 @@ the folded offsets are equal-size singleton orbits. E-061.
 - **S_pc / S_w** (H-033, E-391): readings of the nu-return rule from the K0 eigen-pieces. S_pc: each primary piece carries one rate (false at N_16(7)); S_w: shared pieces are wildcards (equals D by an identity, not independent evidence).
 
 - **slope of a nu-periodic object** (H-033, E-393): Y has slope q/p if nu^p Y ~ Y[q] (p >= 1), nu the Serre functor of D^b(mod A). **Lemma O:** objects of different slopes are Hom^*-orthogonal when gl.dim A is finite; so a nonzero object has at most one slope. **non-family uniserial:** a uniserial in neither of D's two K0 families (E-375's "O-only" / "K0-mixed").
+
+- **upper / lower Serre dimension** (uSdim, lSdim; H-033, E-400): Elagin-Lunts Def. 5.3, the limsup / liminf growth rate of Hom(G, S^m G') degrees. For A of finite global dimension, uSdim = lim -lo(nu^k A)/k, lSdim = lim -hi(nu^k A)/k; every slope of a nu-periodic object lies in [lSdim, uSdim].
