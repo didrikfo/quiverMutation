@@ -1,0 +1,23 @@
+n 7: 42 objects; first A_n hits at depth 5: 2 nodes, 6 shortest paths, 14 distinct steps [29s]
+  (15, 0) -> (16, 1)  L  mutation=True (D'=(18, 0)^1) | wrong side=False | y->y[2] plant=False
+  (21, 0) -> (19, 0)  R  mutation=True (D'=(18, 0)^1) | wrong side=False | y->y[2] plant=False
+  (15, 0) -> (16, 1)  L  mutation=True (D'=(18, 0)^1) | wrong side=False | y->y[2] plant=False
+  (11, 0) -> (13, 1)  L  mutation=True (D'=(18, 0)^1) | wrong side=False | y->y[2] plant=False
+  (21, 0) -> (19, 0)  R  mutation=True (D'=(18, 0)^1) | wrong side=False | y->y[2] plant=False
+  (11, 0) -> (13, 1)  L  mutation=True (D'=(18, 0)^1) | wrong side=False | y->y[2] plant=False
+  (6, 0) -> (9, 1)  L  mutation=True (D'=(18, 0)^1) | wrong side=False | y->y[2] plant=False
+  (21, 0) -> (19, 0)  R  mutation=True (D'=(18, 0)^1) | wrong side=False | y->y[2] plant=False
+  (6, 0) -> (9, 1)  L  mutation=True (D'=(18, 0)^1) | wrong side=False | y->y[2] plant=False
+  (0, 0) -> (4, 1)  L  mutation=True (D'=(18, 0)^1) | wrong side=False | y->y[2] plant=False
+  (21, 0) -> (19, 0)  R  mutation=True (D'=(18, 0)^1) | wrong side=False | y->y[2] plant=False
+  (0, 0) -> (4, 1)  L  mutation=True (D'=(18, 0)^1) | wrong side=False | y->y[2] plant=False
+  (21, 0) -> (19, 0)  R  mutation=True (D'=(18, 0)^1) | wrong side=False | y->y[2] plant=False
+  (21, 0) -> (22, 1)  L  mutation=True (D'=(23, 0)^1) | wrong side=False | y->y[2] plant=False
+certified mu^+/mu^- by explicit triangle: 14 of 14 distinct steps; paths all certified: 6 of 6
+end nodes Hom(T,T[m]) = 0 for 0 < |m| <= 16: True
+  planted composite slot 3: (15, 0) -> (16, 1) -> (33, 2) (L): direct step refused=True
+  planted composite slot 6: (23, 0) -> (22, 0) -> (34, 0) (R): direct step refused=True
+depth-1 exchanges of B_7 certified: 10 of 12
+planted composites refused: 2 of 2   [30s]
+End(T_d) ~ A_7 as algebra: (True, 'perm (6, 3, 2, 1, 0, 4, 5) transposed False composites nonzero [True, True]')
+End(T_d) ~ A_7 as algebra: (True, 'perm (5, 6, 3, 2, 1, 0, 4) transposed False composites nonzero [True, True]')

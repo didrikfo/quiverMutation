@@ -1,0 +1,17 @@
+n 5: 20 objects; first A_n hits at depth 3: 2 nodes, 4 shortest paths, 8 distinct steps [0s]
+  (4, 0) -> (5, 1)  L  mutation=True (D'=(7, 0)^1) | wrong side=False | y->y[2] plant=False
+  (10, 0) -> (8, 0)  R  mutation=True (D'=(7, 0)^1) | wrong side=False | y->y[2] plant=False
+  (4, 0) -> (5, 1)  L  mutation=True (D'=(7, 0)^1) | wrong side=False | y->y[2] plant=False
+  (0, 0) -> (2, 1)  L  mutation=True (D'=(7, 0)^1) | wrong side=False | y->y[2] plant=False
+  (10, 0) -> (8, 0)  R  mutation=True (D'=(7, 0)^1) | wrong side=False | y->y[2] plant=False
+  (0, 0) -> (2, 1)  L  mutation=True (D'=(7, 0)^1) | wrong side=False | y->y[2] plant=False
+  (10, 0) -> (8, 0)  R  mutation=True (D'=(7, 0)^1) | wrong side=False | y->y[2] plant=False
+  (10, 0) -> (11, 1)  L  mutation=True (D'=(12, 0)^1) | wrong side=False | y->y[2] plant=False
+certified mu^+/mu^- by explicit triangle: 8 of 8 distinct steps; paths all certified: 4 of 4
+end nodes Hom(T,T[m]) = 0 for 0 < |m| <= 16: True
+  planted composite slot 1: (4, 0) -> (5, 1) -> (16, 2) (L): direct step refused=True
+  planted composite slot 4: (12, 0) -> (11, 0) -> (17, 0) (R): direct step refused=True
+depth-1 exchanges of B_5 certified: 6 of 8
+planted composites refused: 2 of 2   [0s]
+End(T_d) ~ A_5 as algebra: (True, 'perm (4, 1, 0, 2, 3) transposed False composites nonzero [True, True]')
+End(T_d) ~ A_5 as algebra: (True, 'perm (3, 4, 1, 0, 2) transposed False composites nonzero [True, True]')

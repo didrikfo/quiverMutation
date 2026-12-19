@@ -42,6 +42,9 @@ Evidence: E-346, E-347; earlier support E-245, E-246, E-253, E-339 (H-025; CONFI
 
 Reproduce: `timeout 10m .venv/bin/python workshop/rounds/134/scholar_two_slopes.py 3333333333330 144` and `timeout 10m .venv/bin/python workshop/rounds/135/maverick_nu2.py` (arguments in the E-entries).
 
+
+**Update, round 159 (E-401).** Third nu code (Happel embedding into stmod of the repetitive algebra, own code) reproduces the five n = 14-15 not-FCY certificates on all uniserials at four primes (not char 0) and three FCY controls, 81/81 first returns equal to the recorded code's.
+
 ---
 
 ## F-057 — Key-guarded walks leave their derived class: a key-kept J != 0 (non-tilting) step crosses at n = 11 (pure F, depth 6, key group of 72) and n = 12 (F/R, group of 47); "derived inequivalent" rests on the SNF(S) / Phi necessity chain (E-308, E-272), not on a direct proof
@@ -65,6 +68,8 @@ Reproduce: `timeout 10m .venv/bin/python -W ignore workshop/rounds/129/maverick_
 Evidence: E-328, E-287, E-289, E-285, E-280; Aihara-Iyama Prop 2.36, Thm 2.35, Thm 2.31 matched in the sources (E-308).
 
 **The claim, at its scope.** Every step (8, 11, 14 distinct steps at n = 5, 6, 7) of every shortest path found in E-287/E-289 is an irreducible silting mutation by the any-slot certificate, so each intermediate object is silting and the paths are tilting-mutation chains: A_n is reached from B_n by tilting mutations outside the E-187 moves (H-027, CONFIRMED at this scope).
+
+**Update, round 159 (E-402).** Non-author re-derivation at n = 5, 6, 7: each step is an explicit exchange triangle, so the chain claim follows from Aihara-Iyama Def 2.30 + Thm 2.31 without D^b(B_n) ~ D^b(kD_n) and without the object list; E-328's use of AI Prop 2.36 on a presilting T' was an unstated step (repaired by this route). Shared cone/minimise code with E-287 not excluded.
 
 **What it does not say.** Nothing for n >= 8 or for general n (generation there rests on Hubery-Krause, not run); the exceptional-object counts n(n-1) rest on B_n ~ A_n and A_n of type D_n (round 139, E-358: D^b(B_n) ~ D^b(kD_n) now has a sourced route, Scherotzke 0906.4987v1 Thm 5.7 + Fosse Cor. 4.6, still resting on unread BGS A/B, Happel I.5.5/I.5.6, Vossieck 1.1); the controls cannot detect a missing object; the E-289 left/right swap is unexplained.
 

@@ -5,6 +5,15 @@ human coming back after a while: what was claimed, what survived review, what
 was promoted into `research/`, what the chair needs from you. Each entry at
 most `max_digest_entry_lines` lines, linking to `rounds/NNN/` for the rest.
 
+## Round 159 -- 2026-12-19 -- ordinary (cycle 3, phase 5, round 3)
+Skeptic, theorist, toolsmith; referees theorist, skeptic, experimentalist; all three minor revision, required items done, all accepted (skeptic narrowed).
+- **Skeptic (E-401):** a third nu code (Happel embedding into stmod of the repetitive algebra, no complexes) re-decides F-058: the five n = 14-15 algebras have two slopes (not FCY), three FCY controls one; 81/81 first returns equal the recorded code's. Four primes, uniserials, no char 0; the Serre-functor statement number is cited from memory (UNVERIFIED).
+- **Theorist (E-402):** F-056 at n = 5-7 re-derived with explicit exchange triangles, silting by AI Def 2.30 + Thm 2.31 alone, without D^b(B_n) ~ D^b(kD_n); E-328's use of AI Prop 2.36 on a presilting T' was an unstated step. Cone code shared with E-287.
+- **Toolsmith (E-403):** T10 closable (33-class depth 7 decided in advance; one more ball inert); 15 of 28 depth-8 14-class balls find no join (H-032 lower bound 3; 13 largest balls overnight, not approved); F-055 scripts run without cypari.
+- Promoted: E-401..E-403; updates to F-056, F-058. No new F/R entry; H-023, H-032, H-033 stay OPEN.
+- Next: round 160 is the closing conference of cycle 3 (T10 and F-056/F-058 replication results for the ledger).
+- **Questions for the human:** none (standing: PDFs of Rickard 1989, Nikulin, Anick, BGS, Happel).
+
 ## Round 158 -- 2026-12-18 -- ordinary
 Phase 5 (backlog/replication), round 2. Experimentalist, theorist, scholar; referees theorist, skeptic, skeptic.
 - **Experimentalist (E-398, accept):** F-055 replicated with own column-moment search: NO on 19/19 q_S pairs (and the group-of-140 pair), YES on 19/19 controls, n = 9..12. 12 of the 19 NOs also follow from Phi non-conjugacy (E-259/E-265), so q_S alone carries 7; E-356's "no q_S-independent control" narrows. F-055 reproduce script needs cypari, missing in `.venv`.

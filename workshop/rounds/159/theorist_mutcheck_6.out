@@ -1,0 +1,20 @@
+n 6: 30 objects; first A_n hits at depth 4: 2 nodes, 5 shortest paths, 11 distinct steps [3s]
+  (9, 0) -> (10, 1)  L  mutation=True (D'=(12, 0)^1) | wrong side=False | y->y[2] plant=False
+  (15, 0) -> (13, 0)  R  mutation=True (D'=(12, 0)^1) | wrong side=False | y->y[2] plant=False
+  (9, 0) -> (10, 1)  L  mutation=True (D'=(12, 0)^1) | wrong side=False | y->y[2] plant=False
+  (5, 0) -> (7, 1)  L  mutation=True (D'=(12, 0)^1) | wrong side=False | y->y[2] plant=False
+  (15, 0) -> (13, 0)  R  mutation=True (D'=(12, 0)^1) | wrong side=False | y->y[2] plant=False
+  (5, 0) -> (7, 1)  L  mutation=True (D'=(12, 0)^1) | wrong side=False | y->y[2] plant=False
+  (0, 0) -> (3, 1)  L  mutation=True (D'=(12, 0)^1) | wrong side=False | y->y[2] plant=False
+  (15, 0) -> (13, 0)  R  mutation=True (D'=(12, 0)^1) | wrong side=False | y->y[2] plant=False
+  (0, 0) -> (3, 1)  L  mutation=True (D'=(12, 0)^1) | wrong side=False | y->y[2] plant=False
+  (15, 0) -> (13, 0)  R  mutation=True (D'=(12, 0)^1) | wrong side=False | y->y[2] plant=False
+  (15, 0) -> (16, 1)  L  mutation=True (D'=(17, 0)^1) | wrong side=False | y->y[2] plant=False
+certified mu^+/mu^- by explicit triangle: 11 of 11 distinct steps; paths all certified: 5 of 5
+end nodes Hom(T,T[m]) = 0 for 0 < |m| <= 16: True
+  planted composite slot 2: (9, 0) -> (10, 1) -> (24, 2) (L): direct step refused=True
+  planted composite slot 5: (17, 0) -> (16, 0) -> (25, 0) (R): direct step refused=True
+depth-1 exchanges of B_6 certified: 8 of 10
+planted composites refused: 2 of 2   [3s]
+End(T_d) ~ A_6 as algebra: (True, 'perm (5, 2, 1, 0, 3, 4) transposed False composites nonzero [True, True]')
+End(T_d) ~ A_6 as algebra: (True, 'perm (4, 5, 2, 1, 0, 3) transposed False composites nonzero [True, True]')

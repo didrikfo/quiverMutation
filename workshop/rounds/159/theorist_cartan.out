@@ -1,0 +1,3 @@
+n 5 zeros 11 = n(n-1)/2+1: True | strict upper all zero: True | zeros below diagonal: [(5, 1)] | diagonal nonzero: True
+n 6 zeros 16 = n(n-1)/2+1: True | strict upper all zero: True | zeros below diagonal: [(6, 1)] | diagonal nonzero: True
+n 7 zeros 22 = n(n-1)/2+1: True | strict upper all zero: True | zeros below diagonal: [(7, 1)] | diagonal nonzero: True

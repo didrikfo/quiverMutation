@@ -1,0 +1,17 @@
+Skeptic round 159 pre-registration (written before skeptic_nu3.py was run on any algebra).
+Third nu code: Happel's embedding D^b(A) -> stmod(A^) (repetitive algebra), Serre functor = Omega o nu_A^ (copy shift).
+A first return Omega^j M ~ M moved down c copies means nu^c X ~ X[j - c]; slope = (j - c)/c.
+Predictions (slopes from F-058 / E-346 / E-355 / E-362 shifts, s/m reduced; tau^p ~ [r] read as nu^p ~ [p + r]):
+  N_15(3)  3333333333330 : not FCY, slopes {10/9, 9/8}  (S_5 -> 10/9 [160/144], P_2 -> 9/8 [162/144])
+  N_15(8)  8888888000000 : not FCY, slopes {10/9, 9/8}  (E-362 (9,1),(8,1))
+  N_14(5)  555555555000  : not FCY, slopes {7/6, 6/5}   (m = 60: 70, 72; E-362 (12,2),(5,1))
+  N_14(4)  444444444400  : not FCY, slopes {7/6, 13/11} (m = 132: 154, 156; E-355 (6,1),(11,2))
+  N_14(6)  666666660000  : not FCY, slopes {7/6, 13/11} (m = 132: 154, 156)
+Controls (FCY truth), every returning object one slope:
+  N_15(2)  2222222222222 : 7/8   (A_15, h = 16, nu^16 ~ [14]; E-353 126 at m = 144)
+  N_14(2)  222222222222  : 13/15 (A_14; E-353 52 at m = 60)
+  N_14(3)  333333333330  : 13/12 (hypersurface; E-353 156 at m = 144)
+Built-in check (pre-registered): Omega(P_i in copy 1) ~ I_i in copy 0 for all i (nu P_i = I_i).
+Plants: (a) DA dropped (A^ replaced by sum of copies of A): no returns at all expected;
+        (b) wrong twist direction (count copies upward): built-in check fails;
+        (c) one structure constant of DA x A scaled by 2: module-map assert or control must fail.

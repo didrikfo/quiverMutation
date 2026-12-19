@@ -1,0 +1,10 @@
+n 5: 20 objects; first A_n hits at depth 3: 2 nodes, 4 shortest paths, 8 distinct steps [0s]
+(4, 0) -> (5, 1) L terms equal: True | iso passes: [(5, 1)] target (5, 1)
+(0, 0) -> (2, 1) L terms equal: True | iso passes: [(2, 1)] target (2, 1)
+(10, 0) -> (8, 0) R terms equal: True | iso passes: [(8, 1)] target (8, 1)
+(10, 0) -> (8, 0) R terms equal: True | iso passes: [(8, 1)] target (8, 1)
+(0, 0) -> (2, 1) L terms equal: True | iso passes: [(2, 1)] target (2, 1)
+(10, 0) -> (8, 0) R terms equal: True | iso passes: [(8, 1)] target (8, 1)
+(4, 0) -> (5, 1) L terms equal: True | iso passes: [(5, 1)] target (5, 1)
+(10, 0) -> (11, 1) L terms equal: True | iso passes: [(11, 1)] target (11, 1)
+n 5 terms equal 8/8, iso unique & correct 8/8, over 300 candidates [0s]

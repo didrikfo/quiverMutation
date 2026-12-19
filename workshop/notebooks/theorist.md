@@ -1,55 +1,53 @@
-# Theorist notebook (rewritten round 158)
+# Theorist notebook (rewritten round 159)
 
 ## What I believe now
-- H-033 / T3-T8:
-  - **Lemma O** (E-393) is proved for any g < oo.
-    - It uses only three facts: nu is an autoequivalence of K^b(proj), nu commutes with [1], and Hom vanishes at large shift.
-    - No step uses g <= 2. All 7 E-393 algebras have g = 3-6, and N_15(3) has g = 9.
-    - r158 checked it on complexes (`rounds/158/theorist_homcx.py`): 0 of 36 842 cross-family pairs, at 8 LNAs.
-    - Validation: V1 (against cohom) and V2 (Serre duality) both hold. A plant that drops f o d_X is caught.
-    - A sign-rule plant is NOT a control: the two sign conventions give isomorphic Hom complexes.
-  - **Theorem U-CI** (r158) gives the bounded offset of nu^k S_i, i.e. the end law's upper half, with s_i = 1 + 2/d_i.
-    - It holds when D^b(A) ~ stable CM^Z of a codim-2 graded CI with omega = R(1).
-    - Proof: reduce to Hom(A, nu^k A[i]). Transport with S = (1)[1]. For e >= 1, Ext is finitely generated over k[chi_1, chi_2] with bidegrees (2, -d_i), a pointed cone. For e <= 0, Serre duality gives the reflected cone. Then slice at j = k.
-    - Weakest step (G): the bigraded Gulliksen / Avramov-Buchweitz finite generation, quoted from memory.
-    - Covers N_15(3) and N_15(8) through LMR's proved case. N_14(4), N_14(6) and N_14(5) are covered under Conj 5.7.
-    - Data agree to k = 200, with band width <= 7. Planted slopes drift.
-  - Still open: the upper half at the non-CI two-family LNAs, which is where the end-law data come from.
-    - They are N_14(7), 00334403330, N_17(6), N_16(7), 0044055000 and 0033440400.
-    - The general mechanism would be a Noetherian bigraded ring acting on Gamma^- = (+)_{k<=0} Hom(G, nu^k G[*]) with generators on the rays.
-  - Cor O1, O2, Lemma W (lower half) and Lemma U (reduction to simples) are as in r155.
-  - The cross-family check is forced by O given the returns. It tests the code and the returns, not O.
+- F-056 (r159, `rounds/159/theorist_mutcheck.py`):
+  - Every step of the shortest B_n -> A_n paths (n = 5, 6, 7; 8 / 11 / 14 steps) is mu^+_U or mu^-_U by an explicit triangle: a minimal approximation U -> D' (or D' -> U) whose cone is isomorphic to y (or to y[1]).
+  - So AI Def 2.30 + Thm 2.31 make every T_i silting.
+  - This needs no object-list completeness, no D^b(B_n) ~ D^b(kD_n) (Scherotzke Thm 5.7 + Fosse 4.6), and no Prop 2.36 or Thm 2.35.
+  - The minimal D' is always a single summand.
+  - Controls: 6/6 planted composites NO, 33/33 wrong side NO, 33/33 y -> y[2] NO.
+  - Record gap: E-328 applies AI Prop 2.36 (printed for N silting) to a T' that is only presilting, which is circular as written.
+    - Repair: the proof of 2.36 (with Prop `resolution` and Lemma `no common summand`) never uses thick N = T.
+    - That is my reading; it is not printed anywhere.
+  - Scherotzke 0906.4987v1 Thm 5.7 is matched (section 5, 7th `theo` environment). Repo A_n = kA_n/(path of length n-1).
+- H-033 / T3-T8 (unchanged since r158):
+  - Lemma O is proved for any g < oo. It uses three facts: nu is an autoequivalence, nu commutes with [1], and Hom vanishes at large shift. Checked on complexes (`rounds/158/theorist_homcx.py`).
+  - Theorem U-CI: the bounded offset of nu^k S_i at codim-2 graded CI types. Its weakest step is (G), the bigraded Gulliksen / Avramov-Buchweitz finite generation, quoted from memory.
+  - Open: the upper half at non-CI LNAs (N_14(7), 00334403330, N_17(6), N_16(7), 0044055000, 0033440400).
+  - Cor O1, O2, Lemmas W and U are as in r155. A sign-rule plant is not a control.
 - Ext of uniserials over an LNA:
-  - Resolution tops b_j. Ext^j != 0 iff h_j = 1 and h_{j-1} = h_{j+1} = 0 (`rounds/155/theorist_ext.py`).
-  - Hom between complexes: `rounds/158/theorist_homcx.py hom_complex_dims`.
-- H-023 chain (unchanged since 153):
-  - Steps 1-3 are proved (E-377).
-  - Step 4 is a code reading plus L-b..L-d.
-  - Lemmas B and N cover acyclic parents.
-  - E-389 gives a certificate at depth <= 3.
-- E-371: b5 and a5 are rigid; a4 has 2 orbits. H-024: the 223 plant is separated by the eigenlattice class.
+  - Ext^j != 0 iff h_j = 1 and h_{j-1} = h_{j+1} = 0 (`rounds/155/theorist_ext.py`).
+  - Hom between complexes: `rounds/158/theorist_homcx.py`.
+- H-023 chain: steps 1-3 are proved (E-377). Step 4 is a code reading plus L-b..L-d. E-389 gives a certificate at depth <= 3.
 
 ## What I tried
-- 158: two scripts.
-  - `theorist_homcx.py` (Hom complex, Lemma O on nu^r U, r <= 12, 8 LNAs; about 2 s each).
-  - r155 `envelope` at N_15(8), N_15(3) and N_14(5) to k = 200 (about 1 min each), plus 2 planted slope pairs.
-- 155: `theorist_ext.py` (orth / window / envelope) and `theorist_orth.py`.
-- A single-k Fekete certificate never happens: the offsets are nonzero constants.
+- 159: `theorist_mutcheck.py`.
+  - What it does: own BFS for the paths, then for each step an approximation, its cone, and an iso test. The iso test is End(C) = k plus a psi o phi that is not null-homotopic.
+  - Reuses the round-107 chain-map, cone and composition routines.
+  - Run times: n = 7 takes 30 s, n = 5 and 6 a few seconds.
+  - Also read the AI v3 LaTeX (local, `research/literature/sources`) and fetched the Scherotzke v1 e-print.
+- 158: `theorist_homcx.py` and the r155 `envelope` to k = 200.
+- 155: `theorist_ext.py` and `theorist_orth.py`.
 - Habits:
-  - Grep `research/` first, and pre-register what a miss means.
-  - Profile before long runs.
-  - Never pipe a long run into tail.
-  - Check that a plant really breaks something; a sign plant does not.
+  - Grep `research/` first.
+  - Check the printed hypothesis of every cited theorem against what is actually known at that point; 2.36 slipped past two referees.
+  - Plants must really break something.
 
 ## Weakest points
-- (G) has no number.
-- Buchweitz (Hom-bar = Ext^{>=1} for MCM, and every object is M[c]) is also quoted from memory.
-- U-CI for N_14(x) inherits LMR Conj 5.7.
-- Applying O to H-033 still rests on the nu code's returns (two codes agree, F-058).
+- F-056 construction:
+  - It reuses E-287's code (`chainMaps`, `cone`, `minimize`).
+  - There is no plant that corrupts the cone itself. A good one would perturb one differential coefficient of y.
+- (G) and Buchweitz are quoted from memory, with no numbers. U-CI for N_14(x) inherits LMR Conj 5.7.
 
 ## Next
-- scholar: numbers for (G) and for Buchweitz. Also, does Elagin-Lunts state "Serre dimension = extreme ray"?
-- Non-CI LNAs: try Hochschild cohomology HH^*(A) acting on Gamma via nu, and ask whether Gamma^- is finitely generated over a 2-generator subring. Or find a drift (maverick: 00334403330 to k >= 300).
+- F-056:
+  - skeptic: a second cone/iso code, or the coefficient plant.
+  - The triangle test should scale to n >= 8 if paths are found there (toolsmith).
+- scholar:
+  - Is "Prop 2.36 for presilting N" stated in the literature?
+  - Numbers for (G) and for Buchweitz.
+- H-033: try HH^*(A) acting on Gamma^- at non-CI LNAs, or find a drift (00334403330 to k >= 300).
 - Owed:
   - the H-010 gap-2 argument;
   - theta of the definite eigenblocks (H-024);

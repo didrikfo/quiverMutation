@@ -6,6 +6,36 @@ nothing, which are recorded precisely so they are not repeated. See
 
 ---
 
+## E-403 — T10 / H-032 / F-055: T10 closable (the 33-class depth-7 run with `refuseNonTilting` on is decided in advance; one more 33-class ball, n = 12, depth 7, 3040400030, refusal inert); 15 of the 28 depth-8 14-class balls (n = 12, flag on, each under 10 min) find no join, H-032's lower bound stays 3 components; F-055's reproduce scripts run without cypari, row for row identical
+*2026-12-19* · **`workshop/rounds/159/toolsmith.md` (`toolsmith_d7probe.py`, `toolsmith_d8part.py`, `toolsmith_nopari.py`)** · *workshop round 159, toolsmith, refereed by experimentalist (minor revision, all 4 items done)*
+
+Scope: T10: E-376's recorded data plus ONE 33-class ball (3040400030, root and dual, depth 7, F only, defaults), flag on and off; the other 65 33-class balls not run. H-032: 15 of 28 14-class balls at depth 8 (112-546 s each), compared with re-run depth-7 balls of the other 13 (identical to round 147's records); the 13 largest depth-8 balls (about 11 000 CPU-s, including both balls of the 2-member component) not run (OVERNIGHT, not approved). F-055: all 7 + 13 rows of `skeptic_qsno*.out` and plant3 seed 1 only, through a pure-Python stand-in for six PARI calls; the stand-in's NO verdicts are not tested by its planted errors (14/14 planted rows stay NO), its power rests on nvec matching in 20 rows and the YES controls.
+Result: with the flag on every step taken has J = 0 hence is tilting, so "0 cross joins" is forced (chain uses Keller 3.12 D^b form, UNVERIFIED F1, F2); the 33-class is already one component at depth 6 (E-376). On 3040400030 the on and off balls are identical key for key (8 695 / 9 603 nodes, 0 cross). Depth-8 partial: 146 022 keyed nodes, 0 cross, 627 refusals, same LNA hits as depth 7; `comp` gives (6, 6, 2) again, no join. This sub-walk can find a join, not exclude one.
+Consequence: F-057's "cost on non-thin balls untested" is stale (E-376). H-032 unchanged (OPEN, lower bound 3). T10 goes to conference 160's ledger as closable.
+Reproduce: `.venv/bin/python workshop/rounds/159/toolsmith_nopari.py workshop/rounds/110/skeptic_qsno.py` style as in the submission's Reproduction; `workshop/rounds/159/toolsmith_d8part.py` (one ball per command, `timeout 10m`).
+
+---
+
+## E-402 — F-056 re-derived non-author without its secondary input: at n = 5, 6, 7 every step of the shortest B_n -> A_n paths (8, 11, 14 steps) is mu^+_U or mu^-_U by an explicit exchange triangle (cone of a minimal approximation ~ y or y[1]), so silting by Aihara-Iyama Def 2.30 + Thm 2.31 alone; E-328's use of AI Prop 2.36 on a merely presilting T' was an unstated step
+*2026-12-19* · **`workshop/rounds/159/theorist.md` (`theorist_mutcheck.py`, `theorist_unique.py`, `theorist_cartan.py`)** · *workshop round 159, theorist, refereed by skeptic (minor revision, all 3 items done)*
+
+Scope: n = 5, 6, 7; shortest paths rebuilt by own BFS (4, 5, 6 paths; 8, 11, 14 distinct steps = E-328's counts); exact arithmetic over Q; the round-107 chain-map, cone and minimisation routines are shared with E-287 (not an independent code, and a consistent error in both is not excluded); nothing for n >= 8 or for "shortest" itself.
+Result: triangle test refuses 6/6 planted composites, 33/33 wrong-direction steps; iso(C, z) passes for exactly the target among 300 / 450 / 630 candidates at every step (referee's check, re-run); the y -> y[2] plant is decided by Hom vanishing, not by the cone code. Cartan matrix of A_n is zero exactly on the strict upper triangle and at (n, 1) (n = 5, 6, 7).
+Consequence: F-056's chain claim no longer needs D^b(B_n) ~ D^b(kD_n) or completeness of the object list; the record's E-328 step (AI Prop 2.36 printed for silting N, applied to presilting T') was unstated and is repaired by this route. F-056's remaining dependence (exceptional-object counts, "shortest") is unchanged.
+Reproduce: `.venv/bin/python workshop/rounds/159/theorist_mutcheck.py 5` (and 6, 7); `theorist_unique.py`.
+
+---
+
+## E-401 — F-058 replicated with a third nu code (Happel embedding into stmod of the repetitive algebra, no complexes): at n = 14-15 on all uniserials, over GF(2), GF(3), GF(1000003), GF(2^31-1) (no char 0), kA_15/rad^3, kA_15/rad^8, kA_14/rad^5, N_14(4), N_14(6) return with exactly two slopes (not FCY), 3 FCY controls one slope; returns are module isomorphisms in stmod(A^)
+*2026-12-19* · **`workshop/rounds/159/skeptic.md` (`skeptic_nu3.py`, `skeptic_cmp.py`, `skeptic_prereg.txt`)** · *workshop round 159, skeptic, refereed by theorist (minor revision, all required items done; citation item partly)*
+
+Scope: five n = 14-15 algebras plus controls N_15(2), N_14(2), N_14(3); uniserial objects only; returns with c + d <= 320; the three n = 10-11 one-shift groups compared at GF(1000003) only and stay undecided; no char 0 run; relies on Happel's embedding and Serre(stmod A^) = Omega o nu (statement number owed: Happel 1988 Ch. II, Thm II.4.9 cited from memory, UNVERIFIED).
+Result: pre-registered slope sets (10/9, 9/8; 7/6, 6/5; 7/6, 13/11) all hit; controls 7/8, 13/15, 13/12; on 8 algebras 81/81 returning objects and first returns equal the recorded termwise-nu code's. Planted errors caught except one that is a basis change; the built-in "nu P_i = I_i" check is only a consistency check on structure constants, not a direction test.
+Consequence: F-058 rests on three codes; E-353's caveat that uniserial returns matched dimension vectors only is closed for N_14(4), N_14(6). Not narrowed: char 0, non-uniserial objects. Four primes already existed in F-058/E-355.
+Reproduce: `timeout 10m .venv/bin/python workshop/rounds/159/skeptic_nu3.py` (see the submission's Reproduction).
+
+---
+
 ## E-395 — H-023 Step 4 / T5: non-author replication of the library child = End(T) isomorphism at 37 distinct steps (22 depth-4 hit steps of E-390/E-392, n = 10, 11, and F-059's 16 n = 11 rows): exact certificate from the skeptic's own code, YES on all; 201 degenerations NO, planted bugs caught; E-306 78/78 retired unreproduced
 *2026-12-17* · **`workshop/rounds/157/skeptic.md` (`skeptic_iso.py`, `skeptic_binctl.py`)** · *workshop round 157, skeptic, refereed by experimentalist (minor revision, all 3 items done)*
 

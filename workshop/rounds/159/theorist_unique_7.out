@@ -1,0 +1,16 @@
+n 7: 42 objects; first A_n hits at depth 5: 2 nodes, 6 shortest paths, 14 distinct steps [25s]
+(15, 0) -> (16, 1) L terms equal: True | iso passes: [(16, 1)] target (16, 1)
+(11, 0) -> (13, 1) L terms equal: True | iso passes: [(13, 1)] target (13, 1)
+(6, 0) -> (9, 1) L terms equal: True | iso passes: [(9, 1)] target (9, 1)
+(0, 0) -> (4, 1) L terms equal: True | iso passes: [(4, 1)] target (4, 1)
+(21, 0) -> (19, 0) R terms equal: True | iso passes: [(19, 1)] target (19, 1)
+(21, 0) -> (19, 0) R terms equal: True | iso passes: [(19, 1)] target (19, 1)
+(0, 0) -> (4, 1) L terms equal: True | iso passes: [(4, 1)] target (4, 1)
+(21, 0) -> (19, 0) R terms equal: True | iso passes: [(19, 1)] target (19, 1)
+(6, 0) -> (9, 1) L terms equal: True | iso passes: [(9, 1)] target (9, 1)
+(21, 0) -> (19, 0) R terms equal: True | iso passes: [(19, 1)] target (19, 1)
+(11, 0) -> (13, 1) L terms equal: True | iso passes: [(13, 1)] target (13, 1)
+(21, 0) -> (19, 0) R terms equal: True | iso passes: [(19, 1)] target (19, 1)
+(15, 0) -> (16, 1) L terms equal: True | iso passes: [(16, 1)] target (16, 1)
+(21, 0) -> (22, 1) L terms equal: True | iso passes: [(22, 1)] target (22, 1)
+n 7 terms equal 14/14, iso unique & correct 14/14, over 630 candidates [25s]
