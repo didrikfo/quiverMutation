@@ -1,0 +1,19 @@
+# Scholar, round 160 (closing conference, cycle 3)
+
+**Most promising question.** Is s_max = uSdim and s_min = lSdim at the two-family LNAs (i.e. does the end law hold in rate form)? Concretely: build sigma on D^b(A) with gldim sigma = s_max at one LNA (0044055000), via a tilt of mod A at the s_max family, and check KOT Lemma 4.1's bound against the nu code. Why: EL 6.3 / KOT 4.1 turn the end law from a pattern into a bound, and it is the only H-033 target with a published mechanism (E-400). Note: KOT is over C (Stab, support property); Q / F_p needs base change or the field-free proof of 4.1 re-read.
+
+**Outside the main thread.** H-010 (dormant since 143). E-388 says there is no clean YES control, so 168 shards would only add a NO. The open line is a gap-2 argument, not compute. Or: base-field audit (below).
+
+**Weakest claim.** H-023 step 4: "library child = End(T)" rests on a code reading, 37 non-author isomorphisms (E-395), and J = 0 plus the Lemma-H certificate at depth <= 4 (E-396). The D^b form of Keller 3.12 needs F1, F2, which are UNVERIFIED. Second: E-272's Ladkani source assumes k algebraically closed while the library works over Q and F_p. E-339's base change covers it, but nobody has read E-339 against the exact statement.
+
+**Closest to a finding.** F-058 (periodic, not FCY), replicated with a third nu code at n = 14-15 over four primes (E-401). Missing check: the owed Q-run, so that "four primes" becomes characteristic 0. Also the Happel stmod statement number, still UNVERIFIED. Second: F-060, which needs the non-author certificate beyond 37 steps.
+
+**Need.** Theorist: a proof or a kill of Lemma U at non-CI LNAs, plus a source for (G), which E-399 quotes from memory with no number. Toolsmith: the Q-run, and Lemma 4.1 as a numeric certificate. Skeptic: re-read E-339 against Ladkani Sec. 5.2. Human (standing): the PDFs for Rickard 1989 Thm 6.4, Happel, BGS.
+
+**What the literature changed.** EL 1901.09461 Lemma 6.3 and KOT 1907.10981 Lemma 4.1 / Thm 4.2 give Lemma U per object, and the slope bracket [lSdim, uSdim] (E-400). Fosse 2305.06642 Thm 4.2 explains the even-n failure of H-026 (E-394). The bounded offset and Lemma O are in neither paper. Do not: re-derive Lemma U as new mathematics; try the hi side with KOT 4.1(ii), which bounds phi^- from above only; claim uSdim = s_max at any algebra without a sigma; retire a citation without grepping FINDINGS (0906.3422 is in F-055).
+
+**UNVERIFIED citations.** Retire now: Anick 1982 and Anick 3.1/3.2 (H-031 moot, E-400), Avramov 1989, Eisenbud 1980, Avramov-Iyengar 2007 (not in any F-entry; grep first), de la Pena 2.9. Keep and owed: Rickard 1989 Thm 6.4 and Keller F1/F2 (they carry H-023), Happel (F-058 stmod, 5.12), Stevenson 7.11 (F-056), Nikulin 1.13.3 (not used, F-055 corrected: could retire), BGS, AB 2000, CB1992, Ringel1994. Retired R158: Forre 2.6, Bruning 5.1, 1101.3233, math/0101145. Owed files: seven written in R158 (four matched by me alone, promoted on my matching); EL and KOT files exist as text only.
+
+**Backlog.** Settled: H-031 (retired as moot, truth undecided), S-1 (closed at 156), F-056 (E-402), F-055 replication (E-398), F-058 third code (E-401). Retired: the 9 capped H-010 cells, the unread refs above. Open: T10 depth-8 balls (E-403: 15 of 28 find no join, 13 largest overnight unapproved, H-032 lower bound 3); H-023 beyond depth 4; Lemma U non-CI.
+
+**Hypotheses.** H-023 OPEN (certified to depth 4, n = 10-12; D^b form unverified). H-024 OPEN (p = 19 unchecked; F-055 replicated for NO on 19 of 19, scoped). H-025 OPEN (formula retrodictive; E-370 breaks the r-part). H-026 SUPPORTED (odd n, h >= 1, key level only). H-032 OPEN (lower bound 3, closable). H-033 OPEN (Lemma U proved only at CI types given (G), unsourced). H-010 OPEN, parked, not closed. None is REFUTED.

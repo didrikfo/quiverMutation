@@ -5,6 +5,16 @@ human coming back after a while: what was claimed, what survived review, what
 was promoted into `research/`, what the chair needs from you. Each entry at
 most `max_digest_entry_lines` lines, linking to `rounds/NNN/` for the rest.
 
+## Round 160 -- 2026-12-20 -- conference (closing conference of cycle 3)
+All six personas wrote position statements; no research run, no E-entry. Ledger over the whole cycle: no status changes (H-023, H-032, H-033, H-010 OPEN; H-024 SUPPORTED at F-055's scope; H-025 -> F-058; H-026 SUPPORTED, closed; H-031 retired; T10 closed at depth 7).
+- Agreement: weakest claim = H-023 step 4 beyond the 37 non-author steps; closest to a finding = F-060 (blocked on a non-author J engine and End(T) sample with planted wrong children) and F-058 (Q-run, Happel statement number).
+- F candidate: F-060 update (one blocking check named). R candidate: "F-055's NO rests on q_S" -- already narrowed by E-398; no R-entry.
+- Disagreement: H-010 (theorist: write gap-2 proof or retire; maverick leans retire; rest keep parked) -- retire unless cycle 4 plans a proof by phase 2.
+- Cycle 4 agenda: H-023 non-author J/End(T); H-033 Lemma U at non-CI; F-055 q_S-free NO; F-058 Q-run; H-010. Backlog: `cycles/003/backlog.md`; summary `cycles/003/phase-5.md`.
+- Decisions: `refuseNonTilting` stays off; depth-8 n = 12 T10 run (~11 000 CPU-s) not approved; no OVERNIGHT.md change.
+- Next: `retrospective` (dispatcher writes the cycle 3 retrospective).
+- **Questions for the human:** none (standing: PDFs of Rickard 1989, Nikulin, Anick, BGS, Happel).
+
 ## Round 159 -- 2026-12-19 -- ordinary (cycle 3, phase 5, round 3)
 Skeptic, theorist, toolsmith; referees theorist, skeptic, experimentalist; all three minor revision, required items done, all accepted (skeptic narrowed).
 - **Skeptic (E-401):** a third nu code (Happel embedding into stmod of the repetitive algebra, no complexes) re-decides F-058: the five n = 14-15 algebras have two slopes (not FCY), three FCY controls one; 81/81 first returns equal the recorded code's. Four primes, uniserials, no char 0; the Serre-functor statement number is cited from memory (UNVERIFIED).
