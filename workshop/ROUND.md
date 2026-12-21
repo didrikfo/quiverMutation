@@ -331,6 +331,7 @@ git status --short        # check nothing unexpected (no logs, no outputs)
 find workshop/rounds/NNN -size +200k   # must print nothing: summarise or drop raw data
 test $(wc -c < workshop/STATE.md) -le 12000 || echo "STATE.md too long: rewrite it shorter"
 awk 'length > 700' workshop/STATE.md   # must print nothing: a thread entry is too long
+grep -q '^last_round: NNN$' workshop/STATE.md || echo "STATE.md header not updated: set last_round, phase, next_round_kind"
 git commit -m "Workshop round NNN: <one line>"
 git push -u origin HEAD:workshop
 ```

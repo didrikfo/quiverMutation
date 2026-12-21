@@ -89,6 +89,12 @@ than a grep.
      both whenever the cycle is likely to write F-entries. A question that
      has been the weakest claim for a whole cycle is a candidate for a
      problem-session phase.
+   * **No fourth cycle as the weakest claim.** A hypothesis that has been
+     the weakest claim for three cycles gets one of two decisions in
+     `plan.md`: a *proof push* with a named strategy (not more sampling of
+     the same residue), or *SUPPORTED at its stated scope*, with the residue
+     written as a new, narrower H-entry and the cycle's main effort moved
+     elsewhere (cycle 3's retrospective).
    * **Owed code first.** Every library or docstring change the last
      cycle's closing backlog carried is scheduled in the first ordinary
      round of phase 1 (the toolsmith's slot unless the plan says who). A

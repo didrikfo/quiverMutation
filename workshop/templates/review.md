@@ -33,5 +33,7 @@ claim reaches past the sample, give the narrowed wording.
 A numbered list the author can answer point by point. Empty if accept. The
 author answers it in the same round (ROUND.md step 3.5), so make each item
 doable in one sitting under the command limit, and mark any item that is
-not (`[next round]`). Use **minor revision** only when every item is small;
+not (`[next round]`). Minor revision is not the default: if no item would
+change a number or the claim, the verdict is **accept** and wording goes
+under *Scope*. Use **minor revision** only when every item is small;
 use **major revision** when the claim stands or falls on an item.

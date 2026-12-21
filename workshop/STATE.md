@@ -3,10 +3,10 @@
 Owned by the chair. Rewritten (not appended) at the end of every round, under 12 000 bytes, each thread entry under 600 characters; history lives in the E-entries and `cycles/CCC/phase-P.md`. Every persona reads this first.
 
 last_round: 160
-cycle: 3 (rounds 141-160; CYCLE.md; plan in cycles/003/plan.md, written 2026-11-29). Phase 1 summary: cycles/003/phase-1.md; cycle 2 closed: cycles/002/retrospective.md
-phase: cycle 3 closed at round 160 (closing conference; backlog in cycles/003/backlog.md, phase summary cycles/003/phase-5.md). Next: cycle 4 planning after the retrospective.
-focus: (set by the cycle 4 plan)
-next_round_kind: retrospective
+cycle: 4 (rounds 161-180; CYCLE.md; plan in cycles/004/plan.md once the planning step has run). Cycle 3 closed: rounds/160/proceedings.md, cycles/003/backlog.md, cycles/003/retrospective.md
+phase: none yet (planning step next)
+focus: set by the cycle 4 plan. H-023 has been the weakest claim for three cycles: the plan must choose a proof push or SUPPORTED at scope (CYCLE.md, planning step).
+next_round_kind: planning
 
 ## What the project is doing now
 Tilting mutation of quivers with relations; derived equivalence of Nakayama algebras (LNAs). The search (`quivermutation/search.py`) walks mutations under a *gate* and a *Coxeter-key guard*; the guard is not a tilting test (E-147, E-151, E-332), and whether a guarded walk leaves a derived class through a J != 0 step is settled only at n = 11 (F-057); n = 12 and depth >= 8 are open. Cycle 2 retrospective: cycles/002/retrospective.md; cycle 1: cycles/001/retrospective.md; retrospective 2: retrospectives/002-rounds-045-100.md.

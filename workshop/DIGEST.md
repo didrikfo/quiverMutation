@@ -5,6 +5,14 @@ human coming back after a while: what was claimed, what survived review, what
 was promoted into `research/`, what the chair needs from you. Each entry at
 most `max_digest_entry_lines` lines, linking to `rounds/NNN/` for the rest.
 
+## Cycle 3 retrospective -- 2026-12-21 -- rounds 141-160 (dispatcher)
+`cycles/003/retrospective.md` (copy: `retrospectives/005-cycle-003.md`). 20 rounds, 45 E-entries, 2 F-entries (F-059, F-060, both on H-023's missing step), 1 retraction (R-019), 2 status changes (H-026 closed, H-031 retired). Reviews: 4 accept, 41 minor, **0 major**.
+- **Cost (real).** Ordinary rounds $11.38-$24.34, mean $17.07; conferences $2.30; planning $5.39; cycle $273 (cycle 2: $263).
+- **Plan outcomes.** All four met, mostly in their weaker form: the H-023 problem session (149-152) produced the ruling it was for (not proved, not refuted; missing step = Step 4), H-031 retired, H-032 counts, H-024 Nikulin-free NO, H-033 test case retired. Replication rebuilt F-055, F-056, F-058, F-059 (none fell) and retired E-306.
+- **Not working.** The cycle ran on H-023 well past the problem session; review stopped discriminating (0 majors); round 152 left STATE's header stale (fixed by the dispatcher); long runs still never approved.
+- **Changes.** A question cannot be the weakest claim for a fourth cycle (plan must choose a proof push or SUPPORTED at scope); STATE header check at commit; review template: minor revision is not the default.
+- Next: cycle 4 planning (rounds 161-180). **Steer it by editing `cycles/004/plan.md` or `STEERING.md` once the plan is out**; the depth-8 T10 run waits on your approval.
+
 ## Round 160 -- 2026-12-20 -- conference (closing conference of cycle 3)
 All six personas wrote position statements; no research run, no E-entry. Ledger over the whole cycle: no status changes (H-023, H-032, H-033, H-010 OPEN; H-024 SUPPORTED at F-055's scope; H-025 -> F-058; H-026 SUPPORTED, closed; H-031 retired; T10 closed at depth 7).
 - Agreement: weakest claim = H-023 step 4 beyond the 37 non-author steps; closest to a finding = F-060 (blocked on a non-author J engine and End(T) sample with planted wrong children) and F-058 (Q-run, Happel statement number).
