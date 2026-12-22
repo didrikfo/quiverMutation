@@ -3,29 +3,30 @@
 Owned by the chair. Rewritten (not appended) at the end of every round, under 12 000 bytes, each thread entry under 600 characters; history lives in the E-entries and `cycles/CCC/phase-P.md`. Every persona reads this first.
 
 last_round: 160
-cycle: 4 (rounds 161-180; CYCLE.md; plan in cycles/004/plan.md once the planning step has run). Cycle 3 closed: rounds/160/proceedings.md, cycles/003/backlog.md, cycles/003/retrospective.md
-phase: none yet (planning step next)
-focus: set by the cycle 4 plan. H-023 has been the weakest claim for three cycles: the plan must choose a proof push or SUPPORTED at scope (CYCLE.md, planning step).
-next_round_kind: planning
+cycle: 4 (rounds 161-180; plan in cycles/004/plan.md). Cycle 3 closed: rounds/160/proceedings.md, cycles/003/backlog.md, cycles/003/retrospective.md
+phase: 1 (rounds 161-164)
+focus: research; literature part for the scholar only, rounds 161-162 (plan.md, Phase focus). Phase 2 rounds 165-166: proof push on Lemma U at non-CI LNAs. Phase 5: replication + backlog.
+next_round_kind: ordinary
+round 161 slots (plan.md): theorist reading slot ('other' children covered by E-382 + E-386?); skeptic non-author End(T) certificate, ~2 000 fixed-seed steps with planted wrong children.
 
 ## What the project is doing now
 Tilting mutation of quivers with relations; derived equivalence of Nakayama algebras (LNAs). The search (`quivermutation/search.py`) walks mutations under a *gate* and a *Coxeter-key guard*; the guard is not a tilting test (E-147, E-151, E-332), and whether a guarded walk leaves a derived class through a J != 0 step is settled only at n = 11 (F-057); n = 12 and depth >= 8 are open. Cycle 2 retrospective: cycles/002/retrospective.md; cycle 1: cycles/001/retrospective.md; retrospective 2: retrospectives/002-rounds-045-100.md.
 
-## Cycle 4 proposed agenda (conference 160; rounds/160/proceedings.md; the planning step may reorder)
-1. H-023: non-author J engine + End(T) certificate on a fixed-seed ~2 000-step sample with planted wrong children (blocks F-060 update); then depth >= 5, R, cyclic.
-2. H-033: Lemma U at non-CI two-family LNAs, source for (G), S' for complexes.
-3. F-055: q_S-free NO of the 7 pairs; p = 19 for the 223 plant. 4. F-058: Q-run, Happel number, non-uniserial nu.
-5. H-010: gap-2 argument or retire; T10 depth 8 only with a free slot.
+## Cycle 4 agenda (cycles/004/plan.md; conference 160 agenda reordered)
+1. H-033: Lemma U / end law at the six non-CI two-family LNAs (twisted ring R(A), finite certificate, stability condition); proof push rounds 165-166.
+2. H-033/H-025: non-uniserial third slope, held-out slopes pre-registered; char-0 run of F-058 certificates.
+3. H-032: NO-capable invariant (twisted HH / Serre dimensions) on the 14-class components of the n = 12 group of 47.
+4. H-034 (residue of H-023), H-024 backlog items, H-010 (gap-2 argument by round 168 or retired).
 
 ## Open threads
 Each: question · H-entry · state · last worked · owner.
 
 - **T10 · guard audit** · H-015 (R-017), H-032 · F-057. `refuseNonTilting` default OFF (decided 140). E-403 (159): CLOSABLE (33-class depth 7 with refusal on is decided in advance; one more ball inert); 15 of 28 depth-8 14-class balls find no join, H-032 lower bound 3; 13 largest balls (~11 000 CPU-s) overnight, not approved. CLOSED at 160 for depth 7; depth 8 not approved. · 160 · toolsmith
-- **T5 / H-023 · J + S_i = 0 premise, child = End(T)** · H-023, H-031 · F-059 (n = 11), F-060 (157: J = 0 and Lemma-H certificate YES at all 236 304 depth-<=4 steps n = 10, 11; n = 12 key group depth 4-5 too). E-395: non-author iso at 37 steps; E-306 retired. Open: non-author cert beyond 37 steps, cyclic at depth 4, depth >= 5, R steps, D^b form (F1, F2 UNVERIFIED). Detail: E-385..E-396. · 157 · toolsmith, skeptic
+- **T5 / H-023 -> H-034 · J + S_i = 0 premise, child = End(T)** · H-023 SUPPORTED at stated scope (cycle 4 planning: F steps, default gate, J = 0, acyclic minimal parents; conditional on F1, F2 UNVERIFIED), residue H-034 (R steps, cyclic parents, non-minimal relations, depth >= 5) · F-059, F-060 (J = 0 and Lemma-H certificate YES at 236 304 depth-<=4 steps n = 10, 11). Thin leg: non-author End(T) certificate at 37 steps (a non-author J ran 3 746 steps, r157). Round 161: theorist reading slot ('other' children), skeptic non-author certificate; no further sampling. Detail: E-385..E-396. · plan 004 · skeptic, theorist
 - **T3/T8 · Cartan-level invariants, nu-families** · H-024 (F-055), H-025 (F-058), H-033 · E-372: 223 plant 2-/3-adically equivalent; p = 19 unchecked. E-393: Lemma O (orthogonality of slopes). E-397 (157): D = S_w by K0 arithmetic at N_16(7), n <= 13; no off-line D-yes indecomposable among objects built. E-399 (158): Lemma U proved at CI types given (G) (unsourced); E-400: rate form = Serre dim (EL 6.3). E-401 (159): F-058 replicated with a third nu code (Happel/stmod; uniserial, four primes). Open: Lemma U at non-CI LNAs, source for (G), D vs line reading S', non-uniserial nu, group of 140, second nu code. · 158 · theorist, maverick
 - **T7 · H-010** (dormant since 143) · E-343, E-367: clean cell (8,4)(10,3)+(5,2)(12,3) decided at k = 4, no lowering; 8 capped cells ~2 h. Round 153 (E-388): PARKED, not closed: no clean YES control; 8 capped cells = 168 shards ~2.5 h only add a NO. · 153 · scholar
 - **H-031** RETIRED round 158 (E-400, moot for the library; truth undecided).
-- **T7 note (160):** retire H-010 unless cycle 4 plans a gap-2 proof by phase 2.
+- **T7 note (planning 004):** theorist writes a gap-2 argument by the round-168 conference or H-010 is retired from the agenda.
 - **S-1 · vertex deletion** · CLOSED at conference 156 · H-026 SUPPORTED, odd n, h >= 1, key level only (E-394: even-n failure = Fosse Thm 4.2; h = 0 breaks at n = 12). Nothing predicted.
 - **F-056** (closed thread) re-derived non-author at n = 5-7 without D^b(B_n) ~ D^b(kD_n) (E-402, 159).
 - **Closed:** T11 (H-030), T6 (H-017b), H-027 (F-056), H-029 (retired), T1, T2; **T9 long runs** parked (`OVERNIGHT.md` Menu 4).

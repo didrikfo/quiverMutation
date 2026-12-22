@@ -5,6 +5,15 @@ human coming back after a while: what was claimed, what survived review, what
 was promoted into `research/`, what the chair needs from you. Each entry at
 most `max_digest_entry_lines` lines, linking to `rounds/NNN/` for the rest.
 
+## Cycle 004 planning -- 2026-12-22 -- rounds 161-180 (chair)
+Six plans read (experimentalist, theorist, skeptic, scholar, toolsmith, maverick); plan in `cycles/004/plan.md`, plans in `cycles/004/plan/`.
+- **H-023 decided: SUPPORTED at its stated scope** (F steps, default gate, J = 0, acyclic minimal parents; conditional on F1, F2 UNVERIFIED), not a proof push: all six plans agree Step 4 is a statement about the code that samples cannot close. Residue written as **H-034** (R steps, cyclic parents, non-minimal relations, depth >= 5). H-023 status line edited in `research/HYPOTHESES.md`.
+- **Main effort moves to H-033** (Lemma U at six non-CI two-family LNAs: twisted operator ring, finite certificate, stability condition; non-uniserial third slope) and **H-032** (an invariant that can say NO on the 14-class components).
+- **Focus:** phase 1 research with a scholar-only literature part (rounds 161-162); phase 2 rounds 165-166 proof push on Lemma U; phases 3-4 research; phase 5 replication + backlog. No problem session planned. H-010 retired at round 168 unless a gap-2 argument exists.
+- Round 161: theorist reads whether E-382 + E-386 already cover the 'other' children; skeptic runs the non-author End(T) certificate (~2 000 steps, planted wrong children). Skeptic corrects round 160: a non-author J exists (3 746 steps); the thin leg is End(T) at 37 steps.
+- Owed code: none carried. Depth-8 T10 run still not approved. Disagreements (timing of the H-023 sample, rank of the F-055 q_S-free NO, which Lemma U route) are listed in plan.md.
+- **Edit `cycles/004/plan.md` or `STEERING.md` if you want the cycle to go differently.**
+
 ## Cycle 3 retrospective -- 2026-12-21 -- rounds 141-160 (dispatcher)
 `cycles/003/retrospective.md` (copy: `retrospectives/005-cycle-003.md`). 20 rounds, 45 E-entries, 2 F-entries (F-059, F-060, both on H-023's missing step), 1 retraction (R-019), 2 status changes (H-026 closed, H-031 retired). Reviews: 4 accept, 41 minor, **0 major**.
 - **Cost (real).** Ordinary rounds $11.38-$24.34, mean $17.07; conferences $2.30; planning $5.39; cycle $273 (cycle 2: $263).
