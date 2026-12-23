@@ -1,0 +1,15 @@
+3333333333330    n=15 cyclotomic product: True  radius 1.0000  order up to sign: 144
+8888888000000    n=15 cyclotomic product: True  radius 1.0000  order up to sign: 144
+444444444400     n=14 cyclotomic product: True  radius 1.0000  order up to sign: 132
+555555555000     n=14 cyclotomic product: True  radius 1.0000  order up to sign: 60
+666666660000     n=14 cyclotomic product: True  radius 1.0000  order up to sign: 132
+777777700000     n=14 cyclotomic product: True  radius 1.0000  order up to sign: 63
+66666666666000   n=16 cyclotomic product: True  radius 1.0000  order up to sign: 156
+777777777000000  n=17 cyclotomic product: True  radius 1.0000  order up to sign: 280
+0033440400       n=12 cyclotomic product: True  radius 1.0000  order up to sign: 45
+00334403330      n=13 cyclotomic product: True  radius 1.0000  order up to sign: 35
+0044055000       n=12 cyclotomic product: True  radius 1.0000  order up to sign: 45
+88888888000000   n=16 cyclotomic product: False  radius 1.1065  order up to sign: None
+30302            n=7 cyclotomic product: False  radius 1.5823  order up to sign: None
+90000000         n=10 cyclotomic product: True  radius 1.0000  order up to sign: 9
+34504030         n=10 cyclotomic product: True  radius 1.0000  order up to sign: 9

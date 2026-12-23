@@ -1,0 +1,43 @@
+    152  CHILD d1 max slot 1: YES
+     60  CHILD d1 max slot 2: YES
+    197  CHILD d2 max slot 1: YES
+    146  CHILD d2 max slot 2: YES
+     26  CHILD d2 max slot 3+: YES
+    290  CHILD d3 max slot 1: YES
+    265  CHILD d3 max slot 2: YES
+     70  CHILD d3 max slot 3+: YES
+    332  CHILD d4 max slot 1: YES
+    340  CHILD d4 max slot 2: YES
+    122  CHILD d4 max slot 3+: YES
+    523  PLANT Note loses one term | inert (same presentation)
+     52  PLANT Note loses one term | truth NO (dim Der_E) | NO:REL
+    257  PLANT Note loses one term | truth NO (library dim) | NO:DIM
+     57  PLANT Note loses one term | truth NO (library dim) | NO:DIM+REL
+      1  PLANT Note loses one term | truth NO for vertex-preserving maps (library Cartan) | NO:DIM+REL
+    784  PLANT Note sign flipped | inert (same presentation)
+     44  PLANT Note sign flipped | truth NO (library dim) | NO:DIM+REL
+     62  PLANT Note sign flipped | truth open | NO:REL
+   2000  PLANT drop a relation | truth NO (library dim) | NO:DIM
+   2260  PLANT flat degeneration (same Cartan) | truth NO (dim Der_E) | NO:REL
+   1652  PLANT one arrow reversed | truth NO (library dim) | NO:DIM+SURJ
+    348  PLANT one arrow reversed | truth NO for vertex-preserving maps (library Cartan) | NO:DIM+SURJ
+   1029  PLANT one sign flipped | truth open | NO:REL
+    644  PLANT relation loses one term | truth NO (dim Der_E) | NO:REL
+    385  PLANT relation loses one term | truth NO (library dim) | NO:DIM+REL
+   1552  PLANT two arrow heads swapped | truth NO (library dim) | NO:DIM+SURJ
+     45  PLANT two arrow heads swapped | truth NO for vertex-preserving maps (library Cartan) | NO:DIM+SURJ
+   1228  PLANT wrong map (free arrow -> 0) | truth NO (by construction) | NO:SURJ
+   1722  PLANT wrong map (one vertex component negated) | NO:MOR
+    219  PLANT wrong map (one vertex component negated) | NO:MOR+REL
+     48  PLANT wrong map (one vertex component negated) | NO:MOR+REL+SURJ
+   1029  children with a relation of >= 2 terms
+      0  redrawn walks
+    212  steps d1
+    369  steps d2
+    625  steps d3
+    794  steps d4
+n = 10: ranges [(0, 125), (125, 250), (250, 375), (375, 500), (500, 625), (625, 750), (750, 875), (875, 1000)], 1000 steps, 1000 distinct (parent, vertex)
+n = 11: ranges [(0, 125), (125, 250), (250, 375), (375, 500), (500, 625), (625, 750), (750, 875), (875, 1000)], 1000 steps, 1000 distinct (parent, vertex)
+n = 10: 908 distinct root LNAs, 95 steps start at a root of E-392
+n = 11: 975 distinct root LNAs, 10 steps start at a root of E-392
+CPU: certificate 7 s, total 3683 s

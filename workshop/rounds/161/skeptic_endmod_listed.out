@@ -1,0 +1,140 @@
+E-390 hit steps: 22 distinct, children ambiguous 22/22
+E-357 rows here: 16, children ambiguous 1; union with the hit steps: 37 distinct
+10:238 F4F4F7F8 key 4264397195  child YES  ambiguous arrows 2  {'other profile, truth NO (dim Der_E), NO:REL': 4, 'same profile, truth NO (dim Der_E), NO:REL': 2, 'same profile, truth open, NO:REL': 1}
+10:238 F4F4F8F7 key 3898224065  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 6, 'same profile, truth NO (dim Der_E), NO:REL': 1, 'same profile, truth open, NO:REL': 1}
+10:1574 F2F2F4F5 key 654785430  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 7, 'same profile, truth NO (dim Der_E), NO:REL': 1, 'same profile, truth open, NO:REL': 2}
+10:1574 F2F2F5F4 key 233930528  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 5, 'same profile, truth NO (dim Der_E), NO:REL': 1}
+10:1675 F2F2F4F5 key 878671038  child YES  ambiguous arrows 2  {'other profile, truth NO (dim Der_E), NO:REL': 5, 'same profile, truth open, NO:REL': 2}
+10:1675 F2F2F5F4 key 3062071542  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 4, 'same profile, truth open, NO:REL': 2, 'same profile, truth NO (dim Der_E), NO:REL': 1}
+10:1780 F2F2F5F6 key 2143119402  child YES  ambiguous arrows 1  {'same profile, truth NO (dim Der_E), NO:REL': 1, 'other profile, truth NO (dim Der_E), NO:REL': 6, 'same profile, truth open, NO:REL': 1}
+10:1780 F2F2F6F5 key 2124426949  child YES  ambiguous arrows 1  {'same profile, truth NO (dim Der_E), NO:REL': 1, 'other profile, truth NO (dim Der_E), NO:REL': 7, 'same profile, truth open, NO:REL': 1}
+10:1838 F2F2F5F6 key 1899380845  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 7, 'same profile, truth NO (dim Der_E), NO:REL': 1, 'same profile, truth open, NO:REL': 1}
+10:1838 F2F2F6F5 key 3813871095  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 7, 'same profile, truth open, NO:REL': 1}
+10:1895 F1F1F4F3 key 3000296923  child YES  ambiguous arrows 1  {'same profile, truth NO (dim Der_E), NO:REL': 1, 'other profile, truth NO (dim Der_E), NO:REL': 6, 'same profile, truth open, NO:REL': 2}
+10:1901 F1F1F3F4 key 993426795  child YES  ambiguous arrows 1  {'same profile, truth NO (dim Der_E), NO:REL': 1, 'other profile, truth NO (dim Der_E), NO:REL': 6, 'same profile, truth open, NO:REL': 2}
+10:1901 F1F1F4F3 key 2314590323  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 7, 'same profile, truth open, NO:REL': 1}
+10:1902 F1F1F3F4 key 2648070822  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 5, 'same profile, truth NO (dim Der_E), NO:REL': 1, 'same profile, truth open, NO:REL': 2}
+10:1902 F1F1F4F3 key 129132575  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 4, 'same profile, truth NO (dim Der_E), NO:REL': 1, 'same profile, truth open, NO:REL': 3}
+10:1915 F1F1F4F3 key 3887104796  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 5, 'same profile, truth NO (dim Der_E), NO:REL': 1}
+10:1917 F1F1F3F4 key 4226521279  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 7}
+10:1917 F1F1F4F3 key 1736584525  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 6, 'same profile, truth NO (dim Der_E), NO:REL': 1, 'same profile, truth open, NO:REL': 2}
+10:1994 F2F2F7F8 key 4024700383  child YES  ambiguous arrows 2  {'other profile, truth NO (dim Der_E), NO:REL': 3, 'same profile, truth NO (dim Der_E), NO:REL': 2, 'same profile, truth open, NO:REL': 3}
+10:1994 F2F2F8F7 key 3174194310  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 7, 'same profile, truth NO (dim Der_E), NO:REL': 1}
+10:2233 F1F1F3F4 key 4058365090  child YES  ambiguous arrows 2  {'other profile, truth NO (dim Der_E), NO:REL': 5, 'same profile, truth NO (dim Der_E), NO:REL': 2, 'same profile, truth open, NO:REL': 1}
+10:2233 F1F3F4F1 key 1586646899  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 4, 'same profile, truth open, NO:REL': 1}
+10:2241 F1F1F3F4 key 3456405614  child YES  ambiguous arrows 2  {'other profile, truth NO (dim Der_E), NO:REL': 2, 'same profile, truth NO (dim Der_E), NO:REL': 2, 'same profile, truth open, NO:REL': 3}
+10:2241 F1F3F4F1 key 2782067765  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 3, 'same profile, truth NO (dim Der_E), NO:REL': 1, 'same profile, truth open, NO:REL': 2}
+10:2253 F1F1F3F4 key 1826637556  child YES  ambiguous arrows 2  {'other profile, truth NO (dim Der_E), NO:REL': 5, 'same profile, truth NO (dim Der_E), NO:REL': 1, 'same profile, truth open, NO:REL': 1}
+10:2253 F1F1F4F3 key 425414914  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 6, 'same profile, truth open, NO:REL': 1}
+10:2253 F1F3F4F1 key 2175235838  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 8, 'same profile, truth NO (dim Der_E), NO:REL': 1}
+10:2484 F2F2F5F6 key 1086924628  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 6, 'same profile, truth NO (dim Der_E), NO:REL': 1, 'same profile, truth open, NO:REL': 1}
+10:2484 F2F2F6F5 key 1837357399  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 6, 'same profile, truth NO (dim Der_E), NO:REL': 1}
+10:2493 F2F2F5F6 key 3723163704  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 5, 'same profile, truth NO (dim Der_E), NO:REL': 1, 'same profile, truth open, NO:REL': 2}
+10:2493 F2F2F6F5 key 925358846  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 8, 'same profile, truth NO (dim Der_E), NO:REL': 1}
+10:2574 F2F2F5F6 key 2267759067  child YES  ambiguous arrows 2  {'other profile, truth NO (dim Der_E), NO:REL': 7, 'same profile, truth NO (dim Der_E), NO:REL': 1}
+10:2574 F2F2F6F5 key 1075376947  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 6, 'same profile, truth open, NO:REL': 1}
+10:2577 F2F2F5F6 key 1647150379  child YES  ambiguous arrows 2  {'other profile, truth NO (dim Der_E), NO:REL': 5, 'same profile, truth NO (dim Der_E), NO:REL': 2, 'same profile, truth open, NO:REL': 1}
+10:2577 F2F2F6F5 key 1987964481  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 6, 'same profile, truth NO (dim Der_E), NO:REL': 1, 'same profile, truth open, NO:REL': 2}
+10:2579 F2F2F5F6 key 2352665525  child YES  ambiguous arrows 2  {'other profile, truth NO (dim Der_E), NO:REL': 5, 'same profile, truth NO (dim Der_E), NO:REL': 3, 'same profile, truth open, NO:REL': 1}
+10:2627 F1F1F4F5 key 3699687326  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 6, 'same profile, truth open, NO:REL': 2}
+10:2627 F1F1F5F4 key 817705846  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 6, 'same profile, truth open, NO:REL': 1, 'same profile, truth NO (dim Der_E), NO:REL': 1}
+10:2637 F1F1F4F5 key 2167242501  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 5, 'same profile, truth NO (dim Der_E), NO:REL': 1, 'same profile, truth open, NO:REL': 1}
+10:2637 F1F1F5F4 key 1364047841  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 6, 'same profile, truth NO (dim Der_E), NO:REL': 1, 'same profile, truth open, NO:REL': 1}
+10:2814 F1F1F4F5 key 2326145923  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 6, 'same profile, truth NO (dim Der_E), NO:REL': 1, 'same profile, truth open, NO:REL': 1}
+10:2814 F1F1F5F4 key 3045651500  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 7, 'same profile, truth NO (dim Der_E), NO:REL': 1}
+10:2916 F1F1F4F5 key 2950779253  child YES  ambiguous arrows 2  {'other profile, truth NO (dim Der_E), NO:REL': 7, 'same profile, truth open, NO:REL': 1}
+10:2916 F1F1F5F4 key 3429148438  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 7}
+10:2922 F1F1F5F4 key 153201347  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 7, 'same profile, truth open, NO:REL': 1}
+10:2938 F1F1F4F5 key 881702060  child YES  ambiguous arrows 2  {'other profile, truth NO (dim Der_E), NO:REL': 6, 'same profile, truth NO (dim Der_E), NO:REL': 3, 'same profile, truth open, NO:REL': 1}
+10:2938 F1F1F5F4 key 306025720  child YES  ambiguous arrows 1  {'same profile, truth NO (dim Der_E), NO:REL': 1, 'other profile, truth NO (dim Der_E), NO:REL': 5, 'same profile, truth open, NO:REL': 1}
+10:2942 F1F1F4F5 key 2084612149  child YES  ambiguous arrows 2  {'other profile, truth NO (dim Der_E), NO:REL': 5, 'same profile, truth open, NO:REL': 2, 'same profile, truth NO (dim Der_E), NO:REL': 1}
+10:2942 F1F1F5F4 key 1510056299  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 8}
+10:2945 F1F1F4F5 key 2154129377  child YES  ambiguous arrows 2  {'other profile, truth NO (dim Der_E), NO:REL': 9, 'same profile, truth NO (dim Der_E), NO:REL': 1, 'same profile, truth open, NO:REL': 1}
+10:2945 F1F1F5F4 key 880701265  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 10}
+10:2951 F1F1F4F5 key 418182157  child YES  ambiguous arrows 2  {'other profile, truth NO (dim Der_E), NO:REL': 8, 'same profile, truth open, NO:REL': 1}
+10:2951 F1F4F5F1 key 3890591958  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 4, 'same profile, truth open, NO:REL': 3}
+10:2955 F1F1F4F5 key 906381826  child YES  ambiguous arrows 2  {'other profile, truth NO (dim Der_E), NO:REL': 8, 'same profile, truth open, NO:REL': 1}
+10:3089 F1F1F5F6 key 2410177266  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 8}
+10:3089 F1F1F6F5 key 851423782  child YES  ambiguous arrows 1  {'same profile, truth NO (dim Der_E), NO:REL': 1, 'other profile, truth NO (dim Der_E), NO:REL': 8, 'same profile, truth open, NO:REL': 1}
+10:3128 F4F4F7F8 key 3530396356  child YES  ambiguous arrows 2  {'other profile, truth NO (dim Der_E), NO:REL': 4, 'same profile, truth open, NO:REL': 2}
+10:3128 F4F4F8F7 key 171001647  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 6, 'same profile, truth NO (dim Der_E), NO:REL': 1, 'same profile, truth open, NO:REL': 1}
+10:3172 F1F1F5F6 key 2905134763  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 7, 'same profile, truth NO (dim Der_E), NO:REL': 1}
+10:3172 F1F1F6F5 key 1536520500  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 7, 'same profile, truth open, NO:REL': 1, 'same profile, truth NO (dim Der_E), NO:REL': 1}
+10:3260 F1F1F5F6 key 3208021544  child YES  ambiguous arrows 2  {'other profile, truth NO (dim Der_E), NO:REL': 6, 'same profile, truth NO (dim Der_E), NO:REL': 1, 'same profile, truth open, NO:REL': 2}
+10:3260 F1F1F6F5 key 3113169574  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 7, 'same profile, truth NO (dim Der_E), NO:REL': 1, 'same profile, truth open, NO:REL': 2}
+10:3261 F1F1F5F6 key 2182804416  child YES  ambiguous arrows 2  {'other profile, truth NO (dim Der_E), NO:REL': 6, 'same profile, truth open, NO:REL': 2, 'same profile, truth NO (dim Der_E), NO:REL': 1}
+10:3261 F1F5F6F1 key 74274663  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 5, 'same profile, truth open, NO:REL': 1}
+10:3263 F1F1F5F6 key 3969701362  child YES  ambiguous arrows 2  {'other profile, truth NO (dim Der_E), NO:REL': 10}
+10:3607 F4F4F7F8 key 3853893246  child YES  ambiguous arrows 2  {'other profile, truth NO (dim Der_E), NO:REL': 7, 'same profile, truth open, NO:REL': 2}
+10:3607 F4F4F8F7 key 1499705896  child YES  ambiguous arrows 1  {'same profile, truth NO (dim Der_E), NO:REL': 1, 'other profile, truth NO (dim Der_E), NO:REL': 6}
+10:3938 F3F3F5F6 key 3796959701  child YES  ambiguous arrows 2  {'other profile, truth NO (dim Der_E), NO:REL': 4, 'same profile, truth NO (dim Der_E), NO:REL': 2, 'same profile, truth open, NO:REL': 2}
+10:3938 F3F3F6F5 key 1756106616  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 4, 'same profile, truth NO (dim Der_E), NO:REL': 1, 'same profile, truth open, NO:REL': 1}
+10:1176 F4F4F7F8 key 2802345839  child YES  ambiguous arrows 2  {'other profile, truth NO (dim Der_E), NO:REL': 4, 'same profile, truth NO (dim Der_E), NO:REL': 1, 'same profile, truth open, NO:REL': 2}
+10:1176 F4F4F8F7 key 2492077261  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 9, 'same profile, truth NO (dim Der_E), NO:REL': 1}
+11:772 F4F4F8F7 key 3284786715  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 4, 'same profile, truth open, NO:REL': 1, 'same profile, truth NO (dim Der_E), NO:REL': 1}
+11:1681 F3F3F5F6 key 4036520308  child YES  ambiguous arrows 2  {'other profile, truth NO (dim Der_E), NO:REL': 5, 'same profile, truth open, NO:REL': 2}
+11:1681 F3F3F6F5 key 3951873341  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 5, 'same profile, truth open, NO:REL': 2}
+11:9616 F1F1F4F5 key 1723910614  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 9, 'same profile, truth open, NO:REL': 1}
+11:9616 F1F1F5F4 key 3038835082  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 7}
+11:10014 F1F1F4F5 key 4138034783  child YES  ambiguous arrows 2  {'other profile, truth NO (dim Der_E), NO:REL': 6, 'same profile, truth NO (dim Der_E), NO:REL': 2}
+11:10014 F1F1F5F4 key 1502852001  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 7}
+11:10043 F1F1F4F5 key 471481973  child YES  ambiguous arrows 2  {'other profile, truth NO (dim Der_E), NO:REL': 6, 'same profile, truth NO (dim Der_E), NO:REL': 1, 'same profile, truth open, NO:REL': 1}
+11:10043 F1F1F5F4 key 2733540535  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 7, 'same profile, truth open, NO:REL': 1}
+11:10100 F1F1F5F4 key 3952705074  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 10, 'same profile, truth open, NO:REL': 1}
+11:10100 F1F4F5F1 key 3068186803  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 5, 'same profile, truth open, NO:REL': 2, 'same profile, truth NO (dim Der_E), NO:REL': 1}
+11:10135 F1F4F5F1 key 3318472384  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 6, 'same profile, truth NO (dim Der_E), NO:REL': 1}
+11:10925 F1F1F5F6 key 1233915126  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 7, 'same profile, truth NO (dim Der_E), NO:REL': 1, 'same profile, truth open, NO:REL': 1}
+11:11106 F1F1F5F6 key 3738999734  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 6, 'same profile, truth NO (dim Der_E), NO:REL': 1, 'same profile, truth open, NO:REL': 2}
+11:11106 F1F1F6F5 key 285202169  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 6, 'same profile, truth open, NO:REL': 1, 'same profile, truth NO (dim Der_E), NO:REL': 1}
+11:11923 F1F1F8F9 key 1905512564  child YES  ambiguous arrows 2  {'same profile, truth NO (dim Der_E), NO:REL': 1, 'other profile, truth NO (dim Der_E), NO:REL': 4, 'same profile, truth open, NO:REL': 1}
+11:11923 F1F1F9F8 key 625620540  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 4, 'same profile, truth NO (dim Der_E), NO:REL': 1, 'same profile, truth open, NO:REL': 1}
+11:14510 F3F3F6F7 key 304023639  child YES  ambiguous arrows 2  {'other profile, truth NO (dim Der_E), NO:REL': 6, 'same profile, truth NO (dim Der_E), NO:REL': 1, 'same profile, truth open, NO:REL': 1}
+11:14510 F3F3F7F6 key 2364105864  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 8, 'same profile, truth NO (dim Der_E), NO:REL': 1, 'same profile, truth open, NO:REL': 1}
+11:14511 F3F3F6F7 key 3585927844  child YES  ambiguous arrows 2  {'other profile, truth NO (dim Der_E), NO:REL': 7, 'same profile, truth NO (dim Der_E), NO:REL': 1, 'same profile, truth open, NO:REL': 2}
+11:14511 F3F3F7F6 key 1119478301  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 6, 'same profile, truth open, NO:REL': 2}
+11:14632 F3F3F8F9 key 2342284683  child YES  ambiguous arrows 2  {'other profile, truth NO (dim Der_E), NO:REL': 5, 'same profile, truth NO (dim Der_E), NO:REL': 2, 'same profile, truth open, NO:REL': 2}
+11:14632 F3F3F9F8 key 2035334509  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 5, 'same profile, truth NO (dim Der_E), NO:REL': 1, 'same profile, truth open, NO:REL': 1}
+11:15039 F3F3F8F9 key 3680023217  child YES  ambiguous arrows 2  {'other profile, truth NO (dim Der_E), NO:REL': 4, 'same profile, truth NO (dim Der_E), NO:REL': 2, 'same profile, truth open, NO:REL': 3}
+11:15039 F3F3F9F8 key 1990782867  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 8, 'same profile, truth open, NO:REL': 2}
+11:15841 F4F4F7F6 key 1005646736  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 5, 'same profile, truth open, NO:REL': 3}
+11:4178 F4F4F8F7 key 2119235311  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 8, 'same profile, truth NO (dim Der_E), NO:REL': 1, 'same profile, truth open, NO:REL': 1}
+11:5334 F2F2F4F5 key 3536735517  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 5, 'same profile, truth open, NO:REL': 2}
+11:5706 F2F2F4F5 key 2014744214  child YES  ambiguous arrows 2  {'same profile, truth open, NO:REL': 3, 'same profile, truth NO (dim Der_E), NO:REL': 1, 'other profile, truth NO (dim Der_E), NO:REL': 2}
+11:5706 F2F2F5F4 key 745767718  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 5, 'same profile, truth open, NO:REL': 1}
+11:5706 F2F4F5F2 key 1685086476  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 6, 'same profile, truth NO (dim Der_E), NO:REL': 1, 'same profile, truth open, NO:REL': 1}
+11:5722 F2F2F5F4 key 3626739711  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 2, 'same profile, truth open, NO:REL': 2}
+11:5722 F2F4F5F2 key 2432364325  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 8}
+11:6381 F2F2F5F6 key 569218383  child YES  ambiguous arrows 2  {'other profile, truth NO (dim Der_E), NO:REL': 11, 'same profile, truth NO (dim Der_E), NO:REL': 1}
+11:6381 F2F2F6F5 key 1130713913  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 8, 'same profile, truth open, NO:REL': 1}
+11:6381 F2F5F6F2 key 448198630  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 5, 'same profile, truth open, NO:REL': 1, 'same profile, truth NO (dim Der_E), NO:REL': 1}
+11:6618 F2F2F6F7 key 338964437  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 7, 'same profile, truth NO (dim Der_E), NO:REL': 1, 'same profile, truth open, NO:REL': 1}
+11:6618 F2F2F7F6 key 2303162046  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 11, 'same profile, truth open, NO:REL': 1}
+11:6825 F1F1F3F4 key 3227518994  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 5, 'same profile, truth open, NO:REL': 3, 'same profile, truth NO (dim Der_E), NO:REL': 1}
+11:6825 F1F1F4F3 key 339403317  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 6, 'same profile, truth NO (dim Der_E), NO:REL': 1}
+11:7607 F1F1F3F4 key 2520921404  child YES  ambiguous arrows 2  {'other profile, truth NO (dim Der_E), NO:REL': 6, 'same profile, truth open, NO:REL': 1}
+11:7607 F1F1F4F3 key 1934328375  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 6, 'same profile, truth NO (dim Der_E), NO:REL': 1, 'same profile, truth open, NO:REL': 1}
+11:7607 F1F3F4F1 key 3199831890  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 5, 'same profile, truth open, NO:REL': 1}
+11:7609 F1F1F3F4 key 2591308780  child YES  ambiguous arrows 2  {'other profile, truth NO (dim Der_E), NO:REL': 7, 'same profile, truth open, NO:REL': 2}
+11:7609 F1F1F4F3 key 100193186  child YES  ambiguous arrows 1  {'same profile, truth NO (dim Der_E), NO:REL': 1, 'other profile, truth NO (dim Der_E), NO:REL': 6}
+11:7645 F1F1F3F4 key 2988109281  child YES  ambiguous arrows 2  {'other profile, truth NO (dim Der_E), NO:REL': 5, 'same profile, truth NO (dim Der_E), NO:REL': 2}
+11:7645 F1F3F4F1 key 922523030  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 5, 'same profile, truth NO (dim Der_E), NO:REL': 1, 'same profile, truth open, NO:REL': 2}
+11:7670 F1F1F3F4 key 2126782425  child YES  ambiguous arrows 2  {'other profile, truth NO (dim Der_E), NO:REL': 6, 'same profile, truth NO (dim Der_E), NO:REL': 1, 'same profile, truth open, NO:REL': 2}
+11:7670 F1F1F4F3 key 2276657603  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 7, 'same profile, truth open, NO:REL': 2}
+11:7786 F1F1F3F4 key 2515920461  child YES  ambiguous arrows 2  {'other profile, truth NO (dim Der_E), NO:REL': 7}
+11:7786 F1F1F4F3 key 2805724423  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 7, 'same profile, truth open, NO:REL': 2}
+11:7786 F1F3F4F1 key 1827548448  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 7, 'same profile, truth open, NO:REL': 2}
+11:7792 F1F1F3F4 key 1305338300  child YES  ambiguous arrows 2  {'other profile, truth NO (dim Der_E), NO:REL': 5, 'same profile, truth NO (dim Der_E), NO:REL': 1, 'same profile, truth open, NO:REL': 2}
+11:7792 F1F1F4F3 key 1033306864  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 6}
+11:9014 F1F1F4F5 key 1698458847  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 6, 'same profile, truth NO (dim Der_E), NO:REL': 1, 'same profile, truth open, NO:REL': 1}
+11:9014 F1F1F5F4 key 3187611180  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 5, 'same profile, truth NO (dim Der_E), NO:REL': 1, 'same profile, truth open, NO:REL': 1}
+11:9222 F2F2F7F8 key 2971320003  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 5, 'same profile, truth open, NO:REL': 2}
+11:9222 F2F2F8F7 key 2631926263  child YES  ambiguous arrows 1  {'other profile, truth NO (dim Der_E), NO:REL': 5, 'same profile, truth NO (dim Der_E), NO:REL': 1, 'same profile, truth open, NO:REL': 2}
+listed steps 129, distinct (parent, vertex) 129, not in E-395: 129
+   782  degeneration other profile, truth NO (dim Der_E), NO:REL
+    97  degeneration same profile, truth NO (dim Der_E), NO:REL
+   155  degeneration same profile, truth open, NO:REL
+     0  n=10 also in E-395
+    71  n=10 child YES, ambiguous, J=0
+     0  n=11 also in E-395
+    58  n=11 child YES, ambiguous, J=0
+KEYS 4264397195 3898224065 654785430 233930528 878671038 3062071542 2143119402 2124426949 1899380845 3813871095 3000296923 993426795 2314590323 2648070822 129132575 3887104796 4226521279 1736584525 4024700383 3174194310 4058365090 1586646899 3456405614 2782067765 1826637556 425414914 2175235838 1086924628 1837357399 3723163704 925358846 2267759067 1075376947 1647150379 1987964481 2352665525 3699687326 817705846 2167242501 1364047841 2326145923 3045651500 2950779253 3429148438 153201347 881702060 306025720 2084612149 1510056299 2154129377 880701265 418182157 3890591958 906381826 2410177266 851423782 3530396356 171001647 2905134763 1536520500 3208021544 3113169574 2182804416 74274663 3969701362 3853893246 1499705896 3796959701 1756106616 2802345839 2492077261 3284786715 4036520308 3951873341 1723910614 3038835082 4138034783 1502852001 471481973 2733540535 3952705074 3068186803 3318472384 1233915126 3738999734 285202169 1905512564 625620540 304023639 2364105864 3585927844 1119478301 2342284683 2035334509 3680023217 1990782867 1005646736 2119235311 3536735517 2014744214 745767718 1685086476 3626739711 2432364325 569218383 1130713913 448198630 338964437 2303162046 3227518994 339403317 2520921404 1934328375 3199831890 2591308780 100193186 2988109281 922523030 2126782425 2276657603 2515920461 2805724423 1827548448 1305338300 1033306864 1698458847 3187611180 2971320003 2631926263

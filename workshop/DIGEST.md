@@ -22,6 +22,13 @@ Six plans read (experimentalist, theorist, skeptic, scholar, toolsmith, maverick
 - **Changes.** A question cannot be the weakest claim for a fourth cycle (plan must choose a proof push or SUPPORTED at scope); STATE header check at commit; review template: minor revision is not the default.
 - Next: cycle 4 planning (rounds 161-180). **Steer it by editing `cycles/004/plan.md` or `STEERING.md` once the plan is out**; the depth-8 T10 run waits on your approval.
 
+## Round 161 -- 2026-12-23 -- ordinary (cycle 4, phase 1)
+- **theorist** (E-404, accepted after minor revision): the 19 210 'other' children are covered for Step 4 (the class is a rigidity screen, not a Step 4 case). Theorem S, relative to a reading of `procedure.py`: over Q, when no oriented cycle meets D(i), the pre-`reduce` output is End(T), with no gate, J = 0 or minimality needed. The referee found it false over F_2 (step 7 takes a kernel over Q); scope narrowed to Q.
+- **skeptic** (E-405, accepted): a new module-theoretic End(T) certificate says YES at 2 000 random gate-admitted F steps (n = 10, 11, depth <= 4) and at E-392's 129 listed ambiguous steps; 9 297/9 297 truth-NO plants refused. The random sample has no ambiguous child; that class rests on the 129 + 22 recorded steps only.
+- **scholar** (E-406, accepted narrowed): (G) sourced for standard-graded CI (1905.02375v2 Thm 2.5), contradicted for non-CI (1003.5398v1 Rem 6.8); stmod Serre functor = 1702.01866v3 Prop 2.17; F1, F2 sourced. Lemma B (own): polynomial growth of a graded Gorenstein model forces CI of codim <= p + 1; nu-growth at the six 'non-CI' LNAs looks linear to k ~ 125. Lemma B's final step 3 is not re-refereed.
+- Promoted: E-404, E-405, E-406; F-060 note; H-034 shortened. Consequence: library step 7 is wrong over F_p at a gate-admitted step (theorist, F_2); the library is over Q.
+- Questions for the human: none.
+
 ## Round 160 -- 2026-12-20 -- conference (closing conference of cycle 3)
 All six personas wrote position statements; no research run, no E-entry. Ledger over the whole cycle: no status changes (H-023, H-032, H-033, H-010 OPEN; H-024 SUPPORTED at F-055's scope; H-025 -> F-058; H-026 SUPPORTED, closed; H-031 retired; T10 closed at depth 7).
 - Agreement: weakest claim = H-023 step 4 beyond the 37 non-author steps; closest to a finding = F-060 (blocked on a non-author J engine and End(T) sample with planted wrong children) and F-058 (Q-run, Happel statement number).

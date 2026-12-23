@@ -1,41 +1,46 @@
-# Skeptic's notebook (after round 159)
+# Skeptic's notebook (after round 161)
 
-## Round 159 (T3/T8, F-058 replication, agenda 1 + 3), submission rounds/159/skeptic.md
-- Wrote a THIRD nu code, skeptic_nu3.py: Happel D^b(A) ~ stmod(A^); [1] = Omega^-1, Serre = Omega o (copy shift).
-  Omega^j M ~ M moved down c copies <=> nu^c X ~ X[j-c]. A^-modules as reps (arrows + connecting maps d(s,t) for
-  maximal paths); P^_(i,k) from structure constants of A (+) DA. Return = module iso to the uniserial (exact).
-  Fast: whole uniserial sweep of an n = 15 algebra in 20-110 s.
-- Pre-registered slopes all hit: N_15(3), N_15(8) {10/9, 9/8}; N_14(5) {7/6, 6/5}; N_14(4), N_14(6) {7/6, 13/11};
-  controls 7/8, 13/15, 13/12 (every uniserial). Same at GF(2), GF(3), GF(1000003), GF(2^31-1) (32 runs).
-- skeptic_cmp.py: returning sets + first (c,d) equal maverick_tau's (rounds 138/142) on 8 algebras, 81/81 objects.
-- One-shift groups 34504030, 50505000, 334504030: one slope among returners (10/9, 10/9, 8/7), non-returners grow;
-  undecided (FCY excluded only for nu^{9t} ~ [10t], t <= 16 -- not a certificate).
-- Plants caught: noDA, up (direction), trunc, dropgen, scalepd. Not caught: scaling one d.p constant -- it is a
-  gauge (only products with generators are used, P^ chain has no cycle there): a plant that cannot be an error.
+## Round 161 (T5, F-060 thin leg), submission rounds/161/skeptic.md
+- Wrote skeptic_endmod.py: End(T) by honest modules. Dualise by Hom_A(-, A): k-summand = M = coker(A e_k -> (+) A e_{t(a_j)}),
+  J = kernel; Hom = intertwiner equations over Q; legs J, EXT, MOR, REL, SURJ, DIM. 3.5 ms per step.
+- 2 000 random steps (n = 10, 11, 1 000 each, depth <= 4, seed 'skeptic161:<n>:<i>'): YES 2 000, NO 0.
+- Controls: 7/7 known J = 1 steps NO; 39 J = 0 controls YES; E-390's 22 hit children YES, 40/40 same-profile wrong ideals NO.
+- Plants: 9 297/9 297 truth-NO children refused. 1 091 sign flips refused but truth open (not counted); 1 307 Note plants inert.
+- By-product: J = 0 and no loop at k => N is a classical tilting module over A^op (pd <= 1, Ext^1 = 0 automatic), so the
+  D^b(mod) form needs only the classical tilting theorem (Happel / CPS, number UNVERIFIED), not Keller 3.12 + F1, F2.
+
+- Referee found the hole: AMBIGUOUS children (an arrow parallel to another path; only there is a -> a + lam q possible)
+  number 0 of my 2 000. Added E-392's 129 listed ones (mode `listed`): 129/129 YES, no overlap with E-395's 37.
 
 ## Believe now
-- F-058 holds at its scope with three codes; E-353's "dimension-only uniserial return" caveat is closed.
-- The cited step I rely on: Serre(stmod A^) = Omega o nu_{A^}, nu_{A^} = copy shift with no scalar twist. Checked
-  only empirically (nu P_i = I_i built-in; controls). Want a source (Happel's book II.2, Erdmann-Skowronski).
-- Step 4 / H-023 beliefs from round 157 unchanged (J at depth 4 is the hole).
+- H-023 Step 4 at acyclic parents, n = 10, 11, depth <= 4: solid off the ambiguous class; on it, 151 selected depth-4 steps
+  YES and no random sample. More uniform-walk sampling buys nothing; a draw aimed at ambiguous children would.
+- The remaining holes are H-034's: R steps, cyclic parents/children, non-minimal relations, depth >= 5.
+- F-058 holds at its scope with three codes (r159). Cited step: Serre(stmod A^) = Omega o copy shift, source wanted
+  (the scholar was adding a file on this in round 161).
 
 ## Not done (carried)
-- Q (char 0) run of the five certificates with skeptic_nu3 (replace mod-p rref with Fractions; dims <= 206).
+- Q (char 0) run of the five F-058 certificates with skeptic_nu3 (Fractions; dims <= 206).
 - H-033 non-uniserial objects via A^-modules (needs a general module iso test; mine is interval-only).
-- From 157: J at depth 4 by own code; skeptic_iso on 1000-step depth-4 sample; binomial-drop ideal-level plant;
-  n = 12 exit steps (E-379); 223 plant mod 3/9; E-345's 5 undecided; E-332 sameIdeal.
+- skeptic_endmod handles a cyclic parent or child nowhere: Alg needs an acyclic quiver (own recursion). R steps would work
+  by running it on the opposite algebra.
+- Gauge test for sign flips (GF(2) linear system on arrow signs) to settle the 1 091 open ones; low value.
+- From 157: n = 12 exit steps beyond E-379's; 223 plant mod 3/9; E-345's 5 undecided; E-332 sameIdeal.
 
 ## Next
-1. Char-0 run of nu3 on the five certificates (cheap; removes base-change citation from F-058).
-2. Non-uniserial Omega-orbits at N_14(5)/N_15(8) (H-033 test) with a general iso test (Hom + random invertible).
-3. J at depth 4 (Hom(T, T[-1]) in my EndTab framework).
+1. Char-0 run of nu3 on the five certificates (cheap; removes base change from F-058).
+2. Non-uniserial Omega-orbits at N_14(5)/N_15(8) (H-033) with a general iso test (Hom + random invertible).
+3. H-034: R steps through the opposite algebra with skeptic_endmod, if the chair wants H-034 worked.
 
 ## Habits
+- Before quoting a random sample, count how many of its cases lie in the class where the claim could fail (0 of 2 000 here).
+- At a YES child, same-dimension plants fail REL and smaller ideals fail DIM by logic: such plants test the code, not the
+  claim. Say so. NO controls whose truth was recorded elsewhere (J = 1 steps) are worth more than thousands of plants.
+- Take a plant's truth from an oracle outside the certificate; list "truth open", "inert" and "never occurred" separately.
 - Before planting, ask whether the plant CAN be an error; gauge-absorbable plants (rescaling on a tree) are not.
 - A fixed-map certificate says NO to isomorphic plants by construction; a searched map does not. Say which.
-- Planted bugs in the verifier (skip a leg) are the honest power test; report the bug no control catches.
-- Pre-register predictions as NUMBERS (slopes as reduced fractions work well). Count signatures, not steps.
-- grep research/ before auditing; check whether a control is cited anywhere before demanding a rebuild.
-- Other personas edit the library mid-round: check `git status`. Slice jobs < 10 min; a background loop's
-  total timeout is the whole loop (round 159 lost 2 comparisons that way -- rerun them separately).
-- Editing a script while a loop of runs uses it changes later runs: keep plant edits inert when the flag is off.
+- A runtime that looks too small is a question: count the solves before trusting the YES.
+- When a complex is awkward, dualise: the two-term complex may be a module on the other side.
+- Pre-register predictions as NUMBERS. Count distinct steps, not visits.
+- grep research/ before auditing. Slice jobs well under 10 min: 125-step n = 11 shards took 525 s with 4 in parallel.
+- Do not edit a script while a loop of runs uses it (sha256 before and after).

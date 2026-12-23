@@ -6,6 +6,37 @@ nothing, which are recorded precisely so they are not repeated. See
 
 ---
 
+## E-406 — Literature (round 161): (G) has a numbered bigraded source for standard-graded CI (arXiv:1905.02375v2 Thm 2.5, Prop 2.7; weighted case by the scholar's one-line bridge, not a citation); for all modules over a non-CI ring it is contradicted (1003.5398v1 Rem 6.8); at the six LNAs with no known CI model nu-growth looks linear to k = 123-130 (observation, one prime, one nu code); Lemma B (graded Gorenstein model with R_k = O(k^p) is a CI of codim <= p + 1, scholar's own, refereed); stmod Serre functor = 1702.01866v3 Prop 2.17; F1, F2 and the D^b(mod) form of Keller 3.12 follow from 1310.3479v3 and 2012.11927v4
+*2026-12-23* · **`workshop/rounds/161/scholar.md` (`scholar_growth.py`, `scholar_k0.py`)** · *workshop round 161, scholar, refereed by toolsmith (minor revision, all 4 items done)*
+
+Scope: nine e-prints read in part (new files in `research/literature/`: 1310.3479, 1702.01866, 1905.02375); classical originals (Gulliksen, Eisenbud, Avramov-Buchweitz, Happel, Rickard) NOT read, Happel's own statement number stays UNVERIFIED. Growth: 15 LNAs, simples only, k <= 123-130 for the 11 two-family LNAs of n = 12-17 (three long runs are the referee's), N_16(8) to k = 48.
+Result: see scholar.md table. "Non-CI" in E-399 means "no known CI model"; Lemma B says that if one of the six has a graded model with polynomially growing R_k it is a CI of codimension exactly 2, so the operator-ring route is not excluded there. Prior record narrowed: R_k and linear growth at n = 10-12 are in E-245, E-246, E-251, E-253, E-346, E-375.
+Power: (b) could be contradicted and is, for non-CI; growth control rows (30302, N_16(8)) are forced by K0, so they test the code, not Lemma B.
+Consequence: H-033 stays OPEN; E-399's (G) now has a source for standard grading; F1, F2 citation debts of H-034 are discharged by 1310.3479v3 / 2012.11927v4 (unnumbered text; numbers in the scholar's table).
+Reproduce: see scholar.md *Reproduction* (`.venv/bin/python workshop/rounds/161/scholar_growth.py 0044055000 130 90`, `scholar_k0.py`).
+
+---
+
+## E-405 — Non-author, module-theoretic End(T) certificate (no complexes, no Lemma H, no Groebner step): YES at 2 000 random gate-admitted F steps (n = 10, 11, 1 000 each, depth <= 4, seed `skeptic161`, none with an arrow parallel to another path) and at E-392's 129 listed ambiguous depth-4 steps (J = 0); NO on 9 297/9 297 truth-NO planted children, 879/879 truth-NO degenerations, 7/7 known J = 1 steps
+*2026-12-23* · **`workshop/rounds/161/skeptic.md` (`skeptic_endmod.py`)** · *workshop round 161, skeptic, refereed by theorist (minor revision, all 3 items done)*
+
+Scope: n = 10, 11; F side; default gate; acyclic parents and children; depth <= 4; sample uniform on random walks. 0 of 2 000 sampled children is ambiguous; that class is covered only by E-392's 129 listed and E-390's 22 hits (selected, not random). Not covered: R steps, cyclic parents or children, depth >= 5, n >= 12, the rest of E-392's 236 292 steps. Over Q. 0 failures in 2 000: 95 % bound about 0.15 % for this walk distribution, no information on ambiguous children. Shared inputs: parent, child and `_Arrows` key order.
+Power: legs J, MOR, REL, SURJ, DIM live; EXT never fires. 1 551 of 2 000 classified independently by the referee, 129/129 YES re-run (33 s), full 16-shard rerun matches except CPU time.
+Consequence: F-060's thin leg (non-author End(T) certificate at 37 steps) now has 2 000 + 129 + 37 steps; H-023 status unchanged (SUPPORTED at scope).
+Reproduce: see skeptic.md *Reproduction* (`skeptic_endmod.py controls | hits | listed | sample N LO HI --plants`).
+
+---
+
+## E-404 — H-023 step 4, 'other' children: the 19 210 'other' children are a class of E-385's rigidity screen, not of Step 4 (no lemma mentions diamonds or slot sizes), and each carries at least one End(T) certificate (E-385, E-389); Theorem S (relative to a reading of `procedure.py`): over Q, whenever no oriented cycle meets D(i), the pre-`reduce` output of `mutateAtVertex` is End(T), without gate, J = 0, minimality or Fosse 3.1; false over F_2
+*2026-12-23* · **`workshop/rounds/161/theorist.md` (`theorist_step4.py`, `theorist_fp.py`)** · *workshop round 161, theorist, refereed by skeptic (minor revision, both items done)*
+
+Scope: proof for k = Q (or char 0 with rational relations), uniform relations of length >= 2, vertex i with an out-arrow and no oriented cycle in D(i); relative to a code reading, not a verification; R steps by op-duality only. Machine check over Q: random parents 4-6 vertices, seeds 1, 2, F side: 6 834 YES, 0 NO, 8 SKIP; `reduce` raised at 17 of 618 cyclic parents. Characteristic p: F_2 counterexample at a gate-admitted step (step 7's kernel is taken over Q); variants at p = 2, 3, 5, 7 (`theorist_fp.py`).
+Power: E-211 (cyclic D(i)) NO, YES after adding the missing relation; dropped-relation plants 5 291 NO (dimension only; no dimension-keeping plant); a harness error caught.
+Consequence: 'other' unchecked is wrong, 'unclassified for rigidity' is right; F-059/F-060 wording and H-034 shrink (below). Over F_p the library's step 7 is wrong at a gate-admitted step: a library/docstring consequence, thread opened on the board.
+Reproduce: `.venv/bin/python -W ignore workshop/rounds/161/theorist_step4.py controls`; `.../theorist_step4.py random 1000 1 acyclic --reduce`; `.../theorist_fp.py`.
+
+---
+
 ## E-403 — T10 / H-032 / F-055: T10 closable (the 33-class depth-7 run with `refuseNonTilting` on is decided in advance; one more 33-class ball, n = 12, depth 7, 3040400030, refusal inert); 15 of the 28 depth-8 14-class balls (n = 12, flag on, each under 10 min) find no join, H-032's lower bound stays 3 components; F-055's reproduce scripts run without cypari, row for row identical
 *2026-12-19* · **`workshop/rounds/159/toolsmith.md` (`toolsmith_d7probe.py`, `toolsmith_d8part.py`, `toolsmith_nopari.py`)** · *workshop round 159, toolsmith, refereed by experimentalist (minor revision, all 4 items done)*
 

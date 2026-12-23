@@ -14,6 +14,8 @@ Evidence: E-392 (certificate), E-396 (J, same steps and n = 12), E-395 (non-auth
 
 **What it does not say.** Not a proof of H-023 and not every depth-4 step: the End(T) certificate and the J engines are toolsmith/experimentalist code at most steps (the two J engines apply the same criterion); R steps, cyclic children, depth >= 5 at n = 10, 11 and depth >= 6 at n = 12 are unchecked; the D^b form of Keller 3.12 needs F1, F2 (UNVERIFIED) and F3; S_k = 0 is trivial at acyclic parents. Acyclic parents only.
 
+Update (round 161): a second non-author End(T) certificate (module-theoretic, E-405) says YES at 2 000 further random steps and at E-392's 129 listed ambiguous steps; E-404 shows 'other' children are covered for Step 4 and proves the pre-`reduce` output is End(T) over Q when no cycle meets D(i).
+
 Reproduce: see E-392, E-395, E-396.
 
 ---

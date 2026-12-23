@@ -1,0 +1,4 @@
+E-211 @1, D(1) cyclic (truth NO): NO DIM
+E-211 corrected by hand, + rbar b c = 0 (truth YES): YES
+E-080 @4: J = 1 ; pre-Note child: YES
+cycle upstream @3: YES; with long products left nonzero (harness bug, planted): NO SURJ
