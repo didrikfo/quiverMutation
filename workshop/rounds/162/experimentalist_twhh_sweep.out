@@ -1,0 +1,5 @@
+N=5 M=6: 2 key groups (2 with >= 2 members), 14 LNAs, groups split by h: 0 0s
+N=6 M=6: 4 key groups (3 with >= 2 members), 42 LNAs, groups split by h: 0 0s
+N=7 M=6: 6 key groups (6 with >= 2 members), 132 LNAs, groups split by h: 0 2s
+N=8 M=6: 11 key groups (10 with >= 2 members), 429 LNAs, groups split by h: 0 6s
+N=9 M=6: 19 key groups (17 with >= 2 members), 1430 LNAs, groups split by h: 0 50s

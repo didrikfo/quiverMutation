@@ -1,0 +1,29 @@
+N=12 M=4 p=32003: 7 split groups; census 751 orbits 144s
+GROUP size 21: h-classes [10, 11]; 11 census orbits, 21 LNAs, orbits with two h: 0 144s
+    Cartan-level profiles shared by the two h-classes: 0 | profiles per class 1 1
+     0045050400 class 11 | sampled 11 | sig (10, 2) SNF {1: (25,), 2: (7939,), -2: (2239,), 3: (739129,), -3: (360529,), 4: (21218821,), 5: (294266881,)} q_S ((25,), ((Fraction(0, 1), 5), (Fraction(2, 25), 2), (Fraction(3, 25), 2), (Fraction(7, 25), 2), (Fraction(8, 2
+     0345040400 class 10 | sampled 10 | sig (10, 2) SNF {1: (5, 5), 2: (7939,), -2: (2239,), 3: (739129,), -3: (360529,), 4: (21218821,), 5: (294266881,)} q_S ((5, 5), ((Fraction(0, 1), 9), (Fraction(1, 5), 4), (Fraction(2, 5), 4), (Fraction(3, 5), 4), (Fraction(4, 5),
+GROUP size 47: h-classes [14, 33]; 9 census orbits, 47 LNAs, orbits with two h: 0 145s
+    Cartan-level profiles shared by the two h-classes: 0 | profiles per class 1 1
+     0040033030 class 14 | sampled 14 | sig (10, 1) SNF {1: (0, 20), 2: (3, 777), -2: (1431,), 3: (8, 63752), -3: (4, 74704), -1: (0, 0), 4: (5, 3554145), 5: (12, 22098288)} q_S None
+     0400033030 class 33 | sampled 33 | sig (10, 1) SNF {1: (0, 12), 2: (3, 777), -2: (3, 477), 3: (8, 63752), -3: (4, 74704), -1: (0, 0), 4: (15, 1184715), 5: (12, 22098288)} q_S None
+GROUP size 95: h-classes [24, 71]; 14 census orbits, 95 LNAs, orbits with two h: 0 147s
+    Cartan-level profiles shared by the two h-classes: 0 | profiles per class 1 1
+     0034504030 class 24 | sampled 24 | sig (10, 2) SNF {1: (2, 8), 2: (3, 2385), -2: (2095,), 3: (4, 181360), -3: (2, 178280), -1: (0, 0), 4: (5, 4221185), 5: (6, 48944376)} q_S ((2, 8), ((Fraction(0, 1), 4), (Fraction(1, 16), 2), (Fraction(1, 4), 2), (Fraction(5, 16), 2), (Fraction(9, 1
+     0050404400 class 71 | sampled 71 | sig (10, 2) SNF {1: (4, 4), 2: (3, 2385), -2: (2095,), 3: (8, 90680), -3: (4, 89140), -1: (0, 0), 4: (5, 4221185), 5: (12, 24472188)} q_S ((4, 4), ((Fraction(0, 1), 8), (Fraction(1, 4), 2), (Fraction(1, 2), 4), (Fraction(3, 4), 2)))
+GROUP size 264: h-classes [50, 214]; 6 census orbits, 264 LNAs, orbits with two h: 0 152s
+    Cartan-level profiles shared by the two h-classes: 0 | profiles per class 1 1
+     0030334400 class 50 | sampled 50 | sig (10, 1) SNF {1: (0, 14), 2: (3, 1197), -2: (1971,), 3: (4, 146224), -3: (2, 169568), -1: (0, 0), 4: (5, 3811185), 5: (6, 46130976)} q_S None
+     0050400300 class 214 | sampled 43 | sig (10, 1) SNF {1: (0, 8), 2: (3, 1197), -2: (1971,), 3: (8, 73112), -3: (8, 42392), -1: (0, 0), 4: (5, 3811185), 5: (24, 11532744)} q_S None
+GROUP size 290: h-classes [21, 269]; 12 census orbits, 290 LNAs, orbits with two h: 0 156s
+    Cartan-level profiles shared by the two h-classes: 0 | profiles per class 1 1
+     0003033030 class 21 | sampled 21 | sig (10, 1) SNF {1: (0, 12), 2: (3, 993), -2: (3, 453), 3: (8, 67208), -3: (4, 72976), -1: (0, 0), 4: (15, 1208715), 5: (12, 22314288)} q_S None
+     0300033030 class 269 | sampled 45 | sig (10, 1) SNF {1: (0, 4), 2: (3, 993), -2: (1359,), 3: (8, 67208), -3: (4, 72976), -1: (0, 0), 4: (5, 3626145), 5: (12, 22314288)} q_S None
+GROUP size 372: h-classes [48, 324]; 6 census orbits, 372 LNAs, orbits with two h: 0 161s
+    Cartan-level profiles shared by the two h-classes: 0 | profiles per class 1 1
+     0033440030 class 324 | sampled 41 | sig (10, 1) SNF {1: (0, 4), 2: (3, 1365), -2: (1755,), 3: (8, 75920), -3: (4, 81760), -1: (0, 0), 4: (5, 3871665), 5: (12, 23251488)} q_S None
+     0303345000 class 48 | sampled 48 | sig (10, 1) SNF {1: (0, 14), 2: (3, 1365), -2: (1755,), 3: (4, 151840), -3: (2, 163520), -1: (0, 0), 4: (5, 3871665), 5: (6, 46502976)} q_S None
+GROUP size 3837: h-classes [1537, 2300]; 5 census orbits, 3837 LNAs, orbits with two h: 0 198s
+    Cartan-level profiles shared by the two h-classes: 0 | profiles per class 1 1
+     0000000030 class 1537 | sampled 41 | sig (12, 0) SNF {1: (2, 2), 2: (3, 2049), -2: (2047,), 3: (4, 177148), -3: (2, 177146), -1: (0, 0), 4: (5, 4194305), 5: (6, 48828126)} q_S ((2, 2), ((Fraction(0, 1), 1), (Fraction(1, 2), 3)))
+     0033440330 class 2300 | sampled 41 | sig (10, 2) SNF {1: (2, 2), 2: (3, 2049), -2: (2047,), 3: (4, 177148), -3: (2, 177146), -1: (0, 0), 4: (5, 4194305), 5: (6, 48828126)} q_S ((2, 2), ((Fraction(0, 1), 2), (Fraction(1, 4), 1), (Fraction(3, 4), 1)))

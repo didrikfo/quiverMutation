@@ -1,0 +1,2 @@
+  SPLIT size 323 [(321, '22222230'), (2, '34504030')] at k [-2, -3, -4, 4, 5]
+N=10 M=5: 40 key groups (37 with >= 2 members), 4862 LNAs, groups split by h: 1 137s

@@ -6,6 +6,38 @@ nothing, which are recorded precisely so they are not repeated. See
 
 ---
 
+## E-409 — Twisted Hochschild dimensions h(k,i) = dim HH^i(A, nu^k) on LNAs (n = 5..12, windows |k| <= 6..9): NO-capable (split 10 key groups at n = 10..12, incl. the 14 + 33 split of the group of 47) but every split is already visible at the Cartan level; the three 14-class components agree for k = -8..9; 0 of 19 F-055 pairs separated (k = -6..7)
+*2026-12-24* · **`workshop/rounds/162/experimentalist.md` (`experimentalist_twhh.py`, `experimentalist_cross.py`)** · *workshop round 162, experimentalist, refereed by skeptic (minor revision, the one required item done)*
+
+Scope: dimensions only over F_32003 (group of 47 also F_2); n = 5..9 k = -5..6, n = 10 k = -4..5, n = 11, 12 k = -3..4; 14-class k = -8..9; F-055 pairs k = -6..7. Cartan-profile agreement checked on every member of the 8 groups by the referee (signature, SNF(S)).
+Result: h splits no key group at n <= 9 (one real NO case there, F-010: missed); the guess 'one degree on trees' is false (D5~ at k = -2), a wild-trees-only version holds on 115 quipus and is a guess.
+Power: NO fires at the group of 47 (k = -3) and n = 10 (k = -2); MISS on all 19 F-055 pairs; planted resolution errors 6/6 caught; referee's independent bar-complex agrees 408/408.
+Consequence: H-032's 14-class is not decided by twisted dimensions; stop this count (experimentalist's recommendation, adopted). Library untouched.
+Reproduce: see experimentalist.md *Reproduction*.
+
+---
+
+## E-408 — K0 test of the certificate form of Lemma U at the six two-family LNAs with no known CI model: the two-factor condition (F'F = 0 with F = (-1)^q N^p - 1) holds for 84/84 simples; one factor alone kills only the 18 recorded nu-periodic simples; the recorded (p, q) pair is the unique minimal pair with p <= 40; necessary condition only
+*2026-12-24* · **`workshop/rounds/162/toolsmith.md` (`toolsmith_k0cert.py`)** · *workshop round 162, toolsmith, refereed by theorist (minor revision, all 3 items done)*
+
+Scope: K0 only, exact integers; six LNAs + 5 CI controls; scan of all LNAs n = 7..11 for whether any pair passes: some pair at 11/77/415/234/2129, none at 0/0/0/0/5 (n = 7..11). No Hom space or cone computed. Sees only the parity of q.
+Power: NO (exit 1) at N_16(8) and 30302; 12/12 planted parity errors, 12/12 single-family plants, 2/2 half-period plants caught. No LNA with finite-order Phi where NO-pair works.
+Correction to E-406: the growth rows labelled N_16(7) and N_17(6) were run on other algebras (`66666666666000` = N_16(6) at K0; `777777777000000`). On the correct strings `77777777700000`, `666666666660000`, exponents at k = 64 are 0.90 and 0.96 (range 0.71-1.02); 'looks linear to k ~ 125' survives; the Phi-orders 156 and 280 in `scholar_k0.out` also belonged to the wrong strings (indices give 84 and 72).
+Consequence: H-033 stays OPEN; the certificate form is not obstructed at K0 at the six.
+Reproduce: `.venv/bin/python workshop/rounds/162/toolsmith_k0cert.py six` (7 s); `controls`; `scan`.
+
+---
+
+## E-407 — Literature, round 162: derived invariance of HH^i(A, nu^k) for all k is a theorem (Belmans-Fu-Krug arXiv:2309.06244v2 Thm A.4); k = -1 dimensions split no LNA key group at n <= 9 (one real trial, F-010); the bounded offset of Lemma U is not in EL, KOT, Fan-Filip, Fan-Fu-Ouchi, Han, Chang-Elagin-Schroll; each half is equivalent to an aisle stable (hi) / co-stable (lo) under nu^p[-q], a restatement not a reduction; none of 529 LNA hearts of the 0044055000 key group (a <= 10) is such an aisle; Happel's own Serre-functor number still UNVERIFIED (D^b(mod A) ~ stmod A^ is II.4.9 at second hand)
+*2026-12-24* · **`workshop/rounds/162/scholar.md` (`scholar_enclose.py`, `scholar_heart.py`, `scholar_plane.py`, `scholar_response.py`)** · *workshop round 162, scholar, refereed by maverick (minor revision, all 4 items done)*
+
+Scope: 15 e-prints read in part; enclosures (Lemma E: subadditivity bounds uSdim <= -m(k)/k at every single k) at the six LNAs to k <= 130 (one of six re-run by referee); hearts a <= 10 only (null has no power against the bounded offset: fires only on D_4). Best lo offset -1 at 11 LNAs.
+Erratum (for RETRACTIONS.md l. 36 / R-017): F-010 is split by q_S, not SNF(S); confirmed on all 36 F-010 LNAs (SNF constant, q_S splits 18 + 18).
+Consequence: H-033 stays OPEN; Serre-dimension literature gives only the free half (E-393 Lemma W).
+Reproduce: see scholar.md *Reproduction*.
+
+---
+
 ## E-406 — Literature (round 161): (G) has a numbered bigraded source for standard-graded CI (arXiv:1905.02375v2 Thm 2.5, Prop 2.7; weighted case by the scholar's one-line bridge, not a citation); for all modules over a non-CI ring it is contradicted (1003.5398v1 Rem 6.8); at the six LNAs with no known CI model nu-growth looks linear to k = 123-130 (observation, one prime, one nu code); Lemma B (graded Gorenstein model with R_k = O(k^p) is a CI of codim <= p + 1, scholar's own, refereed); stmod Serre functor = 1702.01866v3 Prop 2.17; F1, F2 and the D^b(mod) form of Keller 3.12 follow from 1310.3479v3 and 2012.11927v4
 *2026-12-23* · **`workshop/rounds/161/scholar.md` (`scholar_growth.py`, `scholar_k0.py`)** · *workshop round 161, scholar, refereed by toolsmith (minor revision, all 4 items done)*
 

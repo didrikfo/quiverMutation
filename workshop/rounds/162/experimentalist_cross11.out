@@ -1,0 +1,9 @@
+N=11 M=4 p=32003: 2 split groups; census 287 orbits 37s
+GROUP size 72: h-classes [13, 59]; 11 census orbits, 72 LNAs, orbits with two h: 0 37s
+    Cartan-level profiles shared by the two h-classes: 0 | profiles per class 1 1
+     003033030 class 13 | sampled 13 | sig (9, 1) SNF {1: (0, 2, 4), 2: (3, 3, 171), -2: (657,), 3: (4, 8, 5624), -3: (2, 4, 12112), -1: (0, 0, 0), 4: (5, 5, 181485), 5: (6, 12, 744048)} q_S None
+     030033030 class 59 | sampled 59 | sig (9, 1) SNF {1: (0, 2, 2), 2: (3, 3, 171), -2: (657,), 3: (4, 4, 11248), -3: (2, 2, 24224), -1: (0, 0, 0), 4: (5, 5, 181485), 5: (6, 6, 1488096)} q_S None
+GROUP size 288: h-classes [16, 272]; 3 census orbits, 288 LNAs, orbits with two h: 0 40s
+    Cartan-level profiles shared by the two h-classes: 0 | profiles per class 1 1
+     000033030 class 272 | sampled 46 | sig (10, 0) SNF {1: (0, 2, 2), 2: (3, 3, 255), -2: (765,), 3: (4, 4, 13120), -3: (2, 2, 26240), -1: (0, 0, 0), 4: (5, 5, 196605), 5: (6, 6, 1562496)} q_S None
+     303345000 class 16 | sampled 16 | sig (9, 1) SNF {1: (0, 2, 4), 2: (3, 3, 255), -2: (765,), 3: (4, 8, 6560), -3: (2, 4, 13120), -1: (0, 0, 0), 4: (5, 5, 196605), 5: (6, 12, 781248)} q_S None

@@ -1,0 +1,5 @@
+N=10 M=5 p=32003: 1 split groups; census 113 orbits 7s
+GROUP size 323: h-classes [2, 321]; 4 census orbits, 323 LNAs, orbits with two h: 0 9s
+    Cartan-level profiles shared by the two h-classes: 0 | profiles per class 1 1
+     00000030 class 321 | sampled 41 | sig (10, 0) SNF {1: (2, 2), 2: (3, 513), -2: (511,), 3: (4, 19684), -3: (2, 19682), -1: (0, 0), 4: (5, 262145), 5: (6, 1953126)} q_S ((2, 2), ((Fraction(0, 1), 1), (Fraction(1, 4), 2), (Fraction(1, 2), 1)))
+     34504030 class 2 | sampled 2 | sig (8, 2) SNF {1: (2, 2), 2: (9, 171), -2: (511,), 3: (4, 19684), -3: (2, 19682), -1: (0, 0), 4: (5, 262145), 5: (18, 651042)} q_S ((2, 2), ((Fraction(0, 1), 1), (Fraction(1, 2), 1), (Fraction(3, 4), 2)))

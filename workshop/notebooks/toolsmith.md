@@ -27,6 +27,16 @@
   matsize, injected as module `cypari`. skeptic_qsno n = 9..12: all 19 + 13 recorded rows identical; plant3 seed 1 tally
   identical. Plants `TOOLSMITH_PLANT=nosat|drop` each flip a YES control. `selftest` vs brute force.
 
+## R162: K0 check of the certificate form of Lemma U (`162/toolsmith.md`)
+- `162/toolsmith_k0cert.py six|controls|unique|scan N|check NAME p,q p',q'` (exit 0 all simples killed, 1 not, 2 calibration failed).
+- Two factors: YES at all six, 84/84 simples (F'F = 0 on K0). One factor: only the 18 simples that return. YES is necessary only.
+- Reduced slopes fail as periods: N_16(7) needs (12, 14), N_17(6) needs (18, 22).
+- No power against "some pair exists" for finite-order Phi: at n = 7..11 there are at most 2 maximal indices.
+- Cyclotomic chi: some pair passes iff all Jordan blocks of Phi have size <= 2. NO for every pair at 5 LNAs, all n = 11 (block 4).
+- TRAP: N_n(r) = (n - r) digits r, then r - 2 zeros. N_16(7) = 77777777700000, N_17(6) = 666666666660000. Round 161's growth
+  rows for both ran other strings (66666666666000, 777777777000000); rerun: exponents 0.90, 0.96 at k = 64, reading unchanged.
+  I refereed 161/scholar.md and missed it: check strings against n when refereeing.
+
 ## Beliefs
 - On acyclic parents with legal relations `isTiltingAtVertex` = [J = 0] (E-351); every check agrees.
 - F-only walks from LNAs: first J != 0 at depth 7 at n = 12 (E-379); none at depth <= 4 n = 10-12, d5 14-class.
@@ -35,6 +45,8 @@
 - certify and fosse are my code: an F entry needs the skeptic's non-author rebuild.
 
 ## Would do next
+- H-033: dim Hom(S_i, nu^p S_i[-q]) at the 66 non-returning simples, both families; start at 0033440400, 0044055000 (n = 12).
+  Zero in both families kills the one-step form at that simple; else test cones for periodicity. Theorist checks the argument.
 - If OVERNIGHT approved: 14-class d8 shards (`T10TAIL=1,1,20 147/toolsmith_t10d12.py shard 8 K`, K = 0..25, 20-min cap).
 - Engine plant for `certify` (drop a homotopy vector / flip a sign in d): held-out soundness control.
 - `search.py` hook to attach `judge` per step (off by default, with tests) -- chair to approve.

@@ -1,0 +1,23 @@
+n=7 cyclotomic, infinite order, largest block 2: some pair passes          11  e.g. 24000
+n=7 finite order, 1 maximal indices                                       115  e.g. 00000
+n=7 noncyclotomic: NO for every pair                                        6  e.g. 23030
+n=8 cyclotomic, infinite order, largest block 2: some pair passes          77  e.g. 223000
+n=8 finite order, 1 maximal indices                                       262  e.g. 000000
+n=8 noncyclotomic: NO for every pair                                       90  e.g. 223030
+n=9 cyclotomic, infinite order, largest block 2: some pair passes         415  e.g. 2222300
+n=9 finite order, 1 maximal indices                                       282  e.g. 0000000
+n=9 noncyclotomic: NO for every pair                                      733  e.g. 2223000
+n=10 cyclotomic, infinite order, largest block 2: some pair passes         234  e.g. 22233030
+n=10 finite order, 1 maximal indices                                       708  e.g. 00000000
+n=10 finite order, 2 maximal indices                                         1  e.g. 45050400
+n=10 noncyclotomic: NO for every pair                                     3919  e.g. 22222300
+NO for every pair: 240033030 block 4 indices 1^4 2^3 3^2; simples some pair can kill: at most 0/11
+NO for every pair: 303304000 block 4 indices 1^4 2^3 3^2; simples some pair can kill: at most 0/11
+NO for every pair: 303304002 block 4 indices 1^4 2^3 3^2; simples some pair can kill: at most 0/11
+NO for every pair: 304040030 block 4 indices 1^4 2^3 3^2; simples some pair can kill: at most 0/11
+NO for every pair: 040033030 block 4 indices 1^4 2^3 3^2; simples some pair can kill: at most 0/11
+n=11 cyclotomic, infinite order, largest block 2: some pair passes        2129  e.g. 222233030
+n=11 cyclotomic, infinite order, largest block 4: NO for every pair          5  e.g. 240033030
+n=11 finite order, 1 maximal indices                                      1777  e.g. 000000000
+n=11 finite order, 2 maximal indices                                       103  e.g. 234605000
+n=11 noncyclotomic: NO for every pair                                    12782  e.g. 222222300

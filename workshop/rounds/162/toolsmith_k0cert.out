@@ -1,0 +1,92 @@
+N_14(7)       n=14 Phi-indices 2^2 14 18 | (7, 8) x (9, 10) calib 15/15 | product kills 14/14 | F alone [2, 5, 10, 13] | F' alone -
+N_16(7)       n=16 Phi-indices 2^2 3 6 12 14 | (12, 14) x (7, 8) calib 21/21 | product kills 16/16 | F alone [1, 16] | F' alone [3, 6, 11, 14]
+N_17(6)       n=17 Phi-indices 2 8 9 18 | (4, 5) x (18, 22) calib 18/18 | product kills 17/17 | F alone - | F' alone [2, 3, 6, 8, 10, 12, 15, 16]
+0033440400    n=12 Phi-indices 2^2 10 18 | (5, 6) x (9, 10) calib 5/5 | product kills 12/12 | F alone - | F' alone -
+00334403330   n=13 Phi-indices 2^3 10 14 | (5, 6) x (7, 8) calib 5/5 | product kills 13/13 | F alone - | F' alone -
+0044055000    n=12 Phi-indices 2^2 10 18 | (5, 6) x (9, 10) calib 5/5 | product kills 12/12 | F alone - | F' alone -
+YES controls (CI types, E-399)
+N_15(3)       n=15 Phi-indices 2 16 18 | (16, 18) x (18, 20) | product kills 15/15 | F alone - | F' alone [5, 11]
+   -> N_15(3): exit 0, expected 0  ok
+N_15(8)       n=15 Phi-indices 2 16 18 | (9, 10) x (8, 9) | product kills 15/15 | F alone - | F' alone [2, 5, 8, 11, 14]
+   -> N_15(8): exit 0, expected 0  ok
+N_14(5)       n=14 Phi-indices 2^2 3 6 10 12 | (5, 6) x (12, 14) | product kills 14/14 | F alone [2, 13] | F' alone [4, 11]
+   -> N_14(5): exit 0, expected 0  ok
+N_14(4)       n=14 Phi-indices 11 12 | (11, 13) x (12, 14) | product kills 14/14 | F alone [2, 13] | F' alone -
+   -> N_14(4): exit 0, expected 0  ok
+N_14(6)       n=14 Phi-indices 11 12 | (11, 13) x (12, 14) | product kills 14/14 | F alone [2, 4, 11, 13] | F' alone -
+   -> N_14(6): exit 0, expected 0  ok
+NO controls: noncyclotomic Phi, so not all of K0 is killed (none of it at N_16(8), where chi is irreducible)
+16:8          n=16 Phi-indices noncyc | (7, 8) x (9, 10) | product kills 0/16 MISSED 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16 | F alone - | F' alone -
+   -> 16:8: exit 1, expected 1  ok
+30302         n=7 Phi-indices 2 noncyc | (7, 8) x (9, 10) | product kills 0/7 MISSED 1,2,3,4,5,6,7 | F alone - | F' alone -
+   -> 30302: exit 1, expected 1  ok
+NO controls: planted parity error q -> q + 1 in either family, and one factor used twice
+N_14(7)       n=14 Phi-indices 2^2 14 18 | (7, 9) x (9, 10) | product kills 0/14 MISSED 1,2,3,4,5,6,7,8,9,10,11,12,13,14 | F alone - | F' alone -
+   -> N_14(7) flip 1: exit 1, expected 1  ok
+N_14(7)       n=14 Phi-indices 2^2 14 18 | (7, 8) x (9, 11) | product kills 4/14 MISSED 1,3,4,6,7,8,9,11,12,14 | F alone [2, 5, 10, 13] | F' alone -
+   -> N_14(7) flip 2: exit 1, expected 1  ok
+N_14(7)       n=14 Phi-indices 2^2 14 18 | (7, 8) x (7, 8) | product kills 4/14 MISSED 1,3,4,6,7,8,9,11,12,14 | F alone [2, 5, 10, 13] | F' alone [2, 5, 10, 13]
+   -> N_14(7) 1 twice: exit 1, expected 1  ok
+N_14(7)       n=14 Phi-indices 2^2 14 18 | (9, 10) x (9, 10) | product kills 0/14 MISSED 1,2,3,4,5,6,7,8,9,10,11,12,13,14 | F alone - | F' alone -
+   -> N_14(7) 2 twice: exit 1, expected 1  ok
+N_16(7)       n=16 Phi-indices 2^2 3 6 12 14 | (12, 15) x (7, 8) | product kills 4/16 MISSED 1,2,4,5,7,8,9,10,12,13,15,16 | F alone - | F' alone [3, 6, 11, 14]
+   -> N_16(7) flip 1: exit 1, expected 1  ok
+N_16(7)       n=16 Phi-indices 2^2 3 6 12 14 | (12, 14) x (7, 9) | product kills 2/16 MISSED 2,3,4,5,6,7,8,9,10,11,12,13,14,15 | F alone [1, 16] | F' alone -
+   -> N_16(7) flip 2: exit 1, expected 1  ok
+N_16(7)       n=16 Phi-indices 2^2 3 6 12 14 | (12, 14) x (12, 14) | product kills 2/16 MISSED 2,3,4,5,6,7,8,9,10,11,12,13,14,15 | F alone [1, 16] | F' alone [1, 16]
+   -> N_16(7) 1 twice: exit 1, expected 1  ok
+N_16(7)       n=16 Phi-indices 2^2 3 6 12 14 | (7, 8) x (7, 8) | product kills 4/16 MISSED 1,2,4,5,7,8,9,10,12,13,15,16 | F alone [3, 6, 11, 14] | F' alone [3, 6, 11, 14]
+   -> N_16(7) 2 twice: exit 1, expected 1  ok
+N_17(6)       n=17 Phi-indices 2 8 9 18 | (4, 6) x (18, 22) | product kills 8/17 MISSED 1,4,5,7,9,11,13,14,17 | F alone - | F' alone [2, 3, 6, 8, 10, 12, 15, 16]
+   -> N_17(6) flip 1: exit 1, expected 1  ok
+N_17(6)       n=17 Phi-indices 2 8 9 18 | (4, 5) x (18, 23) | product kills 0/17 MISSED 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17 | F alone - | F' alone -
+   -> N_17(6) flip 2: exit 1, expected 1  ok
+N_17(6)       n=17 Phi-indices 2 8 9 18 | (4, 5) x (4, 5) | product kills 0/17 MISSED 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17 | F alone - | F' alone -
+   -> N_17(6) 1 twice: exit 1, expected 1  ok
+N_17(6)       n=17 Phi-indices 2 8 9 18 | (18, 22) x (18, 22) | product kills 8/17 MISSED 1,4,5,7,9,11,13,14,17 | F alone [2, 3, 6, 8, 10, 12, 15, 16] | F' alone [2, 3, 6, 8, 10, 12, 15, 16]
+   -> N_17(6) 2 twice: exit 1, expected 1  ok
+0033440400    n=12 Phi-indices 2^2 10 18 | (5, 7) x (9, 10) | product kills 0/12 MISSED 1,2,3,4,5,6,7,8,9,10,11,12 | F alone - | F' alone -
+   -> 0033440400 flip 1: exit 1, expected 1  ok
+0033440400    n=12 Phi-indices 2^2 10 18 | (5, 6) x (9, 11) | product kills 0/12 MISSED 1,2,3,4,5,6,7,8,9,10,11,12 | F alone - | F' alone -
+   -> 0033440400 flip 2: exit 1, expected 1  ok
+0033440400    n=12 Phi-indices 2^2 10 18 | (5, 6) x (5, 6) | product kills 0/12 MISSED 1,2,3,4,5,6,7,8,9,10,11,12 | F alone - | F' alone -
+   -> 0033440400 1 twice: exit 1, expected 1  ok
+0033440400    n=12 Phi-indices 2^2 10 18 | (9, 10) x (9, 10) | product kills 0/12 MISSED 1,2,3,4,5,6,7,8,9,10,11,12 | F alone - | F' alone -
+   -> 0033440400 2 twice: exit 1, expected 1  ok
+00334403330   n=13 Phi-indices 2^3 10 14 | (5, 7) x (7, 8) | product kills 0/13 MISSED 1,2,3,4,5,6,7,8,9,10,11,12,13 | F alone - | F' alone -
+   -> 00334403330 flip 1: exit 1, expected 1  ok
+00334403330   n=13 Phi-indices 2^3 10 14 | (5, 6) x (7, 9) | product kills 0/13 MISSED 1,2,3,4,5,6,7,8,9,10,11,12,13 | F alone - | F' alone -
+   -> 00334403330 flip 2: exit 1, expected 1  ok
+00334403330   n=13 Phi-indices 2^3 10 14 | (5, 6) x (5, 6) | product kills 0/13 MISSED 1,2,3,4,5,6,7,8,9,10,11,12,13 | F alone - | F' alone -
+   -> 00334403330 1 twice: exit 1, expected 1  ok
+00334403330   n=13 Phi-indices 2^3 10 14 | (7, 8) x (7, 8) | product kills 0/13 MISSED 1,2,3,4,5,6,7,8,9,10,11,12,13 | F alone - | F' alone -
+   -> 00334403330 2 twice: exit 1, expected 1  ok
+0044055000    n=12 Phi-indices 2^2 10 18 | (5, 7) x (9, 10) | product kills 0/12 MISSED 1,2,3,4,5,6,7,8,9,10,11,12 | F alone - | F' alone -
+   -> 0044055000 flip 1: exit 1, expected 1  ok
+0044055000    n=12 Phi-indices 2^2 10 18 | (5, 6) x (9, 11) | product kills 0/12 MISSED 1,2,3,4,5,6,7,8,9,10,11,12 | F alone - | F' alone -
+   -> 0044055000 flip 2: exit 1, expected 1  ok
+0044055000    n=12 Phi-indices 2^2 10 18 | (5, 6) x (5, 6) | product kills 0/12 MISSED 1,2,3,4,5,6,7,8,9,10,11,12 | F alone - | F' alone -
+   -> 0044055000 1 twice: exit 1, expected 1  ok
+0044055000    n=12 Phi-indices 2^2 10 18 | (9, 10) x (9, 10) | product kills 0/12 MISSED 1,2,3,4,5,6,7,8,9,10,11,12 | F alone - | F' alone -
+   -> 0044055000 2 twice: exit 1, expected 1  ok
+NO controls: half period where q/p is not reduced (slope is right, certificate length too short)
+N_16(7)       n=16 Phi-indices 2^2 3 6 12 14 | (6, 7) x (7, 8) | product kills 4/16 MISSED 1,2,4,5,7,8,9,10,12,13,15,16 | F alone - | F' alone [3, 6, 11, 14]
+   -> N_16(7) half: exit 1, expected 1  ok
+N_17(6)       n=17 Phi-indices 2 8 9 18 | (4, 5) x (9, 11) | product kills 0/17 MISSED 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17 | F alone - | F' alone -
+   -> N_17(6) half: exit 1, expected 1  ok
+planted wrong algebra (the strings of rounds/161/scholar_k0.py for N_16(7), N_17(6)): must not pass
+   -> refused: relation 11+6 leaves the quiver (n = 16): [6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 0, 0, 0]
+777777777000000 n=17 Phi-indices 2^3 8 10 14 | (4, 5) x (18, 22) calib 0/18 | product kills 0/17 MISSED 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17 | F alone - | F' alone -
+   -> N_17(6) as 777777777000000: exit 2, expected 2  ok
+controls as expected: 35/35
+N_14(7)      pairs (p, s), p <= 40: 20 of 3240 pass; minimal: (7, 1)+(9, 1); recorded ((7, 1), (9, 1)) IS minimal
+N_16(7)      pairs (p, s), p <= 40: 15 of 3240 pass; minimal: (7, 1)+(12, 0); recorded ((7, 1), (12, 0)) IS minimal
+N_17(6)      pairs (p, s), p <= 40: 20 of 3240 pass; minimal: (4, 1)+(18, 0); recorded ((4, 1), (18, 0)) IS minimal
+0033440400   pairs (p, s), p <= 40: 32 of 3240 pass; minimal: (5, 1)+(9, 1); recorded ((5, 1), (9, 1)) IS minimal
+00334403330  pairs (p, s), p <= 40: 28 of 3240 pass; minimal: (5, 1)+(7, 1); recorded ((5, 1), (7, 1)) IS minimal
+0044055000   pairs (p, s), p <= 40: 32 of 3240 pass; minimal: (5, 1)+(9, 1); recorded ((5, 1), (9, 1)) IS minimal
+N_15(3)      pairs (p, s), p <= 40: 20 of 3240 pass; minimal: (8, 1)+(9, 1); recorded ((16, 0), (18, 0)) passes, not minimal
+N_15(8)      pairs (p, s), p <= 40: 20 of 3240 pass; minimal: (8, 1)+(9, 1); recorded ((8, 1), (9, 1)) IS minimal
+N_14(5)      pairs (p, s), p <= 40: 27 of 3240 pass; minimal: (5, 1)+(12, 0) (6, 1)+(30, 0); recorded ((5, 1), (12, 0)) IS minimal
+N_14(4)      pairs (p, s), p <= 40: 18 of 3240 pass; minimal: (6, 1)+(11, 0); recorded ((11, 0), (12, 0)) passes, not minimal
+N_14(6)      pairs (p, s), p <= 40: 18 of 3240 pass; minimal: (6, 1)+(11, 0); recorded ((11, 0), (12, 0)) passes, not minimal
