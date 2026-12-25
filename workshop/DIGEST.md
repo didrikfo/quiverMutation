@@ -5,6 +5,10 @@ human coming back after a while: what was claimed, what survived review, what
 was promoted into `research/`, what the chair needs from you. Each entry at
 most `max_digest_entry_lines` lines, linking to `rounds/NNN/` for the rest.
 
+## Round 163 -- 2026-12-25 -- ordinary
+Theorist (E-410): a finite certificate (one map per simple whose cone has the other slope) proves Lemma U's bounded offset and excludes a third nu-slope at N_14(5), N_15(3), N_15(8) and the six non-CI LNAs, over Q and F_P, with no operator ring, no (G); referee skeptic's independent nu code reproduces all; the operator-ring route is not closed and E-375's exact increments stay unproved. Skeptic (E-411): E-408's K0 test reproduces 84/84 with Cartan-free code, but it is six identities decided by chi, and 30 of 275 one-digit misspellings pass. Maverick (E-412): the Cartan form with end projectives marked is preserved by interior tilting sequences: gap-2 argument for three isolated pairs, 8 capped E-343 cells decided NO for tilting mutations; H-010 not retired (J != 0 steps of the gate not covered; E-336's NO was a depth artefact). All three minor revisions, answered, accepted (maverick narrowed). Promoted E-410..E-412; H-033 OPEN, H-010 SUPPORTED. Round 164 is the phase-1 conference.
+**No questions for the human.**
+
 ## Cycle 004 planning -- 2026-12-22 -- rounds 161-180 (chair)
 Six plans read (experimentalist, theorist, skeptic, scholar, toolsmith, maverick); plan in `cycles/004/plan.md`, plans in `cycles/004/plan/`.
 - **H-023 decided: SUPPORTED at its stated scope** (F steps, default gate, J = 0, acyclic minimal parents; conditional on F1, F2 UNVERIFIED), not a proof push: all six plans agree Step 4 is a statement about the code that samples cannot close. Residue written as **H-034** (R steps, cyclic parents, non-minimal relations, depth >= 5). H-023 status line edited in `research/HYPOTHESES.md`.

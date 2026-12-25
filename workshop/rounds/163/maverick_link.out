@@ -1,0 +1,68 @@
+# maverick_link.py clean 13, clean 14, pairs 6..11
+n 13 clean has (3,3) cells 1208 marked-equal to an almost separate row 0 [] 5.3
+n 13 clean no (3,3) cells 4182 marked-equal to an almost separate row 0 [] 5.3
+n 13 non-clean has (3,3) cells 6681 marked-equal to an almost separate row 1407 ['00000040330', '00000240330', '00000403300', '70000040330'] 5.3
+n 13 non-clean no (3,3) cells 4490 marked-equal to an almost separate row 0 [] 5.3
+n 14 clean has (3,3) cells 4709 marked-equal to an almost separate row 0 [] 24.0
+n 14 clean no (3,3) cells 13029 marked-equal to an almost separate row 0 [] 24.0
+n 14 non-clean has (3,3) cells 23301 marked-equal to an almost separate row 4249 ['000000040330', '000000240330', '000000403300', '800000040330'] 24.0
+n 14 non-clean no (3,3) cells 14189 marked-equal to an almost separate row 0 [] 24.0
+n 6 isolated pairs (all shapes, all offsets) 5 with a candidate 0 secs 0.1
+n 7 isolated pairs (all shapes, all offsets) 15 with a candidate 0 secs 0.4
+n 8 isolated pairs (all shapes, all offsets) 35 with a candidate 0 secs 0.8
+n 9 isolated pairs (all shapes, all offsets) 70 with a candidate 0 secs 4.6
+n 10 isolated pairs (all shapes, all offsets) 126 with a candidate 0 secs 19.2
+n 11 isolated pairs (all shapes, all offsets) 210 with a candidate 0 secs 65.2
+# soundness 7 3; 7 4
+n 7 K 3 rows 132 interior links 453 violations 0 [] | end-moving links 508 of which invariant differs 508 | gate-admitted non-tilting steps skipped 0
+marked classes 58 components 59 | classes with several overlaps 13 | Q-only classes 24
+classes not joined at this K: 1 [['35000', '50030']] secs 30.4
+n 7 K 4 rows 132 interior links 513 violations 0 [] | end-moving links 744 of which invariant differs 744 | gate-admitted non-tilting steps skipped 0
+marked classes 58 components 58 | classes with several overlaps 13 | Q-only classes 24
+classes not joined at this K: 0 [] secs 43.0
+# soundness 5 4
+n 5 K 4 rows 14 interior links 25 violations 0 [] | end-moving links 28 of which invariant differs 28 | gate-admitted non-tilting steps skipped 0
+marked classes 10 components 10 | classes with several overlaps 1 | Q-only classes 5
+classes not joined at this K: 0 [] secs 1.3
+# soundness 6 4
+n 6 K 4 rows 42 interior links 111 violations 0 [] | end-moving links 158 of which invariant differs 158 | gate-admitted non-tilting steps skipped 0
+marked classes 24 components 24 | classes with several overlaps 4 | Q-only classes 10
+classes not joined at this K: 0 [] secs 11.0
+# clean 9
+n 9 clean has (3,3) cells 2 marked-equal to an almost separate row 0 [] 0.1
+n 9 clean no (3,3) cells 38 marked-equal to an almost separate row 0 [] 0.1
+n 9 non-clean has (3,3) cells 32 marked-equal to an almost separate row 14 ['0040330', '0240330', '0403300', '4033030'] 0.1
+n 9 non-clean no (3,3) cells 35 marked-equal to an almost separate row 0 [] 0.1
+# clean 10
+n 10 clean has (3,3) cells 13 marked-equal to an almost separate row 0 [] 0.1
+n 10 clean no (3,3) cells 127 marked-equal to an almost separate row 0 [] 0.1
+n 10 non-clean has (3,3) cells 132 marked-equal to an almost separate row 46 ['00040330', '00240330', '00403300', '40330400'] 0.1
+n 10 non-clean no (3,3) cells 125 marked-equal to an almost separate row 0 [] 0.1
+# clean 11
+n 11 clean has (3,3) cells 66 marked-equal to an almost separate row 0 [] 0.4
+n 11 clean no (3,3) cells 415 marked-equal to an almost separate row 0 [] 0.4
+n 11 non-clean has (3,3) cells 508 marked-equal to an almost separate row 147 ['000040330', '000240330', '000403300', '500040330'] 0.4
+n 11 non-clean no (3,3) cells 424 marked-equal to an almost separate row 0 [] 0.4
+# clean 12
+n 12 clean has (3,3) cells 294 marked-equal to an almost separate row 0 [] 1.2
+n 12 clean no (3,3) cells 1327 marked-equal to an almost separate row 0 [] 1.2
+n 12 non-clean has (3,3) cells 1871 marked-equal to an almost separate row 459 ['0000040330', '0000240330', '0000403300', '6000040330'] 1.2
+n 12 non-clean no (3,3) cells 1396 marked-equal to an almost separate row 0 [] 1.2
+# route 040300 004030 5
+040300 -> 004030 [-6, -7, -7, -4, 3] all steps tilting (isTiltingAtVertex), ends kept
+# route 033000 003300 3
+033000 -> 003300 [-6, -6] all steps tilting (isTiltingAtVertex), ends kept
+# route 034000 003400 5
+034000 -> 003400 [3, -5, -7, -6, -6] all steps tilting (isTiltingAtVertex), ends kept
+# replay 00504000200 9/5,4,5,4
+00504000200
+[9] gate and tilting: True -> 00504002000 overlap 3 ends kept: True
+[5, 4, 5, 4] gate and tilting: True -> 00340400000 overlap 2 ends kept: True
+# cell ... 1
+8,4:10,3:11,3 n 11 004033000 overlap 2 marked-equal rows of lower overlap 7 [(0, '000300002'), (0, '000300020'), (0, '000300200'), (0, '020300000'), (0, '200300000')] 0.2
+8,5:10,4:13,2 n 12 0050400200 overlap 3 marked-equal rows of lower overlap 5 [(2, '0034040000'), (2, '0350030000'), (2, '0403500000'), (2, '4040300000'), (2, '5003400000')] 1.0
+8,5:10,4:12,3 n 12 0050403000 overlap 3 marked-equal rows of lower overlap 15 [(0, '0000300002'), (0, '0000300020'), (0, '0000300200'), (0, '0020300000'), (0, '0200300000')] 1.9
+8,5:10,4:14,2 n 13 00504000200 overlap 3 marked-equal rows of lower overlap 5 [(2, '00340400000'), (2, '03500300000'), (2, '04035000000'), (2, '40403000000'), (2, '50034000000')] 4.6
+8,5:10,4 n 11 005040000 overlap 3 marked-equal rows of lower overlap 0 [] 4.8
+8,4:9,4 n 10 00440000 overlap 3 marked-equal rows of lower overlap 0 [] 5.0
+8,3:9,3:10,3 n 10 00333000 overlap 2 marked-equal rows of lower overlap 6 [(0, '00030002'), (0, '00030020'), (0, '02030000'), (0, '20030000'), (1, '00030200')] 5.1

@@ -6,6 +6,39 @@ nothing, which are recorded precisely so they are not repeated. See
 
 ---
 
+## E-412 — H-010 for tilting mutations, round 163: the Cartan form with the two end projectives marked is preserved by interior tilting sequences; proves (3,3), (3,4) at start-gap 1 and (4,3) at gap 2 never become almost separate (any length, any margin; J = 0 at each step); computed NO for the 8 capped E-343 cells (margins 1-3), clean (4,3) cells n <= 14, isolated pairs n <= 11
+*2026-12-25* · **`workshop/rounds/163/maverick.md` (`maverick_marked.py`, `maverick_link.py`, `maverick_response.py`)** · *workshop round 163, maverick, refereed by theorist (minor revision, all 3 required items done)*
+
+Scope: tilting mutations only (J = 0 at each step); NOT covered: bystander cells at all margins, (l,l) with l >= 4 lowered to an intermediate overlap, sequences that mutate an end. The gate-only harness also admits J != 0 steps: at n = 8, K = 4, 24 such steps from 4 of 429 rows; none on the 9 capped cells at K = 3 (K = 4 not run, K = 3 takes 7 min 42 s).
+Result: Lemma 1 (marked Euler form preserved; padding at source/sink preserves derived equivalence) and Theorem 2 (the gap-2 argument asked for by the round-168 deadline; referee checked step 4 closes at every length via chi - chi_A = (a - a_A)(1 - x^(2+p+q))). Also: E-336's NO at k = 4 for (8,5)(10,4)+(14,2) was a depth artefact: it lowers 3 -> 2 at k = 5.
+Power: the invariant says NO where NO is true (all 744 end-moving links at n = 7 change it; 0 of 25, 111, 513 interior links at n = 5, 6, 7) and does not say NO on the three lowering controls.
+Consequence: H-010 stays SUPPORTED and is not retired; the 168 shards (E-388) need not be run for tilting mutations. Not proved: all pairs, all margins.
+Reproduce: see maverick.md *Reproduction* (each command seconds to 4 min).
+
+---
+
+## E-411 — Independent rebuild of E-408's K0 two-factor test (no Cartan matrix): 84/84 simples at the six two-family LNAs and all 40 rows reproduce; planted NO refused 38/38; but the 84 are six identities decided by chi, and 30 of 275 one-digit misspellings of the six also pass (5 at N_17(6) share its whole uniserial return table)
+*2026-12-25* · **`workshop/rounds/163/skeptic.md` (`skeptic_k0res.py`, `skeptic_k0cmp.py`, `skeptic_resp.py`)** · *workshop round 163, skeptic, refereed by experimentalist (minor revision, all 3 items done)*
+
+Scope: K0, exact integers; the six LNAs; neighbours up to two digits (6 028: 108 pass, exactly those with the same chi); Phi orders up to sign 63, 84, 72, 45, 35, 45. No Hom or cone computed.
+Result: E-408 confirmed. The 18 one-factor kills are real returns with exact q (nu code in the stable category). With Phi of finite order, F'F = 0 is one identity per algebra, decided by the cyclotomic indices of chi: the count is 6 facts, not 84.
+Power: NO on 38/38 wrong pairs, on 5 algebras where no pair works, at N_16(8); 2 planted code errors caught 6/6. No power against a wrong algebra with the same chi.
+Consequence: a K0 pass or a recorded return table does not identify the algebra: check the string (E-406's mistyped strings).
+Reproduce: `.venv/bin/python workshop/rounds/163/skeptic_k0res.py six` (0.1 s); `controls`; `unique`; `neighbours`; `skeptic_k0cmp.py rows|ret|chi`.
+
+---
+
+## E-410 — Lemma U's bounded offset by a finite certificate (Theorem C, any A of finite global dimension): holds at N_14(5), N_15(3), N_15(8) and the six non-CI LNAs, every simple, over Q and F_P; no third nu-periodic slope at those; no graded Gorenstein R with R_0 = k and Serre functor (1)[1] at N_16(7), N_17(6)
+*2026-12-25* · **`workshop/rounds/163/theorist.md` (`theorist_cert.py`, `theorist_check.py`, `theorist_noci.py`, `theorist_sk.py`)** · *workshop round 163, theorist, refereed by skeptic (minor revision, all 3 items done; referee's independent nu code reproduces every count and, over Q, all nine)*
+
+Scope: a map per simple (f_S: nu^{p1} S[-q1] -> S or reverse) whose cone has the other slope; hypothesis checked by machine at 9 LNAs only (N_14(5): c_lo = -19/5, c_hi = 14/3; N_15(3): -71/9, 80/9); fields Q, F_P (2^31-1), F_32003 (some also F_2, F_3, F_1000003). NOT covered: other LNAs; E-375's exact increments (unproved); number of orbits per slope; naturality of the maps (R(A)). Two nu codes agree.
+Result: the bounded-offset form of the end law (upper half for every object; lower half only for objects with Hom^* != 0 to both slopes, Lemma W) follows without R(A), (G) or LMR Conj 5.7. Operator-ring route is NOT closed in general: only the quoted-(G) Corollary N at Serre functor (1)[1].
+Power: NO at N_16(8) (0/16), and wrong pairs/planted zero map at N_14(5) give 2/14; Corollary N says "not excluded" where a CI model is known.
+Consequence: H-033's Lemma U at non-CI LNAs is proved at the six at the scope above; H-033 stays OPEN (E-375 increments, orbit count, D vs S').
+Reproduce: `timeout 10m bash workshop/rounds/163/theorist_all.sh` (~8 min); `theorist_sk.py [--Q]` (26 s / 13 s).
+
+---
+
 ## E-409 — Twisted Hochschild dimensions h(k,i) = dim HH^i(A, nu^k) on LNAs (n = 5..12, windows |k| <= 6..9): NO-capable (split 10 key groups at n = 10..12, incl. the 14 + 33 split of the group of 47) but every split is already visible at the Cartan level; the three 14-class components agree for k = -8..9; 0 of 19 F-055 pairs separated (k = -6..7)
 *2026-12-24* · **`workshop/rounds/162/experimentalist.md` (`experimentalist_twhh.py`, `experimentalist_cross.py`)** · *workshop round 162, experimentalist, refereed by skeptic (minor revision, the one required item done)*
 

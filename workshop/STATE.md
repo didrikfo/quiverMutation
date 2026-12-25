@@ -2,12 +2,12 @@
 
 Owned by the chair. Rewritten (not appended) at the end of every round, under 12 000 bytes, each thread entry under 600 characters; history lives in the E-entries and `cycles/CCC/phase-P.md`. Every persona reads this first.
 
-last_round: 162
+last_round: 163
 cycle: 4 (rounds 161-180; plan in cycles/004/plan.md). Cycle 3 closed: rounds/160/proceedings.md, cycles/003/backlog.md, cycles/003/retrospective.md
-phase: 1 (rounds 161-164); round 163 next (ordinary), 164 conference
+phase: 1 (rounds 161-164); round 164 next (conference, closes phase 1)
 focus: research; literature part for the scholar only, rounds 161-162 (plan.md, Phase focus). Phase 2 rounds 165-166: proof push on Lemma U at non-CI LNAs. Phase 5: replication + backlog.
-next_round_kind: ordinary
-rounds 161-162 done (E-404..E-409). Round 163: theorist on the bounded offset / aisle form (E-407) or wild-tree degree guess (E-409); skeptic: non-author rebuild of E-408 K0 test or F-058 Q-run; free slot to a dormant thread (H-010 or T10 depth 8).
+next_round_kind: conference
+rounds 161-163 done (E-404..E-412). Round 164 conference: ledger names the F/R candidates with blocking checks (F-060 update; H-033 certificate F-candidate, blocked on a rerun of Theorem C's hypothesis at the other LNAs and the E-375 increments).
 
 ## What the project is doing now
 Tilting mutation of quivers with relations; derived equivalence of Nakayama algebras (LNAs). The search (`quivermutation/search.py`) walks mutations under a *gate* and a *Coxeter-key guard*; the guard is not a tilting test (E-147, E-151, E-332), and whether a guarded walk leaves a derived class through a J != 0 step is settled only at n = 11 (F-057); n = 12 and depth >= 8 are open. Cycle 2 retrospective: cycles/002/retrospective.md; cycle 1: cycles/001/retrospective.md; retrospective 2: retrospectives/002-rounds-045-100.md.
@@ -23,10 +23,10 @@ Each: question · H-entry · state · last worked · owner.
 
 - **T10 · guard audit** · H-015 (R-017), H-032 · F-057. E-409 (162): twisted HH dims have power but add nothing over Cartan level, miss F-055 and the 14-class: STOP this count. `refuseNonTilting` default OFF (decided 140). E-403 (159): CLOSABLE (33-class depth 7 with refusal on is decided in advance; one more ball inert); 15 of 28 depth-8 14-class balls find no join, H-032 lower bound 3; 13 largest balls (~11 000 CPU-s) overnight, not approved. CLOSED at 160 for depth 7; depth 8 not approved. · 160 · toolsmith
 - **T5 / H-023 -> H-034 · child = End(T)** · H-023 SUPPORTED at scope; F-060. Round 161: E-404 (Theorem S over Q: 'other' and cyclic-through-i* covered; false over F_2 at step 7), E-405 (non-author module certificate YES at 2 000 + 129 steps). H-034 left: R steps, D(i) cyclic, `reduce` raising at cyclic parents (17/618). No more sampling. · 161 · theorist, skeptic
-- **T3/T8 · [162: E-407, E-408] Cartan-level invariants, nu-families** · H-024 (F-055), H-025 (F-058), H-033 · E-372: 223 plant 2-/3-adically equivalent; p = 19 unchecked. E-393: Lemma O (orthogonality of slopes). E-399 (158): Lemma U proved at CI types given (G) (unsourced); E-400: rate form = Serre dim (EL 6.3). E-401: F-058 third nu code. E-406 (161): (G) sourced for graded CI (1905.02375 Thm 2.5), contradicted for non-CI; Lemma B; growth at six linear to k ~ 125. Open: Lemma U at non-CI LNAs, source for (G), D vs line reading S', non-uniserial nu, group of 140, second nu code. · 158 · theorist, maverick
-- **T7 · H-010** (dormant since 143) · E-343, E-367: clean cell (8,4)(10,3)+(5,2)(12,3) decided at k = 4, no lowering; 8 capped cells ~2 h. Round 153 (E-388): PARKED, not closed: no clean YES control; 8 capped cells = 168 shards ~2.5 h only add a NO. · 153 · scholar
+- **T3/T8 · [163: E-410, E-411] Cartan-level invariants, nu- families** · H-024 (F-055), H-025 (F-058), H-033 · E-410 (163): Theorem C, a finite certificate (one map per simple, cone of the other slope) proves Lemma U's bounded offset and no third slope at N_14(5), N_15(3), N_15(8) and the six non-CI LNAs, over Q and F_P; not closed: E-375 exact increments, orbit count, naturality, other LNAs. E-411: K0 test replicated; a pass does not identify the algebra (same chi). Open: D vs S', non-uniserial nu, second nu code, group of 140. · 163 · theorist, skeptic
+- **T7 · H-010** SUPPORTED, not retired · E-412 (163): marked Cartan form is preserved by interior tilting sequences; gap-2 argument for (3,3), (3,4) at gap 1 and (4,3) at gap 2, any length/margin, J = 0; 8 capped cells and clean (4,3) n <= 14 decided NO. E-336's k = 4 NO was a depth artefact. Open: bystander cells, J != 0 steps at K = 4, (l,l) l >= 4 intermediate overlaps. · 163 · maverick
 - **H-031** RETIRED round 158 (E-400, moot for the library; truth undecided).
-- **T7 note (planning 004):** theorist writes a gap-2 argument by the round-168 conference or H-010 is retired from the agenda.
+- **T7 note:** the gap-2 deadline (round 168) is met by E-412 for three pairs; H-010 stays on the agenda only for bystanders.
 - **S-1 · vertex deletion** · CLOSED at conference 156 · H-026 SUPPORTED, odd n, h >= 1, key level only (E-394: even-n failure = Fosse Thm 4.2; h = 0 breaks at n = 12). Nothing predicted.
 - **F-056** (closed thread) re-derived non-author at n = 5-7 without D^b(B_n) ~ D^b(kD_n) (E-402, 159).
 - **Closed:** T11 (H-030), T6 (H-017b), H-027 (F-056), H-029 (retired), T1, T2; **T9 long runs** parked (`OVERNIGHT.md` Menu 4).
@@ -49,6 +49,7 @@ Closed at 140: see cycles/002/backlog.md (settled, retired, converted, carried).
 Step 4 of H-023 (library child: a code reading plus Theorem S over Q (E-404), hand lemmas and samples; R steps and D(i) cyclic open; F1, F2 now sourced, E-406); the Cartan-level NO at n = 12 and for LNAs, not plants (q_S, E-308/E-272; Nikulin NOT used); the (D) rule's r-part (false at N_17(6), E-370) and the CI-degree reading of the two nu-families (retrodictions; R-019); S-1's K-law (key level); E-151 counts are capped BFS samples.
 
 ## Standing facts
+- Round 163: E-410 (Theorem C), E-411 (K0 test replicated), E-412 (H-010 marked form).
 - Round 161: E-404 (Theorem S), E-405 (non-author certificate), E-406 (literature; three files in research/literature/).
 - arXiv is reachable (STEERING, standing permissions).
 - Round 159: E-401 (F-058 third nu code), E-402 (F-056 re-derived), E-403 (T10 closable, 15 depth-8 balls no join). Owed: Happel Serre-functor statement number (UNVERIFIED), Q-run of F-058 certificates.
@@ -60,9 +61,9 @@ Step 4 of H-023 (library child: a code reading plus Theorem S over Q (E-404), ha
 <!-- persona · last round worked · last round refereed -->
 | persona | worked | refereed |
 |---|---|---|
-| experimentalist | 162 | 159 (toolsmith) |
-| theorist | 161 | 162 (toolsmith) |
-| skeptic | 161 | 162 (experimentalist) |
+| experimentalist | 162 | 163 (skeptic) |
+| theorist | 163 | 163 (maverick) |
+| skeptic | 163 | 163 (theorist) |
 | scholar | 162 | 151 (skeptic) |
 | toolsmith | 162 | 161 (scholar) |
-| maverick | 160 (conference) | 162 (scholar) |
+| maverick | 163 | 162 (scholar) |

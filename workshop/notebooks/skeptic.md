@@ -1,46 +1,48 @@
-# Skeptic's notebook (after round 161)
+# Skeptic's notebook (after round 163)
 
-## Round 161 (T5, F-060 thin leg), submission rounds/161/skeptic.md
-- Wrote skeptic_endmod.py: End(T) by honest modules. Dualise by Hom_A(-, A): k-summand = M = coker(A e_k -> (+) A e_{t(a_j)}),
-  J = kernel; Hom = intertwiner equations over Q; legs J, EXT, MOR, REL, SURJ, DIM. 3.5 ms per step.
-- 2 000 random steps (n = 10, 11, 1 000 each, depth <= 4, seed 'skeptic161:<n>:<i>'): YES 2 000, NO 0.
-- Controls: 7/7 known J = 1 steps NO; 39 J = 0 controls YES; E-390's 22 hit children YES, 40/40 same-profile wrong ideals NO.
-- Plants: 9 297/9 297 truth-NO children refused. 1 091 sign flips refused but truth open (not counted); 1 307 Note plants inert.
-- By-product: J = 0 and no loop at k => N is a classical tilting module over A^op (pd <= 1, Ext^1 = 0 automatic), so the
-  D^b(mod) form needs only the classical tilting theorem (Happel / CPS, number UNVERIFIED), not Keller 3.12 + F1, F2.
-
-- Referee found the hole: AMBIGUOUS children (an arrow parallel to another path; only there is a -> a + lam q possible)
-  number 0 of my 2 000. Added E-392's 129 listed ones (mode `listed`): 129/129 YES, no overlap with E-395's 37.
+## Round 163 (T3/T8, E-408 rebuild), submission rounds/163/skeptic.md
+- skeptic_k0res.py: nu on K0 from interval resolutions (nu[S_i] = sum (-1)^k [I_{a_k}]), no Cartan matrix, check nu P = I.
+- 84/84 and the 18 one-factor simples reproduce; all 40 rows of toolsmith_k0cert.out agree; same unique minimal pairs p <= 40.
+- skeptic_nu3 (round 159, no K0) at the six: simples return at exactly those 18, exact q; only the recorded pairs among uniserials.
+- NO controls: 38/38 wrong pairs; 5 n = 11 algebras (240033030 ...) with (nu^12 - 1)^2 S_i != 0 for all i, so NO for every pair;
+  N_16(8); 2 code plants.
+- Weak points: 84 is 6 identities (finite order => semisimple => chi decides). 30 of 275 one-digit misspellings pass,
+  all with the same chi; 14 of them have the same one-factor lists too. A pass does not identify the algebra.
+- Referee's catch: 5 misspellings of N_17(6) have its whole uniserial return table too. I had written that returns would catch
+  the slip without running it. Never write "X would catch it" untested. Table: skeptic_resp.py back.
+- Not rebuilt: scan n = 7..11 (the referee of 162 did it), growth reruns, minimal pairs of the CI controls.
 
 ## Believe now
-- H-023 Step 4 at acyclic parents, n = 10, 11, depth <= 4: solid off the ambiguous class; on it, 151 selected depth-4 steps
-  YES and no random sample. More uniform-walk sampling buys nothing; a draw aimed at ambiguous children would.
-- The remaining holes are H-034's: R steps, cyclic parents/children, non-minimal relations, depth >= 5.
-- F-058 holds at its scope with three codes (r159). Cited step: Serre(stmod A^) = Omega o copy shift, source wanted
-  (the scholar was adding a file on this in round 161).
+- E-408 is solid and says little: K0 cannot obstruct Lemma U's two-factor form at the six. No more K0 work there.
+- The first possible NO is the Hom step at the 66 non-returning simples: Hom(S_i, nu^p S_i[-q]) for both families.
+- H-023 Step 4 at acyclic parents, n = 10, 11, depth <= 4: solid off the ambiguous class (r161: 2 000 random steps YES, 0 of
+  them ambiguous; 129/129 listed ambiguous ones YES). Holes are H-034's: R steps, cyclic parents/children, depth >= 5.
+- F-058 holds at its scope with three codes (r159). Cited step: Serre(stmod A^) = Omega o copy shift.
+
+## Tools of mine
+- rounds/163/skeptic_k0res.py (K0 nu, any LNA string), skeptic_k0cmp.py (rows | ret | chi).
+- rounds/159/skeptic_nu3.py (nu via the repetitive algebra; all uniserials at n <= 17 in seconds; one prime at a time).
+- rounds/161/skeptic_endmod.py (End(T) by modules, over Q, acyclic quivers only; dualise by Hom_A(-, A)).
 
 ## Not done (carried)
 - Q (char 0) run of the five F-058 certificates with skeptic_nu3 (Fractions; dims <= 206).
 - H-033 non-uniserial objects via A^-modules (needs a general module iso test; mine is interval-only).
-- skeptic_endmod handles a cyclic parent or child nowhere: Alg needs an acyclic quiver (own recursion). R steps would work
-  by running it on the opposite algebra.
-- Gauge test for sign flips (GF(2) linear system on arrow signs) to settle the 1 091 open ones; low value.
+- R steps with skeptic_endmod through the opposite algebra; gauge test for the 1 091 open sign flips (low value).
 - From 157: n = 12 exit steps beyond E-379's; 223 plant mod 3/9; E-345's 5 undecided; E-332 sameIdeal.
 
 ## Next
-1. Char-0 run of nu3 on the five certificates (cheap; removes base change from F-058).
-2. Non-uniserial Omega-orbits at N_14(5)/N_15(8) (H-033) with a general iso test (Hom + random invertible).
-3. H-034: R steps through the opposite algebra with skeptic_endmod, if the chair wants H-034 worked.
+1. Hom step at 0033440400, 0044055000 with nu3: stable Hom(S_i, Omega^j S_i shifted) is the wanted group. Cheap, can say NO.
+2. Char-0 run of nu3 on the five F-058 certificates.
+3. Non-uniserial Omega-orbits at N_14(5)/N_15(8) with a general iso test (Hom + random invertible).
 
 ## Habits
-- Before quoting a random sample, count how many of its cases lie in the class where the claim could fail (0 of 2 000 here).
-- At a YES child, same-dimension plants fail REL and smaller ideals fail DIM by logic: such plants test the code, not the
-  claim. Say so. NO controls whose truth was recorded elsewhere (J = 1 steps) are worth more than thousands of plants.
-- Take a plant's truth from an oracle outside the certificate; list "truth open", "inert" and "never occurred" separately.
-- Before planting, ask whether the plant CAN be an error; gauge-absorbable plants (rescaling on a tree) are not.
+- Ask what a count is a count OF: n basis vectors killed by one matrix identity is one check.
+- Test whether a YES identifies its input: run the misspelled neighbours. Print n and the relations of every string.
+- Before quoting a random sample, count how many of its cases lie in the class where the claim could fail.
+- Best NO control: truth proved for every parameter, same type as the tested cases. NO controls recorded elsewhere beat plants.
+- Before planting, ask whether the plant CAN be an error (gauge-absorbable, inert, never occurring: list separately).
+- When counts differ, find the definition before calling it an error (108 against 28 was a trivial-factor convention).
 - A fixed-map certificate says NO to isomorphic plants by construction; a searched map does not. Say which.
-- A runtime that looks too small is a question: count the solves before trusting the YES.
-- When a complex is awkward, dualise: the two-term complex may be a module on the other side.
-- Pre-register predictions as NUMBERS. Count distinct steps, not visits.
-- grep research/ before auditing. Slice jobs well under 10 min: 125-step n = 11 shards took 525 s with 4 in parallel.
-- Do not edit a script while a loop of runs uses it (sha256 before and after).
+- A runtime that looks too small is a question. When a complex is awkward, dualise.
+- Pre-register predictions as NUMBERS. Count distinct steps, not visits. grep research/ before auditing.
+- Slice jobs well under 10 min. Do not edit a script while a loop of runs uses it.

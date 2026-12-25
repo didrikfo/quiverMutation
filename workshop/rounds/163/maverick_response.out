@@ -1,0 +1,65 @@
+# slide 7
+l 3 033000 -> 003300 [-6, -6] gate and tilting True, ends kept True
+l 4 0440000 -> 0044000 [-7, -7] gate and tilting True, ends kept True
+l 5 05500000 -> 00550000 [-8, -8] gate and tilting True, ends kept True
+l 6 066000000 -> 006600000 [-9, -9] gate and tilting True, ends kept True
+l 7 0770000000 -> 0077000000 [-10, -10] gate and tilting True, ends kept True
+# collapse 7
+l 3 330 [-5, -5] gate and tilting [True, True] -> 030
+l 4 4400 [-6, -6] gate and tilting [True, True] -> 0400
+l 5 55000 [-7, -7] gate and tilting [True, True] -> 05000
+l 6 660000 [-8, -8] gate and tilting [True, True] -> 060000
+l 7 7700000 [-9, -9] gate and tilting [True, True] -> 0700000
+# chi 9
+(4,3) gap 2 n 6 | b, c = 0 0 | type A b, c = 0 0 | a - a_A = x**2*(x + 1)/(x - 1) | d - d_A = -x**4*(x + 1)/(x - 1) | (d-d_A)/(a-a_A) = -x**2
+(3,4) gap 1 n 6 | b, c = 0 0 | type A b, c = 0 0 | a - a_A = x**2*(x + 1)/(x - 1) | d - d_A = -x**4*(x + 1)/(x - 1) | (d-d_A)/(a-a_A) = -x**2
+(3,3) gap 1 n 5 | b, c = 0 0 | type A b, c = 0 0 | a - a_A = x**2/(x - 1) | d - d_A = -x**4/(x - 1) | (d-d_A)/(a-a_A) = -x**2
+(4,4) gap 1 n 6 | b, c = 0 0 | type A b, c = 0 0 | a - a_A = x**2*(x + 1)/(x - 1) | d - d_A = -x**4*(x + 1)/(x - 1) | (d-d_A)/(a-a_A) = -x**2
+(5,5) gap 1 n 7 | b, c = 0 0 | type A b, c = 0 0 | a - a_A = x**2*(x**2 + x + 1)/(x - 1) | d - d_A = -x**4*(x**2 + x + 1)/(x - 1) | (d-d_A)/(a-a_A) = -x**2
+(6,6) gap 1 n 8 | b, c = 0 0 | type A b, c = 0 0 | a - a_A = x**2*(x + 1)*(x**2 + 1)/(x - 1) | d - d_A = -x**4*(x + 1)*(x**2 + 1)/(x - 1) | (d-d_A)/(a-a_A) = -x**2
+(7,7) gap 1 n 9 | b, c = 0 0 | type A b, c = 0 0 | a - a_A = x**2*(x**4 + x**3 + x**2 + x + 1)/(x - 1) | d - d_A = -x**4*(x**4 + x**3 + x**2 + x + 1)/(x - 1) | (d-d_A)/(a-a_A) = -x**2
+(8,8) gap 1 n 10 | b, c = 0 0 | type A b, c = 0 0 | a - a_A = x**2*(x + 1)*(x**2 - x + 1)*(x**2 + x + 1)/(x - 1) | d - d_A = -x**4*(x + 1)*(x**2 - x + 1)*(x**2 + x + 1)/(x - 1) | (d-d_A)/(a-a_A) = -x**2
+(9,9) gap 1 n 11 | b, c = 0 0 | type A b, c = 0 0 | a - a_A = x**2*(x**6 + x**5 + x**4 + x**3 + x**2 + x + 1)/(x - 1) | d - d_A = -x**4*(x**6 + x**5 + x**4 + x**3 + x**2 + x + 1)/(x - 1) | (d-d_A)/(a-a_A) = -x**2
+# pair2 16
+isolated overlap-2 pairs with span <= 16 : 78 | b or c != 0: 0 | equal to type A mod P at some pad s <= 200: 0
+# bc0 16
+n 4 rows 1 with b = c = 0: 0 [] 0.0
+n 5 rows 3 with b = c = 0: 0 [] 0.0
+n 6 rows 7 with b = c = 0: 0 [] 0.0
+n 7 rows 15 with b = c = 0: 0 [] 0.0
+n 8 rows 31 with b = c = 0: 0 [] 0.0
+n 9 rows 63 with b = c = 0: 0 [] 0.0
+n 10 rows 127 with b = c = 0: 0 [] 0.1
+n 11 rows 255 with b = c = 0: 0 [] 0.1
+n 12 rows 511 with b = c = 0: 0 [] 0.2
+n 13 rows 1023 with b = c = 0: 0 [] 0.5
+n 14 rows 2047 with b = c = 0: 0 [] 1.1
+n 15 rows 4095 with b = c = 0: 0 [] 2.5
+n 16 rows 8191 with b = c = 0: 0 [] 6.8
+# jnz 6 4
+n/margin 6 K 4 rows 42 | gate-admitted steps with J != 0: 0 from [] | gate-only links 111 broken 0 | tilting-only links 111 broken 0 | secs 5.6
+# jnz 8 4
+n/margin 8 K 4 rows 429 | gate-admitted steps with J != 0: 24 from [('030300', 4), ('030330', 6), ('330300', 6), ('330330', 8)] | gate-only links 2312 broken 0 | tilting-only links 2312 broken 0 | secs 256.9
+# jnz 1 3 "<9 cells of E-343/E-367 at the head of this round + (8,4)(10,3)>"
+00403000 J != 0 steps 0 links 4 min overlap 2 9.3
+0020040303000 J != 0 steps 0 links 9 min overlap 2 68.0
+00300403040000 J != 0 steps 0 links 3 min overlap 2 111.2
+00300403000200 J != 0 steps 0 links 10 min overlap 2 120.1
+0020403000200 J != 0 steps 0 links 25 min overlap 2 192.0
+0020040300500000 J != 0 steps 0 links 10 min overlap 2 237.6
+00204030003000 J != 0 steps 0 links 9 min overlap 2 245.1
+003004030040000 J != 0 steps 0 links 4 min overlap 2 256.1
+00403020500000 J != 0 steps 0 links 8 min overlap 2 362.9
+0040403000500000 J != 0 steps 0 links 3 min overlap 2 462.2
+n/margin 1 K 3 rows 10 | gate-admitted steps with J != 0: 0 from [] | gate-only links 85 broken 0 | tilting-only links 85 broken 0 | secs 462.2
+# bc0 13 2
+n 4 rows 1 with b = c = 0: 0 [] 0.0
+n 5 rows 5 with b = c = 0: 0 [] 0.0
+n 6 rows 18 with b = c = 0: 0 [] 0.0
+n 7 rows 57 with b = c = 0: 0 [] 0.0
+n 8 rows 169 with b = c = 0: 0 [] 0.1
+n 9 rows 482 with b = c = 0: 0 [] 0.1
+n 10 rows 1341 with b = c = 0: 0 [] 0.4
+n 11 rows 3669 with b = c = 0: 0 [] 1.1
+n 12 rows 9922 with b = c = 0: 0 [] 3.8
+n 13 rows 26609 with b = c = 0: 0 [] 12.6

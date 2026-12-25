@@ -1,0 +1,44 @@
+form a+bx^p+cx^q+dx^(p+q): checks 2112 failures 0
+8,4:10,3 m 1 n 10 base 2 targets 128 tree chi 6 marked 0 [] 0.0
+8,4:10,3 m 2 n 12 base 2 targets 512 tree chi 6 marked 0 [] 0.1
+8,4:10,3 m 3 n 14 base 2 targets 2048 tree chi 6 marked 0 [] 0.2
+8,4:10,3:11,3 m 1 n 11 base 2 targets 256 tree chi 6 marked 1 ['0003000000'] 0.2
+8,4:10,3:11,3 m 2 n 13 base 2 targets 1024 tree chi 6 marked 1 ['000030000000'] 0.3
+8,4:10,3:11,3 m 3 n 15 base 2 targets 4096 tree chi 6 marked 1 ['00000300000000'] 0.5
+8,3:9,3 m 1 n 9 base 2 targets 64 tree chi 3 marked 0 [] 0.5
+8,3:9,3 m 2 n 11 base 2 targets 256 tree chi 3 marked 0 [] 0.5
+8,3:9,3 m 3 n 13 base 2 targets 1024 tree chi 3 marked 0 [] 0.6
+8,3:9,3:10,3 m 1 n 10 base 2 targets 128 tree chi 3 marked 1 ['000300000'] 0.6
+8,3:9,3:10,3 m 2 n 12 base 2 targets 512 tree chi 3 marked 1 ['00003000000'] 0.7
+8,3:9,3:10,3 m 3 n 14 base 2 targets 2048 tree chi 3 marked 1 ['0000030000000'] 0.8
+5,2:8,4:10,3:12,3 m 1 n 15 base 2 targets 4096 tree chi 8 marked 0 [] 0.9
+5,2:8,4:10,3:12,3 m 2 n 17 base 2 targets 16384 tree chi 8 marked 0 [] 1.9
+5,2:8,4:10,3:12,3 m 3 n 19 base 2 targets 65536 tree chi 8 marked 0 [] 7.1
+5,2:8,4:10,3:13,5 m 1 n 18 base 2 targets 32768 tree chi 4 marked 0 [] 9.3
+5,2:8,4:10,3:13,5 m 2 n 20 base 2 targets 131072 tree chi 8 marked 0 [] 19.8
+5,2:8,4:10,3:13,5 m 3 n 22 base 2 targets 524288 tree chi 8 marked 0 [] 79.8
+5,3:8,4:10,3:12,4 m 1 n 16 base 2 targets 8192 tree chi 0 marked 0 [] 80.1
+5,3:8,4:10,3:12,4 m 2 n 18 base 2 targets 32768 tree chi 0 marked 0 [] 82.2
+5,3:8,4:10,3:12,4 m 3 n 20 base 2 targets 131072 tree chi 0 marked 0 [] 93.6
+5,3:8,4:10,3:14,2 m 1 n 16 base 2 targets 8192 tree chi 8 marked 0 [] 93.9
+5,3:8,4:10,3:14,2 m 2 n 18 base 2 targets 32768 tree chi 8 marked 0 [] 95.9
+5,3:8,4:10,3:14,2 m 3 n 20 base 2 targets 131072 tree chi 8 marked 0 [] 106.8
+5,3:8,4:10,3:13,4 m 1 n 17 base 2 targets 16384 tree chi 0 marked 0 [] 107.7
+5,3:8,4:10,3:13,4 m 2 n 19 base 2 targets 65536 tree chi 0 marked 0 [] 112.6
+5,3:8,4:10,3:13,4 m 3 n 21 base 2 targets 262144 tree chi 0 marked 0 [] 137.3
+6,2:8,4:10,3:14,2 m 1 n 15 base 2 targets 4096 tree chi 6 marked 0 [] 137.5
+6,2:8,4:10,3:14,2 m 2 n 17 base 2 targets 16384 tree chi 6 marked 0 [] 138.3
+6,2:8,4:10,3:14,2 m 3 n 19 base 2 targets 65536 tree chi 6 marked 0 [] 143.7
+6,2:8,4:10,3:14,3 m 1 n 16 base 2 targets 8192 tree chi 8 marked 0 [] 144.1
+6,2:8,4:10,3:14,3 m 2 n 18 base 2 targets 32768 tree chi 8 marked 0 [] 146.5
+6,2:8,4:10,3:14,3 m 3 n 20 base 2 targets 131072 tree chi 8 marked 0 [] 156.7
+6,4:8,4:10,3:14,5 m 1 n 18 base 2 targets 32768 tree chi 0 marked 0 [] 158.9
+6,4:8,4:10,3:14,5 m 2 n 20 base 2 targets 131072 tree chi 0 marked 0 [] 169.6
+6,4:8,4:10,3:14,5 m 3 n 22 base 2 targets 524288 tree chi 0 marked 0 [] 230.7
+8,4:10,3:12,2:14,5 m 1 n 16 base 2 targets 8192 tree chi 12 marked 0 [] 231.1
+8,4:10,3:12,2:14,5 m 2 n 18 base 2 targets 32768 tree chi 16 marked 0 [] 233.9
+8,4:10,3:12,2:14,5 m 3 n 20 base 2 targets 131072 tree chi 16 marked 0 [] 245.9
+
+real	4m6.192s
+user	3m22.261s
+sys	0m42.544s
