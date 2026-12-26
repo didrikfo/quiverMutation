@@ -248,3 +248,4 @@ The format stays open to change at each cycle retrospective.
 - round 140 (closing conference): `refuseNonTilting` default stays off; depth-8 T10 overnight run not approved; no OVERNIGHT.md change -- decided by the chair of round 140; no question was open
 - round 148 (conference): overnight depth-8 n = 12 T10 run not approved; phase 3 is the H-023 problem session; no OVERNIGHT.md change -- decided by the chair of round 148; no question was open
 - round 160 (closing conference): `refuseNonTilting` default stays off; depth-8 n = 12 T10 run not approved; no OVERNIGHT.md change -- decided by the chair of round 160; no question was open
+- round 164 (conference): `refuseNonTilting` default stays off; depth-8 n = 12 T10 run not approved; no OVERNIGHT.md change -- decided by the chair of round 164; no question was open

@@ -5,6 +5,19 @@ See [`README.md`](README.md) for conventions.
 
 ---
 
+## F-061 — Lemma U's bounded offset holds, by a finite one-map-per-simple certificate (Theorem C), at nine LNAs only: N_14(5), N_15(3), N_15(8) and the six two-family LNAs with no known CI model, over Q and F_P; no third nu-periodic slope there
+*2026-12-26* · *workshop round 164 (chair, ledger); evidence E-410, E-408, E-411; refereed rounds 163 (skeptic, independent nu code), 163 (experimentalist)*
+
+**The claim, at its scope.** At each of the nine LNAs, for every simple S there is a map f_S between S and nu^p S[-q] of one nu-slope whose cone has the other slope; this gives the bounded offset of Lemma U (upper half for every object, lower half for objects with Hom to both slopes) and excludes a third nu-periodic slope, without the operator ring R(A), (G) or LMR Conj 5.7. Checked by machine over Q and F_P (2^31-1) with two independent nu codes; controls: N_16(8) 0/16, wrong pairs / planted zero map at N_14(5) 2/14.
+
+**What it does not say.** Nothing about other LNAs (the hypothesis is checked at nine only); the nine strings have not been re-derived by a non-author code from invariants (E-406 already ran wrong strings; E-411: a K0 pass does not identify the algebra, 30/275 misspellings pass); no wrong-slope plant at a non-CI LNA; E-375's exact increments, the orbit count and naturality of the maps are open; H-033 stays OPEN.
+
+**Open points** (assigned in the round 164 agenda): string audit by a non-author code; certificate on the E-411 misspellings and K0-NO algebras (must fail); scan at n = 10..13; dim Hom(S_i, nu^p S_i[-q]) at the 66 non-returning simples.
+
+Reproduce: `timeout 10m bash workshop/rounds/163/theorist_all.sh`; `theorist_sk.py [--Q]`.
+
+---
+
 ## F-060 — H-023 at n = 10, 11 (random sample, depth <= 4, F side, acyclic parents): at all 236 304 gate-admitted steps of 600 random LNAs' balls J = 0 and the Lemma-H-only End(T) certificate says YES; non-author isomorphism rebuild only at 37 steps, non-author J on a 3 746-step sample; n = 12 key group of 47 to depth 4 (51 338 steps) and depth 5 of its 14-class (31 118) likewise
 *2026-12-17* · *workshop round 157 (chair); evidence E-389, E-392, E-395, E-396, refereed rounds 154-157*
 

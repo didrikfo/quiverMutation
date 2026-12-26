@@ -5,6 +5,12 @@ human coming back after a while: what was claimed, what survived review, what
 was promoted into `research/`, what the chair needs from you. Each entry at
 most `max_digest_entry_lines` lines, linking to `rounds/NNN/` for the rest.
 
+## Round 164 -- 2026-12-26 -- conference (closes phase 1, cycle 004)
+All six personas gave positions. Convergence: the weak link is that Theorem C (E-410) and the K0 test rest on nine LNA strings and a K0 pass that does not identify the algebra (E-411); Step 4 of H-023 is second. Disagreement: skeptic/toolsmith want a NO for the certificate first, theorist/scholar want the general reason (aisle); chair: NO-power first (165), proof push (166).
+Ledger: **F-061** written at scope (Lemma U's bounded offset and no third nu-slope at nine LNAs, Q and F_P; open: string audit, misspellings, plant at a non-CI LNA, scan n = 10..13). **R-020** (E-336's "(14,2) does not lower at k = 4" was a depth artefact). No hypothesis status changed; H-032 dimension count stopped; T10 closed at depth 7.
+Phase 2 agenda: (1) NO-power/strings for Theorem C, (2) proof push on why the certificate exists, (3) H-010 at J != 0 steps, (4) H-032 product structure / marked classes, (5) free slots: held-out slopes, ambiguous-child sample, n >= 14 D vs S_w. Summary: cycles/004/phase-1.md.
+**No questions for the human.**
+
 ## Round 163 -- 2026-12-25 -- ordinary
 Theorist (E-410): a finite certificate (one map per simple whose cone has the other slope) proves Lemma U's bounded offset and excludes a third nu-slope at N_14(5), N_15(3), N_15(8) and the six non-CI LNAs, over Q and F_P, with no operator ring, no (G); referee skeptic's independent nu code reproduces all; the operator-ring route is not closed and E-375's exact increments stay unproved. Skeptic (E-411): E-408's K0 test reproduces 84/84 with Cartan-free code, but it is six identities decided by chi, and 30 of 275 one-digit misspellings pass. Maverick (E-412): the Cartan form with end projectives marked is preserved by interior tilting sequences: gap-2 argument for three isolated pairs, 8 capped E-343 cells decided NO for tilting mutations; H-010 not retired (J != 0 steps of the gate not covered; E-336's NO was a depth artefact). All three minor revisions, answered, accepted (maverick narrowed). Promoted E-410..E-412; H-033 OPEN, H-010 SUPPORTED. Round 164 is the phase-1 conference.
 **No questions for the human.**

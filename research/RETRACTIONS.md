@@ -6,6 +6,15 @@ does not. See [`README.md`](README.md).
 
 ---
 
+## R-020 — "(8,5)(10,4)+(14,2) does not lower its overlap at k = 4" (E-336's null for the (14,2) bystander, read as a control for E-330), at depth-limited scope: a depth artefact
+*retracted 2026-12-26* · corrected by E-412 (workshop round 163, maverick, refereed by theorist; conference round 164)
+
+Held: E-336 reported that the bystander (14,2) does not lower the maximum overlap 3 -> 2 at k = 4, margin 1, so only (13,2) and (12,3) were controls.
+
+**False as a statement about the cell.** It lowers at k = 5: the k = 4 null was a depth artefact (E-412). Not retracted: that a control exists for E-330's null at this shape; the (13,2), (12,3) controls stand. H-010 stays SUPPORTED; its bystander cells remain open.
+
+---
+
 ## R-019 — "Each nu-shift family of an LNA is exactly one periodic nu-orbit" (E-355's pattern, carried in STATE's weakest claims), at uniserial scope: false at N_14(5) and N_15(8)
 *retracted 2026-12-03* · corrected by E-362 (workshop round 142, maverick, refereed by experimentalist; conference round 144)
 
