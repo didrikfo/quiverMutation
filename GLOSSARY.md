@@ -713,3 +713,5 @@ the folded offsets are equal-size singleton orbits. E-061.
 - **slope of a nu-periodic object** (H-033, E-393): Y has slope q/p if nu^p Y ~ Y[q] (p >= 1), nu the Serre functor of D^b(mod A). **Lemma O:** objects of different slopes are Hom^*-orthogonal when gl.dim A is finite; so a nonzero object has at most one slope. **non-family uniserial:** a uniserial in neither of D's two K0 families (E-375's "O-only" / "K0-mixed").
 
 - **upper / lower Serre dimension** (uSdim, lSdim; H-033, E-400): Elagin-Lunts Def. 5.3, the limsup / liminf growth rate of Hom(G, S^m G') degrees. For A of finite global dimension, uSdim = lim -lo(nu^k A)/k, lSdim = lim -hi(nu^k A)/k; every slope of a nu-periodic object lies in [lSdim, uSdim].
+
+- **direction lemma** (E-414): for X exceptional (End = k) and not nu-periodic, if X has a certificate map of one direction with cone of slope s', no map X -> nu^{jp}X[-jq] has a cone of slope s' (a certificate has exactly one direction). **Exceptional-cycle twist** (E-415, Theorem T): when nu^p1[-q1] = T_E^{-1} for the twist T_E along an exceptional cycle E_0..E_{p-1}, the certificate is the natural triangle T X -> X -> C_X.

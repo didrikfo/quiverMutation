@@ -1,0 +1,140 @@
+== twist (Theorem T)
+REL 8888888000000
+   E = [2,2] returns (8,9); exceptional 8-cycle: True (0 of 64 Hom^* dims wrong); nu^9 T_E(P_i) = P_i[10] at 15 of 15 projectives
+REL 8888888000000
+   E = [2,2] returns (8,9); exceptional 8-cycle: True (0 of 64 Hom^* dims wrong); nu^8 T_E(P_i) = P_i[9] at 0 of 15 projectives
+REL 3333333333330
+   E = [1,2] returns (8,9); exceptional 8-cycle: True (0 of 64 Hom^* dims wrong); nu^9 T_E(P_i) = P_i[10] at 15 of 15 projectives
+   E = [2,4] returns (8,9); exceptional 8-cycle: True (0 of 64 Hom^* dims wrong); nu^9 T_E(P_i) = P_i[10] at 15 of 15 projectives
+   E = [4,6] returns (8,9); exceptional 8-cycle: True (0 of 64 Hom^* dims wrong); nu^9 T_E(P_i) = P_i[10] at 15 of 15 projectives
+   E = [6,8] returns (8,9); exceptional 8-cycle: True (0 of 64 Hom^* dims wrong); nu^9 T_E(P_i) = P_i[10] at 15 of 15 projectives
+   E = [8,10] returns (8,9); exceptional 8-cycle: True (0 of 64 Hom^* dims wrong); nu^9 T_E(P_i) = P_i[10] at 15 of 15 projectives
+   E = [10,12] returns (8,9); exceptional 8-cycle: True (0 of 64 Hom^* dims wrong); nu^9 T_E(P_i) = P_i[10] at 15 of 15 projectives
+   E = [12,14] returns (8,9); exceptional 8-cycle: True (0 of 64 Hom^* dims wrong); nu^9 T_E(P_i) = P_i[10] at 15 of 15 projectives
+   E = [14,15] returns (8,9); exceptional 8-cycle: True (0 of 64 Hom^* dims wrong); nu^9 T_E(P_i) = P_i[10] at 15 of 15 projectives
+   uniserials with nu^8 E = E[9]: 8
+REL 444444444400
+   E = [1,3] returns (11,13); exceptional 11-cycle: True (0 of 121 Hom^* dims wrong); nu^12 T_E(P_i) = P_i[14] at 14 of 14 projectives
+   E = [2,2] returns (11,13); exceptional 11-cycle: True (0 of 121 Hom^* dims wrong); nu^12 T_E(P_i) = P_i[14] at 14 of 14 projectives
+   E = [3,6] returns (11,13); exceptional 11-cycle: True (0 of 121 Hom^* dims wrong); nu^12 T_E(P_i) = P_i[14] at 14 of 14 projectives
+   E = [6,9] returns (11,13); exceptional 11-cycle: True (0 of 121 Hom^* dims wrong); nu^12 T_E(P_i) = P_i[14] at 14 of 14 projectives
+   E = [9,12] returns (11,13); exceptional 11-cycle: True (0 of 121 Hom^* dims wrong); nu^12 T_E(P_i) = P_i[14] at 14 of 14 projectives
+   E = [12,14] returns (11,13); exceptional 11-cycle: True (0 of 121 Hom^* dims wrong); nu^12 T_E(P_i) = P_i[14] at 14 of 14 projectives
+   E = [13,13] returns (11,13); exceptional 11-cycle: True (0 of 121 Hom^* dims wrong); nu^12 T_E(P_i) = P_i[14] at 14 of 14 projectives
+   uniserials with nu^11 E = E[13]: 7
+REL 666666660000
+   E = [1,5] returns (11,13); exceptional 11-cycle: True (0 of 121 Hom^* dims wrong); nu^12 T_E(P_i) = P_i[14] at 14 of 14 projectives
+   E = [2,2] returns (11,13); exceptional 11-cycle: True (0 of 121 Hom^* dims wrong); nu^12 T_E(P_i) = P_i[14] at 14 of 14 projectives
+   E = [4,4] returns (11,13); exceptional 11-cycle: True (0 of 121 Hom^* dims wrong); nu^12 T_E(P_i) = P_i[14] at 14 of 14 projectives
+   E = [5,10] returns (11,13); exceptional 11-cycle: True (0 of 121 Hom^* dims wrong); nu^12 T_E(P_i) = P_i[14] at 14 of 14 projectives
+   E = [10,14] returns (11,13); exceptional 11-cycle: True (0 of 121 Hom^* dims wrong); nu^12 T_E(P_i) = P_i[14] at 14 of 14 projectives
+   E = [11,11] returns (11,13); exceptional 11-cycle: True (0 of 121 Hom^* dims wrong); nu^12 T_E(P_i) = P_i[14] at 14 of 14 projectives
+   E = [13,13] returns (11,13); exceptional 11-cycle: True (0 of 121 Hom^* dims wrong); nu^12 T_E(P_i) = P_i[14] at 14 of 14 projectives
+   uniserials with nu^11 E = E[13]: 7
+REL 555555555000
+   E = [2,2] returns (5,6); exceptional 5-cycle: True (0 of 25 Hom^* dims wrong); nu^6 T_E(P_i) = P_i[7] at 0 of 14 projectives
+   E = [13,13] returns (5,6); exceptional 5-cycle: True (0 of 25 Hom^* dims wrong); nu^6 T_E(P_i) = P_i[7] at 0 of 14 projectives
+   uniserials with nu^5 E = E[6]: 2
+== towers (Theorem C')
+55060055000 towers: depth -> simples {1: 5, 2: 8}; e.g. ((((3, 4), '->'), ((4, 5), '->')), (5, 6))
+35056600400 towers: depth -> simples {0: 1, 1: 4, 2: 8}; e.g. ((((3, 4), '->'), ((4, 5), '->')), (5, 6))
+25505055000 towers: depth -> simples {1: 5, 2: 8}; e.g. ((((4, 5), '->'), ((3, 4), '->')), (5, 6))
+35060504030 towers: depth -> simples {0: 1, 1: 3, 2: 9}; e.g. ((((3, 4), '->'), ((4, 5), '->')), (5, 6))
+50505504002 towers: depth -> simples {1: 5, 2: 8}; e.g. ((((3, 4), '->'), ((4, 5), '->')), (5, 6))
+05505050030 towers: depth -> simples {1: 5, 2: 8}; e.g. ((((3, 4), '->'), ((4, 5), '->')), (5, 6))
+34504033022 towers: depth -> simples {1: 3, 2: 10}; e.g. ((((3, 4), '->'), ((4, 5), '->')), (5, 6))
+34567005000 towers: depth -> simples {1: 7, 2: 6}; e.g. ((((3, 4), '->'), ((4, 5), '->')), (5, 6))
+34046005000 towers: depth -> simples {1: 4, 2: 9}; e.g. ((((3, 4), '->'), ((5, 6), '->')), (4, 5))
+33566600400 towers: depth -> simples {1: 6, 2: 7}; e.g. ((((5, 6), '->'), ((3, 4), '<-')), (4, 5))
+33450444400 towers: depth -> simples {0: 1, 1: 2, 2: 10}; e.g. ((((3, 4), '->'), ((4, 5), '->')), (5, 6))
+50500455000 towers: depth -> simples {1: 6, 2: 7}; e.g. ((((3, 4), '->'), ((4, 5), '->')), (5, 6))
+total {1: 55, 2: 98, 0: 3} 82 s
+30445050400 towers: depth -> simples {1: 3, 2: 10}; e.g. ((((8, 11), '->'), ((6, 7), '<-')), (2, 2))
+45050440030 towers: depth -> simples {1: 3, 2: 10}; e.g. ((((8, 11), '->'), ((6, 7), '<-')), (2, 2))
+total {1: 6, 2: 20} 69 s
+88888888000000 towers: depth -> simples {None: 16}; e.g. None
+total {None: 16} 18 s
+== one maximal index, two slopes
+30330230 index 10 | 
+    (10, 12) ->S h=1 cone returns x9
+    (10, 12) ->S h>1 cone returns x1
+    (10, 12) S-> h=0 Hom = 0 x10
+    (5, 6) ->S h=1 cone returns x9
+    (5, 6) ->S h>1 cone returns x1
+    (5, 6) S-> h=0 Hom = 0 x10
+    (10, 12) ->S (1, 1) x1
+    (10, 12) ->S (2, 2) x9
+    (5, 6) ->S (1, 1) x1
+    (5, 6) ->S (2, 2) x9
+33033030 index 10 | S1 returns (5, 6)
+    (10, 12) ->S h=1 cone returns x9
+    (10, 12) S-> h=0 Hom = 0 x9
+    (5, 6) ->S h=1 cone returns x9
+    (5, 6) S-> h=0 Hom = 0 x9
+    (10, 12) ->S (2, 2) x9
+    (5, 6) ->S (2, 2) x9
+300330030 index 12 | S4 returns (6, 7); S8 returns (6, 7)
+    (12, 14) ->S h=1 cone returns x9
+    (12, 14) S-> h=0 Hom = 0 x9
+    (6, 7) ->S h=1 cone returns x9
+    (6, 7) S-> h=0 Hom = 0 x9
+    (12, 14) ->S (2, 2) x9
+    (6, 7) ->S (2, 2) x9
+330330230 index 12 | S1 returns (6, 7)
+    (12, 14) ->S h=1 cone returns x9
+    (12, 14) ->S h>1 cone returns x1
+    (12, 14) S-> h=0 Hom = 0 x10
+    (6, 7) ->S h=1 cone returns x9
+    (6, 7) ->S h>1 cone returns x1
+    (6, 7) S-> h=0 Hom = 0 x10
+    (12, 14) ->S (1, 1) x1
+    (12, 14) ->S (2, 2) x9
+    (6, 7) ->S (1, 1) x1
+    (6, 7) ->S (2, 2) x9
+30330233022 index 16 | S11 returns (8, 9); S12 returns (8, 9); S13 returns (8, 9)
+    (16, 18) ->S h=1 cone returns x9
+    (16, 18) ->S h>1 cone returns x1
+    (16, 18) S-> h=0 Hom = 0 x10
+    (8, 9) ->S h=1 cone returns x9
+    (8, 9) ->S h>1 cone returns x1
+    (8, 9) S-> h=0 Hom = 0 x10
+    (16, 18) ->S (1, 1) x1
+    (16, 18) ->S (2, 2) x9
+    (8, 9) ->S (1, 1) x1
+    (8, 9) ->S (2, 2) x9
+30000033030 index 16 | S4 returns (8, 9); S5 returns (8, 9); S6 returns (8, 9); S7 returns (8, 9)
+    (16, 18) ->S h=1 cone returns x9
+    (16, 18) S-> h=0 Hom = 0 x9
+    (8, 9) ->S h=1 cone returns x9
+    (8, 9) S-> h=0 Hom = 0 x9
+    (16, 18) ->S (2, 2) x9
+    (8, 9) ->S (2, 2) x9
+34504030 index 18 | 
+    (18, 20) ->S h=1 cone returns x10
+    (18, 20) S-> h=1 no x10
+    (9, 10) ->S h=1 cone returns x10
+    (9, 10) S-> h=1 no x10
+    (18, 20) ->S (3, 4) x10
+    (9, 10) ->S (3, 4) x10
+50505000 index 18 | 
+    (18, 20) ->S h=1 cone returns x10
+    (18, 20) S-> h=1 no x10
+    (9, 10) ->S h=1 cone returns x10
+    (9, 10) S-> h=1 no x10
+    (18, 20) ->S (3, 4) x10
+    (9, 10) ->S (3, 4) x10
+== REVISION: Theorem T's hypothesis over Q (theorist_twistp.py), with the two NO controls
+field Q  REL 8888888000000
+   E = [2,2] returns (8,9); exceptional 8-cycle: True (0 of 64 Hom^* dims wrong); nu^9 T_E(P_i) = P_i[10] at 15 of 15 projectives
+field Q  REL 3333333333330
+   E = [1,2] returns (8,9); exceptional 8-cycle: True (0 of 64 Hom^* dims wrong); nu^9 T_E(P_i) = P_i[10] at 15 of 15 projectives
+field Q  REL 555555555000
+   E = [2,2] returns (5,6); exceptional 5-cycle: True (0 of 25 Hom^* dims wrong); nu^6 T_E(P_i) = P_i[7] at 0 of 14 projectives
+field Q  REL 444444444400
+   E = [2,2] returns (11,13); exceptional 11-cycle: True (0 of 121 Hom^* dims wrong); nu^12 T_E(P_i) = P_i[14] at 14 of 14 projectives
+field Q  REL 666666660000
+   E = [2,2] returns (11,13); exceptional 11-cycle: True (0 of 121 Hom^* dims wrong); nu^12 T_E(P_i) = P_i[14] at 14 of 14 projectives
+field Q  REL 8888888000000
+   E = [2,2] returns (8,9); exceptional 8-cycle: True (0 of 64 Hom^* dims wrong); nu^8 T_E(P_i) = P_i[9] at 0 of 15 projectives
+field 1000003  REL 8888888000000
+   E = [2,2] returns (8,9); exceptional 8-cycle: True (0 of 64 Hom^* dims wrong); nu^9 T_E(P_i) = P_i[10] at 15 of 15 projectives

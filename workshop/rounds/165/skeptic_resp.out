@@ -1,0 +1,42 @@
+# map
+N_14(7)      (7, 8)x(9, 10) ->S n=14: random map Y14 T0 G0; zero map Y0 T14 G0; certified [], simples returning at (9, 10): []
+N_14(7)      (9, 10)x(7, 8) ->S n=14: random map Y14 T0 G0; zero map Y4 T8 G2; certified [2, 5, 10, 13], simples returning at (7, 8): [2, 5, 10, 13]
+N_16(7)      (12, 14)x(7, 8) S-> n=16: random map Y16 T0 G0; zero map Y4 T10 G2; certified [3, 6, 11, 14], simples returning at (7, 8): [3, 6, 11, 14]
+N_16(7)      (7, 8)x(12, 14) S-> n=16: random map Y16 T0 G0; zero map Y2 T14 G0; certified [1, 16], simples returning at (12, 14): [1, 16]
+N_17(6)      (4, 5)x(18, 22) ->S n=17: random map Y8 T9 G0; zero map Y8 T9 G0; certified [2, 3, 6, 8, 10, 12, 15, 16], simples returning at (18, 22): [2, 3, 6, 8, 10, 12, 15, 16]
+N_17(6)      (18, 22)x(4, 5) ->S n=17: random map Y17 T0 G0; zero map Y0 T17 G0; certified [], simples returning at (4, 5): []
+0033440400   (5, 6)x(9, 10) ->S n=12: random map Y12 T0 G0; zero map Y0 T12 G0; certified [], simples returning at (9, 10): []
+0033440400   (9, 10)x(5, 6) ->S n=12: random map Y12 T0 G0; zero map Y0 T12 G0; certified [], simples returning at (5, 6): []
+00334403330  (5, 6)x(7, 8) ->S n=13: random map Y13 T0 G0; zero map Y0 T13 G0; certified [], simples returning at (7, 8): []
+00334403330  (7, 8)x(5, 6) ->S n=13: random map Y13 T0 G0; zero map Y0 T13 G0; certified [], simples returning at (5, 6): []
+0044055000   (5, 6)x(9, 10) ->S n=12: random map Y12 T0 G0; zero map Y0 T12 G0; certified [], simples returning at (9, 10): []
+0044055000   (9, 10)x(5, 6) ->S n=12: random map Y12 T0 G0; zero map Y0 T12 G0; certified [], simples returning at (5, 6): []
+# order
+p 32003 257500400 (8,10)x(6,7) ->S, 6 tries: Y0 T0 G11 | other order: Y11 T0 G0 | dim chain maps W -> S per simple: [2, 6, 2, 3, 4, 5, 4, 4, 4, 4, 7]
+p 1000003 257500400 (8,10)x(6,7) ->S, 6 tries: Y0 T0 G11 | other order: Y11 T0 G0 | dim chain maps W -> S per simple: [2, 6, 2, 3, 4, 5, 4, 4, 4, 4, 7]
+# why_0_2
+N_14(7)      (7, 6)x(9, 10) | f1->S Y0 T14 G0 | f1S-> Y0 T14 G0 | f2->S Y0 T14 G0 | f2S-> Y0 T14 G0
+N_14(7)      (7, 8)x(9, 8) | f1->S Y4 T10 G0 | f1S-> Y4 T10 G0 | f2->S Y4 T10 G0 | f2S-> Y4 T8 G2
+N_16(7)      (12, 12)x(7, 8) | f1->S Y4 T12 G0 | f1S-> Y4 T12 G0 | f2->S Y4 T12 G0 | f2S-> Y4 T12 G0
+N_16(7)      (12, 14)x(7, 6) | f1->S Y2 T14 G0 | f1S-> Y2 T14 G0 | f2->S Y2 T14 G0 | f2S-> Y2 T14 G0
+N_17(6)      (4, 3)x(18, 22) | f1->S Y8 T9 G0 | f1S-> Y8 T9 G0 | f2->S Y8 T9 G0 | f2S-> Y8 T9 G0
+N_17(6)      (4, 5)x(18, 20) | f1->S Y0 T17 G0 | f1S-> Y0 T17 G0 | f2->S Y0 T17 G0 | f2S-> Y0 T17 G0
+0033440400   (5, 4)x(9, 10) | f1->S Y0 T12 G0 | f1S-> Y0 T12 G0 | f2->S Y0 T12 G0 | f2S-> Y0 T12 G0
+0033440400   (5, 6)x(9, 8) | f1->S Y0 T12 G0 | f1S-> Y0 T12 G0 | f2->S Y0 T12 G0 | f2S-> Y0 T12 G0
+00334403330  (5, 4)x(7, 8) | f1->S Y0 T13 G0 | f1S-> Y0 T13 G0 | f2->S Y0 T13 G0 | f2S-> Y0 T13 G0
+00334403330  (5, 6)x(7, 6) | f1->S Y0 T13 G0 | f1S-> Y0 T13 G0 | f2->S Y0 T13 G0 | f2S-> Y0 T13 G0
+0044055000   (5, 4)x(9, 10) | f1->S Y0 T12 G0 | f1S-> Y0 T12 G0 | f2->S Y0 T12 G0 | f2S-> Y0 T12 G0
+0044055000   (5, 6)x(9, 8) | f1->S Y0 T12 G0 | f1S-> Y0 T12 G0 | f2->S Y0 T12 G0 | f2S-> Y0 T12 G0
+# why_1_2
+N_14(7)      (7, 10)x(9, 10) | f1->S Y0 T14 G0 | f1S-> Y0 T14 G0 | f2->S Y0 T14 G0 | f2S-> Y0 T14 G0
+N_14(7)      (7, 8)x(9, 12) | f1->S Y4 T10 G0 | f1S-> Y4 T10 G0 | f2->S Y4 T10 G0 | f2S-> Y4 T10 G0
+N_16(7)      (12, 16)x(7, 8) | f1->S Y4 T10 G2 | f1S-> Y4 T12 G0 | f2->S Y4 T12 G0 | f2S-> Y4 T12 G0
+N_16(7)      (12, 14)x(7, 10) | f1->S Y2 T14 G0 | f1S-> Y2 T14 G0 | f2->S Y2 T14 G0 | f2S-> Y2 T14 G0
+N_17(6)      (4, 7)x(18, 22) | f1->S Y8 T9 G0 | f1S-> Y8 T9 G0 | f2->S Y8 T9 G0 | f2S-> Y8 T9 G0
+N_17(6)      (4, 5)x(18, 24) | f1->S Y0 T17 G0 | f1S-> Y0 T17 G0 | f2->S Y0 T17 G0 | f2S-> Y0 T17 G0
+0033440400   (5, 8)x(9, 10) | f1->S Y0 T12 G0 | f1S-> Y0 T12 G0 | f2->S Y0 T12 G0 | f2S-> Y0 T12 G0
+0033440400   (5, 6)x(9, 12) | f1->S Y0 T12 G0 | f1S-> Y0 T12 G0 | f2->S Y0 T12 G0 | f2S-> Y0 T12 G0
+00334403330  (5, 8)x(7, 8) | f1->S Y0 T13 G0 | f1S-> Y0 T13 G0 | f2->S Y0 T13 G0 | f2S-> Y0 T13 G0
+00334403330  (5, 6)x(7, 10) | f1->S Y0 T13 G0 | f1S-> Y0 T13 G0 | f2->S Y0 T13 G0 | f2S-> Y0 T13 G0
+0044055000   (5, 8)x(9, 10) | f1->S Y0 T12 G0 | f1S-> Y0 T12 G0 | f2->S Y0 T12 G0 | f2S-> Y0 T12 G0
+0044055000   (5, 6)x(9, 12) | f1->S Y0 T12 G0 | f1S-> Y0 T12 G0 | f2->S Y0 T12 G0 | f2S-> Y0 T12 G0

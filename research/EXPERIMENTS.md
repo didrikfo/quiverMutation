@@ -6,6 +6,38 @@ nothing, which are recorded precisely so they are not repeated. See
 
 ---
 
+## E-415 — Why the Theorem C certificate exists, round 165: at N_15(3), N_15(8), N_14(4), N_14(6) nu^p1[-q1] is the inverse twist along an exceptional cycle, so the certificate is a natural triangle (Theorem T); direction unique for a given T and s2 (Lemma D, one citation unverified); Theorem C' (towers); existence elsewhere NOT explained; scan n = 10..13 over F_32003
+*2026-12-27* · **`workshop/rounds/165/theorist.md` (`theorist_twist.py`, `theorist_twistp.py`, `theorist_scan.py`, `theorist_cover.py`)** · *workshop round 165, theorist, refereed by skeptic (minor revision, required items done; second nu code for Theorem T and a source for Lemma D's open-orbit step not done)*
+
+Scope: Theorem T / Lemma D / Theorem C' are proofs for A of finite global dimension (T: line-quiver quotient); the finite check of T's hypothesis is over Q and F_32003, one nu code, at four LNAs (N_14(4), N_14(6) are not in F-061). Scan of LNAs with Coxeter matrix of finite order, F_32003, p1, p2 in {K0 period, twice it}, random maps: two maximal cyclotomic indices 1 341 of 1 343 certify, all in direction ->S (n = 12, 13 sampled: 323 + 364 algebras in full); three indices: 0 of 12 certify. NOT covered: Phi of infinite order (most LNAs), one direction for all T, (R) below, N_16(7)'s reversed direction.
+Result: the certificate is a natural triangle T X -> X -> C_X at those four LNAs. Existence of a returning cone elsewhere reduces to (R) only in the pair case (658 of 1 061 simples at n = 11; 4 of the 7 F-061 algebras Theorem T misses); outside it, open. The first submission's title overclaimed ("one unproved step"); the referee's correction stands.
+Power: three maximal indices fail 12/12 where Theorem C part 3 forbids a certificate; wrong pair (8,9) 0/15 at N_15(8), (6,7) 0/14 at N_14(5), over Q and F_32003.
+Consequence: F-061 stands; Lemma U at non-CI LNAs is still not proved. Lemma D rests on an open-orbit statement quoted from memory (UNVERIFIED).
+Reproduce: theorist.md *Reproduction* (seconds to 1 min per command; `theorist_all.sh` about 55 min, not run end to end).
+
+---
+
+## E-414 — Hom(S_i, nu^p S_i[-q]) at the 99 non-returning simples of the nine F-061 LNAs, round 165: zero at 50 of the 66 at the six non-CI LNAs; the out form survives only at N_16(7); a direction lemma makes the certificate's direction unique (all 99); E-410's two failing orders close with the doubled pair (F_P and others; one nu code over Q for the lemma)
+*2026-12-27* · **`workshop/rounds/165/toolsmith.md` (`toolsmith_hom.py`, `toolsmith_direction.py`)** · *workshop round 165, toolsmith, refereed by theorist (minor revision, all 3 required items done)*
+
+Scope: simples S_i -> nu^p S_i[-q], the two recorded pairs of each LNA, all shifts, over Q and F_P (P = 2^31 - 1); multiples j <= 4; direction lemma for every multiple. Not covered: maps between different simples, other LNAs, why Hom vanishes, why N_16(7) is reversed. Doubled-pair certificates: F_P, F_32003, F_1000003 with first nu code, and Q/F_32003 with the second, at non-returning simples.
+Result: out is 0 for both pairs at 50 of 66 (six non-CI LNAs); at 6 of the other 16 a map exists but cannot work (direction lemma, using Lemma O, E-393; S6 of 0033440400 an exact NO); of 396 cells 179 certify, 211 fail by Hom = 0, 6 by the lemma. E-410's failures at N_15(8) (5/15) and N_17(6) (8/17) were a too-short period: doubled pairs close 15/15 and 17/17. At N_15(3) the half period does work ((9,10), cone (8,9), 15/15; the recorded pairs there are not minimal).
+Power: forced zeros 220/220 (different-slope returning simples), forced dim 1 at 29 returning simples; planted nu := id, wrong power, cancelling pair, q + 2 all caught 9/9; planted zero map certifies 0 of 99.
+Consequence: F-061 not weakened (Theorem C allows both directions; every simple certifies in one).
+Reproduce: toolsmith.md *Reproduction* (3 s to 6 min per command).
+
+---
+
+## E-413 — NO-power of the Theorem C certificate, round 165: 24 of 24 wrong-slope plants refused at the six non-CI LNAs (invisible to K0; slope test, not map test); YES at all 30 E-411 misspellings (correct: the certificate does not identify a string); nine strings pass a non-author audit; F_32003 only
+*2026-12-27* · **`workshop/rounds/165/skeptic.md` (`skeptic_plant.py`, `skeptic_no.py`, `skeptic_audit.py`, `skeptic_resp.py`)** · *workshop round 165, skeptic, refereed by experimentalist (minor revision, all 3 required items done)*
+
+Scope: F_32003, second nu code (`rounds/163/theorist_sk.py`); the nine, the 30 passing one-digit neighbours, 5 two-slope LNAs at n = 11, `777777777000000`; plants q +- 2 only (also (kp, kq +- 2), k = 2, 3: 48/48 NO, referee). Not covered: other fields at the new algebras, any natural algebra where K0 passes and the certificate fails (none found).
+Result: the certificate says NO at every wrong-slope plant (K0 passes all), but refuses by the terms of nu^p C (differ at >= 8 simples in each of 96 runs), so this is power against a wrong slope, not a wrong map; map controls: zero map at the six and `257500400` in order (8,10), (6,7). At the 30 misspellings it says YES 30/30 (also at p = 1000003), no third slope. NO at K0-NO algebras is forced by K0 (code test only). String guard: the nine pass; (n, chi, number of uniserials) alone lets 22 of 8 945 two-digit neighbours through, return counts catch those but not the opposite algebras of three LNAs: compare the strings.
+Power: see Result. Consequence: F-061's "wrong-slope plant at a non-CI LNA" is now done; H-033 stays OPEN.
+Reproduce: skeptic.md *Reproduction* (13 s to 10 min per command).
+
+---
+
 ## E-412 — H-010 for tilting mutations, round 163: the Cartan form with the two end projectives marked is preserved by interior tilting sequences; proves (3,3), (3,4) at start-gap 1 and (4,3) at gap 2 never become almost separate (any length, any margin; J = 0 at each step); computed NO for the 8 capped E-343 cells (margins 1-3), clean (4,3) cells n <= 14, isolated pairs n <= 11
 *2026-12-25* · **`workshop/rounds/163/maverick.md` (`maverick_marked.py`, `maverick_link.py`, `maverick_response.py`)** · *workshop round 163, maverick, refereed by theorist (minor revision, all 3 required items done)*
 

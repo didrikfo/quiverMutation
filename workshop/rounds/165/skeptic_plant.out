@@ -1,0 +1,27 @@
+00334403330  q'+2  (5, 6)x(7, 10): K0 passes 13/13 | NO | f1->S 0/13T f1S-> 0/13T f2->S 0/13T f2S-> 0/13T
+00334403330  q'-2  (5, 6)x(7, 6): K0 passes 13/13 | NO | f1->S 0/13T f1S-> 0/13T f2->S 0/13T f2S-> 0/13T
+00334403330  q+2   (5, 8)x(7, 8): K0 passes 13/13 | NO | f1->S 0/13T f1S-> 0/13T f2->S 0/13T f2S-> 0/13T
+00334403330  q-2   (5, 4)x(7, 8): K0 passes 13/13 | NO | f1->S 0/13T f1S-> 0/13T f2->S 0/13T f2S-> 0/13T
+0033440400   q'+2  (5, 6)x(9, 12): K0 passes 12/12 | NO | f1->S 0/12T f1S-> 0/12T f2->S 0/12T f2S-> 0/12T
+0033440400   q'-2  (5, 6)x(9, 8): K0 passes 12/12 | NO | f1->S 0/12T f1S-> 0/12T f2->S 0/12T f2S-> 0/12T
+0033440400   q+2   (5, 8)x(9, 10): K0 passes 12/12 | NO | f1->S 0/12T f1S-> 0/12T f2->S 0/12T f2S-> 0/12T
+0033440400   q-2   (5, 4)x(9, 10): K0 passes 12/12 | NO | f1->S 0/12T f1S-> 0/12T f2->S 0/12T f2S-> 0/12T
+0044055000   q'+2  (5, 6)x(9, 12): K0 passes 12/12 | NO | f1->S 0/12T f1S-> 0/12T f2->S 0/12T f2S-> 0/12T
+0044055000   q'-2  (5, 6)x(9, 8): K0 passes 12/12 | NO | f1->S 0/12T f1S-> 0/12T f2->S 0/12T f2S-> 0/12T
+0044055000   q+2   (5, 8)x(9, 10): K0 passes 12/12 | NO | f1->S 0/12T f1S-> 0/12T f2->S 0/12T f2S-> 0/12T
+0044055000   q-2   (5, 4)x(9, 10): K0 passes 12/12 | NO | f1->S 0/12T f1S-> 0/12T f2->S 0/12T f2S-> 0/12T
+N_14(7)      q'+2  (7, 8)x(9, 12): K0 passes 14/14 | NO | f1->S 4/14T f1S-> 4/14T f2->S 4/14T f2S-> 4/14T
+N_14(7)      q'-2  (7, 8)x(9, 8): K0 passes 14/14 | NO | f1->S 4/14T f1S-> 4/14T f2->S 4/14T f2S-> 4/14GT
+N_14(7)      q+2   (7, 10)x(9, 10): K0 passes 14/14 | NO | f1->S 0/14T f1S-> 0/14T f2->S 0/14T f2S-> 0/14T
+N_14(7)      q-2   (7, 6)x(9, 10): K0 passes 14/14 | NO | f1->S 0/14T f1S-> 0/14T f2->S 0/14T f2S-> 0/14T
+N_16(7)      q'+2  (12, 14)x(7, 10): K0 passes 16/16 | NO | f1->S 2/16T f1S-> 2/16T f2->S 2/16T f2S-> 2/16T
+N_16(7)      q'-2  (12, 14)x(7, 6): K0 passes 16/16 | NO | f1->S 2/16T f1S-> 2/16T f2->S 2/16T f2S-> 2/16T
+N_16(7)      q+2   (12, 16)x(7, 8): K0 passes 16/16 | NO | f1->S 4/16GT f1S-> 4/16T f2->S 4/16T f2S-> 4/16T
+N_16(7)      q-2   (12, 12)x(7, 8): K0 passes 16/16 | NO | f1->S 4/16T f1S-> 4/16T f2->S 4/16T f2S-> 4/16T
+N_17(6)      q'+2  (4, 5)x(18, 24): K0 passes 17/17 | NO | f1->S 0/17T f1S-> 0/17T f2->S 0/17T f2S-> 0/17T
+N_17(6)      q'-2  (4, 5)x(18, 20): K0 passes 17/17 | NO | f1->S 0/17T f1S-> 0/17T f2->S 0/17T f2S-> 0/17T
+N_17(6)      q+2   (4, 7)x(18, 22): K0 passes 17/17 | NO | f1->S 8/17T f1S-> 8/17T f2->S 8/17T f2S-> 8/17T
+N_17(6)      q-2   (4, 3)x(18, 22): K0 passes 17/17 | NO | f1->S 8/17T f1S-> 8/17T f2->S 8/17T f2S-> 8/17T
+shard 0/2: simples run 149, certified 0, skipped because an object exceeded 150 summands 97
+shard 1/2: simples run 163, certified 0, skipped because an object exceeded 150 summands 81
+777.. as N_17(6) 777777777000000 (4, 5)x(18, 22) | NO  | f1->S 0/17K f1S-> 0/17K f2->S 0/17K f2S-> 0/17K | returns {(4, 5): 2, (7, 8): 4} | third slope True | terms at k=20,40,80 [25, 46, 92]

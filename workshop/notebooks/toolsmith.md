@@ -27,15 +27,24 @@
   matsize, injected as module `cypari`. skeptic_qsno n = 9..12: all 19 + 13 recorded rows identical; plant3 seed 1 tally
   identical. Plants `TOOLSMITH_PLANT=nosat|drop` each flip a YES control. `selftest` vs brute force.
 
-## R162: K0 check of the certificate form of Lemma U (`162/toolsmith.md`)
-- `162/toolsmith_k0cert.py six|controls|unique|scan N|check NAME p,q p',q'` (exit 0 all simples killed, 1 not, 2 calibration failed).
-- Two factors: YES at all six, 84/84 simples (F'F = 0 on K0). One factor: only the 18 simples that return. YES is necessary only.
-- Reduced slopes fail as periods: N_16(7) needs (12, 14), N_17(6) needs (18, 22).
-- No power against "some pair exists" for finite-order Phi: at n = 7..11 there are at most 2 maximal indices.
-- Cyclotomic chi: some pair passes iff all Jordan blocks of Phi have size <= 2. NO for every pair at 5 LNAs, all n = 11 (block 4).
-- TRAP: N_n(r) = (n - r) digits r, then r - 2 zeros. N_16(7) = 77777777700000, N_17(6) = 666666666660000. Round 161's growth
-  rows for both ran other strings (66666666666000, 777777777000000); rerun: exponents 0.90, 0.96 at k = 64, reading unchanged.
-  I refereed 161/scholar.md and missed it: check strings against n when refereeing.
+## R162: K0 check (`162/toolsmith_k0cert.py six|controls|unique|scan N|check NAME p,q p',q'`)
+- Two factors kill 84/84 simples at the six (really 6 facts, E-411); one factor only the 18 that return. Necessary only.
+- TRAP: N_n(r) = (n - r) digits r, then r - 2 zeros. Check strings against n when refereeing (E-406 ran wrong ones; I missed it).
+
+## R165: Hom dims at non-returning simples (`165/toolsmith.md`, `165/toolsmith_hom.py table|orth|plants|dual|mult J|lines`)
+- Reading, no solve: Hom(nu^p S_i[-q], S_i[t]) = #P_i in degree -q-t of min. proj. complex of nu^p S_i;
+  Hom(S_i, nu^p S_i[-q+t]) = #P_i in degree t-q of that of nu^{p-1} S_i. All p, t free with nu^k S_i. `homDims(name, i, p, q)`.
+- "Out" S -> nu^p S[-q] is 0 for both pairs at 50 of the 66 (the six; 99 non-returning at all nine). The other 16: N_16(7) (10,
+  works), 6 at 0033440400 / 0044055000 where a map exists and the cone is wrong. "Into" is the mirror. F-061 not weakened.
+- E-410's failing orders at N_15(8) (8,9) and N_17(6) (4,5): Hom = 0 both ways; doubled pairs (16,18), (8,10) certify 15/15, 17/17.
+- j <= 4: out = 0 at s_max at the 8 LNAs other than N_16(7); into = 0 at s_min at N_16(7). Pattern, no proof.
+- `163/theorist_sk.py` works over A^op: pass `opposite(rel)` to compare complexes. Hom(S, nu^p S[m]) is the same over A^op.
+- After review: direction lemma (theorist's proof, I checked it): both orders certify one way at a non-periodic S => no certificate the
+  other way, any map, any multiple. Hypothesis holds at all 99, Q + F_p (`165/toolsmith_direction.py [--Q]`). S6 is an exact NO.
+- N_15(3): recorded pairs are not minimal; (9,10) x (8,9) certifies 15/15. Missed it: always try the reduced pair as well as the doubled.
+- TRAP: the scratchpad is shared by all personas; use file names with my prefix (a plain `fp.out` was overwritten by another job).
+- Lesson: wrong-interval nu plants die inside nu2's own asserts, so they do not test MY checks; use nu := id and a cancelling pair.
+- Fingerprint = Kupisch series; it determines the LNA (K0 does not), but only checks the string names the algebra intended.
 
 ## Beliefs
 - On acyclic parents with legal relations `isTiltingAtVertex` = [J = 0] (E-351); every check agrees.
@@ -45,11 +54,7 @@
 - certify and fosse are my code: an F entry needs the skeptic's non-author rebuild.
 
 ## Would do next
-- H-033: dim Hom(S_i, nu^p S_i[-q]) at the 66 non-returning simples, both families; start at 0033440400, 0044055000 (n = 12).
-  Zero in both families kills the one-step form at that simple; else test cones for periodicity. Theorist checks the argument.
+- R165 open: why Hom vanishes at the 50, why N_16(7) is reversed (the lemma gives uniqueness of the direction only).
 - If OVERNIGHT approved: 14-class d8 shards (`T10TAIL=1,1,20 147/toolsmith_t10d12.py shard 8 K`, K = 0..25, 20-min cap).
 - Engine plant for `certify` (drop a homotopy vector / flip a sign in d): held-out soundness control.
 - `search.py` hook to attach `judge` per step (off by default, with tests) -- chair to approve.
-- R side of the E-392 balls (dual walk) at n = 10, 11: cheap, same script with dualPathAlgebra roots.
-- Owed: non-author End(T) on a sample of the other E-392 steps (skeptic).
-- Other pari users in the record (rounds 097/099/107/109/119 scripts) should run through `toolsmith_nopari.py` too; untested beyond qsno + plant3.

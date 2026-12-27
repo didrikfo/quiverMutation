@@ -1,0 +1,10 @@
+N_14(5)      returning simples: (5, 6) [2, 13]; (12, 14) [4, 11]
+N_15(3)      returning simples: (16, 18) []; (18, 20) [5, 11]
+N_15(8)      returning simples: (9, 10) []; (8, 9) [2, 5, 8, 11, 14]
+N_14(7)      returning simples: (7, 8) [2, 5, 10, 13]; (9, 10) []
+N_16(7)      returning simples: (12, 14) [1, 16]; (7, 8) [3, 6, 11, 14]
+N_17(6)      returning simples: (18, 22) [2, 3, 6, 8, 10, 12, 15, 16]; (4, 5) []
+0033440400   returning simples: (5, 6) []; (9, 10) []
+00334403330  returning simples: (5, 6) []; (7, 8) []
+0044055000   returning simples: (5, 6) []; (9, 10) []
+cross-slope (S_i, nu^p S_j): 220 cases, nonzero in some degree: 0 (must be 0); same-slope pairs with a nonzero Hom: 137

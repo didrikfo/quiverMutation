@@ -1,0 +1,10 @@
+N_14(5)      555555555000: neighbours 758, same n, chi, uniserials 2 ['455055555000', '555550555400'], same return counts too 0 [] | opposite 555555555000 = itself
+N_15(3)      3333333333330: neighbours 312, same n, chi, uniserials 8 ['2033333333330', '0323333333330', '2333333333300', '0333333333332', '3203333333330', '3333333330320', '3333333333200', '3333333333032'], same return counts too 0 [] | opposite 3333333333330 = itself
+N_15(8)      8888888000000: neighbours 1847, same n, chi, uniserials 8 ['0887888000000', '0888887000000', '8780888000000', '8788880000000', '8878088000000', '8808878000000', '8880887000000', '8888780000000'], same return counts too 0 [] | opposite 8888888000000 = itself
+N_14(7)      777777700000: neighbours 1254, same n, chi, uniserials 0 [], same return counts too 0 [] | opposite 777777700000 = itself
+N_16(7)      77777777700000: neighbours 1918, same n, chi, uniserials 0 [], same return counts too 0 [] | opposite 77777777700000 = itself
+N_17(6)      666666666660000: neighbours 1800, same n, chi, uniserials 4 ['606666665660000', '665666066660000', '666566666060000', '666606666560000'], same return counts too 0 [] | opposite 666666666660000 = itself
+0033440400   0033440400: neighbours 305, same n, chi, uniserials 0 [], same return counts too 0 [] | opposite 4044033000: three-part passes True, return counts pass True, recorded intervals pass False
+00334403330  00334403330: neighbours 296, same n, chi, uniserials 0 [], same return counts too 0 [] | opposite 33344033000: three-part passes True, return counts pass True, recorded intervals pass False
+0044055000   0044055000: neighbours 455, same n, chi, uniserials 0 [], same return counts too 0 [] | opposite 5500440000: three-part passes True, return counts pass True, recorded intervals pass False
+total: neighbours, pass three-part, pass with return counts: [8945, 22, 0]

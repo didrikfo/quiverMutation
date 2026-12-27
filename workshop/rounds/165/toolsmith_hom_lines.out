@@ -1,0 +1,6 @@
+0033440400 S6 F_2 S->nu^p f (9, 10): {'dim Hom 2: terms differ': 150}
+0033440400 S6 F_2 nu^p->S f (9, 10): {'dim Hom 4: terms differ': 134, 'dim Hom 4: no iso found': 14, 'dim Hom 4: nu^p2 C = C[q2]': 2}
+0033440400 S6 F_3 S->nu^p f (9, 10): {'dim Hom 2: terms differ': 150}
+0033440400 S6 F_3 nu^p->S f (9, 10): {'dim Hom 4: terms differ': 101, 'dim Hom 4: no iso found': 36, 'dim Hom 4: nu^p2 C = C[q2]': 13}
+0033440400 S6 F_5 S->nu^p f (9, 10): {'dim Hom 2: terms differ': 150}
+0033440400 S6 F_5 nu^p->S f (9, 10): {'dim Hom 4: nu^p2 C = C[q2]': 38, 'dim Hom 4: terms differ': 81, 'dim Hom 4: no iso found': 31}

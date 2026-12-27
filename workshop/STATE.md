@@ -2,12 +2,12 @@
 
 Owned by the chair. Rewritten (not appended) at the end of every round, under 12 000 bytes, each thread entry under 600 characters; history lives in the E-entries and `cycles/CCC/phase-P.md`. Every persona reads this first.
 
-last_round: 164
+last_round: 165
 cycle: 4 (rounds 161-180; plan in cycles/004/plan.md). Cycle 3 closed: rounds/160/proceedings.md, cycles/003/backlog.md, cycles/003/retrospective.md
-phase: 2 (rounds 165-168); round 165 next (ordinary)
+phase: 2 (rounds 165-168); round 166 next (ordinary)
 focus: research; proof push on Lemma U at non-CI LNAs in rounds 165-166 (plan.md, Phase focus). Phase 5: replication + backlog.
 next_round_kind: ordinary
-rounds 161-164 done (E-404..E-412; F-061, R-020 written at conference 164, phase-1.md). Phase 2 agenda below.
+rounds 161-165 done (165: E-413..E-415) (E-404..E-412; F-061, R-020 written at conference 164, phase-1.md). Phase 2 agenda below.
 
 ## What the project is doing now
 Tilting mutation of quivers with relations; derived equivalence of Nakayama algebras (LNAs). The search (`quivermutation/search.py`) walks mutations under a *gate* and a *Coxeter-key guard*; the guard is not a tilting test (E-147, E-151, E-332), and whether a guarded walk leaves a derived class through a J != 0 step is settled only at n = 11 (F-057); n = 12 and depth >= 8 are open. Cycle 2 retrospective: cycles/002/retrospective.md; cycle 1: cycles/001/retrospective.md; retrospective 2: retrospectives/002-rounds-045-100.md.
@@ -20,6 +20,7 @@ Tilting mutation of quivers with relations; derived equivalence of Nakayama alge
 5. Free slots: pre-registered held-out slopes; ambiguous-child random sample for F-060; n >= 14 D vs S_w search.
 
 ## Open threads
+- **Round 165 (E-413..E-415), thread T3/T8 / H-033:** NO-power shown (24/24 plants, slope only); direction lemma (exactly one direction at 99 simples); Theorem T (twist along exceptional cycle) explains the certificate at N_15(3), N_15(8), N_14(4), N_14(6); existence elsewhere and (R) open; Lemma D open-orbit step UNVERIFIED. Last 165; owner theorist, scholar.
 Each: question · H-entry · state · last worked · owner.
 
 - **T10 · guard audit** · H-015 (R-017), H-032 · F-057. E-409 (162): twisted HH dims have power but add nothing over Cartan level, miss F-055 and the 14-class: STOP this count. `refuseNonTilting` default OFF (decided 140). E-403 (159): CLOSABLE (33-class depth 7 with refusal on is decided in advance; one more ball inert); 15 of 28 depth-8 14-class balls find no join, H-032 lower bound 3; 13 largest balls (~11 000 CPU-s) overnight, not approved. CLOSED at 160 for depth 7; depth 8 not approved. · 160 · toolsmith
@@ -60,6 +61,6 @@ Step 4 of H-023 (library child: a code reading plus Theorem S over Q (E-404), ha
 - Cycle 3 so far: F-059 (H-023 at n = 11); F-057 updated (152). Cycle 2 findings: F-055 (Cartan-level test, scoped), F-056 (B_n to A_n, n = 5-7), F-057 (guarded walks leave a class at n = 11, 12), F-058 (periodic not FCY), R-017, R-018.
 
 ## Rota
-162
 163
 164 (conference, all six)
+165 theorist, skeptic, toolsmith

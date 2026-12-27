@@ -1,0 +1,19 @@
+misspelling N_14(5)      other algebras (or illegal) 96, not refused 0; same algebra under another string 0
+misspelling N_15(3)      other algebras (or illegal) 104, not refused 0; same algebra under another string 0
+misspelling N_15(8)      other algebras (or illegal) 104, not refused 0; same algebra under another string 0
+misspelling N_14(7)      other algebras (or illegal) 96, not refused 0; same algebra under another string 0
+misspelling N_16(7)      other algebras (or illegal) 112, not refused 0; same algebra under another string 0
+misspelling N_17(6)      other algebras (or illegal) 120, not refused 0; same algebra under another string 0
+misspelling 0033440400   other algebras (or illegal) 68, not refused 0; same algebra under another string 12
+misspelling 00334403330  other algebras (or illegal) 74, not refused 0; same algebra under another string 14
+misspelling 0044055000   other algebras (or illegal) 69, not refused 0; same algebra under another string 11
+E-406 string 66666666666000 as N_16(7): (True, 'fingerprint: relation leaves the quiver')
+E-406 string 777777777000000 as N_17(6): (True, 'fingerprint: string gives [7, 7, 7, 7, 7, 7, 7, 7, 7, 8, 7, 6, 5, 4, 3, 2, 1], expected [6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 5, 4, 3, 2, 1]')
+nu plant trunc: caught by the engine itself at 9/9
+nu plant long : caught by the engine itself at 9/9
+nu plant kup  : caught by the engine itself at 9/9
+nu plant id   : caught by euler at 9/9
+pair plant    : passes euler, caught by solve at 9/9
+reading plant power: caught by euler at 9/9
+reading plant q+2  : caught by solve at 9/9
+plants caught: 908/908

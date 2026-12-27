@@ -1,0 +1,36 @@
+field F_32003; nr = simples with no return at the two pairs used (list); good = into, except out at N_16(7)
+N_14(5)      u (5, 6) u' (12, 14) | returns (5, 6):2 (12, 14):2 | nr 10 | good direction 10 10 | other direction 0 0 | planted u = 0: 0
+N_15(3)      u (16, 18) u' (18, 20) | returns (16, 18):0 (18, 20):2 | nr 13 | good direction 13 13 | other direction 0 0 | planted u = 0: 0
+N_15(8)      u (9, 10) u' (16, 18) | returns (8, 9):5 (9, 10):0 (16, 18):5 | nr 10 | good direction 10 10 | other direction 0 0 | planted u = 0: 0
+N_14(7)      u (7, 8) u' (9, 10) | returns (7, 8):4 (9, 10):0 | nr 10 | good direction 10 10 | other direction 0 0 | planted u = 0: 0
+N_16(7)      u (12, 14) u' (7, 8) | returns (7, 8):4 (12, 14):2 | nr 10 | good direction 10 10 | other direction 0 0 | planted u = 0: 0
+N_17(6)      u (18, 22) u' (8, 10) | returns (4, 5):0 (8, 10):0 (18, 22):8 | nr 9 | good direction 9 9 | other direction 0 0 | planted u = 0: 0
+0033440400   u (5, 6) u' (9, 10) | returns (5, 6):0 (9, 10):0 | nr 12 | good direction 12 12 | other direction 0 0 | planted u = 0: 0
+00334403330  u (5, 6) u' (7, 8) | returns (5, 6):0 (7, 8):0 | nr 13 | good direction 13 13 | other direction 0 0 | planted u = 0: 0
+0044055000   u (5, 6) u' (9, 10) | returns (5, 6):0 (9, 10):0 | nr 12 | good direction 12 12 | other direction 0 0 | planted u = 0: 0
+TOTAL nr 99, both orders certify 99, other direction 0 of 198 tries, planted zero map 0  (18 s)
+N_15(3) reduced pairs f (9, 10) cone (8, 9) into: 15/15 [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+N_15(3) reduced pairs f (9, 10) cone (8, 9) out : 2/15 [5, 11]
+N_15(3) reduced pairs f (8, 9) cone (9, 10) into: 6/15 [4, 5, 6, 10, 11, 12]
+N_15(3) reduced pairs f (8, 9) cone (9, 10) out : 2/15 [5, 11]
+N_15(3) reduced pairs f (8, 9) cone (18, 20) into: 6/15 [4, 5, 6, 10, 11, 12]
+N_15(3) reduced pairs f (8, 9) cone (18, 20) out : 2/15 [5, 11]
+exit 0
+field Q; nr = simples with no return at the two pairs used (list); good = into, except out at N_16(7)
+N_14(5)      u (5, 6) u' (12, 14) | returns (5, 6):2 (12, 14):2 | nr 10 | good direction 10 10 | other direction 0 0 | planted u = 0: 0
+N_15(3)      u (16, 18) u' (18, 20) | returns (16, 18):0 (18, 20):2 | nr 13 | good direction 13 13 | other direction 0 0 | planted u = 0: 0
+N_15(8)      u (9, 10) u' (16, 18) | returns (8, 9):5 (9, 10):0 (16, 18):5 | nr 10 | good direction 10 10 | other direction 0 0 | planted u = 0: 0
+N_14(7)      u (7, 8) u' (9, 10) | returns (7, 8):4 (9, 10):0 | nr 10 | good direction 10 10 | other direction 0 0 | planted u = 0: 0
+N_16(7)      u (12, 14) u' (7, 8) | returns (7, 8):4 (12, 14):2 | nr 10 | good direction 10 10 | other direction 0 0 | planted u = 0: 0
+N_17(6)      u (18, 22) u' (8, 10) | returns (4, 5):0 (8, 10):0 (18, 22):8 | nr 9 | good direction 9 9 | other direction 0 0 | planted u = 0: 0
+0033440400   u (5, 6) u' (9, 10) | returns (5, 6):0 (9, 10):0 | nr 12 | good direction 12 12 | other direction 0 0 | planted u = 0: 0
+00334403330  u (5, 6) u' (7, 8) | returns (5, 6):0 (7, 8):0 | nr 13 | good direction 13 13 | other direction 0 0 | planted u = 0: 0
+0044055000   u (5, 6) u' (9, 10) | returns (5, 6):0 (9, 10):0 | nr 12 | good direction 12 12 | other direction 0 0 | planted u = 0: 0
+TOTAL nr 99, both orders certify 99, other direction 0 of 198 tries, planted zero map 0  (34 s)
+N_15(3) reduced pairs f (9, 10) cone (8, 9) into: 15/15 [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+N_15(3) reduced pairs f (9, 10) cone (8, 9) out : 2/15 [5, 11]
+N_15(3) reduced pairs f (8, 9) cone (9, 10) into: 6/15 [4, 5, 6, 10, 11, 12]
+N_15(3) reduced pairs f (8, 9) cone (9, 10) out : 2/15 [5, 11]
+N_15(3) reduced pairs f (8, 9) cone (18, 20) into: 6/15 [4, 5, 6, 10, 11, 12]
+N_15(3) reduced pairs f (8, 9) cone (18, 20) out : 2/15 [5, 11]
+exit 0
