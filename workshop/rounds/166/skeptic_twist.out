@@ -1,0 +1,206 @@
+== maps, selfcheck (F_32003)
+== N_15(3) 3333333333330 F_32003 uniserials returning at (8,9): [(1, 2), (2, 4), (4, 6), (6, 8), (8, 10), (10, 12), (12, 14), (14, 15)]
+   right     120 runs: YES 120
+   gauge     120 runs: YES 120
+   zero      120 runs: terms 120
+   kill      176 runs: YES 56 terms 120
+   every nonempty set of components set to 0: 232 runs: YES 56 terms 176; not as predicted: 0; components per X: count {1: 64, 2: 56}; distinct cycles among the E: 1
+   dims of the nonzero Hom^m(E_j, X): count {1: 176}
+== N_15(8) 8888888000000 F_32003 uniserials returning at (8,9): [(2, 2), (5, 5), (8, 8), (11, 11), (14, 14)]
+   right      75 runs: YES 75
+   gauge      75 runs: YES 75
+   zero       75 runs: YES 20 terms 55
+   kill       55 runs: terms 55
+   every nonempty set of components set to 0: 55 runs: terms 55; not as predicted: 0; components per X: count {0: 20, 1: 55}; distinct cycles among the E: 1
+   dims of the nonzero Hom^m(E_j, X): count {1: 55}
+== N_14(4) 444444444400 F_32003 uniserials returning at (11,13): [(1, 3), (2, 2), (3, 6), (6, 9), (9, 12), (12, 14), (13, 13)]
+   right      98 runs: YES 98
+   gauge      98 runs: YES 98
+   zero       98 runs: terms 98
+   kill      196 runs: YES 28 terms 168
+   every nonempty set of components set to 0: 294 runs: YES 28 terms 266; not as predicted: 0; components per X: count {2: 98}; distinct cycles among the E: 1
+   dims of the nonzero Hom^m(E_j, X): count {1: 196}
+== N_14(6) 666666660000 F_32003 uniserials returning at (11,13): [(1, 5), (2, 2), (4, 4), (5, 10), (10, 14), (11, 11), (13, 13)]
+   right      98 runs: YES 98
+   gauge      98 runs: YES 98
+   zero       98 runs: terms 98
+   kill      196 runs: YES 14 terms 182
+   every nonempty set of components set to 0: 294 runs: YES 14 terms 280; not as predicted: 0; components per X: count {2: 98}; distinct cycles among the E: 1
+   dims of the nonzero Hom^m(E_j, X): count {1: 196}
+== N_15(3) 3333333333330 F_32003 uniserials returning at (8,9): [(1, 2), (2, 4), (4, 6), (6, 8), (8, 10), (10, 12), (12, 14), (14, 15)]
+   right      64 runs: YES 64
+   gauge      64 runs: YES 64
+   zero       64 runs: terms 64
+   kill      128 runs: YES 64 terms 64
+   every nonempty set of components set to 0: 192 runs: YES 64 terms 128; not as predicted: 0; components per X: count {2: 64}; distinct cycles among the E: 1
+   dims of the nonzero Hom^m(E_j, X): count {1: 128}
+== N_15(8) 8888888000000 F_32003 uniserials returning at (8,9): [(2, 2), (5, 5), (8, 8), (11, 11), (14, 14)]
+   right      40 runs: YES 40
+   gauge      40 runs: YES 40
+   zero       40 runs: terms 40
+   kill       80 runs: YES 40 terms 40
+   htp        15 runs: YES 15
+   every nonempty set of components set to 0: 120 runs: YES 40 terms 80; not as predicted: 0; components per X: count {2: 40}; distinct cycles among the E: 1
+   dims of the nonzero Hom^m(E_j, X): count {1: 80}
+== N_14(4) 444444444400 F_32003 uniserials returning at (11,13): [(1, 3), (2, 2), (3, 6), (6, 9), (9, 12), (12, 14), (13, 13)]
+   right      77 runs: YES 77
+   gauge      77 runs: YES 77
+   zero       77 runs: terms 77
+   kill      154 runs: YES 77 terms 77
+   htp        28 runs: YES 28
+   every nonempty set of components set to 0: 231 runs: YES 77 terms 154; not as predicted: 0; components per X: count {2: 77}; distinct cycles among the E: 1
+   dims of the nonzero Hom^m(E_j, X): count {1: 154}
+== N_14(6) 666666660000 F_32003 uniserials returning at (11,13): [(1, 5), (2, 2), (4, 4), (5, 10), (10, 14), (11, 11), (13, 13)]
+   right      77 runs: YES 77
+   gauge      77 runs: YES 77
+   zero       77 runs: terms 77
+   kill      154 runs: YES 77 terms 77
+   htp        28 runs: YES 28
+   every nonempty set of components set to 0: 231 runs: YES 77 terms 154; not as predicted: 0; components per X: count {2: 77}; distinct cycles among the E: 1
+   dims of the nonzero Hom^m(E_j, X): count {1: 154}
+
+== maps over Q
+== N_15(3) 3333333333330 Q uniserials returning at (8,9): [(1, 2), (2, 4), (4, 6), (6, 8), (8, 10), (10, 12), (12, 14), (14, 15)]
+   right     120 runs: YES 120
+   gauge     120 runs: YES 120
+   zero      120 runs: terms 120
+   kill      176 runs: YES 56 terms 120
+   every nonempty set of components set to 0: 232 runs: YES 56 terms 176; not as predicted: 0; components per X: count {1: 64, 2: 56}; distinct cycles among the E: 1
+   dims of the nonzero Hom^m(E_j, X): count {1: 176}
+== N_15(8) 8888888000000 Q uniserials returning at (8,9): [(2, 2), (5, 5), (8, 8), (11, 11), (14, 14)]
+   right      75 runs: YES 75
+   gauge      75 runs: YES 75
+   zero       75 runs: YES 20 terms 55
+   kill       55 runs: terms 55
+   every nonempty set of components set to 0: 55 runs: terms 55; not as predicted: 0; components per X: count {0: 20, 1: 55}; distinct cycles among the E: 1
+   dims of the nonzero Hom^m(E_j, X): count {1: 55}
+== N_14(4) 444444444400 Q uniserials returning at (11,13): [(1, 3), (2, 2), (3, 6), (6, 9), (9, 12), (12, 14), (13, 13)]
+   right      98 runs: YES 98
+   gauge      98 runs: YES 98
+   zero       98 runs: terms 98
+   kill      196 runs: YES 28 terms 168
+   every nonempty set of components set to 0: 294 runs: YES 28 terms 266; not as predicted: 0; components per X: count {2: 98}; distinct cycles among the E: 1
+   dims of the nonzero Hom^m(E_j, X): count {1: 196}
+== N_14(6) 666666660000 Q uniserials returning at (11,13): [(1, 5), (2, 2), (4, 4), (5, 10), (10, 14), (11, 11), (13, 13)]
+   right      98 runs: YES 98
+   gauge      98 runs: YES 98
+   zero       98 runs: terms 98
+   kill      196 runs: YES 14 terms 182
+   every nonempty set of components set to 0: 294 runs: YES 14 terms 280; not as predicted: 0; components per X: count {2: 98}; distinct cycles among the E: 1
+   dims of the nonzero Hom^m(E_j, X): count {1: 196}
+
+== powers
+   projectives returning (round-159 code): {2: (8, 9), 4: (8, 9), 6: (8, 9), 8: (8, 9), 10: (8, 9), 12: (8, 9), 14: (8, 9)}
+   nu^k T P_i ~ P_i[s], k = 1..26: {(1, 1): 7, (9, 10): 15, (17, 19): 7, (25, 28): 7} | cells differing from the prediction: 0 of 390
+   projectives returning (round-159 code): {3: (9, 10), 6: (9, 10), 10: (9, 10), 13: (9, 10)}
+   nu^k T P_i ~ P_i[s], k = 1..26: {(9, 10): 15, (18, 20): 4} | cells differing from the prediction: 0 of 390
+   projectives returning (round-159 code): {3: (11, 13), 6: (11, 13), 9: (11, 13), 12: (11, 13)}
+   nu^k T P_i ~ P_i[s], k = 1..35: {(1, 1): 4, (12, 14): 14, (23, 27): 4, (34, 40): 4} | cells differing from the prediction: 0 of 490
+   projectives returning (round-159 code): {5: (11, 13), 10: (11, 13)}
+   nu^k T P_i ~ P_i[s], k = 1..35: {(1, 1): 2, (12, 14): 14, (23, 27): 2, (34, 40): 2} | cells differing from the prediction: 0 of 490
+== objects
+== N_14(4) 444444444400 F_32003 uniserials returning at (11,13): [(1, 3), (2, 2), (3, 6), (6, 9), (9, 12), (12, 14), (13, 13)]
+   drop E_0: YES 10 terms 4; NO exactly at the 4 P_i with Hom^*(E_j, P_i) != 0: True
+   dup  E_0: YES 10 terms 4; NO exactly at the 4 P_i with Hom^*(E_j, P_i) != 0: True
+   drop E_1: YES 10 terms 4; NO exactly at the 4 P_i with Hom^*(E_j, P_i) != 0: True
+   dup  E_1: YES 10 terms 4; NO exactly at the 4 P_i with Hom^*(E_j, P_i) != 0: True
+   drop E_2: YES 10 terms 4; NO exactly at the 4 P_i with Hom^*(E_j, P_i) != 0: True
+   dup  E_2: YES 10 terms 4; NO exactly at the 4 P_i with Hom^*(E_j, P_i) != 0: True
+   drop E_3: YES 11 terms 3; NO exactly at the 3 P_i with Hom^*(E_j, P_i) != 0: True
+   dup  E_3: YES 11 terms 3; NO exactly at the 3 P_i with Hom^*(E_j, P_i) != 0: True
+   drop E_4: YES 13 terms 1; NO exactly at the 1 P_i with Hom^*(E_j, P_i) != 0: True
+   dup  E_4: YES 13 terms 1; NO exactly at the 1 P_i with Hom^*(E_j, P_i) != 0: True
+   drop E_5: YES 12 terms 2; NO exactly at the 2 P_i with Hom^*(E_j, P_i) != 0: True
+   dup  E_5: YES 12 terms 2; NO exactly at the 2 P_i with Hom^*(E_j, P_i) != 0: True
+   drop E_6: YES 12 terms 2; NO exactly at the 2 P_i with Hom^*(E_j, P_i) != 0: True
+   dup  E_6: YES 12 terms 2; NO exactly at the 2 P_i with Hom^*(E_j, P_i) != 0: True
+   drop E_7: YES 12 terms 2; NO exactly at the 2 P_i with Hom^*(E_j, P_i) != 0: True
+   dup  E_7: YES 12 terms 2; NO exactly at the 2 P_i with Hom^*(E_j, P_i) != 0: True
+   drop E_8: YES 12 terms 2; NO exactly at the 2 P_i with Hom^*(E_j, P_i) != 0: True
+   dup  E_8: YES 12 terms 2; NO exactly at the 2 P_i with Hom^*(E_j, P_i) != 0: True
+   drop E_9: YES 13 terms 1; NO exactly at the 1 P_i with Hom^*(E_j, P_i) != 0: True
+   dup  E_9: YES 13 terms 1; NO exactly at the 1 P_i with Hom^*(E_j, P_i) != 0: True
+   drop E_10: YES 11 terms 3; NO exactly at the 3 P_i with Hom^*(E_j, P_i) != 0: True
+   dup  E_10: YES 11 terms 3; NO exactly at the 3 P_i with Hom^*(E_j, P_i) != 0: True
+   check (i) on the first 10 and on 12 terms of the orbit: wrong Hom^* dims 1 3
+   other 43 uniserials as E (orbit cut at 11): check (i) passes at 0, least number wrong 10; check (ii) best 0 of 14, full at 0
+
+== N_14(6) 666666660000 F_32003 uniserials returning at (11,13): [(1, 5), (2, 2), (4, 4), (5, 10), (10, 14), (11, 11), (13, 13)]
+   drop E_0: YES 8 terms 6; NO exactly at the 6 P_i with Hom^*(E_j, P_i) != 0: True
+   dup  E_0: YES 8 terms 6; NO exactly at the 6 P_i with Hom^*(E_j, P_i) != 0: True
+   drop E_1: YES 9 terms 5; NO exactly at the 5 P_i with Hom^*(E_j, P_i) != 0: True
+   dup  E_1: YES 9 terms 5; NO exactly at the 5 P_i with Hom^*(E_j, P_i) != 0: True
+   drop E_2: YES 13 terms 1; NO exactly at the 1 P_i with Hom^*(E_j, P_i) != 0: True
+   dup  E_2: YES 13 terms 1; NO exactly at the 1 P_i with Hom^*(E_j, P_i) != 0: True
+   drop E_3: YES 12 terms 2; NO exactly at the 2 P_i with Hom^*(E_j, P_i) != 0: True
+   dup  E_3: YES 12 terms 2; NO exactly at the 2 P_i with Hom^*(E_j, P_i) != 0: True
+   drop E_4: YES 12 terms 2; NO exactly at the 2 P_i with Hom^*(E_j, P_i) != 0: True
+   dup  E_4: YES 12 terms 2; NO exactly at the 2 P_i with Hom^*(E_j, P_i) != 0: True
+   drop E_5: YES 13 terms 1; NO exactly at the 1 P_i with Hom^*(E_j, P_i) != 0: True
+   dup  E_5: YES 13 terms 1; NO exactly at the 1 P_i with Hom^*(E_j, P_i) != 0: True
+   drop E_6: YES 13 terms 1; NO exactly at the 1 P_i with Hom^*(E_j, P_i) != 0: True
+   dup  E_6: YES 13 terms 1; NO exactly at the 1 P_i with Hom^*(E_j, P_i) != 0: True
+   drop E_7: YES 12 terms 2; NO exactly at the 2 P_i with Hom^*(E_j, P_i) != 0: True
+   dup  E_7: YES 12 terms 2; NO exactly at the 2 P_i with Hom^*(E_j, P_i) != 0: True
+   drop E_8: YES 12 terms 2; NO exactly at the 2 P_i with Hom^*(E_j, P_i) != 0: True
+   dup  E_8: YES 12 terms 2; NO exactly at the 2 P_i with Hom^*(E_j, P_i) != 0: True
+   drop E_9: YES 13 terms 1; NO exactly at the 1 P_i with Hom^*(E_j, P_i) != 0: True
+   dup  E_9: YES 13 terms 1; NO exactly at the 1 P_i with Hom^*(E_j, P_i) != 0: True
+   drop E_10: YES 9 terms 5; NO exactly at the 5 P_i with Hom^*(E_j, P_i) != 0: True
+   dup  E_10: YES 9 terms 5; NO exactly at the 5 P_i with Hom^*(E_j, P_i) != 0: True
+   check (i) on the first 10 and on 12 terms of the orbit: wrong Hom^* dims 1 3
+   other 62 uniserials as E (orbit cut at 11): check (i) passes at 0, least number wrong 10; check (ii) best 0 of 14, full at 0
+
+== N_15(3) 3333333333330 F_32003 uniserials returning at (8,9): [(1, 2), (2, 4), (4, 6), (6, 8), (8, 10), (10, 12), (12, 14), (14, 15)]
+   drop E_0: YES 12 terms 3; NO exactly at the 3 P_i with Hom^*(E_j, P_i) != 0: True
+   dup  E_0: YES 12 terms 3; NO exactly at the 3 P_i with Hom^*(E_j, P_i) != 0: True
+   drop E_1: YES 12 terms 3; NO exactly at the 3 P_i with Hom^*(E_j, P_i) != 0: True
+   dup  E_1: YES 12 terms 3; NO exactly at the 3 P_i with Hom^*(E_j, P_i) != 0: True
+   drop E_2: YES 12 terms 3; NO exactly at the 3 P_i with Hom^*(E_j, P_i) != 0: True
+   dup  E_2: YES 12 terms 3; NO exactly at the 3 P_i with Hom^*(E_j, P_i) != 0: True
+   drop E_3: YES 12 terms 3; NO exactly at the 3 P_i with Hom^*(E_j, P_i) != 0: True
+   dup  E_3: YES 12 terms 3; NO exactly at the 3 P_i with Hom^*(E_j, P_i) != 0: True
+   drop E_4: YES 12 terms 3; NO exactly at the 3 P_i with Hom^*(E_j, P_i) != 0: True
+   dup  E_4: YES 12 terms 3; NO exactly at the 3 P_i with Hom^*(E_j, P_i) != 0: True
+   drop E_5: YES 12 terms 3; NO exactly at the 3 P_i with Hom^*(E_j, P_i) != 0: True
+   dup  E_5: YES 12 terms 3; NO exactly at the 3 P_i with Hom^*(E_j, P_i) != 0: True
+   drop E_6: YES 13 terms 2; NO exactly at the 2 P_i with Hom^*(E_j, P_i) != 0: True
+   dup  E_6: YES 13 terms 2; NO exactly at the 2 P_i with Hom^*(E_j, P_i) != 0: True
+   drop E_7: YES 13 terms 2; NO exactly at the 2 P_i with Hom^*(E_j, P_i) != 0: True
+   dup  E_7: YES 13 terms 2; NO exactly at the 2 P_i with Hom^*(E_j, P_i) != 0: True
+   check (i) on the first 7 and on 9 terms of the orbit: wrong Hom^* dims 1 3
+   other 34 uniserials as E (orbit cut at 8): check (i) passes at 0, least number wrong 1; check (ii) best 0 of 15, full at 0
+   other slope, E = [5,5] (9,10): check (i) wrong dims 18; (ii) at (10,11): terms 15; at (9,10): terms 15
+   other slope, E = [11,11] (9,10): check (i) wrong dims 18; (ii) at (10,11): terms 15; at (9,10): terms 15
+
+== N_15(8) 8888888000000 F_32003 uniserials returning at (8,9): [(2, 2), (5, 5), (8, 8), (11, 11), (14, 14)]
+   drop E_0: YES 13 terms 2; NO exactly at the 2 P_i with Hom^*(E_j, P_i) != 0: True
+   dup  E_0: YES 13 terms 2; NO exactly at the 2 P_i with Hom^*(E_j, P_i) != 0: True
+   drop E_1: YES 14 terms 1; NO exactly at the 1 P_i with Hom^*(E_j, P_i) != 0: True
+   dup  E_1: YES 14 terms 1; NO exactly at the 1 P_i with Hom^*(E_j, P_i) != 0: True
+   drop E_2: YES 13 terms 2; NO exactly at the 2 P_i with Hom^*(E_j, P_i) != 0: True
+   dup  E_2: YES 13 terms 2; NO exactly at the 2 P_i with Hom^*(E_j, P_i) != 0: True
+   drop E_3: YES 14 terms 1; NO exactly at the 1 P_i with Hom^*(E_j, P_i) != 0: True
+   dup  E_3: YES 14 terms 1; NO exactly at the 1 P_i with Hom^*(E_j, P_i) != 0: True
+   drop E_4: YES 14 terms 1; NO exactly at the 1 P_i with Hom^*(E_j, P_i) != 0: True
+   dup  E_4: YES 14 terms 1; NO exactly at the 1 P_i with Hom^*(E_j, P_i) != 0: True
+   drop E_5: YES 13 terms 2; NO exactly at the 2 P_i with Hom^*(E_j, P_i) != 0: True
+   dup  E_5: YES 13 terms 2; NO exactly at the 2 P_i with Hom^*(E_j, P_i) != 0: True
+   drop E_6: YES 14 terms 1; NO exactly at the 1 P_i with Hom^*(E_j, P_i) != 0: True
+   dup  E_6: YES 14 terms 1; NO exactly at the 1 P_i with Hom^*(E_j, P_i) != 0: True
+   drop E_7: YES 14 terms 1; NO exactly at the 1 P_i with Hom^*(E_j, P_i) != 0: True
+   dup  E_7: YES 14 terms 1; NO exactly at the 1 P_i with Hom^*(E_j, P_i) != 0: True
+   check (i) on the first 7 and on 9 terms of the orbit: wrong Hom^* dims 1 3
+   other 87 uniserials as E (orbit cut at 8): check (i) passes at 0, least number wrong 1; check (ii) best 0 of 15, full at 0
+   other slope, E = [1,3] (9,10): check (i) wrong dims 18; (ii) at (10,11): terms 15; at (9,10): terms 15
+   other slope, E = [1,6] (9,10): check (i) wrong dims 18; (ii) at (10,11): terms 15; at (9,10): terms 15
+   other slope, E = [3,10] (9,10): check (i) wrong dims 18; (ii) at (10,11): terms 15; at (9,10): terms 15
+   other slope, E = [4,6] (9,10): check (i) wrong dims 18; (ii) at (10,11): terms 15; at (9,10): terms 15
+   other slope, E = [4,9] (9,10): check (i) wrong dims 36; (ii) at (10,11): terms 15; at (9,10): terms 15
+   other slope, E = [6,13] (9,10): check (i) wrong dims 18; (ii) at (10,11): terms 15; at (9,10): terms 15
+   other slope, E = [7,9] (9,10): check (i) wrong dims 36; (ii) at (10,11): terms 15; at (9,10): terms 15
+   other slope, E = [7,12] (9,10): check (i) wrong dims 36; (ii) at (10,11): terms 15; at (9,10): terms 15
+   other slope, E = [10,12] (9,10): check (i) wrong dims 18; (ii) at (10,11): terms 15; at (9,10): terms 15
+   other slope, E = [10,15] (9,10): check (i) wrong dims 18; (ii) at (10,11): terms 15; at (9,10): terms 15
+   other slope, E = [13,15] (9,10): check (i) wrong dims 18; (ii) at (10,11): terms 15; at (9,10): terms 15
+

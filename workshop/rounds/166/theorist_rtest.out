@@ -1,0 +1,50 @@
+theorist_rtest.py, seed 166 where sampled; per file: algebras, totals, failures (x, y, p1, direction, K0 period, None = no return up to pcap * period, big = > 400 terms)
+== every p1, n = 8 all, pcap 3 | algebras 262 {'uni': 5825, 'exc': 5825, 'nonret': 0, 'pair': 0, 'back': 0, 'big': 0} | algebras with a failure 0
+== every p1, n = 9 all, pcap 3 | algebras 282 {'uni': 6726, 'exc': 6726, 'nonret': 20, 'pair': 48, 'back': 16, 'big': 0} | algebras with a failure 1
+   3033030 8 fail 32 of 48 e.g. [[1, 1, 1, 'X->', 'K0 period 8', None], [1, 1, 3, 'X->', 'K0 period 8', None]]
+== every p1, n = 10 all, pcap 2 | algebras 709 {'uni': 19949, 'exc': 19949, 'nonret': 196, 'pair': 506, 'back': 232, 'big': 16} | algebras with a failure 9
+   30330330 10 fail 34 of 68 e.g. [[1, 1, 1, 'X->', 'K0 period 10', None], [1, 1, 3, 'X->', 'K0 period 10', None]]
+   30033030 10 fail 36 of 72 e.g. [[1, 1, 1, 'X->', 'K0 period 10', None], [1, 1, 3, 'X->', 'K0 period 10', None]]
+   45050400 7,12 fail 16 of 16 e.g. [[2, 5, 1, 'X->', 'K0 period 84', 'big'], [2, 5, 2, '->X', 'K0 period 84', 'big']]
+   50505000 18 fail 31 of 45 e.g. [[1, 1, 1, 'X->', 'K0 period 9', None], [1, 3, 1, 'X->', 'K0 period 9', None]]
+   33033030 10 fail 34 of 68 e.g. [[1, 2, 1, 'X->', 'K0 period 10', None], [1, 2, 3, 'X->', 'K0 period 10', None]]
+   34504030 18 fail 23 of 37 e.g. [[1, 1, 1, 'X->', 'K0 period 9', None], [1, 3, 1, 'X->', 'K0 period 9', None]]
+   30233030 10 fail 32 of 64 e.g. [[1, 1, 1, 'X->', 'K0 period 10', None], [1, 1, 3, 'X->', 'K0 period 10', None]]
+   30330230 10 fail 32 of 64 e.g. [[1, 1, 1, 'X->', 'K0 period 10', None], [1, 1, 3, 'X->', 'K0 period 10', None]]
+   30330030 10 fail 36 of 72 e.g. [[1, 1, 1, 'X->', 'K0 period 10', None], [1, 1, 3, 'X->', 'K0 period 10', None]]
+== --per n = 10 all | algebras 709 {'uni': 19949, 'exc': 19949, 'nonret': 221, 'pair': 0, 'back': 0, 'big': 0} | algebras with a failure 0
+== --per n = 11 two indices, all | algebras 103 {'uni': 4429, 'exc': 4429, 'nonret': 3623, 'pair': 1380, 'back': 1380, 'big': 0, 'redraw': 0, 'inper': 1380, 'inper_back': 1380} | algebras with a failure 0
+== --per n = 12 two indices, first 93 of a sample of 400 | algebras 93 {'uni': 4484, 'exc': 4484, 'nonret': 3798, 'pair': 3175, 'back': 3175, 'big': 0, 'redraw': 1, 'inper': 3175, 'inper_back': 3175} | algebras with a failure 0
+== --per n = 13 two indices without (12,16), first 25 of a sample of 400 | algebras 25 {'uni': 1285, 'exc': 1285, 'nonret': 1157, 'pair': 1352, 'back': 1157, 'big': 5, 'redraw': 0, 'inper': 1157, 'inper_back': 1157} | algebras with a failure 10
+   67070050030 10,12 fail 26 of 45 e.g. [[1, 2, 5, 'X->', 'K0 period 60', None], [1, 3, 5, 'X->', 'K0 period 60', None]]
+   22403450000 10,12 fail 12 of 25 e.g. [[4, 4, 5, 'X->', 'K0 period 60', None], [5, 5, 5, 'X->', 'K0 period 60', None]]
+   05050440022 10,12 fail 16 of 31 e.g. [[1, 1, 5, 'X->', 'K0 period 60', None], [1, 4, 5, 'X->', 'K0 period 60', None]]
+   56055044030 8,12 fail 27 of 63 e.g. [[1, 1, 6, 'X->', 'K0 period 24', None], [1, 3, 6, 'X->', 'K0 period 24', None]]
+   35570060000 10,12 fail 20 of 35 e.g. [[1, 1, 5, 'X->', 'K0 period 60', None], [1, 3, 5, 'X->', 'K0 period 60', None]]
+   22456050002 10,12 fail 15 of 30 e.g. [[3, 4, 5, 'X->', 'K0 period 60', None], [4, 8, 5, 'X->', 'K0 period 60', None]]
+   34035605000 10,12 fail 22 of 40 e.g. [[2, 2, 5, 'X->', 'K0 period 60', None], [2, 4, 5, 'X->', 'K0 period 60', None]]
+   50455040400 10,12 fail 23 of 43 e.g. [[1, 1, 5, 'X->', 'K0 period 60', None], [1, 3, 5, 'X->', 'K0 period 60', None]]
+   44055003400 8,12 fail 19 of 47 e.g. [[1, 1, 6, 'X->', 'K0 period 24', None], [1, 2, 6, 'X->', 'K0 period 24', None]]
+   02456050000 10,12 fail 15 of 31 e.g. [[3, 4, 5, 'X->', 'K0 period 60', None], [4, 8, 5, 'X->', 'K0 period 60', None]]
+== --per n = 13 (12,16) | algebras 2 {'uni': 102, 'exc': 102, 'nonret': 88, 'pair': 24, 'back': 10, 'big': 14, 'redraw': 0, 'inper': 10, 'inper_back': 10} | algebras with a failure 2
+   30445050400 12,16 fail 7 of 12 e.g. [[4, 5, 6, '->X', 'K0 period 48', 'big'], [5, 5, 6, '->X', 'K0 period 48', 'big']]
+   45050440030 12,16 fail 7 of 12 e.g. [[1, 2, 6, '->X', 'K0 period 48', 'big'], [2, 2, 6, '->X', 'K0 period 48', 'big']]
+== --per n = 13 (6,8,10), first 18 of a sample of 40 (run before the redraw was added) | algebras 18 {'uni': 936, 'exc': 936, 'nonret': 902, 'pair': 1231, 'back': 694, 'big': 0} | algebras with a failure 18
+   35670005000 6,8,10 fail 32 of 73 e.g. [[1, 1, 3, '->X', 'K0 period 40', None], [1, 2, 6, 'X->', 'K0 period 40', None]]
+   50405504030 6,8,10 fail 28 of 63 e.g. [[1, 1, 3, '->X', 'K0 period 40', None], [1, 2, 6, 'X->', 'K0 period 40', None]]
+   50504033300 6,8,10 fail 26 of 58 e.g. [[1, 1, 3, '->X', 'K0 period 40', None], [1, 2, 3, 'X->', 'K0 period 40', None]]
+   23350504030 6,8,10 fail 26 of 52 e.g. [[1, 1, 6, 'X->', 'K0 period 40', None], [1, 2, 6, 'X->', 'K0 period 40', None]]
+   47700504030 6,8,10 fail 35 of 73 e.g. [[1, 1, 3, '->X', 'K0 period 40', None], [1, 3, 6, 'X->', 'K0 period 40', None]]
+   20334504030 6,8,10 fail 25 of 51 e.g. [[1, 1, 6, 'X->', 'K0 period 40', None], [1, 2, 6, 'X->', 'K0 period 40', None]]
+   50600550002 6,8,10 fail 32 of 83 e.g. [[1, 2, 6, 'X->', 'K0 period 40', None], [1, 3, 4, 'X->', 'K0 period 15', None]]
+   55070005000 6,8,10 fail 34 of 83 e.g. [[1, 1, 6, 'X->', 'K0 period 40', None], [1, 3, 6, 'X->', 'K0 period 40', None]]
+   45550403302 6,8,10 fail 30 of 63 e.g. [[1, 1, 3, '->X', 'K0 period 40', None], [1, 2, 3, 'X->', 'K0 period 40', None]]
+   35055605000 6,8,10 fail 35 of 75 e.g. [[1, 1, 3, '->X', 'K0 period 40', None], [1, 2, 6, 'X->', 'K0 period 40', None]]
+   35660500330 6,8,10 fail 30 of 78 e.g. [[1, 1, 4, 'X->', 'K0 period 15', None], [1, 2, 6, 'X->', 'K0 period 40', None]]
+   23356050030 6,8,10 fail 31 of 65 e.g. [[1, 1, 6, 'X->', 'K0 period 40', None], [1, 2, 6, 'X->', 'K0 period 40', None]]
+   50700040330 6,8,10 fail 30 of 63 e.g. [[1, 1, 3, '->X', 'K0 period 40', None], [1, 3, 3, '->X', 'K0 period 40', None]]
+   33606050030 6,8,10 fail 33 of 71 e.g. [[1, 1, 6, 'X->', 'K0 period 40', None], [1, 2, 3, '->X', 'K0 period 40', None]]
+   35040345000 6,8,10 fail 27 of 73 e.g. [[1, 1, 6, 'X->', 'K0 period 40', None], [1, 2, 4, 'X->', 'K0 period 15', None]]
+   50403450030 6,8,10 fail 27 of 73 e.g. [[1, 1, 4, 'X->', 'K0 period 15', None], [1, 2, 6, 'X->', 'K0 period 40', None]]
+   34566004030 6,8,10 fail 32 of 84 e.g. [[1, 1, 4, 'X->', 'K0 period 15', None], [1, 2, 6, 'X->', 'K0 period 40', None]]
+   22334504030 6,8,10 fail 24 of 50 e.g. [[1, 1, 6, 'X->', 'K0 period 40', None], [1, 2, 6, 'X->', 'K0 period 40', None]]

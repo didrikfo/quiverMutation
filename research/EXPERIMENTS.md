@@ -6,6 +6,31 @@ nothing, which are recorded precisely so they are not repeated. See
 
 ---
 
+## E-418 — Theorem T's hypothesis on a second nu code at N_15(3), N_15(8), N_14(4), N_14(6); step (R) of E-415 is FALSE as stated (3033030, 56055044030); Lemma B (finite field: periodic iff bounded orbit), Lemma D', Proposition S (conditional on (G), (W)); (R') narrowed away; F_P, F_1000003 and F_32003
+*2026-12-28* · **`workshop/rounds/166/theorist.md` (`theorist_twist2.py`, `theorist_rno.py`, `theorist_rtest.py`, `theorist_mult.py`)** · *workshop round 166, theorist, refereed by skeptic (major revision on (R'); the items below were confirmed by the referee and are all that is promoted)*
+
+Scope: second code (maverick's nu, r163 Hom/cone code): four LNAs, one E each, F_P (P = 2^31-1) and F_1000003, not Q. (R) counterexamples exact (Lemma O, E-393). Lemmas B, D' over finite fields; Proposition S conditional on (G) and (W) of E-364 and a codim-2 graded CI model.
+Result: nu^p1 T_E(P_i) ~ P_i[q1] at all projectives of the four, 15/15, 15/15, 14/14, 14/14 on both primes; so Theorem T's hypothesis rests on two codes. (R) of E-415 fails: at 3033030 (n = 9, X = S1) the cone C is exceptional with [nu^8 C] = [C] but has Hom^* to two slopes, so never returns; same at 56055044030 (n = 13). The proposed repair (R') (p1, p2 both in {half periods of maximal cyclotomic indices, doubles}) is REFUTED by the referee at 250404400 (n = 11, X = [2,4], T = nu^6[-7]: [nu^4 C[-5]] = [C], C first returns at nu^8; 166 such maps of index (8,12) were counted as successes by the author's script); the weaker "C returns at some p2 in per" has no failure in the referee's runs (n = 11..13, 1 092 + 1 991 + 1 447 + 771 maps). Still unproved: the nu-orbit of the cone is bounded (equivalent to returning over a finite field). N_16(7)'s reversed direction is reduced to the sign of a in (a)[e] given a CI model, none known.
+Power: planted maps refused (zero map 0/15, 4/15, 0/14, 0/14); wrong pairs 0/15, 0/14; (R) NO cases confirmed by Lemma O.
+Consequence: E-415's (R) is withdrawn; H-033 / Lemma U at non-CI LNAs not proved; F-061 stands.
+Reproduce: theorist.md *Reproduction*; `.venv/bin/python workshop/rounds/166/theorist_twist2.py` (seconds to a minute).
+
+## E-417 — Theorem T's check at N_15(3), N_15(8), N_14(4), N_14(6): refuses 111 of 111 wrong evaluation maps (K0 sees none), every wrong object set and wrong power tried; but says YES at 355 algebras named by one- or two-digit misspellings, so the string guard carries the identity; guard refuses 18 832 of 18 832; F_32003 (maps also Q)
+*2026-12-28* · **`workshop/rounds/166/skeptic.md` (`skeptic_twist.py`, `skeptic_guard.py`, `skeptic_k0T.py`)** · *workshop round 166, skeptic, refereed by experimentalist (accept)*
+
+Scope: the four algebras, the author's `theorist_twist.py` code (one nu code for the check itself), E uniserial. 124 zero patterns: NO at 111, YES at 13 (P_i is a shift of some E_j, so the map is right: Krull-Schmidt rule predicts all 875 runs). 226 other uniserials fail; 0 of 1 760 power cells differ from prediction. Misspellings: 42/178 one-digit and 336/3 624 two-digit pass (355 algebras); a string-comparison guard refuses all 18 832. Referee found no counterexample to "K0 passes implies YES" in 1 794 further algebras (n = 7..10, three-digit samples).
+Power: this is the power test (truth known by Krull-Schmidt and the r159 returns). Limit: after K0 the full check never said NO on a wrong algebra.
+Consequence: any run of Theorem T's check must use the string guard (`skeptic_guard.py`); the check alone does not identify the algebra. F-061 stands.
+Reproduce: `.venv/bin/python workshop/rounds/166/skeptic_twist.py maps` (about 1 min); `.venv/bin/python workshop/rounds/166/skeptic_guard.py`.
+
+## E-416 — Literature: Lemma O is Burban-Kalck 1103.3936v3 Lemma 5.3 (variant Gnedin 2502.14852v1 Lemma 1.4); Lemma D's open-orbit step is Huisgen-Zimmermann-Saorin math/0012119v1 Cor. 8, 9 (k algebraically closed; descent partly our own remark, Zimmermann 1112.3458v2 Cor. 8); finite-field periodicity is an application of Al-Nofayee-Rickard 1311.0504v1 proof of Thm 2.1; the bounded offset of Lemma U at the six non-CI LNAs needs neither
+*2026-12-28* · **`workshop/rounds/166/scholar.md` (`scholar_terms.py`)** · *workshop round 166, scholar, refereed by theorist (minor revision, all three required items done)*
+
+Scope: five arXiv papers read in PDF, theorem numbers matched in text; "needs neither" is a reading of the written proofs of rounds 155-165 for the nine LNAs of F-061. Jensen-Su-Zimmermann "Degenerations for derived categories" not found (UNVERIFIED). Growth table (four LNAs, F_32003) is forced by finiteness of the field, not by rigidity.
+Result: E-393's "folklore" is replaced by the citation; Lemma D in E-415 is no longer UNVERIFIED over algebraically closed fields (Cor. 9 printed without proof; two-line argument given). Lemma O enters only at "no third slope" and the direction lemma; D only at uniqueness of direction.
+Power: n/a (literature).
+Reproduce: `.venv/bin/python workshop/rounds/166/scholar_terms.py` (seconds).
+
 ## E-415 — Why the Theorem C certificate exists, round 165: at N_15(3), N_15(8), N_14(4), N_14(6) nu^p1[-q1] is the inverse twist along an exceptional cycle, so the certificate is a natural triangle (Theorem T); direction unique for a given T and s2 (Lemma D, one citation unverified); Theorem C' (towers); existence elsewhere NOT explained; scan n = 10..13 over F_32003
 *2026-12-27* · **`workshop/rounds/165/theorist.md` (`theorist_twist.py`, `theorist_twistp.py`, `theorist_scan.py`, `theorist_cover.py`)** · *workshop round 165, theorist, refereed by skeptic (minor revision, required items done; second nu code for Theorem T and a source for Lemma D's open-orbit step not done)*
 
