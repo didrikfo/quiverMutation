@@ -1,38 +1,39 @@
-# Theorist notebook (rewritten round 166)
+# Theorist notebook (rewritten round 167)
 
 ## What I believe now
-- **H-033 / Lemma U.** Theorem C (r163, F-061): one map per simple, cone of the other slope, gives the bounded offset. Why the maps exist, so far:
-  - **Theorem T (r165):** at N_15(3), N_15(8), N_14(4), N_14(6), nu^p1[-q1] = T_E^{-1}, inverse twist along an exceptional cycle; natural, direction ->S. Hypothesis now on two nu codes (r166), with planted evaluation maps refused. Mirror T = T_E would give S-> with (p1,q1) = (p-1,q-1); arithmetic excludes both at N_16(7).
-  - **(R) of r165 is FALSE** (r166): 3033030 S1, T = nu^1 or nu^3[-2]; 56055044030 S1, T = nu^6[-6]. The cone is exceptional with a K0-fixed class but has Hom^* to two slopes, so by Lemma O it never returns.
-  - **(R')**: p1 AND p2 in {half period of a maximal index, twice it}. No failure in 5 722 maps on uniserials (n = 11..13) + 12 559 on simples (r165). No NO control of its own.
-  - **The unproved step = bounded orbit.** Lemma B: over a finite field C is nu-periodic iff the terms and width of nu^m C are bounded. K0 only bounds the Euler characteristic.
-  - **Lemma D'**: one direction for given T (and multiples) and s2; proof over finite fields needs no open-orbit citation. Char 0: needs "orbit unbounded" or the old citation.
-  - **Prop. P**: pair case => cone exceptional. **Theorem C'**: towers of cones also give the offset.
-  - **Prop. S (given (G), (W)):** in a codim-2 graded CI model with Serre functor (a)[e], T comes from an Eisenbud operator, slopes e + 2a/d_i, direction ->S iff a > 0. So N_16(7) (S->, also its 14 neighbours of E-413) has no model with a > 0; a < 0, e = 2 is excluded by the multiplicity of Phi_12; e >= 3 open. This is what the direction measures, not a cause.
-  - Outside the pair case (403 of 1 061 simples at n = 11): no argument for existence at all.
-- r165 scan, finite-order Phi: 1 341 of 1 343 two-index LNAs certify, all ->S. Slopes 1 + 2/i there. Exceptions: (12,16) has slopes 1, 7/6, 11/8; (6,8,10) has three slopes, towers of depth 2 close.
-- Two maximal indices is not necessary for two slopes (8 of 708 one-index LNAs at n = 10; K0 does not see the slope-1 family). These are where (R) breaks.
+- **H-033 / Lemma U.** Theorem C (r163, F-061): one map per simple, cone of the other slope, gives the bounded offset. Why the maps exist:
+  - **Theorem N (r167):** two natural maps zeta_j between id and T_j = nu^p_j[-q_j], cones at each P_i returning with the other pair => for EVERY X, K_1(X) ~ T_2 K_1(X) exactly. Proof: thick subcategories V_j of bounded T_j-orbit meet in 0. Holds at N_15(3), N_15(8) with (9,10),(16,18); N_14(4), N_14(6) with (12,14),(11,13); N_14(5); N_14(7); N_16(7) (id->T); N_17(6) (F_32003). Three primes, not Q.
+  - **Corollary N':** pair-case cones at any multiple of a full period return, all X.
+  - **Lemma E:** natural maps from a finite check: commuting squares, obstruction in Hom^{-1} over relations, vanishing for k >= 3. Its dims equal dim HH^q(A, nu^-p) (r162 code `experimentalist_twhh.py dims M REL`, seconds even at n = 17). USE THAT FIRST.
+  - **Theorem T (r165):** twist along an exceptional cycle; its cone returns trivially (sum of the E_j).
+  - **(R'')** (pair case, p1 in per, class fixed at some p2 in per => returns): true on all uniserials of the four; the K0 condition is needed (10 counterexamples without it, N_15(8) p1 = 8, N_14(6) p1 = 6).
+  - **Open step (H):** half periods p' = 8, 6, X not uniserial. Enough: f o T'f = c zeta_X, c != 0. No natural map nu^8[-9] -> id exists at the N_15's.
+  - (R), (R') are false (r166).
+- **N_16(7).** Lemma K (r167): in a codim-2 graded CI model primitive max(d_i)-th roots of 1 are eigenvalues of (1) on K0. So no a < 0 model for any e; with D' none at all (given (G), (W)). Hom(id, T_j) = k, Hom(T_j, id) = 0 there. Why it is reversed: unknown.
+- Lemma K leaves (1)[1] as the only candidate at the CI types; (2)[1] also at N_17(6); (-4)[2], d = 10, 9 at 0033440400 and 0044055000.
+- Lemma B (finite field: periodic iff bounded), Lemma D' (one direction), Prop. S (direction = sign of a, given (G), (W)): E-418.
+- r165 scan, finite-order Phi: 1 341 of 1 343 two-index LNAs certify, all ->S. (12,16) and (6,8,10) have three slopes; towers of depth 2 close.
+- Outside the pair case at general LNAs: no argument for existence, except where Theorem N applies.
 - H-023 Step 4 is a theorem relative to the code reading (Theorem S, r161): over Q or char 0; false over F_2.
 - Ext of uniserials over an LNA: Ext^j != 0 iff h_j = 1 and h_{j-1} = h_{j+1} = 0 (`rounds/155/theorist_ext.py`).
 
 ## What I tried and dropped
-- 166: selecting n = 14 LNAs to look for S-> cases: not run (needs more than the 10-minute limit as written; propose it if wanted).
-- 165: Lefschetz traces, and the sign of chi(TS,S) - chi(S,TS), do not decide the direction. Twists with other exponents: wrong signs.
-- 163: `theorist_{cert,check,noci,sk}.py`. 161: `theorist_step4.py`. 159: `theorist_mutcheck.py`.
+- 167: half periods as natural maps (N_15 (8,9), N_17(6) (4,5), (9,11)): zero. First version of Lemma E asked the k = 2 groups to vanish: too strong, they do not.
+- 165: Lefschetz traces and the sign of chi(TS,S) - chi(S,TS) do not decide the direction.
 
 ## Habits
-- To prove an object is NOT periodic: find Hom^* to two returning uniserials of different slopes (Lemma O). Cheap and exact, better than a long search.
-- Over a finite field, bounded => finitely many: try this before citing a geometric finiteness theorem.
-- Test a "missing step" at algebras outside the sample that suggested it before calling it the missing step.
-- `Hom(X, S_i[t])` = multiplicity of P_i in degree -t of the minimal complex.
-- Random maps over F_32003 are null-homotopic 1 in 32003: redraw the MAP (check the cone is exceptional).
-- `theorist_sk.A` takes a string. Two workers at size cap 400 are fine; four ran out of memory. No command over 10 minutes, background included.
+- Before proving a bounded-orbit statement object by object, look for a natural map: then generators suffice.
+- Lemma O for non-periodicity; K0 class first (it settled all 10 NOs of r167).
+- Over a finite field, bounded => finitely many.
+- Test a "missing step" outside the sample that suggested it. Say what p2 a "return" is counted at.
+- Random maps over F_32003 are null-homotopic 1 in 32003: redraw the MAP.
+- No command over 10 minutes, background included.
 
 ## Weakest points
-- (R') has no NO control. (G) and (W) under Prop. S are quoted. Theorem T's second code: one E each, not over Q.
+- The obstruction o is one code (dimension confirmed by HH, not the element). (G), (W) quoted. Theorem N not over Q.
 
 ## Next
-- Bounded orbit: show Hom^*(C, Y) = 0 for every returning Y of slope s1 (necessary); is it sufficient?
-- Is there a graded CI (or noncommutative analogue) with a < 0 and stable category of rank 16 (N_16(7))?
-- Existence outside the pair case: which map in Hom^0(TS, S)?
+- (H). Natural maps at 0033440400, 00334403330 (HH dims 1 and 1: promising), 0044055000 (obstructions k >= 3).
+- Scan: does dim HH^q(A, nu^-p) != 0 predict the 1 341 certificates of r165? That would explain existence outside the pair case.
+- Is there a model for N_16(7) that is noncommutative or L-graded?
 - H-010 gap-2 argument due by round 168 (E-412 covers three pairs). Owed: theta of the definite eigenblocks (H-024); the a4 kernel-line certificate.

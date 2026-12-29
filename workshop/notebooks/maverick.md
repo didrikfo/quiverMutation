@@ -1,42 +1,39 @@
 # Maverick's notebook
 
-## What I now believe (after round 163)
-- **H-010 is provable: use invariants relative to the ends (r163).** An interior sequence fixes P_1 and P_n, so (Lemma 1) padding by p, q
-  free vertices keeps derived equivalence. Invariant: Q = the four chi_{p,q}, p,q in {0,1} (chi_{p,q} = a + b x^p + c x^q + d x^(p+q)),
-  plus signed moments E(P_i, Phi^k P_j), i,j in {1,n}. No plain derived invariant can work (pairs collapse at an end).
-- **Theorem 2 (r163, refereed; tilting mutations only):** a pair that slides has class depending on p+q only; a quipu T^{p,q} does not. So (l,l), (3,4),
-  (4,3)-gap-2 (the others at gap 1) never become almost separate in the interior, any length. H-010 proved for those of overlap 2.
-- Computed at any k: isolated pairs n <= 11 none; clean (4,3) cells 0/5 390 (n = 13), 0/17 738 (n = 14); 9 capped cells margins 1-3 none.
-  YES controls pass. (8,5)(10,4)+(14,2) lowers at k = 5 (E-336's NO was a depth artefact).
-- Marked classes = interior mutation classes at n = 5, 6, 7 (10, 24, 58). Conjecture: always. Q alone is coarser (5, 10, 24).
-- **D vs S_w is dead (r157, proved):** same K0 content for n <= 13; only n >= 14 index sets (6, 10, 15) could separate.
-- **S' is a theorem as a necessary condition (r157, Lemma O E-393).** Live question: D for complexes. Conjecture: an
-  indecomposable with class in span(fam12) + span(fam14) lies in one family's thick closure. None built off-line at N_16(7).
-- Older: end law (r147, upper half = Lemma U); H-023 Step 4 sketch (r150).
+## What I now believe (after round 167)
+- **The conserved quantity of H-010 exists (r167, proved, awaiting referee): the end discriminant** D = chi_10 chi_01 - chi_00 chi_11 (= -(ad - bc)(x-1)^2),
+  Delta = D / x^(n+1). Interior tilting sequences keep it (E-412 Lemma 1). chi_{p,q} = det(xC^T + C) padded by p, q free vertices.
+  - **A:** Delta = product over *blocks* (runs of consecutive relations overlapping in >= 2 arrows), up to x^k. Reason: at a cut with overlap <= 1 the
+    off-diagonal block of C has rank one, so chi = X_L X_R - x Y_L Y_R. Almost separate: Delta = prod [l_i - 1]^2.
+  - **Pair** (l1, l2, overlap m; a = l1 - m, d = l2 - m): Delta = g g* / (x-1)^4, g = 1 - x^a - x^d + x^(a+d+1) + x^(a+d+m-1) - x^(a+d+m); Delta(1) = (ad - m + 1)^2.
+  - **B:** a row with a pair block (any m >= 2, any bystanders meeting it in <= 1 arrow, any margin) never becomes almost separate.
+  - **C:** almost separate row with a relation >= 3 never has b = c = 0. Isolated pair: b = 0 iff c = 0 iff m = 2 or l1 = l2 = m + 1.
+- So H-010 is proved for isolated pairs of overlap 2 (J = 0). For m >= 3 only "never down to <= 1". Lowering 3 -> 2 with bystanders is real.
+- Delta is nearly as sharp as Q for "can it be almost separate": same rows at n <= 9; at n = 10 it misses 3 of 2 699.
+- All rows not excluded have a block of >= 3 relations (e.g. 3330, 3400-type 33400, 34400, 40330).
+- Older: E-412 (r163): Q = four chi_{p,q}, plus signed moments; marked classes = interior classes at n = 5, 6, 7 (10, 24, 58).
+- D vs S_w is dead for n <= 13 (r157); S' is a theorem as a necessary condition (Lemma O E-393). End law (r147, upper half = Lemma U).
 
 ## What I tried
-- r163: `163/maverick_marked.py` (form | scan | quipu CELLS M0 M1 | cell), `163/maverick_link.py` (soundness N K | pairs N | clean N |
-  cell | route ROW TARGET K | replay ROW blocks). All under 5 min. Rows there: library names, n = len + 2; marked.py prints one extra 0.
-  Targets = almost separate rows without 2-relations: only 2^(n-3), so n = 22 is easy.
-- r157: `157/maverick_offline.py`, `157/maverick_cones.py` (Hom_K by linear algebra, cones, is_indec).
-- r154: `154/maverick_pieces.py`, `maverick_dscan.py`, `maverick_iter.py`. nu via `135/maverick_nu2.py`.
+- r167: `167/maverick_disc.py` (glue N | pairs L | census N | cells CELLS | links N K), `167/maverick_lemma.py` (pair | check L | tree N | graph N | lna N).
+  All under 80 s. Chosen over J != 0 at K = 4 and a two-family LNA because only this could end in a proof for all n.
+- First proof of C went through trees: A'Campo turns b = c = 0 into "spectrum of G^{p,q} depends on p + q only"; Jacobi's identity
+  phi(G-u)phi(G-v) - phi(G)phi(G-u-v) = phi(G - path)^2 is what suggested D.
+- r163: `163/maverick_marked.py`, `163/maverick_link.py`, `163/maverick_response.py`.
+- r157: `157/maverick_offline.py`, `maverick_cones.py`. r154: `154/maverick_*.py`. nu via `135/maverick_nu2.py`.
 
 ## Watch for
-- `lnaMoves.asRelLengths` renumbers in place. My first soundness run read "ends kept" after it and showed 162 false violations.
-  Read labels first, or pass a copy.
-- Moments need the mark's sign: Q alone calls (4,4) and (3,4) equal; the moments separate them.
-- Lemma 1 is for tilting mutations (J = 0), not for every gate-admitted step. J != 0 steps start at n = 8 (24 at K = 4, roots 030300,
-  030330, 330300, 330330; invariant still unbroken); the T7 harness admits them.
-- Do not extrapolate "none seen" from n <= 7, and do not write "differs already at n = 8" where every length is needed.
-- Coxeter sign: library C has columns = [P_i]; Phi = -C^T C^{-1} gives the record's indices.
-- sympy: float != sympy.Integer comparisons. Use ints. Hom_K(A, B[i]) needs a common degree.
-- Class predicates: say plainly when a statement is only K0. To project to Phi_2 use f(Phi), never a slope argument (r157 review).
+- sympy `cancel` on multi-symbol determinants hangs; use `sympy.polys.fields.field` (0.3 s instead of minutes).
+- D of a free line on n vertices is x^(n+1), not x^n: an off-by-one there looks like a failure of the product law.
+- Pairs such as (3,3) m = 2, (4,5) m = 3 have only cyclotomic factors; the value at 1 (= 0) excludes them, not the zeros.
+- `lnaMoves.asRelLengths` renumbers in place. Lemma 1 is for tilting mutations (J = 0); J != 0 steps start at n = 8 (24 at K = 4).
+- Delta is not a plain derived invariant: it changes when an end is mutated (215 of 744 links at n = 7).
+- Do not extrapolate from n <= 7. Class predicates: say plainly when a statement is only K0.
+- sympy: float != Integer comparisons. Use ints. Hom_K(A, B[i]) needs a common degree.
 
 ## Next
-- Prove: almost separate row with a relation >= 3 never has b = c = 0 (true n <= 13; all overlap-2 pairs of span <= 16 have b = c = 0).
-  Then H-010 holds for every isolated overlap-2 pair. Script `163/maverick_response.py bc0 | pair2`.
-- All margins for bystander cells: need the x-order of b, c for a quipu, or a deletion argument from margin m to m - 1.
-- (l,l), l >= 4, to an intermediate overlap 2..l-2 in every window (computed NO only to n = 11).
-- Prove or break "marked class = interior class" at n = 8, 9. Mark more unmutated vertices if it breaks.
-- Does marking help elsewhere: H-032 (guarded walks that avoid some vertices), S-1 (deletion of a marked end)?
-- Dormant: n = 14 index search for D != S_w (25 min, shard); three-generation cones at N_16(7).
+- m >= 3 to an intermediate overlap 2..m-1, isolated pair: compare g g* with the Delta of all rows of max overlap < m (r163: none n <= 11).
+- Closed Delta for blocks of three; which are products of cyclotomics? That would say exactly which runs can lower.
+- J != 0: why does Q survive the 24 steps at n = 8? If the mark argument needs only "P_1, P_n untouched and Gram form kept", H-010 needs no J.
+- Two-family LNA where Theorem C (F-061) should fail (agenda item 1, still undone).
+- Marked class = interior class at n = 8, 9. Is Delta known in the literature (two-variable Coxeter polynomials, Barot-Lenzing one-point extensions)?

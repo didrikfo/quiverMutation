@@ -1,0 +1,22 @@
+F_2147483647, N_14(6), projective tops of S1: {-5: [(14, 14)], -4: [(13, 14)], -3: [(8, 13)], -2: [(7, 12)], -1: [(2, 7)], 0: [(1, 6)]}
+S1: End^* X = {0: 1}; Hom^*(nu^6 X, X) = {}; Hom^*(X, nu^6 X) = {}
+   not a pair case
+   X itself: class fixed up to sign at [], returns at []; (k, terms, width) of nu^k: start (6, 6), [(22, 9, 5), (44, 15, 5), (66, 22, 6), (88, 29, 6), (110, 35, 6)]
+S3: End^* X = {0: 1}; Hom^*(nu^6 X, X) = {7: 1}; Hom^*(X, nu^6 X) = {}
+   cone C: class fixed up to sign at [11, 22], returns at [11, 22]; (k, terms, width) of nu^k: start (1, 1), [(22, 1, 1), (44, 1, 1), (66, 1, 1), (88, 1, 1), (110, 1, 1)]
+S1+S3: End^* X = {0: 2}; Hom^*(nu^6 X, X) = {7: 1}; Hom^*(X, nu^6 X) = {}
+   cone C: class fixed up to sign at [11, 22], returns at []; (k, terms, width) of nu^k: start (9, 6), [(22, 19, 6), (44, 31, 6), (66, 45, 7), (88, 59, 7), (110, 71, 7)]
+   dim Hom(S1, C[m]) = {0: 1}, dim Hom(C, S1[m]) = {0: 1}
+exact K0: [nu^6 X] + [X] fixed up to sign at p2 in [11, 22, 33, 44, 55, 66, 77, 88]
+exact K0: [nu^6 X] - [X] fixed up to sign at p2 in [132]
+F_32003, N_14(6), projective tops of S1: {-5: [(14, 14)], -4: [(13, 14)], -3: [(8, 13)], -2: [(7, 12)], -1: [(2, 7)], 0: [(1, 6)]}
+S1: End^* X = {0: 1}; Hom^*(nu^6 X, X) = {}; Hom^*(X, nu^6 X) = {}
+   not a pair case
+   X itself: class fixed up to sign at [], returns at []; (k, terms, width) of nu^k: start (6, 6), [(22, 9, 5), (44, 15, 5), (66, 22, 6), (88, 29, 6), (110, 35, 6)]
+S3: End^* X = {0: 1}; Hom^*(nu^6 X, X) = {7: 1}; Hom^*(X, nu^6 X) = {}
+   cone C: class fixed up to sign at [11, 22], returns at [11, 22]; (k, terms, width) of nu^k: start (1, 1), [(22, 1, 1), (44, 1, 1), (66, 1, 1), (88, 1, 1), (110, 1, 1)]
+S1+S3: End^* X = {0: 2}; Hom^*(nu^6 X, X) = {7: 1}; Hom^*(X, nu^6 X) = {}
+   cone C: class fixed up to sign at [11, 22], returns at []; (k, terms, width) of nu^k: start (9, 6), [(22, 19, 6), (44, 31, 6), (66, 45, 7), (88, 59, 7), (110, 71, 7)]
+   dim Hom(S1, C[m]) = {0: 1}, dim Hom(C, S1[m]) = {0: 1}
+exact K0: [nu^6 X] + [X] fixed up to sign at p2 in [11, 22, 33, 44, 55, 66, 77, 88]
+exact K0: [nu^6 X] - [X] fixed up to sign at p2 in [132]

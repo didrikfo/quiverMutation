@@ -1,0 +1,86 @@
+# workshop/rounds/167/maverick_lemma.py pair
+chi - chi_A = (-A*D*F*P*R*x**3 + 3*A*D*F*P*R*x**2 - A*D*F*P*R*x - A*D*F*P*x - A*D*F*R*x**2 + A*D*F*x**2 - A*D*F*x + A*D*F - A*D*P*R*x**4 + A*D*P*x**3 + A*D*R*x**4 - A*D*x**3 - A*F*P*R*x**2 + A*F*P*x**2 - A*F*P*x + A*F*P + A*F*R*x**2 - A*F*x**2 + A*F*x - A*F + A*P*R*x**5 - A*P*R*x**4 + A*P*R*x**3 - A*P*x**4 + A*P*x**3 - A*P*x**2 - A*R*x**4 + A*x**3 - D*F*P*R*x**2 + D*F*P*x + D*F*R*x**3 - D*F*R*x**2 + D*F*R*x - D*F*x**2 + D*F*x - D*F + D*P*R*x**5 - D*P*R*x**4 + D*P*R*x**3 - D*P*x**3 - D*R*x**5 + D*R*x**4 - D*R*x**3 + D*x**3 + F*P*R*x**2 - F*P*x - F*R*x**2 + F*x - P*R*x**5 + P*R*x**4 - P*R*x**3 + P*x**3 + R*x**4 + x**4 - 3*x**3 + x**2)/(x - 1)**5 0.2
+  coefficient of P^1 R^1 in the numerator: x*(-A*D*F*x**2 + 3*A*D*F*x - A*D*F - A*D*x**3 - A*F*x + A*x**4 - A*x**3 + A*x**2 - D*F*x + D*x**4 - D*x**3 + D*x**2 + F*x - x**4 + x**3 - x**2)
+  coefficient of P^1 R^0 in the numerator: -(-F + x**2)*(-A*D*x + A*x**2 - A*x + A + D*x - x)
+  coefficient of P^0 R^1 in the numerator: -x*(-F + x**2)*(-A*D*x + A*x + D*x**2 - D*x + D - x)
+  coefficient of P^0 R^0 in the numerator: A*D*F*x**2 - A*D*F*x + A*D*F - A*D*x**3 - A*F*x**2 + A*F*x - A*F + A*x**3 - D*F*x**2 + D*F*x - D*F + D*x**3 + F*x + x**4 - 3*x**3 + x**2
+ad - bc = -x*(-A*D*F*x + A*D*F + A*D*x**2 - A*x - D*x + x)*(A*D*F*x - A*F*x - D*F*x + F + x**2 - x)/(x - 1)**6 * (P R)
+  overlap m = 1 : chi - chi_A = x*(-2*A*D*P*R*x**2 + A*D*P*R*x + A*D*P*x + A*D*R*x**2 - A*D + A*P*R*x**3 - A*P*x**2 + A*P*x - A*P - A*R*x**2 + A + D*P*R*x**3 - D*P*x - D*R*x**3 + D*R*x**2 - D*R*x + D - P*R*x**3 + P*x + R*x**2 + x**2 - 2*x)/(x - 1)**4
+  overlap m = 2 : chi - chi_A = -x**2*(A - 1)*(D - 1)*(P*R*x - 1)/(x - 1)**3
+  overlap m = 3 : chi - chi_A = -x**2*(A*D*P*R*x**3 - 2*A*D*P*R*x**2 + A*D*P*x + A*D*R*x**2 - A*D*x**2 + A*P*R*x - A*P*x**2 + A*P*x - A*P - A*R*x**2 + A*x**2 + D*P*R*x - D*P*x - D*R*x**3 + D*R*x**2 - D*R*x + D*x**2 - P*R*x + P*x + R*x**2 - 2*x + 1)/(x - 1)**4
+  overlap m = 4 : chi - chi_A = -x**2*(A*D*P*R*x**4 - 2*A*D*P*R*x**3 - A*D*P*R*x**2 + A*D*P*x**2 + A*D*P*x + A*D*R*x**3 + A*D*R*x**2 - A*D*x**3 - A*D*x + A*P*R*x**3 + A*P*R*x - A*P*x**3 - A*P - A*R*x**3 - A*R*x**2 + A*x**3 + A*x + D*P*R*x**3 + D*P*R*x - D*P*x**2 - D*P*x - D*R*x**4 - D*R*x + D*x**3 + D*x - P*R*x**3 - P*R*x + P*x**2 + P*x + R*x**3 + R*x**2 - x**2 - 2*x + 1)/(x - 1)**4
+# workshop/rounds/167/maverick_lemma.py check 7
+symbolic chi against the real determinant at x = 3: 819 padded pairs, failures 0 5.0
+# workshop/rounds/167/maverick_lemma.py tree 11
+tree m 2 pairs 1 | phi(G-u) = phi(G-v): 1 | depends on p+q only: 1 | of these path+ends: 1 | exceptions 0 | criterion wrong 0 0.0
+tree m 3 pairs 3 | phi(G-u) = phi(G-v): 1 | depends on p+q only: 1 | of these path+ends: 1 | exceptions 0 | criterion wrong 0 0.0
+tree m 4 pairs 12 | phi(G-u) = phi(G-v): 5 | depends on p+q only: 1 | of these path+ends: 1 | exceptions 0 | criterion wrong 0 0.0
+tree m 5 pairs 30 | phi(G-u) = phi(G-v): 9 | depends on p+q only: 1 | of these path+ends: 1 | exceptions 0 | criterion wrong 0 0.0
+tree m 6 pairs 90 | phi(G-u) = phi(G-v): 26 | depends on p+q only: 1 | of these path+ends: 1 | exceptions 0 | criterion wrong 0 0.1
+tree m 7 pairs 231 | phi(G-u) = phi(G-v): 49 | depends on p+q only: 1 | of these path+ends: 1 | exceptions 0 | criterion wrong - 0.3
+tree m 8 pairs 644 | phi(G-u) = phi(G-v): 118 | depends on p+q only: 1 | of these path+ends: 1 | exceptions 0 | criterion wrong - 0.6
+tree m 9 pairs 1692 | phi(G-u) = phi(G-v): 233 | depends on p+q only: 1 | of these path+ends: 1 | exceptions 0 | criterion wrong - 1.6
+tree m 10 pairs 4770 | phi(G-u) = phi(G-v): 584 | depends on p+q only: 1 | of these path+ends: 1 | exceptions 0 | criterion wrong - 5.7
+tree m 11 pairs 12925 | phi(G-u) = phi(G-v): 1237 | depends on p+q only: 1 | of these path+ends: 1 | exceptions 0 | criterion wrong - 18.4
+# workshop/rounds/167/maverick_lemma.py graph 6
+graph m 2 pairs 1 | phi(G-u) = phi(G-v): 1 | depends on p+q only: 1 | of these path+ends: 1 | exceptions 0 | criterion wrong 0 0.0
+graph m 3 pairs 6 | phi(G-u) = phi(G-v): 4 | depends on p+q only: 1 | of these path+ends: 1 | exceptions 0 | criterion wrong 0 0.1
+graph m 4 pairs 36 | phi(G-u) = phi(G-v): 20 | depends on p+q only: 1 | of these path+ends: 1 | exceptions 0 | criterion wrong 0 0.1
+graph m 5 pairs 210 | phi(G-u) = phi(G-v): 72 | depends on p+q only: 1 | of these path+ends: 1 | exceptions 0 | criterion wrong 0 0.4
+graph m 6 pairs 1680 | phi(G-u) = phi(G-v): 394 | depends on p+q only: 1 | of these path+ends: 1 | exceptions 0 | criterion wrong 0 2.2
+# workshop/rounds/167/maverick_lemma.py lna 8
+lna n 4 checks 20 failures 0 0.4
+lna n 5 checks 52 failures 0 0.5
+lna n 6 checks 136 failures 0 0.7
+lna n 7 checks 356 failures 0 1.7
+lna n 8 checks 932 failures 0 5.0
+# workshop/rounds/167/maverick_disc.py glue 9
+n 4 rows 5 with >= 2 blocks 1 | failures 0 | planted (cut everywhere) caught 0 of 0 0.0
+n 5 rows 14 with >= 2 blocks 6 | failures 0 | planted (cut everywhere) caught 1 of 1 0.1
+n 6 rows 42 with >= 2 blocks 25 | failures 0 | planted (cut everywhere) caught 8 of 8 0.2
+n 7 rows 132 with >= 2 blocks 92 | failures 0 | planted (cut everywhere) caught 43 of 43 0.9
+n 8 rows 429 with >= 2 blocks 324 | failures 0 | planted (cut everywhere) caught 196 of 196 3.3
+n 9 rows 1430 with >= 2 blocks 1128 | failures 0 | planted (cut everywhere) caught 820 of 820 13.6
+# workshop/rounds/167/maverick_disc.py pairs 10
+{'m = 1 pairs': 81, 'm = 1 closed form wrong': 0, 'm = 1 Delta(1) wrong': 0, 'm = 1 passes (not excluded)': 81, 'm >= 2 pairs': 204, 'm >= 2 closed form wrong': 0, 'm >= 2 Delta(1) wrong': 0, 'm >= 2 passes (not excluded)': 0} | Delta(1) = 0 at [(3, 3, 2), (4, 5, 3), (5, 4, 3), (5, 7, 4), (6, 9, 5), (7, 5, 4), (7, 7, 5), (9, 6, 5)] 10 6.9
+almost separate n 4 rows 5 pass 5 | Delta != prod [l-1]^2: 0
+almost separate n 5 rows 13 pass 13 | Delta != prod [l-1]^2: 0
+almost separate n 6 rows 34 pass 34 | Delta != prod [l-1]^2: 0
+almost separate n 7 rows 89 pass 89 | Delta != prod [l-1]^2: 0
+almost separate n 8 rows 233 pass 233 | Delta != prod [l-1]^2: 0
+almost separate n 9 rows 610 pass 610 | Delta != prod [l-1]^2: 0
+# workshop/rounds/167/maverick_disc.py census 5
+n 5 {'some block is a pair: excluded': 1} | share Q with an almost separate row: {'excluded': 0} {} 0.0
+# workshop/rounds/167/maverick_disc.py census 6
+n 6 {'some block is a pair: excluded': 7, 'all long blocks have >= 3 relations: passes': 1} | share Q with an almost separate row: {'excluded': 0, 'passes': 1} {'all long blocks have >= 3 relations': ['3330']} 0.1
+# workshop/rounds/167/maverick_disc.py census 7
+n 7 {'some block is a pair: excluded': 32, 'all long blocks have >= 3 relations: passes': 8, 'all long blocks have >= 3 relations: excluded': 3} | share Q with an almost separate row: {'excluded': 0, 'passes': 8} {'all long blocks have >= 3 relations': ['03330', '23330', '33300', '33302', '33400', '34400', '40330', '44030']} 0.4
+# workshop/rounds/167/maverick_disc.py census 8
+n 8 {'some block is a pair: excluded': 123, 'all long blocks have >= 3 relations: passes': 40, 'all long blocks have >= 3 relations: excluded': 33} | share Q with an almost separate row: {'excluded': 0, 'passes': 40} {'all long blocks have >= 3 relations': ['003330', '023330', '033300', '033302', '033400', '034400', '040330', '044030']} 1.7
+# workshop/rounds/167/maverick_disc.py census 9
+n 9 {'some block is a pair: excluded': 436, 'all long blocks have >= 3 relations: passes': 160, 'all long blocks have >= 3 relations: excluded': 224} | share Q with an almost separate row: {'excluded': 0, 'passes': 160} {'all long blocks have >= 3 relations': ['0003330', '0023330', '0033300', '0033302', '0033400', '0034400', '0040330', '0044030']} 7.8
+# workshop/rounds/167/maverick_disc.py census 10
+n 10 {'some block is a pair: excluded': 1492, 'all long blocks have >= 3 relations: passes': 569, 'all long blocks have >= 3 relations: excluded': 1204} | share Q with an almost separate row: {'excluded': 0, 'passes': 566} {'all long blocks have >= 3 relations': ['00003330', '00023330', '00033300', '00033302', '00033400', '00034400', '00040330', '00044030']} 32.5
+# workshop/rounds/167/maverick_disc.py cells 8,4:10,3;8,4:10,3:11,3;8,3:9,3;8,3:9,3:10,3;5,2:8,4:10,3:12,3;5,2:8,4:10,3:13,5;5,3:8,4:10,3:12,4;5,3:8,4:10,3:14,2;5,3:8,4:10,3:13,4;6,2:8,4:10,3:14,2;6,2:8,4:10,3:14,3;6,4:8,4:10,3:14,5;8,4:10,3:12,2:14,5;8,5:10,4;8,5:10,4:13,2;8,5:10,4:14,2
+8,4:10,3 blocks [2] Delta = -(x**3 - x - 1)*(x**3 + x**2 - 1) -> NEVER almost separate
+8,4:10,3:11,3 blocks [3] Delta = (x + 1)**2 -> not excluded
+8,3:9,3 blocks [2] Delta = -(x - 1)**2*(x + 1)**2 -> NEVER almost separate
+8,3:9,3:10,3 blocks [3] Delta = (x + 1)**2 -> not excluded
+5,2:8,4:10,3:12,3 blocks [1, 2, 1] Delta = -(x + 1)**2*(x**3 - x - 1)*(x**3 + x**2 - 1) -> NEVER almost separate
+5,2:8,4:10,3:13,5 blocks [1, 2, 1] Delta = -(x + 1)**2*(x**2 + 1)**2*(x**3 - x - 1)*(x**3 + x**2 - 1) -> NEVER almost separate
+5,3:8,4:10,3:12,4 blocks [1, 2, 1] Delta = -(x + 1)**2*(x**2 + x + 1)**2*(x**3 - x - 1)*(x**3 + x**2 - 1) -> NEVER almost separate
+5,3:8,4:10,3:14,2 blocks [1, 2, 1] Delta = -(x + 1)**2*(x**3 - x - 1)*(x**3 + x**2 - 1) -> NEVER almost separate
+5,3:8,4:10,3:13,4 blocks [1, 2, 1] Delta = -(x + 1)**2*(x**2 + x + 1)**2*(x**3 - x - 1)*(x**3 + x**2 - 1) -> NEVER almost separate
+6,2:8,4:10,3:14,2 blocks [1, 2, 1] Delta = -(x**3 - x - 1)*(x**3 + x**2 - 1) -> NEVER almost separate
+6,2:8,4:10,3:14,3 blocks [1, 2, 1] Delta = -(x + 1)**2*(x**3 - x - 1)*(x**3 + x**2 - 1) -> NEVER almost separate
+6,4:8,4:10,3:14,5 blocks [3, 1] Delta = -(x - 1)**2*(x + 1)**4*(x**2 + 1)**2*(x**2 + x + 1)**2 -> NEVER almost separate
+8,4:10,3:12,2:14,5 blocks [2, 1, 1] Delta = -(x + 1)**2*(x**2 + 1)**2*(x**3 - x - 1)*(x**3 + x**2 - 1) -> NEVER almost separate
+8,5:10,4 blocks [2] Delta = -(x - 1)**2*(x + 1)**2*(x**2 + x + 1)**2 -> NEVER almost separate
+8,5:10,4:13,2 blocks [2, 1] Delta = -(x - 1)**2*(x + 1)**2*(x**2 + x + 1)**2 -> NEVER almost separate
+8,5:10,4:14,2 blocks [2, 1] Delta = -(x - 1)**2*(x + 1)**2*(x**2 + x + 1)**2 -> NEVER almost separate
+# workshop/rounds/167/maverick_disc.py links 5 4
+n 5 K 4 interior tilting links 25 Delta changed 0 | end-moving links 28 Delta changed 4 1.2
+# workshop/rounds/167/maverick_disc.py links 6 4
+n 6 K 4 interior tilting links 111 Delta changed 0 | end-moving links 158 Delta changed 45 13.6
+# workshop/rounds/167/maverick_disc.py links 7 4
+n 7 K 4 interior tilting links 513 Delta changed 0 | end-moving links 744 Delta changed 215 73.8

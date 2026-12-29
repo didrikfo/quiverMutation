@@ -1,0 +1,13 @@
+# super 5 7 5 (a run of 'super 5 8 5' stopped by the 10 min limit inside n = 8)
+N=5 m<=5: 14 LNAs, 196 traces, failures 0; several-degree columns 0, upper degree not free 0 [] 1s
+N=6 m<=5: 42 LNAs, 588 traces, failures 0; several-degree columns 3, upper degree not free 2 [('3030', 4, {3: (0, 0, 1, 0), 4: (2, 0, 2, 0)}), ('3030', 5, {4: (2, 0, 0, 0, 0), 5: (1, 0, 0, 0, 0)})] 13s
+N=7 m<=5: 132 LNAs, 1848 traces, failures 0; several-degree columns 11, upper degree not free 11 [('04000', 4, {3: (0, 0, 1, 0), 4: (1, 0, 1, 0)}), ('04002', 4, {3: (0, 0, 1, 0), 4: (1, 0, 1, 0)})] 63s
+# super 8 8 5 3
+N=8 m<=5: 143 LNAs, 2002 traces, failures 0; several-degree columns 8, upper degree not free 0 [] 170s
+# super 9 9 5 25 (a run of 'super 9 10 5 25' stopped by the limit inside n = 10)
+N=9 m<=5: 58 LNAs, 812 traces, failures 0; several-degree columns 0, upper degree not free 0 [] 115s
+# super 10 10 5 100
+N=10 m<=5: 49 LNAs, 686 traces, failures 0; several-degree columns 0, upper degree not free 0 [] 206s
+# super 5 6 6 3
+N=5 m<=6: 5 LNAs, 100 traces, failures 0; several-degree columns 0, upper degree not free 0 [] 9s
+N=6 m<=6: 14 LNAs, 280 traces, failures 0; several-degree columns 0, upper degree not free 0 [] 78s

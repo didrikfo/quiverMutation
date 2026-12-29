@@ -1,0 +1,10 @@
+N=5 M=6 MR=5: 2 census orbits, 8 joined pairs compared, disagreements 0; orbits with a nonzero product 2 3s
+  different-key pairs with equal h in the window: 0; separated by products 0, by rotation 0
+N=6 M=6 MR=5: 5 census orbits, 15 joined pairs compared, disagreements 0; orbits with a nonzero product 5 9s
+  different-key pairs with equal h in the window: 0; separated by products 0, by rotation 0
+N=7 M=6 MR=5: 10 census orbits, 23 joined pairs compared, disagreements 0; orbits with a nonzero product 5 27s
+  different-key pairs with equal h in the window: 0; separated by products 0, by rotation 0
+N=8 M=6 MR=5: 21 census orbits, 55 joined pairs compared, disagreements 0; orbits with a nonzero product 6 94s
+  different-key pairs with equal h in the window: 0; separated by products 0, by rotation 0
+N=9 M=6 MR=5: 48 census orbits, 95 joined pairs compared, disagreements 0; orbits with a nonzero product 6 225s
+  different-key pairs with equal h in the window: 0; separated by products 0, by rotation 0

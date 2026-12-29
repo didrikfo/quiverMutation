@@ -1,0 +1,35 @@
+N=9: 19 key groups, 1 with >= 2 Cartan-level classes 2s
+N=9 size=36 [18] 0003030 [18] 0400030 NO-PAIR h(k>=-4) same | products same (nonzero cells 0,0) | rotation same (several-degree m: []) 3s
+N=10: 40 key groups, 3 with >= 2 Cartan-level classes 10s
+N=10 size=45 [20] 00040030 [25] 00303000 NO-PAIR h(k>=-4) same | products same (nonzero cells 0,0) | rotation same (several-degree m: []) 12s
+N=10 size=176 [34] 00003030 [142] 00300300 NO-PAIR h(k>=-4) same | products same (nonzero cells 0,0) | rotation same (several-degree m: []) 13s
+N=10 size=323 [321] 00000030 [2] 34504030 NO-PAIR h(k>=-4) DIFFER | products DIFFER (nonzero cells 5,8) | rotation DIFFER (several-degree m: []) 24s
+N=11: 79 key groups, 6 with >= 2 Cartan-level classes 64s
+N=11 size=36 [18] 000303030 [18] 030400030 NO-PAIR h(k>=-4) same | products same (nonzero cells 0,0) | rotation same (several-degree m: []) 68s
+N=11 size=50 [34] 003003030 [16] 033040030 NO-PAIR h(k>=-4) same | products same (nonzero cells 0,0) | rotation same (several-degree m: []) 72s
+N=11 size=72 [13] 003033030 [59] 030033030 NO-PAIR h(k>=-4) DIFFER | products DIFFER (nonzero cells 0,0) | rotation DIFFER (several-degree m: [4, 5]) 75s
+N=11 size=242 [66] 000003030 [176] 004000030 NO-PAIR h(k>=-4) same | products same (nonzero cells 0,0) | rotation same (several-degree m: []) 77s
+N=11 size=282 [102] 000030300 [180] 004000300 NO-PAIR h(k>=-4) same | products same (nonzero cells 0,0) | rotation same (several-degree m: []) 79s
+N=11 size=288 [272] 000033030 [16] 303345000 NO-PAIR h(k>=-4) DIFFER | products DIFFER (nonzero cells 5,4) | rotation DIFFER (several-degree m: []) 88s
+N=12: 176 key groups, 19 with >= 2 Cartan-level classes 222s
+N=12 size=21 [11] 0045050400 [10] 0345040400 NO-PAIR h(k>=-4) DIFFER | products DIFFER (nonzero cells 1,4) | rotation DIFFER (several-degree m: []) 261s
+N=12 size=37 [25] 0030303000 [12] 0400400030 NO-PAIR h(k>=-4) same | products same (nonzero cells 0,0) | rotation same (several-degree m: []) 264s
+N=12 size=47 [14] 0040033030 [33] 0400033030 NO-PAIR h(k>=-4) DIFFER | products DIFFER (nonzero cells 0,0) | rotation DIFFER (several-degree m: [4, 5]) 268s
+N=12 size=54 [34] 0000303030 [20] 0300500030 NO-PAIR h(k>=-4) same | products same (nonzero cells 0,0) | rotation same (several-degree m: []) 271s
+N=12 size=54 [40] 0300304000 [14] 0400040030 NO-PAIR h(k>=-4) same | products same (nonzero cells 0,0) | rotation same (several-degree m: []) 274s
+N=12 size=95 [24] 0034504030 [71] 0050404400 NO-PAIR h(k>=-4) DIFFER | products DIFFER (nonzero cells 4,1) | rotation DIFFER (several-degree m: [3, 4]) 302s
+N=12 size=148 [100] 0030300300 [48] 0304000030 NO-PAIR h(k>=-4) same | products same (nonzero cells 0,0) | rotation same (several-degree m: []) 304s
+N=12 size=178 [102] 0030030300 [44] 0040003030 NO-PAIR h(k>=-4) same | products same (nonzero cells 0,0) | rotation same (several-degree m: []) 306s
+N=12 size=178 [102] 0030030300 [32] 0330304000 NO-PAIR h(k>=-4) same | products same (nonzero cells 0,0) | rotation same (several-degree m: []) 309s
+N=12 size=178 [44] 0040003030 [32] 0330304000 NO-PAIR h(k>=-4) same | products same (nonzero cells 0,0) | rotation same (several-degree m: []) 312s
+N=12 size=264 [50] 0030334400 [214] 0050400300 NO-PAIR h(k>=-4) DIFFER | products DIFFER (nonzero cells 4,4) | rotation DIFFER (several-degree m: [4, 5]) 325s
+N=12 size=290 [21] 0003033030 [269] 0300033030 NO-PAIR h(k>=-4) DIFFER | products DIFFER (nonzero cells 0,0) | rotation DIFFER (several-degree m: [4, 5]) 327s
+N=12 size=298 [170] 0000303000 [128] 0050000300 NO-PAIR h(k>=-4) same | products same (nonzero cells 0,0) | rotation same (several-degree m: []) 329s
+N=12 size=372 [198] 0000030300 [174] 0003004000 NO-PAIR h(k>=-4) same | products same (nonzero cells 0,0) | rotation same (several-degree m: []) 330s
+N=12 size=372 [68] 0000040030 [304] 0030040000 NO-PAIR h(k>=-4) same | products same (nonzero cells 0,0) | rotation same (several-degree m: []) 332s
+N=12 size=372 [324] 0033440030 [48] 0303345000 NO-PAIR h(k>=-4) DIFFER | products DIFFER (nonzero cells 4,4) | rotation DIFFER (several-degree m: []) 346s
+N=12 size=550 [426] 0003003000 [124] 0050000030 NO-PAIR h(k>=-4) same | products same (nonzero cells 0,0) | rotation same (several-degree m: []) 348s
+N=12 size=754 [466] 0000300300 [288] 0004000030 NO-PAIR h(k>=-4) same | products same (nonzero cells 0,0) | rotation same (several-degree m: []) 349s
+N=12 size=993 [499] 0030003000 [494] 0033040000 NO-PAIR h(k>=-4) same | products same (nonzero cells 0,0) | rotation same (several-degree m: []) 351s
+N=12 size=2516 [444] 0003304000 [2072] 0030000300 NO-PAIR h(k>=-4) same | products same (nonzero cells 0,0) | rotation same (several-degree m: []) 354s
+N=12 size=3837 [1537] 0000000030 [2300] 0033440330 NO-PAIR h(k>=-4) DIFFER | products DIFFER (nonzero cells 5,4) | rotation DIFFER (several-degree m: []) 360s

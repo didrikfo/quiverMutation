@@ -1,0 +1,8 @@
+cand 21 tied pairs, 39 LNAs; product cells with nonzero target (a+b<=6): 0 ; LNAs with a several-degree column (k>=-6): 0
+f055 20 tied pairs, 40 LNAs; product cells with nonzero target (a+b<=6): 0 ; LNAs with a several-degree column (k>=-6): 0
+ties 8 W 2 10 pairs; with a nonzero target: 0 ; several-degree: 0
+ties 8 W 3 0 pairs; with a nonzero target: 0 ; several-degree: 0
+ties 9 W 2 54 pairs; with a nonzero target: 0 ; several-degree: 0
+ties 9 W 3 0 pairs; with a nonzero target: 0 ; several-degree: 0
+ties 10 W 2 366 pairs; with a nonzero target: 2 ; several-degree: 0
+ties 10 W 3 36 pairs; with a nonzero target: 0 ; several-degree: 0

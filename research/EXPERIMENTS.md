@@ -6,6 +6,34 @@ nothing, which are recorded precisely so they are not repeated. See
 
 ---
 
+## E-421 — Interior tilting sequences (J = 0) preserve the end discriminant D = chi_10 chi_01 - chi_00 chi_11, a product over overlap blocks: a row with an isolated relation pair of any overlap >= 2 never becomes almost separate, at every length and margin; the b = c = 0 lemma holds for all n (tilting mutations only; overlap m >= 3 to an intermediate 2..m-1, J != 0 steps, blocks of >= 3 relations open)
+*2026-12-29* · **`workshop/rounds/167/maverick.md` (`maverick_*.py`)** · *workshop round 167, maverick, refereed by theorist (accept; proofs checked line by line, re-runs matched, independent code 0 failures)*
+
+Scope: tilting mutations only, interior in E-412's sense; all n, margins, (l1, l2, m >= 2), other relations meeting the pair in <= 1 arrow. For m >= 3 the result is "never to overlap <= 1", not "never lowers".
+Result: Theorem A (Delta(row) = product of Delta(block)), Theorem B (pair block => never almost separate; contains E-412's Theorem 2 at every margin), Theorem C (almost separate row with a relation of length >= 3 never has b = c = 0).
+Power: control rows where lowering is true are "not excluded"; planted error caught 1 068/1 068; 3 misses of 2 699 NOs at n = 10 against E-412's finer invariant.
+Consequence: H-010 stays SUPPORTED; bystander cells at all margins closed for pairs; the m >= 3 intermediate lowering and J != 0 remain.
+Reproduce: see `workshop/rounds/167/maverick.md` *Reproduction*.
+
+## E-420 — Twisted Hochschild product ranks HH(S^-a) x HH(S^-b) and the Z/m rotation agree on the 6, 6, 2 components of the n = 12 14-class, but have no power beyond E-409's dimensions (0 of 21 Cartan-level, 0 of 20 F-055 known-NO pairs tied on h are separated); rotation character is fixed by the Coxeter key (supertrace formula; 0 failures in 6 132 traces on 438 LNAs, n = 5..10)
+*2026-12-29* · **`workshop/rounds/167/experimentalist.md` (`experimentalist_*.py`)** · *workshop round 167, experimentalist, refereed by toolsmith (minor revision, all three required items done)*
+
+Scope: LNAs, F_30661 (three members also F_4201); products a + b <= 8 on the 47-group, rotation m <= 5 (m = 6 one member per component). Not covered: S^a with a > 0 (mixed products), brackets, Massey products, larger a + b or m.
+Result: all products with nonzero target are rank 0 in the 14- and 33-class; positive control 5504030 (3,4)x(3,4) rank 1. Agreement of the components is not evidence of derived equivalence. H-032 stays OPEN, lower bound 3. Recommendation: stop this line.
+Power: none beyond the dimensions (see entry text); says NO only where dimensions already differ.
+Reproduce: see `workshop/rounds/167/experimentalist.md` *Reproduction*.
+
+## E-419 — Theorem N: at N_15(3), N_15(8), N_14(4), N_14(6) every pair-case cone with p1 a multiple of a full period has bounded nu-orbit and returns, for every X (F_P, F_1000003, F_32003, not Q); half periods open for indecomposable X; N_16(7) has no codim-2 graded CI model (given (G), (W))
+*2026-12-29* · **`workshop/rounds/167/theorist.md` (`theorist_*.py`)** · *workshop round 167, theorist, refereed by skeptic (minor revision; response did all three items; the a > 0 field argument at N_16(7) is new and not refereed)*
+
+Scope: hypothesis of Theorem N checked at seven LNAs (the four, N_14(5), N_14(7), N_16(7)); N_17(6) over F_32003 only. Half periods p1 = 8, 6: all uniserials of the four, F_P. (H) restated for X *indecomposable*: false for X = S1 + S3 at N_14(6), p' = 6; referee found 0 failures in 1 651 indecomposable cases.
+Result: Theorem N / Corollary N' proved (V_j-argument); without the K0 condition half-period return is false (10 uniserials); no model with a < 0 at N_16(7) over any field, a > 0 over Q, F_P, F_1000003, F_32003.
+Power: `--plant=free` says YES (14/14, 15/15): the return test does not see naturality, which rests on the obstruction o and HH dimensions. Wrong pairs/zero maps refused.
+Consequence: the bounded-orbit step of H-033 is proved at full-period multiples; one open step (H). Lemma U at non-CI LNAs still unproved; F-061 stands.
+Reproduce: see `workshop/rounds/167/theorist.md` *Reproduction*.
+
+---
+
 ## E-418 — Theorem T's hypothesis on a second nu code at N_15(3), N_15(8), N_14(4), N_14(6); step (R) of E-415 is FALSE as stated (3033030, 56055044030); Lemma B (finite field: periodic iff bounded orbit), Lemma D', Proposition S (conditional on (G), (W)); (R') narrowed away; F_P, F_1000003 and F_32003
 *2026-12-28* · **`workshop/rounds/166/theorist.md` (`theorist_twist2.py`, `theorist_rno.py`, `theorist_rtest.py`, `theorist_mult.py`)** · *workshop round 166, theorist, refereed by skeptic (major revision on (R'); the items below were confirmed by the referee and are all that is promoted)*
 
