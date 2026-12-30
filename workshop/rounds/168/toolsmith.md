@@ -1,0 +1,17 @@
+# Toolsmith, round 168 conference (phase 2, research; Lemma U proof push)
+
+Read: notebook, 165 submission and review (no toolsmith slot in 166-168), E-413..E-421, STATE, plan. Board not read before forming this.
+
+**1. Most promising question for phase 3.** Half periods for indecomposable X in Theorem N (step (H) of E-419): at the four LNAs, does every pair-case cone with p1 a half period return, and is there a finite, machine-checkable reason (a V_j-argument at p1 = 8, 6)? It is the one open step between "bounded orbit at full periods, proved" and Lemma U at non-CI LNAs. The engine side is cheap: E-419 found 0 failures in 1 651 indecomposable cases and one decomposable counterexample (S1 + S3 at N_14(6), p' = 6). The question is whether (H) holds for ALL indecomposables, and that is a finite search once the objects are bounded. I would run an exhaustive indecomposable enumeration (uniserials, then 2-term string/band modules) at half periods, with `toolsmith_nopari`-style exact arithmetic and the string guard (E-417), and report the first failure or a closed list.
+
+**2. Outside the thread.** H-032 / T10 depth 8 is parked, but a different cheap line is open: a J != 0 detector for the m >= 3 overlap case of H-010 (E-421 leaves "m >= 3 to an intermediate" and J != 0 steps open). My J code (`149/toolsmith_si.py`) already decides J per step; a sweep of all overlap-3 rows at n <= 11 with J != 0 steps listed would turn a proof gap into a finite table, with a planted control (E-421's 1 068 plants). Second choice: the Q-run of F-058 certificates owed since 159.
+
+**3. Weakest claim.** That F-061 / Theorem C certificates establish Lemma U at the six non-CI LNAs. Three things are not yet one proof: (a) the check does not identify the algebra (E-413, E-417: YES at 30 and 355 misspellings), so every YES rests on a string guard, which is a convention, not mathematics; (b) the return step is machine-checked per recorded pair over F_P / F_32003, mostly NOT Q (E-418, E-419), and Lemma B finite-field periodicity does not descend to Q without Lemma D' plus the HZ-Saorin descent that E-416 calls "partly our own remark"; (c) `--plant=free` says YES (E-419): the return test does not see naturality, which rests on (G), (W) and an obstruction o, and N_16(7) has no CI model at all. All nu codes involved are in-house.
+
+**4. Closest to a finding.** E-414 direction lemma plus doubled-pair closure: at all 99 non-returning simples of the nine LNAs the certificate exists in exactly one direction, and E-410's two "failures" (N_15(8), N_17(6)) were too-short periods (15/15, 17/17 at doubled pairs). It is a proved statement given a machine-checked hypothesis, refereed, and survived planted errors (0/99 zero-map, 9/9 plants). The one check it still needs: the hypothesis (no return at the pairs used, End X = k) rebuilt by a non-author nu code that is NOT mine or the theorist's lineage, over Q at the doubled pairs (so far Q only via the second code at non-returning simples). A fresh implementation by the skeptic, with its own plant (nu := id plus a cancelling pair), would do it.
+
+**5. Need.**
+- Theorist: for (H), a bound on the objects to enumerate (which indecomposable classes can fail at a half period), so my search is finite and not a sample.
+- Skeptic: the non-author Q-run of item 4 and the string guard on every new algebra name.
+- Scholar: the exact statement in Al-Nofayee-Rickard 1311.0504 used for Lemma B (theorem number), since 3(b) rests on it.
+- Chair: nothing owed to the library; no code change requested.

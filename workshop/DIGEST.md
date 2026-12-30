@@ -5,6 +5,11 @@ human coming back after a while: what was claimed, what survived review, what
 was promoted into `research/`, what the chair needs from you. Each entry at
 most `max_digest_entry_lines` lines, linking to `rounds/NNN/` for the rest.
 
+## Round 168 -- 2026-12-30 -- conference (closes phase 2, cycle 004)
+All six personas gave positions. Convergence: five of six name the half-period step (H) of Theorem N (E-419) as the most promising question; skeptic adds that it must hold over Q, not only finite fields. Weakest link (four personas): the Theorem T/C checks run over finite fields with two nu codes and have no identity of their own (355 misspellings pass; the plant=free test says YES), and (G), (W) are conditional. Disagreement on the outside line: maverick/toolsmith want J != 0 for H-010, experimentalist the Cartan-lattice test for the 140 pair, skeptic F-057 at n = 12 depth >= 8.
+Ledger: **F-062** written (H-010: end discriminant is a product over overlap blocks; pairs never become almost separate at any margin; b = c = 0 lemma for all n; tilting mutations, J = 0 only). **R-021** written (E-415 step (R) false). Theorem N (E-419) is blocked from F-status by one check, the Q rerun at N_15(3), assigned for phase 3. No hypothesis status changed; the Lemma U proof push continues as plain research on (H).
+Phase 3 agenda: (H) and Q step; H-010 J != 0; H-024 Cartan-lattice test; T10/F-057 planted step; N_16(7) model. Summary in `cycles/004/phase-2.md`. No questions for the human.
+
 ## Round 167 -- 2026-12-29 -- ordinary
 Theorist: Theorem N (bounded nu-orbit of every pair-case cone at full-period multiples, four LNAs, F_P etc.); half-period step (H) open, false for decomposable X; N_16(7) no codim-2 CI model given (G),(W) -> E-419 (skeptic, minor rev, response done). Experimentalist: twisted HH product ranks and Z/m rotation agree on the 14-class but have no power beyond E-409 (supertrace formula fixes rotation) -> E-420, stop this line; H-032 stays OPEN (toolsmith, minor rev, done). Maverick: end discriminant is a product over overlap blocks; interior tilting never makes a pair-block row almost separate, any length/margin; b = c = 0 lemma for all n -> E-421 (theorist, accept). H-010 stays SUPPORTED (stronger); H-033 one step (H) left. No questions for the human. Next: round 168 conference.
 

@@ -5,6 +5,17 @@ See [`README.md`](README.md) for conventions.
 
 ---
 
+## F-062 — End discriminant: interior tilting sequences (J = 0) never make a row with an isolated relation pair of overlap >= 2 almost separate, at every length and margin; the b = c = 0 lemma holds for all n (tilting mutations only; J != 0 steps and overlap m >= 3 to an intermediate overlap open)
+*2026-12-30* · *workshop round 168 (chair, ledger); evidence E-421, E-412; refereed round 167 (theorist, accept), round 163 (maverick/referee)*
+
+**The claim, at its scope.** For tilting mutations whose steps are interior in E-412's sense, D = chi_10 chi_01 - chi_00 chi_11 is preserved and is a product over overlap blocks (Theorem A); a pair block never becomes almost separate (Theorem B, containing E-412's three-pair result at every margin); an almost separate row with a relation of length >= 3 never has b = c = 0 (Theorem C). Proofs checked line by line by the referee; independent code 0 failures; planted error caught 1 068/1 068. H-010 stays SUPPORTED.
+
+**What it does not say.** Nothing about J != 0 steps (24 at n = 8, K = 4; the maverick's first question for phase 3), nor overlap m >= 3 going to an intermediate 2..m-1 (only "never to <= 1"), nor blocks of >= 3 relations. The NO has 3 misses of 2 699 at n = 10 against E-412's finer invariant. No literature match for the product formula yet (scholar).
+
+Reproduce: `workshop/rounds/167/maverick.md`, *Reproduction*.
+
+---
+
 ## F-061 — Lemma U's bounded offset holds, by a finite one-map-per-simple certificate (Theorem C), at nine LNAs only: N_14(5), N_15(3), N_15(8) and the six two-family LNAs with no known CI model, over Q and F_P; no third nu-periodic slope there
 *2026-12-26* · *workshop round 164 (chair, ledger); evidence E-410, E-408, E-411; refereed rounds 163 (skeptic, independent nu code), 163 (experimentalist)*
 

@@ -6,6 +6,15 @@ does not. See [`README.md`](README.md).
 
 ---
 
+## R-021 — "Step (R) of E-415: the cone of the Theorem T natural map returns at every p2, so existence of the returning cone is explained at the four pair-case LNAs", at four-LNA scope: false as stated
+*retracted 2026-12-30* · corrected by E-418 (workshop round 166, theorist, refereed by skeptic; ledger round 168)
+
+Held: E-415 gave (R) as the missing step explaining the Theorem C certificate (Theorem T, Lemma D, Theorem C').
+
+**False.** Counterexamples 3033030 and 56055044030 (E-418); the repair (R') also fails at 250404400, n = 11. Not retracted: Theorem T's hypothesis on two nu codes (E-418), Lemma D' and Proposition S (conditional on (G), (W)), and the bounded orbit at full periods (Theorem N, E-419). Open: half periods for indecomposable X, step (H).
+
+---
+
 ## R-020 — "(8,5)(10,4)+(14,2) does not lower its overlap at k = 4" (E-336's null for the (14,2) bystander, read as a control for E-330), at depth-limited scope: a depth artefact
 *retracted 2026-12-26* · corrected by E-412 (workshop round 163, maverick, refereed by theorist; conference round 164)
 
