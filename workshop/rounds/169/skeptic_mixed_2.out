@@ -1,0 +1,6 @@
+2 4040033030 F2 R9 F3 F10 R5 F7 F6 R7 F9 F7 R6 R10 R7 F10 F1 F4 R10 R12 R12 F7 R9 R4 R1 J 1 [1, 12, 0] -> [1, 20, 0]
+  depth 1 complete types 10 expanded 1 LNAs 0 0 s
+  depth 2 complete types 73 expanded 10 LNAs 0 4 s
+  depth 3 complete types 460 expanded 73 LNAs 0 35 s
+  depth 4 complete types 2750 expanded 460 LNAs 0 220 s
+  depth 5 PARTIAL types 6086 expanded 1009 LNAs 0 480 s

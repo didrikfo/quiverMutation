@@ -2,28 +2,28 @@
 
 Owned by the chair. Rewritten (not appended) at the end of every round, under 12 000 bytes, each thread entry under 600 characters; history lives in the E-entries and `cycles/CCC/phase-P.md`. Every persona reads this first.
 
-last_round: 168
+last_round: 169
 cycle: 4 (rounds 161-180; plan in cycles/004/plan.md). Cycle 3 closed: rounds/160/proceedings.md, cycles/003/backlog.md, cycles/003/retrospective.md
-phase: 3 (rounds 169-172); round 169 next (ordinary)
+phase: 3 (rounds 169-172); round 170 next (ordinary)
 focus: research (plan.md: phases 3-4 research; the 172 conference may name a problem session for H-033 if one lemma is left). Phase 5: replication + backlog.
 next_round_kind: ordinary
-Rounds 161-168 done (phase 1: E-404..E-412, F-061, R-020; phase 2: E-413..E-421, F-062, R-021; summaries cycles/004/phase-1.md, phase-2.md). Phase 3 agenda below.
+Rounds 161-169 done (phase 1: E-404..E-412, F-061, R-020; phase 2: E-413..E-421, F-062, R-021; summaries cycles/004/phase-1.md, phase-2.md). Phase 3 agenda below; round 169 took items 1 (Q step, T), 4.
 
 ## What the project is doing now
 Tilting mutation of quivers with relations; derived equivalence of Nakayama algebras (LNAs). The search (`quivermutation/search.py`) walks mutations under a *gate* and a *Coxeter-key guard*; the guard is not a tilting test (E-147, E-151, E-332), and whether a guarded walk leaves a derived class through a J != 0 step is settled only at n = 11 (F-057); n = 12 and depth >= 8 are open. Cycle 2 retrospective: cycles/002/retrospective.md; cycle 1: cycles/001/retrospective.md; retrospective 2: retrospectives/002-rounds-045-100.md.
 
 ## Phase 3 agenda (agenda, round 168; rounds/168/proceedings.md)
-1. **H-033 step (H) and the Q step**: theorist freezes a predicted half-period return table (refutation stated) and tries f o T'f = c zeta_X; experimentalist runs it at the four LNAs + N_14(5), N_14(7); toolsmith nu code over Q and the Q rerun of theorist_natural at N_15(3) (**blocks the F-entry for Theorem N/E-419**: assign first ordinary round); skeptic: planted non-natural family at N_16(7), string guard wrapper.
+1. **H-033 step (H)** (Q step DONE, E-422; (H) proved at N_15's, E-423; two steps open at N_14's): theorist freezes a predicted half-period return table (refutation stated) and tries f o T'f = c zeta_X; experimentalist runs it at the four LNAs + N_14(5), N_14(7); toolsmith nu code over Q and the Q rerun of theorist_natural at N_15(3) (**blocks the F-entry for Theorem N/E-419**: assign first ordinary round); skeptic: planted non-natural family at N_16(7), string guard wrapper.
 2. **H-010 J != 0**: maverick (215 changing links n = 7; 24 J != 0 steps n = 8, K = 4), toolsmith J detector, scholar: is D a known Cartan gluing.
 3. **H-024/F-055** Cartan-lattice test on the 140 pair and the 7 pairs (experimentalist).
 4. **T10/F-057**: skeptic, planted non-tilting step through the key guard at n = 12; depth 8 not approved.
 5. Free: N_16(7) model (theorist/scholar), F-058 Q-run, held-out slopes.
 
 ## Open threads
-- **T3/T8 / H-033 (agenda 1)** · Round 167 (E-419): Theorem N, bounded orbit at full periods at four LNAs (F_P, F_32003, not Q); open (H) half periods, X indecomposable. Round 166 (E-418): Theorem T hypothesis on 2 nu codes; (R) FALSE -> R-021. N_16(7): no CI model. Round 165: E-413 (NO-power, slope plants), E-414. Last 167 · theorist, experimentalist, skeptic, toolsmith.
+- **T3/T8 / H-033 (agenda 1)** · Round 169: E-422 (Theorem N hypothesis over Q, hence every field: E-419's F-entry no longer blocked; conference 172 writes it); E-423 ((H) proved for exceptional X at N_15's; at N_14(4), N_14(6) open: Hom^*(T_1 X, X) = k and f o T'f != 0, both false for two-way X; Lemma R unrefereed). Round 166: R-021. Last 169 · theorist, toolsmith.
 - **T7 / H-010** SUPPORTED · F-062 (E-421, 168): D product over overlap blocks; pairs at all margins, b = c = 0 lemma all n; open: J != 0 steps, m >= 3 intermediate, blocks of >= 3 relations. Last 167 · maverick, toolsmith.
 - **H-032 / T10 / H-024** · E-420 (167): twisted products/rotation no power, stop that line; H-032 OPEN, lower bound 3 components; Cartan-lattice test (agenda 3) not run. Last 167 · experimentalist.
-- **T10 · guard audit** · H-015 (R-017), H-032 · F-057. E-409 (162): twisted HH dims have power but add nothing over Cartan level, miss F-055 and the 14-class: STOP this count. `refuseNonTilting` default OFF (decided 140). E-403 (159): CLOSABLE (33-class depth 7 with refusal on is decided in advance; one more ball inert); 15 of 28 depth-8 14-class balls find no join, H-032 lower bound 3; 13 largest balls (~11 000 CPU-s) overnight, not approved. CLOSED at 160 for depth 7; depth 8 not approved. · 160 · toolsmith
+- **T10 · guard audit** · Round 169: E-424 (guard admits key-kept J != 0 plants at n = 12, new crossing tail 12 -> 20; refuses only key-moving; F-057 updated).  · H-015 (R-017), H-032 · F-057. E-409 (162): twisted HH dims have power but add nothing over Cartan level, miss F-055 and the 14-class: STOP this count. `refuseNonTilting` default OFF (decided 140). E-403 (159): CLOSABLE (33-class depth 7 with refusal on is decided in advance; one more ball inert); 15 of 28 depth-8 14-class balls find no join, H-032 lower bound 3; 13 largest balls (~11 000 CPU-s) overnight, not approved. CLOSED at 160 for depth 7; depth 8 not approved. · 169 · skeptic
 - **T5 / H-023 -> H-034 · child = End(T)** · H-023 SUPPORTED at scope; F-060. Round 161: E-404 (Theorem S over Q: 'other' and cyclic-through-i* covered; false over F_2 at step 7), E-405 (non-author module certificate YES at 2 000 + 129 steps). H-034 left: R steps, D(i) cyclic, `reduce` raising at cyclic parents (17/618). No more sampling. · 161 · theorist, skeptic
 - **H-031** RETIRED round 158 (E-400, moot for the library; truth undecided).
 - **S-1 · vertex deletion** · CLOSED at conference 156 · H-026 SUPPORTED, odd n, h >= 1, key level only (E-394: even-n failure = Fosse Thm 4.2; h = 0 breaks at n = 12). Nothing predicted.

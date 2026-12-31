@@ -1,0 +1,64 @@
+REL 3333333333330 F_2 T->id T=nu^9[-10]: (V3) ok; dim Hom(F P_i, G P_i) = 101010101010101; compatible families: dim 8, with o = 0: dim 1 (dim E_1^{2,-1} = 12); E_1^{k,-k} != 0 at 0 places; f_i != 0 at 8; K(P_i) returns (16,18) at 15 of 15  (1 s)
+REL 3333333333330 F_2 T->id T=nu^16[-18]: (V3) ok; dim Hom(F P_i, G P_i) = 111111111111111; compatible families: dim 1, with o = 0: dim 1 (dim E_1^{2,-1} = 0); E_1^{k,-k} != 0 at 0 places; f_i != 0 at 15; K(P_i) returns (9,10) at 15 of 15  (1 s)
+  => hypothesis of Theorem N HOLDS
+(1 s)
+REL 8888888000000 F_2 T->id T=nu^9[-10]: (V3) ok; dim Hom(F P_i, G P_i) = 111111111111111; compatible families: dim 1, with o = 0: dim 1 (dim E_1^{2,-1} = 0); E_1^{k,-k} != 0 at 0 places; f_i != 0 at 15; K(P_i) returns (16,18) at 15 of 15  (1 s)
+REL 8888888000000 F_2 T->id T=nu^16[-18]: (V3) ok; dim Hom(F P_i, G P_i) = 110110111011011; compatible families: dim 5, with o = 0: dim 1 (dim E_1^{2,-1} = 8); E_1^{k,-k} != 0 at 0 places; f_i != 0 at 11; K(P_i) returns (9,10) at 15 of 15  (2 s)
+  => hypothesis of Theorem N HOLDS
+(2 s)
+REL 444444444400 F_2 T->id T=nu^12[-14]: (V3) ok; dim Hom(F P_i, G P_i) = 11011011011011; compatible families: dim 5, with o = 0: dim 1 (dim E_1^{2,-1} = 10); E_1^{k,-k} != 0 at 0 places; f_i != 0 at 10; K(P_i) returns (11,13) at 14 of 14  (1 s)
+REL 444444444400 F_2 T->id T=nu^11[-13]: (V3) ok; dim Hom(F P_i, G P_i) = 11111111111111; compatible families: dim 1, with o = 0: dim 1 (dim E_1^{2,-1} = 4); E_1^{k,-k} != 0 at 0 places; f_i != 0 at 14; K(P_i) returns (12,14) at 14 of 14  (1 s)
+  => hypothesis of Theorem N HOLDS
+(1 s)
+REL 666666660000 F_2 T->id T=nu^12[-14]: (V3) ok; dim Hom(F P_i, G P_i) = 11110111101111; compatible families: dim 3, with o = 0: dim 1 (dim E_1^{2,-1} = 8); E_1^{k,-k} != 0 at 0 places; f_i != 0 at 12; K(P_i) returns (11,13) at 14 of 14  (1 s)
+REL 666666660000 F_2 T->id T=nu^11[-13]: (V3) ok; dim Hom(F P_i, G P_i) = 11111111111111; compatible families: dim 1, with o = 0: dim 1 (dim E_1^{2,-1} = 4); E_1^{k,-k} != 0 at 0 places; f_i != 0 at 14; K(P_i) returns (12,14) at 14 of 14  (2 s)
+  => hypothesis of Theorem N HOLDS
+(2 s)
+REL 555555555000 F_2 T->id T=nu^12[-14]: (V3) ok; dim Hom(F P_i, G P_i) = 11111111111111; compatible families: dim 1, with o = 0: dim 1 (dim E_1^{2,-1} = 0); E_1^{k,-k} != 0 at 0 places; f_i != 0 at 14; K(P_i) returns (5,6) at 14 of 14  (1 s)
+REL 555555555000 F_2 T->id T=nu^5[-6]: (V3) ok; dim Hom(F P_i, G P_i) = 11001100110011; compatible families: dim 4, with o = 0: dim 1 (dim E_1^{2,-1} = 7); E_1^{k,-k} != 0 at 0 places; f_i != 0 at 8; K(P_i) returns (12,14) at 14 of 14  (1 s)
+  => hypothesis of Theorem N HOLDS
+(1 s)
+REL 777777700000 F_2 T->id T=nu^7[-8]: (V3) ok; dim Hom(F P_i, G P_i) = 11011011011011; compatible families: dim 5, with o = 0: dim 1 (dim E_1^{2,-1} = 8); E_1^{k,-k} != 0 at 0 places; f_i != 0 at 10; K(P_i) returns (9,10) at 14 of 14  (1 s)
+REL 777777700000 F_2 T->id T=nu^9[-10]: (V3) ok; dim Hom(F P_i, G P_i) = 11111111111111; compatible families: dim 1, with o = 0: dim 1 (dim E_1^{2,-1} = 0); E_1^{k,-k} != 0 at 0 places; f_i != 0 at 14; K(P_i) returns (7,8) at 14 of 14  (1 s)
+  => hypothesis of Theorem N HOLDS
+(1 s)
+REL 77777777700000 F_2 id->T T=nu^12[-14]: (V3) ok; dim Hom(F P_i, G P_i) = 1111111111111111; compatible families: dim 1, with o = 0: dim 1 (dim E_1^{2,-1} = 0); E_1^{k,-k} != 0 at 0 places; f_i != 0 at 16; K(P_i) returns (7,8) at 16 of 16  (1 s)
+REL 77777777700000 F_2 id->T T=nu^7[-8]: (V3) ok; dim Hom(F P_i, G P_i) = 0110110110110110; compatible families: dim 5, with o = 0: dim 1 (dim E_1^{2,-1} = 11); E_1^{k,-k} != 0 at 0 places; f_i != 0 at 10; K(P_i) returns (12,14) at 16 of 16  (2 s)
+  => hypothesis of Theorem N HOLDS
+(2 s)
+REL 666666666660000 F_2 T->id T=nu^8[-10]: (V3) ok; dim Hom(F P_i, G P_i) = 11111111111111111; compatible families: dim 1, with o = 0: dim 1 (dim E_1^{2,-1} = 0); E_1^{k,-k} != 0 at 0 places; f_i != 0 at 17; K(P_i) returns (18,22) at 17 of 17  (1 s)
+REL 666666666660000 F_2 T->id T=nu^18[-22]: (V3) fails at 2; dim Hom(F P_i, G P_i) = 11101111011110111; compatible families: dim 4, with o = 0: dim 1 (dim E_1^{2,-1} = 7); E_1^{k,-k} != 0 at 0 places; f_i != 0 at 14; K(P_i) returns (8,10) at 17 of 17  (3 s)
+  => hypothesis of Theorem N not established
+(3 s)
+REL 3333333333330 F_3 T->id T=nu^9[-10]: (V3) ok; dim Hom(F P_i, G P_i) = 101010101010101; compatible families: dim 8, with o = 0: dim 1 (dim E_1^{2,-1} = 12); E_1^{k,-k} != 0 at 0 places; f_i != 0 at 8; K(P_i) returns (16,18) at 15 of 15  (1 s)
+REL 3333333333330 F_3 T->id T=nu^16[-18]: (V3) ok; dim Hom(F P_i, G P_i) = 111111111111111; compatible families: dim 1, with o = 0: dim 1 (dim E_1^{2,-1} = 0); E_1^{k,-k} != 0 at 0 places; f_i != 0 at 15; K(P_i) returns (9,10) at 15 of 15  (1 s)
+  => hypothesis of Theorem N HOLDS
+(1 s)
+REL 8888888000000 F_3 T->id T=nu^9[-10]: (V3) ok; dim Hom(F P_i, G P_i) = 111111111111111; compatible families: dim 1, with o = 0: dim 1 (dim E_1^{2,-1} = 0); E_1^{k,-k} != 0 at 0 places; f_i != 0 at 15; K(P_i) returns (16,18) at 15 of 15  (1 s)
+REL 8888888000000 F_3 T->id T=nu^16[-18]: (V3) ok; dim Hom(F P_i, G P_i) = 110110111011011; compatible families: dim 5, with o = 0: dim 1 (dim E_1^{2,-1} = 8); E_1^{k,-k} != 0 at 0 places; f_i != 0 at 11; K(P_i) returns (9,10) at 15 of 15  (2 s)
+  => hypothesis of Theorem N HOLDS
+(2 s)
+REL 444444444400 F_3 T->id T=nu^12[-14]: (V3) ok; dim Hom(F P_i, G P_i) = 11011011011011; compatible families: dim 5, with o = 0: dim 1 (dim E_1^{2,-1} = 10); E_1^{k,-k} != 0 at 0 places; f_i != 0 at 10; K(P_i) returns (11,13) at 14 of 14  (1 s)
+REL 444444444400 F_3 T->id T=nu^11[-13]: (V3) ok; dim Hom(F P_i, G P_i) = 11111111111111; compatible families: dim 1, with o = 0: dim 1 (dim E_1^{2,-1} = 4); E_1^{k,-k} != 0 at 0 places; f_i != 0 at 14; K(P_i) returns (12,14) at 14 of 14  (1 s)
+  => hypothesis of Theorem N HOLDS
+(1 s)
+REL 666666660000 F_3 T->id T=nu^12[-14]: (V3) ok; dim Hom(F P_i, G P_i) = 11110111101111; compatible families: dim 3, with o = 0: dim 1 (dim E_1^{2,-1} = 8); E_1^{k,-k} != 0 at 0 places; f_i != 0 at 12; K(P_i) returns (11,13) at 14 of 14  (1 s)
+REL 666666660000 F_3 T->id T=nu^11[-13]: (V3) ok; dim Hom(F P_i, G P_i) = 11111111111111; compatible families: dim 1, with o = 0: dim 1 (dim E_1^{2,-1} = 4); E_1^{k,-k} != 0 at 0 places; f_i != 0 at 14; K(P_i) returns (12,14) at 14 of 14  (2 s)
+  => hypothesis of Theorem N HOLDS
+(2 s)
+REL 555555555000 F_3 T->id T=nu^12[-14]: (V3) ok; dim Hom(F P_i, G P_i) = 11111111111111; compatible families: dim 1, with o = 0: dim 1 (dim E_1^{2,-1} = 0); E_1^{k,-k} != 0 at 0 places; f_i != 0 at 14; K(P_i) returns (5,6) at 14 of 14  (0 s)
+REL 555555555000 F_3 T->id T=nu^5[-6]: (V3) ok; dim Hom(F P_i, G P_i) = 11001100110011; compatible families: dim 4, with o = 0: dim 1 (dim E_1^{2,-1} = 7); E_1^{k,-k} != 0 at 0 places; f_i != 0 at 8; K(P_i) returns (12,14) at 14 of 14  (1 s)
+  => hypothesis of Theorem N HOLDS
+(1 s)
+REL 777777700000 F_3 T->id T=nu^7[-8]: (V3) ok; dim Hom(F P_i, G P_i) = 11011011011011; compatible families: dim 5, with o = 0: dim 1 (dim E_1^{2,-1} = 8); E_1^{k,-k} != 0 at 0 places; f_i != 0 at 10; K(P_i) returns (9,10) at 14 of 14  (1 s)
+REL 777777700000 F_3 T->id T=nu^9[-10]: (V3) ok; dim Hom(F P_i, G P_i) = 11111111111111; compatible families: dim 1, with o = 0: dim 1 (dim E_1^{2,-1} = 0); E_1^{k,-k} != 0 at 0 places; f_i != 0 at 14; K(P_i) returns (7,8) at 14 of 14  (1 s)
+  => hypothesis of Theorem N HOLDS
+(1 s)
+REL 77777777700000 F_3 id->T T=nu^12[-14]: (V3) ok; dim Hom(F P_i, G P_i) = 1111111111111111; compatible families: dim 1, with o = 0: dim 1 (dim E_1^{2,-1} = 0); E_1^{k,-k} != 0 at 0 places; f_i != 0 at 16; K(P_i) returns (7,8) at 16 of 16  (1 s)
+REL 77777777700000 F_3 id->T T=nu^7[-8]: (V3) ok; dim Hom(F P_i, G P_i) = 0110110110110110; compatible families: dim 5, with o = 0: dim 1 (dim E_1^{2,-1} = 11); E_1^{k,-k} != 0 at 0 places; f_i != 0 at 10; K(P_i) returns (12,14) at 16 of 16  (2 s)
+  => hypothesis of Theorem N HOLDS
+(2 s)
+REL 666666666660000 F_3 T->id T=nu^8[-10]: (V3) ok; dim Hom(F P_i, G P_i) = 11111111111111111; compatible families: dim 1, with o = 0: dim 1 (dim E_1^{2,-1} = 0); E_1^{k,-k} != 0 at 0 places; f_i != 0 at 17; K(P_i) returns (18,22) at 17 of 17  (1 s)
+REL 666666666660000 F_3 T->id T=nu^18[-22]: (V3) fails at 2; dim Hom(F P_i, G P_i) = 11101111011110111; compatible families: dim 4, with o = 0: dim 1 (dim E_1^{2,-1} = 7); E_1^{k,-k} != 0 at 0 places; f_i != 0 at 14; K(P_i) returns (8,10) at 17 of 17  (3 s)
+  => hypothesis of Theorem N not established
+(3 s)

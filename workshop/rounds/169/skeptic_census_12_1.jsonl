@@ -1,0 +1,1 @@
+{"N": 12, "seed": 1, "secs": 90, "walks": 90, "nodes": 1267, "plants": 2, "keys": 36, "tally": {"J=0 steps walked": 1247, "own J compared with isTiltingAtVertex": 784, "J=0: guard ADMITS | own key kept | battery same | refuseNonTilting admits": 60, "J!=0: guard refuses | own key moved | battery changed | refuseNonTilting refuses": 2}, "by_depth": {"6": 1, "8": 1}}

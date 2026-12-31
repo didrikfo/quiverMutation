@@ -1,0 +1,14 @@
+guard refuses N_15(3)=333333333333 True
+guard refuses N_15(3)=3333333333333 True
+guard refuses N_15(3)=3333333333230 True
+guard refuses N_15(8)=3333333333330 True
+definition check refuses N_15(4) under the name N_15(3): True
+float entry caught: inexact entry
+strict int caught: truncation of 1/2
+rank of [[2,4],[1,2]]: 1  nullspace: [[Fraction(-2, 1), 1]]
+int(...) of the F_P script left in: rows unchanged: True
+n_F term of the obstruction dropped, N_15(3), nu^9[-10]: dim with o = 0: 0 (dim HH = 1)
+n_F term of the obstruction dropped, N_15(8), nu^16[-18]: dim with o = 0: 0 (dim HH = 1)
+n_F term of the obstruction dropped, N_14(4), nu^11[-13]: dim with o = 0: 0 (dim HH = 1)
+rank of [[P]] over Q (0 over F_P): 1
+(4 s)

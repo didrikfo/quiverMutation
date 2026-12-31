@@ -1,0 +1,36 @@
+N_15(3) T = nu^9[-10]: families with o = 0: dim 1; 21585 pivots, product of those not +-1: 1; isomorphisms T' K(P_i) ~ K(P_i), bad part by i: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+N_15(3) T = nu^16[-18]: families with o = 0: dim 1; 18111 pivots, product of those not +-1: 1; isomorphisms T' K(P_i) ~ K(P_i), bad part by i: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+  => every pivot is a unit in Z: same dimensions and returns over every field
+(1 s)
+N_15(3) T = nu^9[-10]: families with o = 0: dim 1; 21585 pivots, product of those not +-1: 36; isomorphisms T' K(P_i) ~ K(P_i), bad part by i: [36, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+N_15(3) T = nu^16[-18]: families with o = 0: dim 1; 18111 pivots, product of those not +-1: 36; isomorphisms T' K(P_i) ~ K(P_i), bad part by i: [36, 1, 36, 1, 36, 1, 36, 1, 36, 1, 36, 1, 1, 1, 1]
+  => undecided at the primes dividing 101559956668416
+(3 s)
+N_15(8) T = nu^9[-10]: families with o = 0: dim 1; 37753 pivots, product of those not +-1: 1; isomorphisms T' K(P_i) ~ K(P_i), bad part by i: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+N_15(8) T = nu^16[-18]: families with o = 0: dim 1; 54074 pivots, product of those not +-1: 1; isomorphisms T' K(P_i) ~ K(P_i), bad part by i: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+  => every pivot is a unit in Z: same dimensions and returns over every field
+(3 s)
+N_14(4) T = nu^12[-14]: families with o = 0: dim 1; 34666 pivots, product of those not +-1: 1; isomorphisms T' K(P_i) ~ K(P_i), bad part by i: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+N_14(4) T = nu^11[-13]: families with o = 0: dim 1; 21681 pivots, product of those not +-1: 1; isomorphisms T' K(P_i) ~ K(P_i), bad part by i: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+  => every pivot is a unit in Z: same dimensions and returns over every field
+(2 s)
+N_14(6) T = nu^12[-14]: families with o = 0: dim 1; 51003 pivots, product of those not +-1: 1; isomorphisms T' K(P_i) ~ K(P_i), bad part by i: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+N_14(6) T = nu^11[-13]: families with o = 0: dim 1; 32385 pivots, product of those not +-1: 1; isomorphisms T' K(P_i) ~ K(P_i), bad part by i: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+  => every pivot is a unit in Z: same dimensions and returns over every field
+(3 s)
+N_14(5) T = nu^12[-14]: families with o = 0: dim 1; 21716 pivots, product of those not +-1: 1; isomorphisms T' K(P_i) ~ K(P_i), bad part by i: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+N_14(5) T = nu^5[-6]: families with o = 0: dim 1; 24502 pivots, product of those not +-1: 1; isomorphisms T' K(P_i) ~ K(P_i), bad part by i: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+  => every pivot is a unit in Z: same dimensions and returns over every field
+(1 s)
+N_14(7) T = nu^7[-8]: families with o = 0: dim 1; 31763 pivots, product of those not +-1: 1; isomorphisms T' K(P_i) ~ K(P_i), bad part by i: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+N_14(7) T = nu^9[-10]: families with o = 0: dim 1; 27178 pivots, product of those not +-1: 1; isomorphisms T' K(P_i) ~ K(P_i), bad part by i: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+  => every pivot is a unit in Z: same dimensions and returns over every field
+(2 s)
+N_16(7) T = nu^12[-14]: families with o = 0: dim 1; 39425 pivots, product of those not +-1: 1; isomorphisms T' K(P_i) ~ K(P_i), bad part by i: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+N_16(7) T = nu^7[-8]: families with o = 0: dim 1; 50023 pivots, product of those not +-1: 1; isomorphisms T' K(P_i) ~ K(P_i), bad part by i: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+  => every pivot is a unit in Z: same dimensions and returns over every field
+(2 s)
+N_17(6) T = nu^8[-10]: families with o = 0: dim 1; 56144 pivots, product of those not +-1: 1; isomorphisms T' K(P_i) ~ K(P_i), bad part by i: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+N_17(6) T = nu^18[-22]: families with o = 0: dim 1; 68901 pivots, product of those not +-1: 1; isomorphisms T' K(P_i) ~ K(P_i), bad part by i: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+  => every pivot is a unit in Z: same dimensions and returns over every field
+(4 s)

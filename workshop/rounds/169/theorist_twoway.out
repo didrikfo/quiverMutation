@@ -1,0 +1,67 @@
+== two-way cases, answer to the referee (theorist_twoway.py)
+REL 444444444400 F_2147483647 T' = (6, 7) search [6, 11, 12, 22, 33, 44, 60] seed 1, all uniserials + 0 random (20 s)
+   one-way m = 7, h1 = 1, fT'f: True, class (11, 22, 33, 44), return (11, 13): 17
+   two-way m = 7, h1 = 1, fT'f: True, class (11, 22, 33, 44), return (11, 13): 2
+   two-way m = 7, h1 = 2, fT'f: True, class (11, 22, 33, 44), return (11, 13): 2
+   two-way m = 7, h1 = 2, fT'f: True, class (11, 22, 33, 44), return None: 2  uniserials [(5, 7), (8, 10)]
+REL 666666660000 F_2147483647 T' = (6, 7) search [6, 11, 12, 22, 33, 44, 60] seed 1, all uniserials + 0 random (48 s)
+   one-way m = 7, h1 = 1, fT'f: True, class (11, 22, 33, 44), return (11, 13): 14
+   two-way m = 7, h1 = 1, fT'f: True, class (11, 22, 33, 44), return (11, 13): 3
+   two-way m = 7, h1 = 2, fT'f: True, class (11, 22, 33, 44), return (11, 13): 2
+   two-way m = 7, h1 = 2, fT'f: True, class (11, 22, 33, 44), return None: 2  uniserials [(4, 8), (7, 11)]
+REL 444444444400 F_32003 T' = (6, 7) search [6, 11, 12, 22] seed 1, all uniserials + 0 random (9 s)
+   one-way m = 7, h1 = 1, fT'f: True, class (11, 22), return (11, 13): 17
+   two-way m = 7, h1 = 1, fT'f: True, class (11, 22), return (11, 13): 2
+   two-way m = 7, h1 = 2, fT'f: True, class (11, 22), return (11, 13): 2
+   two-way m = 7, h1 = 2, fT'f: True, class (11, 22), return None: 2  uniserials [(5, 7), (8, 10)]
+REL 666666660000 F_32003 T' = (6, 7) search [6, 11, 12, 22] seed 1, all uniserials + 0 random (18 s)
+   one-way m = 7, h1 = 1, fT'f: True, class (11, 22), return (11, 13): 14
+   two-way m = 7, h1 = 1, fT'f: True, class (11, 22), return (11, 13): 3
+   two-way m = 7, h1 = 2, fT'f: True, class (11, 22), return (11, 13): 2
+   two-way m = 7, h1 = 2, fT'f: True, class (11, 22), return None: 2  uniserials [(4, 8), (7, 11)]
+REL 3333333333330 F_2147483647 T' = (8, 9) search [8, 9, 16, 18] seed 3, all uniserials + 250 random (56 s)
+   one-way m = 9, h1 = 2, fT'f: True, class (9, 18), return (9, 10): 96
+   two-way m = 9, h1 = 3, fT'f: True, class (9, 18), return (9, 10): 20
+REL 444444444400 F_32003 T' = (6, 7) search [6, 11, 12, 22] seed 4, all uniserials + 100 random (18 s)
+   one-way m = 7, h1 = 1, fT'f: True, class (11, 22), return (11, 13): 33
+   two-way m = 7, h1 = 1, fT'f: True, class (11, 22), return (11, 13): 8
+   two-way m = 7, h1 = 2, fT'f: True, class (11, 22), return (11, 13): 6
+   two-way m = 7, h1 = 2, fT'f: True, class (11, 22), return None: 12  uniserials [(5, 7), (8, 10)]
+   two-way m = 7, h1 = 4, fT'f: True, class (11, 22), return None: 1
+REL 8888888000000 F_2147483647 T' = (8, 9) search [8, 9, 16, 18] seed 3, all uniserials + 250 random (79 s)
+   one-way m = 9, h1 = 2, fT'f: True, class (9, 18), return (9, 10): 74
+   two-way m = 9, h1 = 3, fT'f: True, class (9, 18), return (9, 10): 28
+   two-way m = 9, h1 = 4, fT'f: True, class (9, 18), return (9, 10): 8
+REL 444444444400 F_2147483647 T' = (6, 7) search [6, 11, 12, 22] seed 3, all uniserials + 250 random (41 s)
+   one-way m = 7, h1 = 1, fT'f: True, class (11, 22), return (11, 13): 55
+   two-way m = 7, h1 = 1, fT'f: True, class (11, 22), return (11, 13): 16
+   two-way m = 7, h1 = 2, fT'f: False, class (11, 22), return None: 1
+   two-way m = 7, h1 = 2, fT'f: True, class (11, 22), return (11, 13): 14
+   two-way m = 7, h1 = 2, fT'f: True, class (11, 22), return None: 29  uniserials [(5, 7), (8, 10)]
+   two-way m = 7, h1 = 3, fT'f: True, class (11, 22), return (11, 13): 1
+   two-way m = 7, h1 = 3, fT'f: True, class (11, 22), return None: 1
+   two-way m = 7, h1 = 4, fT'f: True, class (11, 22), return None: 1
+REL 666666660000 F_2147483647 T' = (6, 7) search [6, 11, 12, 22] seed 3, all uniserials + 250 random (68 s)
+   one-way m = 7, h1 = 1, fT'f: True, class (11, 22), return (11, 13): 31
+   two-way m = 7, h1 = 1, fT'f: True, class (11, 22), return (11, 13): 11
+   two-way m = 7, h1 = 2, fT'f: True, class (11, 22), return (11, 13): 10
+   two-way m = 7, h1 = 2, fT'f: True, class (11, 22), return None: 18  uniserials [(4, 8), (7, 11)]
+   two-way m = 7, h1 = 3, fT'f: False, class (11, 22), return None: 1
+   two-way m = 7, h1 = 3, fT'f: True, class (11, 22), return (11, 13): 1
+   two-way m = 7, h1 = 3, fT'f: True, class (11, 22), return None: 4
+   two-way m = 7, h1 = 4, fT'f: False, class (11, 22), return None: 1
+   two-way m = 7, h1 = 4, fT'f: True, class (11, 22), return None: 5
+   two-way m = 7, h1 = 5, fT'f: False, class (11, 22), return None: 3
+   two-way m = 7, h1 = 5, fT'f: True, class (11, 22), return None: 1
+   two-way m = 8, h1 = 2, fT'f: -, class (), return None: 4
+   two-way m = 8, h1 = 3, fT'f: -, class (), return None: 7
+REL 666666660000 F_32003 T' = (6, 7) search [6, 11, 12, 22] seed 4, all uniserials + 100 random (32 s)
+   one-way m = 7, h1 = 1, fT'f: True, class (11, 22), return (11, 13): 24
+   two-way m = 7, h1 = 1, fT'f: True, class (11, 22), return (11, 13): 9
+   two-way m = 7, h1 = 2, fT'f: True, class (11, 22), return (11, 13): 4
+   two-way m = 7, h1 = 2, fT'f: True, class (11, 22), return None: 7  uniserials [(4, 8), (7, 11)]
+   two-way m = 7, h1 = 4, fT'f: False, class (11, 22), return None: 1
+   two-way m = 7, h1 = 4, fT'f: True, class (11, 22), return None: 1
+   two-way m = 7, h1 = 5, fT'f: True, class (11, 22), return None: 1
+   two-way m = 8, h1 = 2, fT'f: -, class (), return None: 3
+   two-way m = 8, h1 = 3, fT'f: -, class (), return None: 2

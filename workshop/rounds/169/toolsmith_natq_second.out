@@ -1,0 +1,66 @@
+N_15(3) Q, second code: cone of a generic nu^9 P_i[-10] -> P_i returns with (16,18) at 15 of 15
+N_15(3) Q, second code: cone of a generic nu^16 P_i[-18] -> P_i returns with (9,10) at 15 of 15
+N_15(3) Q, bimodule code: HH^*(A, nu^-9) = {10: 1}; dim HH^10 = 1
+N_15(3) Q, bimodule code: HH^*(A, nu^-16) = {18: 1}; dim HH^18 = 1
+   bimodule code: 9725 pivots, product of those not +-1: 1
+(1 s)
+N_15(3) Q, second code: cone of a generic nu^9 P_i[-10] -> P_i returns with (8,9) at 15 of 15
+N_15(3) Q, second code: cone of a generic nu^8 P_i[-9] -> P_i returns with (9,10) at 7 of 15
+N_15(3) Q, bimodule code: HH^*(A, nu^-9) = {10: 1}; dim HH^10 = 1
+N_15(3) Q, bimodule code: HH^*(A, nu^-8) = {10: 7}; dim HH^9 = 0
+   bimodule code: 5383 pivots, product of those not +-1: 1
+(1 s)
+N_15(8) Q, second code: cone of a generic nu^9 P_i[-10] -> P_i returns with (16,18) at 15 of 15
+N_15(8) Q, second code: cone of a generic nu^16 P_i[-18] -> P_i returns with (9,10) at 15 of 15
+N_15(8) Q, bimodule code: HH^*(A, nu^-9) = {10: 1}; dim HH^10 = 1
+N_15(8) Q, bimodule code: HH^*(A, nu^-16) = {18: 1}; dim HH^18 = 1
+   bimodule code: 6113 pivots, product of those not +-1: 1
+(1 s)
+N_14(4) Q, second code: cone of a generic nu^12 P_i[-14] -> P_i returns with (11,13) at 14 of 14
+N_14(4) Q, second code: cone of a generic nu^11 P_i[-13] -> P_i returns with (12,14) at 14 of 14
+N_14(4) Q, bimodule code: HH^*(A, nu^-12) = {14: 1}; dim HH^14 = 1
+N_14(4) Q, bimodule code: HH^*(A, nu^-11) = {13: 1, 14: 4}; dim HH^13 = 1
+   bimodule code: 5565 pivots, product of those not +-1: 1
+(1 s)
+N_14(6) Q, second code: cone of a generic nu^12 P_i[-14] -> P_i returns with (11,13) at 14 of 14
+N_14(6) Q, second code: cone of a generic nu^11 P_i[-13] -> P_i returns with (12,14) at 14 of 14
+N_14(6) Q, bimodule code: HH^*(A, nu^-12) = {14: 1}; dim HH^14 = 1
+N_14(6) Q, bimodule code: HH^*(A, nu^-11) = {13: 1, 14: 4}; dim HH^13 = 1
+   bimodule code: 4985 pivots, product of those not +-1: 1
+(1 s)
+N_14(5) Q, second code: cone of a generic nu^12 P_i[-14] -> P_i returns with (5,6) at 14 of 14
+N_14(5) Q, second code: cone of a generic nu^5 P_i[-6] -> P_i returns with (12,14) at 14 of 14
+N_14(5) Q, bimodule code: HH^*(A, nu^-12) = {14: 1}; dim HH^14 = 1
+N_14(5) Q, bimodule code: HH^*(A, nu^-5) = {6: 1}; dim HH^6 = 1
+   bimodule code: 4855 pivots, product of those not +-1: 1
+(1 s)
+N_14(7) Q, second code: cone of a generic nu^7 P_i[-8] -> P_i returns with (9,10) at 14 of 14
+N_14(7) Q, second code: cone of a generic nu^9 P_i[-10] -> P_i returns with (7,8) at 14 of 14
+N_14(7) Q, bimodule code: HH^*(A, nu^-7) = {8: 1}; dim HH^8 = 1
+N_14(7) Q, bimodule code: HH^*(A, nu^-9) = {10: 1}; dim HH^10 = 1
+   bimodule code: 3286 pivots, product of those not +-1: 1
+(1 s)
+N_16(7) Q, second code: cone of a generic P_i -> nu^12 P_i[-14] returns with (7,8) at 16 of 16
+N_16(7) Q, second code: cone of a generic P_i -> nu^7 P_i[-8] returns with (12,14) at 16 of 16
+N_16(7) Q, bimodule code: HH^*(A, nu^12) = {-14: 1}; dim HH^-14 = 1
+N_16(7) Q, bimodule code: HH^*(A, nu^7) = {-8: 1}; dim HH^-8 = 1
+   bimodule code: 6203 pivots, product of those not +-1: 1
+(1 s)
+N_17(6) Q, second code: cone of a generic nu^8 P_i[-10] -> P_i returns with (18,22) at 17 of 17
+N_17(6) Q, second code: cone of a generic nu^18 P_i[-22] -> P_i returns with (8,10) at 17 of 17
+N_17(6) Q, bimodule code: HH^*(A, nu^-8) = {10: 1}; dim HH^10 = 1
+N_17(6) Q, bimodule code: HH^*(A, nu^-18) = {22: 1}; dim HH^22 = 1
+   bimodule code: 12317 pivots, product of those not +-1: 1
+(2 s)
+N_16(8) Q, second code: cone of a generic nu^12 P_i[-14] -> P_i returns with (7,8) at 0 of 16
+N_16(8) Q, second code: cone of a generic nu^7 P_i[-8] -> P_i returns with (12,14) at 0 of 16
+N_16(8) Q, bimodule code: HH^*(A, nu^-12) = {14: 1}; dim HH^14 = 1
+N_16(8) Q, bimodule code: HH^*(A, nu^-7) = {9: 7}; dim HH^8 = 0
+   bimodule code: 5926 pivots, product of those not +-1: 1
+(2 s)
+N_15(8) Q, second code: cone of a generic nu^9 P_i[-11] -> P_i returns with (8,9) at 0 of 15
+N_15(8) Q, second code: cone of a generic nu^8 P_i[-9] -> P_i returns with (9,11) at 0 of 15
+N_15(8) Q, bimodule code: HH^*(A, nu^-9) = {10: 1}; dim HH^11 = 0
+N_15(8) Q, bimodule code: HH^*(A, nu^-8) = {10: 7}; dim HH^9 = 0
+   bimodule code: 3520 pivots, product of those not +-1: 1
+(1 s)

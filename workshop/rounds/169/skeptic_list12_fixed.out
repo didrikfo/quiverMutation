@@ -1,0 +1,16 @@
+21 3033040000 F4 F8 R10 R3 R8 F11 R10 R10 J 2 [1, 20, 0] -> [1, 12, 0] parent type 0 arrows 12 ['3023304002'] sympy [20] [12]
+21 3033040000 F4 F8 R10 R3 R8 F11 R10 R9 F9 R10 J 2 [1, 20, 0] -> [1, 12, 0] parent type 0 arrows 12  sympy [20] [12]
+22 4040033030 F2 R9 F3 F10 R5 F7 F6 R7 F9 F7 R6 R10 R7 F10 F1 F4 R10 R12 R12 F7 R9 R4 R1 J 1 [1, 12, 0] -> [1, 20, 0] parent type 1 arrows 14 [] sympy [12] [20]
+22 0240033030 R12 F2 F10 F1 F5 F1 F3 F12 R10 R3 F2 R5 F4 F1 R9 F4 R1 J 1 [1, 20, 0] -> [1, 20, 0] parent type 2 arrows 13  sympy
+31 0240033030 R9 R12 F12 F5 F2 R7 F7 R5 F10 R12 F2 F2 F2 J 2 [1, 20, 0] -> [1, 12, 0] parent type 3 arrows 12 ['0400330030', '0400330330', '2400330030', '2400330330'] sympy [20] [12]
+31 0240033030 R9 R12 F12 F5 F2 R7 F7 R5 F10 R12 F2 F2 R10 F2 J 2 [1, 20, 0] -> [1, 12, 0] parent type 4 arrows 13 ['0400330030', '2400330030', '2400330330'] sympy [20] [12]
+31 0240033030 R9 R12 F12 F5 F2 R7 F7 R5 F10 R12 F2 F2 R10 R12 F2 J 2 [1, 20, 0] -> [1, 12, 0] parent type 5 arrows 12 ['2400330030'] sympy [20] [12]
+31 0240033030 R9 R12 F12 F5 F2 R7 F7 R5 F10 R12 F2 F2 R10 R12 F1 F2 J 2 [1, 20, 0] -> [1, 12, 0] parent type 6 arrows 12 ['0400330030'] sympy [20] [12]
+31 2040033030 F1 R5 R11 R12 F5 R6 F6 F2 R10 F10 F11 R9 F3 R11 F3 F3 J 2 [1, 20, 0] -> [1, 12, 0] parent type 7 arrows 12 [] sympy [20] [12]
+31 2040033030 F1 R5 R11 R12 F5 R6 F6 F2 R10 F10 F11 R9 F3 R11 F3 F1 F3 J 2 [1, 20, 0] -> [1, 12, 0] parent type 8 arrows 14 [] sympy [20] [12]
+31 2040033030 F1 R5 R11 R12 F5 R6 F6 F2 R10 F10 F11 R9 F3 R11 F3 F1 F11 F3 J 2 [1, 20, 0] -> [1, 12, 0] parent type 9 arrows 14 [] sympy [20] [12]
+31 2040033030 F1 R5 R11 R12 F5 R6 F6 F2 R10 F10 F11 R9 F3 R11 F3 F1 F11 R11 F3 J 2 [1, 20, 0] -> [1, 12, 0] parent type 8 arrows 14  sympy [20] [12]
+33 0030600030 F2 R11 F11 R8 R11 F6 R12 R7 R6 F7 R12 F6 F7 F9 F6 F1 R6 R10 F3 F10 R10 R12 R12 J 2 [1, 2, 16] -> [1, 2, 16] parent type 10 arrows 12  sympy
+33 6000003002 R10 F1 F3 F4 R7 R4 R10 R5 F2 F2 R1 F10 F1 F6 R10 R10 J 1 [1, 2, 16] -> [1, 2, 16] parent type 11 arrows 14  sympy
+33 6000003002 R10 F1 F3 F4 R7 R4 R10 R5 F2 F2 R1 F10 F1 F6 R10 R2 R10 J 1 [1, 2, 16] -> [1, 2, 16] parent type 12 arrows 15  sympy
+33 5040030220 F11 F2 F3 F4 F6 F1 R11 R11 R1 R12 F2 F1 F12 R6 R11 R12 R11 R10 F10 R1 R10 F6 F6 J 3 [1, 2, 16] -> [1, 2, 16] parent type 13 arrows 14  sympy

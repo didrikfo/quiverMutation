@@ -1,0 +1,101 @@
+== 1. the frozen table, F_P
+REL 3333333333330 F_2147483647 T_1 = (16, 18) T_2 = (9, 10) p' = (8, 9) search [8, 9, 16, 18] seed 1: objects {'uniserial': 42, 'non-uniserial': 250} (41 s)
+   row a non-uniserial ->X m = 10, first return (9, 10), class fixed at (9, 18): 7
+   row a uniserial     ->X m = 10, first return (9, 10), class fixed at (9, 18): 2
+   row b non-uniserial ->X m = 9, first return (9, 10), class fixed at (9, 18): 80
+   row b uniserial     ->X m = 9, first return (9, 10), class fixed at (9, 18): 12
+   row d non-uniserial X-> m = 8, first return None, class fixed at (): 8
+   row b detail: non-uniserial | End* {0: 1} | a_2 = {0: 2} | f.T'f != 0: True | cone(f.T'f) returns at T_2: True | Hom^0(T_2X,X) = 1; (T_1K~K, T'K~K) = (True, True): 65
+   row b detail: non-uniserial | End* {0: 1} | a_2 = {0: 2} | f.T'f != 0: True | cone(f.T'f) returns at T_2: True | Hom^0(T_2X,X) = 2; (T_1K~K, T'K~K) = -: 15
+   row b detail: uniserial | End* {0: 1} | a_2 = {0: 2} | f.T'f != 0: True | cone(f.T'f) returns at T_2: True | Hom^0(T_2X,X) = 1; (T_1K~K, T'K~K) = (True, True): 10
+   row b detail: uniserial | End* {0: 1} | a_2 = {0: 2} | f.T'f != 0: True | cone(f.T'f) returns at T_2: True | Hom^0(T_2X,X) = 2; (T_1K~K, T'K~K) = -: 2
+REL 8888888000000 F_2147483647 T_1 = (16, 18) T_2 = (9, 10) p' = (8, 9) search [8, 9, 16, 18] seed 1: objects {'uniserial': 92, 'non-uniserial': 250} (54 s)
+   row a non-uniserial ->X m = 10, first return (9, 10), class fixed at (9, 18): 9
+   row a uniserial     ->X m = 10, first return (9, 10), class fixed at (9, 18): 8
+   row b non-uniserial ->X m = 9, first return (9, 10), class fixed at (9, 18): 54
+   row b uniserial     ->X m = 9, first return (9, 10), class fixed at (9, 18): 24
+   row d non-uniserial X-> m = 8, first return None, class fixed at (): 19
+   row d uniserial     X-> m = 8, first return None, class fixed at (): 4
+   row b detail: non-uniserial | End* {0: 1} | a_2 = {0: 2} | f.T'f != 0: True | cone(f.T'f) returns at T_2: True | Hom^0(T_2X,X) = 1; (T_1K~K, T'K~K) = (True, True): 42
+   row b detail: non-uniserial | End* {0: 1} | a_2 = {0: 2} | f.T'f != 0: True | cone(f.T'f) returns at T_2: True | Hom^0(T_2X,X) = 2; (T_1K~K, T'K~K) = -: 12
+   row b detail: uniserial | End* {0: 1} | a_2 = {0: 2} | f.T'f != 0: True | cone(f.T'f) returns at T_2: True | Hom^0(T_2X,X) = 1; (T_1K~K, T'K~K) = (True, True): 22
+   row b detail: uniserial | End* {0: 1} | a_2 = {0: 2} | f.T'f != 0: True | cone(f.T'f) returns at T_2: True | Hom^0(T_2X,X) = 2; (T_1K~K, T'K~K) = -: 2
+REL 444444444400 F_2147483647 T_1 = (12, 14) T_2 = (11, 13) p' = (6, 7) search [6, 11, 12, 22] seed 1: objects {'uniserial': 50, 'non-uniserial': 250} (33 s)
+   row b non-uniserial ->X m = 7, first return (11, 13), class fixed at (11, 22): 34
+   row b uniserial     ->X m = 7, first return (11, 13), class fixed at (11, 22): 17
+   row d non-uniserial X-> m = 6, first return None, class fixed at (): 33
+   row b detail: non-uniserial | End* {0: 1} | a_2 = {0: 1} | f.T'f != 0: True | cone(f.T'f) returns at T_2: True | Hom^0(T_2X,X) = 1; (T_1K~K, T'K~K) = (True, True): 34
+   row b detail: uniserial | End* {0: 1} | a_2 = {0: 1} | f.T'f != 0: True | cone(f.T'f) returns at T_2: True | Hom^0(T_2X,X) = 1; (T_1K~K, T'K~K) = (True, True): 17
+REL 666666660000 F_2147483647 T_1 = (12, 14) T_2 = (11, 13) p' = (6, 7) search [6, 11, 12, 22] seed 1: objects {'uniserial': 69, 'non-uniserial': 250} (59 s)
+   row b non-uniserial ->X m = 7, first return (11, 13), class fixed at (11, 22): 21
+   row b uniserial     ->X m = 7, first return (11, 13), class fixed at (11, 22): 14
+   row d non-uniserial X-> m = 6, first return None, class fixed at (): 47
+   row d uniserial     X-> m = 6, first return None, class fixed at (): 6
+   row b detail: non-uniserial | End* {0: 1} | a_2 = {0: 1} | f.T'f != 0: True | cone(f.T'f) returns at T_2: True | Hom^0(T_2X,X) = 1; (T_1K~K, T'K~K) = (True, True): 21
+   row b detail: uniserial | End* {0: 1} | a_2 = {0: 1} | f.T'f != 0: True | cone(f.T'f) returns at T_2: True | Hom^0(T_2X,X) = 1; (T_1K~K, T'K~K) = (True, True): 14
+REL 555555555000 F_2147483647 T_1 = (12, 14) T_2 = (5, 6) p' = (6, 7) search [5, 6, 10, 12] seed 1: objects {'uniserial': 60, 'non-uniserial': 250} (32 s)
+   row a non-uniserial X-> m = 6, first return (5, 6), class fixed at (5, 10): 2
+   row a uniserial     X-> m = 6, first return (5, 6), class fixed at (5, 10): 2
+   row d non-uniserial X-> m = 6, first return None, class fixed at (): 80
+   row d uniserial     X-> m = 6, first return None, class fixed at (): 34
+REL 777777700000 F_2147483647 T_1 = (7, 8) T_2 = (9, 10) p' = (7, 8) search [7, 9, 14, 18] seed 1: objects {'uniserial': 77, 'non-uniserial': 150} (27 s)
+   row a non-uniserial ->X m = 8, first return (9, 10), class fixed at (9, 18): 4
+   row a non-uniserial X-> m = 7, first return (9, 10), class fixed at (9, 18): 8
+   row a uniserial     ->X m = 8, first return (9, 10), class fixed at (9, 18): 3
+   row a uniserial     X-> m = 7, first return (9, 10), class fixed at (9, 18): 8
+   row b non-uniserial ->X m = 8, first return (9, 10), class fixed at (9, 18): 20
+   row b uniserial     ->X m = 8, first return (9, 10), class fixed at (9, 18): 24
+   row b detail: non-uniserial | End* {0: 1} | a_2 = {0: 1} | f.T'f != 0: True | cone(f.T'f) returns at T_2: True | Hom^0(T_2X,X) = 1; (T_1K~K, T'K~K) = (True, True): 20
+   row b detail: uniserial | End* {0: 1} | a_2 = {0: 1} | f.T'f != 0: True | cone(f.T'f) returns at T_2: True | Hom^0(T_2X,X) = 1; (T_1K~K, T'K~K) = (True, True): 24
+REL 777777700000 F_2147483647 T_1 = (9, 10) T_2 = (7, 8) p' = (9, 10) search [7, 9, 14, 18] seed 1: objects {'uniserial': 77, 'non-uniserial': 150} (38 s)
+   row a non-uniserial X-> m = 9, first return (7, 8), class fixed at (7, 14): 1
+   row b non-uniserial ->X m = 10, first return (7, 8), class fixed at (7, 14): 55
+   row b uniserial     ->X m = 10, first return (7, 8), class fixed at (7, 14): 42
+   row b detail: non-uniserial | End* {0: 1} | a_2 = {0: 1} | f.T'f != 0: True | cone(f.T'f) returns at T_2: True | Hom^0(T_2X,X) = 1; (T_1K~K, T'K~K) = (True, True): 41
+   row b detail: non-uniserial | End* {0: 1} | a_2 = {0: 1} | f.T'f != 0: True | cone(f.T'f) returns at T_2: True | Hom^0(T_2X,X) = 2; (T_1K~K, T'K~K) = -: 14
+   row b detail: uniserial | End* {0: 1} | a_2 = {0: 1} | f.T'f != 0: True | cone(f.T'f) returns at T_2: True | Hom^0(T_2X,X) = 1; (T_1K~K, T'K~K) = (True, True): 38
+   row b detail: uniserial | End* {0: 1} | a_2 = {0: 1} | f.T'f != 0: True | cone(f.T'f) returns at T_2: True | Hom^0(T_2X,X) = 2; (T_1K~K, T'K~K) = -: 4
+== 2. second prime, second seed
+REL 3333333333330 F_32003 T_1 = (16, 18) T_2 = (9, 10) p' = (8, 9) search [8, 9, 16, 18] seed 2: objects {'uniserial': 42, 'non-uniserial': 60} (11 s)
+   row a uniserial     ->X m = 10, first return (9, 10), class fixed at (9, 18): 2
+   row b non-uniserial ->X m = 9, first return (9, 10), class fixed at (9, 18): 22
+   row b uniserial     ->X m = 9, first return (9, 10), class fixed at (9, 18): 12
+   row b detail: non-uniserial | End* {0: 1} | a_2 = {0: 2} | f.T'f != 0: True | cone(f.T'f) returns at T_2: True | Hom^0(T_2X,X) = 1; (T_1K~K, T'K~K) = (True, True): 16
+   row b detail: non-uniserial | End* {0: 1} | a_2 = {0: 2} | f.T'f != 0: True | cone(f.T'f) returns at T_2: True | Hom^0(T_2X,X) = 2; (T_1K~K, T'K~K) = -: 6
+   row b detail: uniserial | End* {0: 1} | a_2 = {0: 2} | f.T'f != 0: True | cone(f.T'f) returns at T_2: True | Hom^0(T_2X,X) = 1; (T_1K~K, T'K~K) = (True, True): 10
+   row b detail: uniserial | End* {0: 1} | a_2 = {0: 2} | f.T'f != 0: True | cone(f.T'f) returns at T_2: True | Hom^0(T_2X,X) = 2; (T_1K~K, T'K~K) = -: 2
+REL 444444444400 F_32003 T_1 = (12, 14) T_2 = (11, 13) p' = (6, 7) search [6, 11, 12, 22] seed 2: objects {'uniserial': 50, 'non-uniserial': 60} (12 s)
+   row b non-uniserial ->X m = 7, first return (11, 13), class fixed at (11, 22): 19
+   row b uniserial     ->X m = 7, first return (11, 13), class fixed at (11, 22): 17
+   row d non-uniserial X-> m = 6, first return None, class fixed at (): 6
+   row b detail: non-uniserial | End* {0: 1} | a_2 = {0: 1} | f.T'f != 0: True | cone(f.T'f) returns at T_2: True | Hom^0(T_2X,X) = 1; (T_1K~K, T'K~K) = (True, True): 19
+   row b detail: uniserial | End* {0: 1} | a_2 = {0: 1} | f.T'f != 0: True | cone(f.T'f) returns at T_2: True | Hom^0(T_2X,X) = 1; (T_1K~K, T'K~K) = (True, True): 17
+REL 555555555000 F_32003 T_1 = (12, 14) T_2 = (5, 6) p' = (6, 7) search [5, 6, 10, 12] seed 2: objects {'uniserial': 60, 'non-uniserial': 60} (10 s)
+   row a uniserial     X-> m = 6, first return (5, 6), class fixed at (5, 10): 2
+   row d non-uniserial X-> m = 6, first return None, class fixed at (): 24
+   row d uniserial     X-> m = 6, first return None, class fixed at (): 34
+== 3. control: zero map in place of f
+REL 8888888000000 F_2147483647 T_1 = (16, 18) T_2 = (9, 10) p' = (8, 9) search [8, 9, 16, 18] seed 1 PLANT f = 0: objects {'uniserial': 92} (21 s)
+   row a uniserial     ->X m = 10, first return (9, 10), class fixed at (9, 18): 8
+   row b uniserial     ->X m = 9, first return None, class fixed at (9, 18): 24
+   row d uniserial     X-> m = 8, first return None, class fixed at (): 4
+   row b detail: uniserial | End* {0: 1} | a_2 = {0: 2} | f.T'f != 0: False | cone(f.T'f) returns at T_2: False | Hom^0(T_2X,X) = 1; (T_1K~K, T'K~K) = (True, True): 22
+   row b detail: uniserial | End* {0: 1} | a_2 = {0: 2} | f.T'f != 0: False | cone(f.T'f) returns at T_2: False | Hom^0(T_2X,X) = 2; (T_1K~K, T'K~K) = -: 2
+REL 666666660000 F_2147483647 T_1 = (12, 14) T_2 = (11, 13) p' = (6, 7) search [6, 11, 12, 22] seed 1 PLANT f = 0: objects {'uniserial': 69} (11 s)
+   row b uniserial     ->X m = 7, first return None, class fixed at (11, 22): 14
+   row d uniserial     X-> m = 6, first return None, class fixed at (): 6
+   row b detail: uniserial | End* {0: 1} | a_2 = {0: 1} | f.T'f != 0: False | cone(f.T'f) returns at T_2: False | Hom^0(T_2X,X) = 1; (T_1K~K, T'K~K) = (True, True): 14
+== 4. T'K_2(X) ~ K_2(X) on uniserials
+REL 3333333333330 {('row no pair case', 'T_1K ~ K: True', "T'K ~ K: True"): 20, 'periodic, skipped': 10, ('row b', 'dim Hom^0(T_2X,X) = 2, skipped'): 2, ('row b', 'T_1K ~ K: True', "T'K ~ K: True"): 10}
+REL 8888888000000 {('row no pair case', 'T_1K ~ K: True', "T'K ~ K: True"): 47, 'periodic, skipped': 16, ('row b', 'T_1K ~ K: True', "T'K ~ K: True"): 22, ('row b', 'dim Hom^0(T_2X,X) = 2, skipped'): 2, ('row d', 'T_1K ~ K: True', "T'K ~ K: True"): 4, ('row no pair case', 'dim Hom^0(T_2X,X) = 2, skipped'): 1}
+REL 444444444400 {('row b', 'T_1K ~ K: True', "T'K ~ K: True"): 17, 'periodic, skipped': 9, ('row no pair case', 'dim Hom^0(T_2X,X) = 3, skipped'): 8, ('row no pair case', 'T_1K ~ K: True', "T'K ~ K: True"): 16}
+REL 666666660000 {('row no pair case', 'T_1K ~ K: True', "T'K ~ K: True"): 32, 'periodic, skipped': 10, ('row d', 'dim Hom^0(T_2X,X) = 3, skipped'): 6, ('row b', 'T_1K ~ K: True', "T'K ~ K: True"): 14, ('row no pair case', 'dim Hom^0(T_2X,X) = 3, skipped'): 7}
+REL 555555555000 {('row d', 'T_1K ~ K: True', "T'K ~ K: False"): 34, 'periodic, skipped': 19, ('row no pair case', 'dim Hom^0(T_2X,X) = 2, skipped'): 4, ('row no pair case', 'T_1K ~ K: True', "T'K ~ K: True"): 3}
+== 5. f.T'f against zeta_X at the projectives
+REL 3333333333330 F_2147483647 T_1 = (16, 18) T' = (8, 9): projectives: {'not row b': 15}
+REL 8888888000000 F_2147483647 T_1 = (16, 18) T' = (8, 9): projectives: {'not row b': 15}
+REL 444444444400 F_2147483647 T_1 = (12, 14) T' = (6, 7): projectives: {"dim Hom^0(T_1X,X) = 1, zeta_X != 0: True, f.T'f != 0: True, rank of (zeta_X, f.T'f) = 1": 10, 'not row b': 4}
+REL 666666660000 F_2147483647 T_1 = (12, 14) T' = (6, 7): projectives: {'not row b': 14}
+== 6. hypotheses of Proposition P on the samples of 1
+REL 444444444400 {"Hom*(X,T_2X) = {}, Hom*(T'X,T_2X) = {}, T'K ~ K: True => P applies": 38, "Hom*(X,T_2X) = {1: 1}, Hom*(T'X,T_2X) = {1: 1}, T'K ~ K: True => P does not apply": 15, "Hom*(X,T_2X) = {1: 2}, Hom*(T'X,T_2X) = {1: 2}, T'K ~ K: True => P does not apply": 2}
+REL 666666660000 {"Hom*(X,T_2X) = {}, Hom*(T'X,T_2X) = {}, T'K ~ K: True => P applies": 17, "Hom*(X,T_2X) = {1: 1}, Hom*(T'X,T_2X) = {1: 1}, T'K ~ K: True => P does not apply": 12, "Hom*(X,T_2X) = {1: 2}, Hom*(T'X,T_2X) = {1: 2}, T'K ~ K: True => P does not apply": 1}

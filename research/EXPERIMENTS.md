@@ -6,6 +6,35 @@ nothing, which are recorded precisely so they are not repeated. See
 
 ---
 
+## E-424 — T10 / F-057 at n = 12: the Coxeter-key guard admits a planted J != 0 step exactly when the key is kept (5 recorded + 11 new plants at about 4 sites, SNF(C + C^T) changing), refuses 812 of 828 labelled plants (all key-moving), and one crossing runs in the new direction, tail 12 -> 20 (4040033030, no LNA found on the far side); `refuseNonTilting` refuses all 828 (time-capped samples, labelled plants, no rate)
+*2026-12-31* · **`workshop/rounds/169/skeptic.md` (`skeptic_*.py`)** · *workshop round 169, skeptic, refereed by toolsmith (minor revision; response did 3 of 3 required items, the count of distinct sites among the 812 not done)*
+
+Scope: n = 12 (side runs n = 9-11); parents are nodes of random J = 0 F/R walks (length <= 22) from random LNAs; one gate-admitted J != 0 plant each; 828 plants along walks are not independent. LNAs with a relation of >= 10 arrows not sampled; 3 of 14 n = 12 runs lost to the time limit; no depth-8 walk.
+Result: the guard is a working key test and only a key test; it carries no information on J beyond the key (|det(C + kC^T)| = |chi(k)|, so the battery change is a consequence of the key move). The YES is a rediscovery of E-323/E-379; new: 11 plants, the crossing 12 -> 20, and three of the four sites joined to an LNA by mixed F/R walks (2040033030 -> 0400330030 in 4 steps; 3033040000 reaches 9 LNAs; the reported LNA name in one table row was wrong and is corrected to 3023304002).
+Power: the guard says NO at 812 of 828 plants (labelled), exactly the key-moving ones by an independent key code; admits 1 798 of 1 798 J = 0 steps with the battery unchanged; `refuseNonTilting=True` refuses 828 and none of the 1 798.
+Consequence: F-057 stands (scope widened by one direction at n = 12); `refuseNonTilting` default stays off (decided 140). Thread T10 stays closed for depth 7; depth 8 not approved.
+Reproduce: see `workshop/rounds/169/skeptic.md` *Reproduction*.
+
+## E-423 — H-033 step (H): Theorem H (half period of N_15(3), N_15(8) for X with End^*(X) = k and Hom^*(nu^p X, X) = k, any Hom^*(X, nu^p X)), Theorem A (maps X -> nu^p X[-m] have no cone of bounded orbit for indecomposable X outside V_1, V_2, with direction T_j -> id), Lemma R; at p' = 6 of N_14(4), N_14(6) two steps are not proved: Hom^*(T_1 X, X) = k and f o T'f != 0, and both fail for two-way X (65 of 118 two-way cases do not return); N_14(5) row b empty
+*2026-12-31* · **`workshop/rounds/169/theorist.md` (`theorist_*.py`)** · *workshop round 169, theorist, refereed by experimentalist (minor revision; response did all 4 items; Lemma R and the two-way run were added after the review and are not refereed)*
+
+Scope: proofs resting on recorded finite checks (Theorem T in E-415, Theorem N hypothesis in E-419: F_P, F_1000003, F_32003, and now Q by E-422); frozen table (`theorist_frozen.md`, file times only evidence of freezing) at six LNAs, uniserials plus 250 random non-uniserial X at N_14(7); one nu code. Not covered: (H) at p' = 6 as a proof; X with End^*(X) != k; two-way X.
+Result: the frozen table met no counterexample; the identity f o T'f = c zeta_X is not proved (Hom^*(T_1 X, X) has dimension 2 in row b at N_15's). Referee: no gap in Theorems A, H or Proposition P; reproduced; the statement "outside V_1 never returns" at N_14(5) corrected to "outside V_1 and V_2".
+Power: zero map in place of f: 0 of 38 row-b cones return; T'K ~ K test says NO at 34 of 34 N_14(5) row-d uniserials; the test sees that f is nonzero, not that it is natural.
+Consequence: H-033 (H) is proved for exceptional X at the N_15's and open at the N_14's (two named steps). H-033 stays OPEN.
+Reproduce: see `workshop/rounds/169/theorist.md` *Reproduction*.
+
+## E-422 — H-033 Q step: the hypothesis of Theorem N holds over Q (hence over every field) at N_15(3) (dims 1, 1; returns 15/15, 15/15) and at the seven other LNAs of E-419: 32 of 32 rows equal the F_P rows, every pivot +-1; half periods not covered, return test does not see naturality
+*2026-12-31* · **`workshop/rounds/169/toolsmith.md` (`toolsmith_*.py`)** · *workshop round 169, toolsmith, refereed by skeptic (accept; re-runs at primes 5, 7, 11, 13 found nothing)*
+
+Scope: hypothesis of Theorem N at N_15(3), N_15(8), N_14(4), N_14(5), N_14(6), N_14(7), N_16(7), N_17(6), the pairs of E-419; exact rational run of E-419's algorithm plus a second code (returns, dim HH). Theorem N's proof is E-419's and was not re-checked. Not covered: half periods, step (H), the three LNAs 0033440400, 00334403330, 0044055000.
+Result: "not Q" in E-419's title is removed for the full-period statement: the F-entry candidate E-419 is no longer blocked by the Q check. Every number inverted in the exact run is +-1, so ranks agree over every field (this argument was checked by the referee).
+Power: wrong pairs return 0/15 (N_15(8) (9,11)x(8,9); N_16(8)); zero map returns 0/15; a planted obstruction error gives dim 0 where the bimodule code says 1; 4 of 4 wrong strings refused; `--plant=free` still says YES (the return test does not see naturality).
+Consequence: E-419's "(F_P, F_1000003, F_32003, not Q)" is superseded for the hypothesis; conference 172 writes the F-entry at its scope or retires it.
+Reproduce: see `workshop/rounds/169/toolsmith.md` *Reproduction*.
+
+---
+
 ## E-421 — Interior tilting sequences (J = 0) preserve the end discriminant D = chi_10 chi_01 - chi_00 chi_11, a product over overlap blocks: a row with an isolated relation pair of any overlap >= 2 never becomes almost separate, at every length and margin; the b = c = 0 lemma holds for all n (tilting mutations only; overlap m >= 3 to an intermediate 2..m-1, J != 0 steps, blocks of >= 3 relations open)
 *2026-12-29* · **`workshop/rounds/167/maverick.md` (`maverick_*.py`)** · *workshop round 167, maverick, refereed by theorist (accept; proofs checked line by line, re-runs matched, independent code 0 failures)*
 

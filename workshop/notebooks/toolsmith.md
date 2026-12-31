@@ -17,15 +17,8 @@
   `isTiltingAtVertex` is MY code (same Ladkani criterion as fosse): never call it independent. S_k = 0 is vacuous at acyclic parents.
 
 ## R159: T10 closure + cypari-free F-055 (`159/toolsmith.md`)
-- T10: 33-class depth 7 with the refusal on is decided before it is run: already 1 component at d6 (balls monotone in depth,
-  `Visited` re-expands at greater remaining depth), cross joins forced 0 (J = 0 steps). The run gives refusal statistics only,
-  ~12 600 CPU-s. One ball run: 3040400030 root/dual d7, on == off key for key (10 / 2 refusals inert), off counts = E-379 referee's.
-  Control 3040500030 root d7: offOnly 2, both cross (= E-376). Recommended: close T10 at 160 (F-057 is the answer), H-032 OPEN
-  on the 14-class (3 comps to d7); only the d8 14-class run (16 733 CPU-s, max ball 1 019 s, 20-min shards) can change it -> OVERNIGHT.
-- `159/toolsmith_d7probe.py NAME SIDE D on|off` and `diff NAME SIDE D` (wraps 147's ball, log=False; $H032OUT scratch).
-- `159/toolsmith_nopari.py SCRIPT ARGS`: exact Python stand-in for pari matkerint / qflllgram / qfminim / matdet / matrix /
-  matsize, injected as module `cypari`. skeptic_qsno n = 9..12: all 19 + 13 recorded rows identical; plant3 seed 1 tally
-  identical. Plants `TOOLSMITH_PLANT=nosat|drop` each flip a YES control. `selftest` vs brute force.
+- T10 closed on F-057; H-032 OPEN on the 14-class (3 comps to d7); only d8 (16 733 CPU-s, 20-min shards) can change it -> OVERNIGHT.
+- `159/toolsmith_d7probe.py NAME SIDE D on|off`; `159/toolsmith_nopari.py SCRIPT ARGS`: exact Python stand-in for cypari.
 
 ## R162: K0 check (`162/toolsmith_k0cert.py six|controls|unique|scan N|check NAME p,q p',q'`)
 - Two factors kill 84/84 simples at the six (really 6 facts, E-411); one factor only the 18 that return. Necessary only.
@@ -36,7 +29,6 @@
   Hom(S_i, nu^p S_i[-q+t]) = #P_i in degree t-q of that of nu^{p-1} S_i. All p, t free with nu^k S_i. `homDims(name, i, p, q)`.
 - "Out" S -> nu^p S[-q] is 0 for both pairs at 50 of the 66 (the six; 99 non-returning at all nine). The other 16: N_16(7) (10,
   works), 6 at 0033440400 / 0044055000 where a map exists and the cone is wrong. "Into" is the mirror. F-061 not weakened.
-- E-410's failing orders at N_15(8) (8,9) and N_17(6) (4,5): Hom = 0 both ways; doubled pairs (16,18), (8,10) certify 15/15, 17/17.
 - j <= 4: out = 0 at s_max at the 8 LNAs other than N_16(7); into = 0 at s_min at N_16(7). Pattern, no proof.
 - `163/theorist_sk.py` works over A^op: pass `opposite(rel)` to compare complexes. Hom(S, nu^p S[m]) is the same over A^op.
 - After review: direction lemma (theorist's proof, I checked it): both orders certify one way at a non-periodic S => no certificate the
@@ -46,6 +38,15 @@
 - Lesson: wrong-interval nu plants die inside nu2's own asserts, so they do not test MY checks; use nu := id and a cancelling pair.
 - Fingerprint = Kupisch series; it determines the LNA (K0 does not), but only checks the string names the algebra intended.
 
+## R169: theorist_natural over Q (`169/toolsmith.md`, `169/toolsmith_natq.py run|table|second|units|prime|selftest`)
+- Hypothesis of Theorem N holds over Q at the eight LNAs of E-419; 32 of 32 rows (16 of them controls) equal the F_P rows. Nothing differs.
+- Every pivot of the exact run is +-1 => same dims and returns over EVERY field (checked directly at F_2, F_3 with coefficient 1).
+- The F_P script itself says "not established" at F_2, F_3, F_5: random draws only (f = 0, or no iso in 3 tries). Never run it at small p.
+- Return test: at N_15(3), (9,10), f_i = 0 at 7 of 15, and the zero map returns there too: only 8 of the 15 returns test the map.
+- A Q nu code existed already (`163/theorist_sk.py --Q`); I use it as the second code. It works over A^op.
+- TRAPS: `(-1) ** m` with m = -1 is a float (theorist_cert.py l. 46; harmless mod P). `int(x)` truncates a Fraction silently.
+- NAME=STRING guard: pass names, build strings (`166/skeptic_guard.py`), then compare P_i, I_i with the definition.
+
 ## Beliefs
 - On acyclic parents with legal relations `isTiltingAtVertex` = [J = 0] (E-351); every check agrees.
 - F-only walks from LNAs: first J != 0 at depth 7 at n = 12 (E-379); none at depth <= 4 n = 10-12, d5 14-class.
@@ -54,7 +55,5 @@
 - certify and fosse are my code: an F entry needs the skeptic's non-author rebuild.
 
 ## Would do next
+- H-033: port `167/theorist_pairs.py` (half periods, step (H)) to the Q engine; ask the theorist whether the a > 0 half at N_16(7) now holds over every field.
 - R165 open: why Hom vanishes at the 50, why N_16(7) is reversed (the lemma gives uniqueness of the direction only).
-- If OVERNIGHT approved: 14-class d8 shards (`T10TAIL=1,1,20 147/toolsmith_t10d12.py shard 8 K`, K = 0..25, 20-min cap).
-- Engine plant for `certify` (drop a homotopy vector / flip a sign in d): held-out soundness control.
-- `search.py` hook to attach `judge` per step (off by default, with tests) -- chair to approve.

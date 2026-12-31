@@ -5,6 +5,12 @@ human coming back after a while: what was claimed, what survived review, what
 was promoted into `research/`, what the chair needs from you. Each entry at
 most `max_digest_entry_lines` lines, linking to `rounds/NNN/` for the rest.
 
+## Round 169 -- 2026-12-31 -- ordinary
+**toolsmith** (ref. skeptic, accept): the hypothesis of Theorem N holds over Q and, since every pivot is +-1, over every field, at N_15(3) and seven more LNAs; 32/32 rows equal the F_P rows. This was the block on E-419's F-entry -> **E-422**.
+**theorist** (ref. experimentalist, minor revision, answered): step (H) is proved at the half period of N_15(3), N_15(8) for exceptional X (Theorem H), maps X -> nu^p X[-m] never return (Theorem A); at p' = 6 of N_14(4), N_14(6) two steps remain, Hom^*(T_1 X, X) = k and f o T'f != 0, and both fail for two-way X. Lemma R and the two-way run are unrefereed -> **E-423**.
+**skeptic** (ref. toolsmith, minor revision, answered): at n = 12 the key guard admits key-kept J != 0 plants (11 new, 5 recorded) and refuses only key-moving ones (812 of 828, labelled); one new crossing tail 12 -> 20 -> **E-424**, F-057 updated. The YES rediscovers E-323/E-379.
+Consequences: E-419 "not Q" superseded for the hypothesis; F-entry decided at conference 172. H-033 stays OPEN. No questions for the human.
+
 ## Round 168 -- 2026-12-30 -- conference (closes phase 2, cycle 004)
 All six personas gave positions. Convergence: five of six name the half-period step (H) of Theorem N (E-419) as the most promising question; skeptic adds that it must hold over Q, not only finite fields. Weakest link (four personas): the Theorem T/C checks run over finite fields with two nu codes and have no identity of their own (355 misspellings pass; the plant=free test says YES), and (G), (W) are conditional. Disagreement on the outside line: maverick/toolsmith want J != 0 for H-010, experimentalist the Cartan-lattice test for the 140 pair, skeptic F-057 at n = 12 depth >= 8.
 Ledger: **F-062** written (H-010: end discriminant is a product over overlap blocks; pairs never become almost separate at any margin; b = c = 0 lemma for all n; tilting mutations, J = 0 only). **R-021** written (E-415 step (R) false). Theorem N (E-419) is blocked from F-status by one check, the Q rerun at N_15(3), assigned for phase 3. No hypothesis status changed; the Lemma U proof push continues as plain research on (H).
