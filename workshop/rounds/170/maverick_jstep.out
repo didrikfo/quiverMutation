@@ -1,0 +1,196 @@
+# jstep steps 8 4 <4 rows>   (b, b' = beta, beta')
+030300 [2, -7, 2, 2] depth 4 | E {(4, 2): 1} | D KEPT chi changed | parent b,b' x**3*(x + 1)**2 ; x**4*(x + 1)**2 | child x**3*(x + 1)**2 ; x**4*(x + 1)**2 | arrows [(1, 3), (2, 6), (3, 4), (4, 5), (4, 7), (5, 2), (6, 8), (7, 2)] [[[1, 3, 4, 5]], [[1, 3, 4, 7]], [[3, 4, 5, 2], [3, 4, 7, 2]], [[4, 5, 2, 6], [4, 7, 2, 6]], [[7, 2, 6, 8]]]
+030300 [2, -7, 2, -4] depth 4 | E {(4, 2): 1} | D KEPT chi changed | parent b,b' x**3*(x + 1)**2 ; x**4*(x + 1)**2 | child x**3*(x + 1)**2 ; x**4*(x + 1)**2 | arrows [(1, 3), (2, 6), (3, 4), (4, 5), (4, 7), (5, 2), (6, 8), (7, 2)] [[[1, 3, 4, 5]], [[1, 3, 4, 7]], [[3, 4, 5, 2], [3, 4, 7, 2]], [[4, 5, 2, 6], [4, 7, 2, 6]], [[7, 2, 6, 8]]]
+030300 [2, -7, -7, 5] depth 4 | E {(7, 5): 1} | D KEPT chi changed | parent b,b' x**3*(x + 1)**2 ; x**4*(x + 1)**2 | child x**3*(x + 1)**2 ; x**4*(x + 1)**2 | arrows [(1, 3), (2, 5), (3, 7), (4, 5), (5, 6), (6, 8), (7, 2), (7, 4)] [[[1, 3, 7, 2]], [[2, 5, 6, 8]], [[3, 7, 2, 5], [3, 7, 4, 5]], [[4, 5, 6, 8]], [[7, 2, 5, 6], [7, 4, 5, 6]]]
+030300 [2, -7, -7, -7] depth 4 | E {(7, 5): 1} | D KEPT chi changed | parent b,b' x**3*(x + 1)**2 ; x**4*(x + 1)**2 | child x**3*(x + 1)**2 ; x**4*(x + 1)**2 | arrows [(1, 3), (2, 5), (3, 7), (4, 5), (5, 6), (6, 8), (7, 2), (7, 4)] [[[1, 3, 7, 2]], [[2, 5, 6, 8]], [[3, 7, 2, 5], [3, 7, 4, 5]], [[4, 5, 6, 8]], [[7, 2, 5, 6], [7, 4, 5, 6]]]
+030330 [2, -7, 2, 2] depth 4 | E {(4, 2): 1} | D KEPT chi changed | parent b,b' -x**3*(x - 1)*(x + 1)**2 ; x**3*(x - 1)*(x + 1)**2 | child -x**3*(x - 1)*(x + 1)**2 ; x**3*(x - 1)*(x + 1)**2 | arrows [(1, 3), (2, 6), (3, 4), (4, 5), (4, 7), (5, 2), (6, 8), (7, 2)] [[[1, 3, 4, 5]], [[1, 3, 4, 7]], [[2, 6, 8]], [[3, 4, 5, 2], [3, 4, 7, 2]], [[4, 5, 2, 6], [4, 7, 2, 6]]]
+030330 [2, -7, 2, -4] depth 4 | E {(4, 2): 1} | D KEPT chi changed | parent b,b' -x**3*(x - 1)*(x + 1)**2 ; x**3*(x - 1)*(x + 1)**2 | child -x**3*(x - 1)*(x + 1)**2 ; x**3*(x - 1)*(x + 1)**2 | arrows [(1, 3), (2, 6), (3, 4), (4, 5), (4, 7), (5, 2), (6, 8), (7, 2)] [[[1, 3, 4, 5]], [[1, 3, 4, 7]], [[2, 6, 8]], [[3, 4, 5, 2], [3, 4, 7, 2]], [[4, 5, 2, 6], [4, 7, 2, 6]]]
+030330 [2, -7, -5, -5] depth 4 | E {(5, 7): 1} | D changed chi changed | parent b,b' -x**3*(x - 1)*(x + 1)**2 ; x**3*(x - 1)*(x + 1)**2 | child x**3*(x + 1) ; x**5*(x + 1) | arrows [(1, 3), (2, 7), (3, 5), (4, 7), (5, 2), (5, 4), (6, 8), (7, 6)] [[[1, 3, 5, 2]], [[3, 5, 2, 7], [3, 5, 4, 7]], [[5, 2, 7, 6], [5, 4, 7, 6]], [[7, 6, 8]]]
+030330 [2, -7, -5, 7] depth 4 | E {(5, 7): 1} | D changed chi changed | parent b,b' -x**3*(x - 1)*(x + 1)**2 ; x**3*(x - 1)*(x + 1)**2 | child x**3*(x + 1) ; x**5*(x + 1) | arrows [(1, 3), (2, 7), (3, 5), (4, 7), (5, 2), (5, 4), (6, 8), (7, 6)] [[[1, 3, 5, 2]], [[3, 5, 2, 7], [3, 5, 4, 7]], [[5, 2, 7, 6], [5, 4, 7, 6]], [[7, 6, 8]]]
+030330 [2, -7, -7, 5] depth 4 | E {(7, 5): 1} | D changed chi changed | parent b,b' -x**3*(x - 1)*(x + 1)**2 ; x**3*(x - 1)*(x + 1)**2 | child x**3*(x + 1) ; x**5*(x + 1) | arrows [(1, 3), (2, 5), (3, 7), (4, 5), (5, 6), (6, 8), (7, 2), (7, 4)] [[[1, 3, 7, 2]], [[3, 7, 2, 5], [3, 7, 4, 5]], [[5, 6, 8]], [[7, 2, 5, 6], [7, 4, 5, 6]]]
+030330 [2, -7, -7, -7] depth 4 | E {(7, 5): 1} | D changed chi changed | parent b,b' -x**3*(x - 1)*(x + 1)**2 ; x**3*(x - 1)*(x + 1)**2 | child x**3*(x + 1) ; x**5*(x + 1) | arrows [(1, 3), (2, 5), (3, 7), (4, 5), (5, 6), (6, 8), (7, 2), (7, 4)] [[[1, 3, 7, 2]], [[3, 7, 2, 5], [3, 7, 4, 5]], [[5, 6, 8]], [[7, 2, 5, 6], [7, 4, 5, 6]]]
+330300 [2, -7, 2, 2] depth 4 | E {(4, 2): 1} | D changed chi changed | parent b,b' -x**3*(x - 1)*(x + 1)**2 ; x**3*(x - 1)*(x + 1)**2 | child x**3*(x + 1) ; x**5*(x + 1) | arrows [(1, 3), (2, 6), (3, 4), (4, 5), (4, 7), (5, 2), (6, 8), (7, 2)] [[[1, 3, 4]], [[3, 4, 5, 2], [3, 4, 7, 2]], [[4, 5, 2, 6], [4, 7, 2, 6]], [[7, 2, 6, 8]]]
+330300 [2, -7, 2, -4] depth 4 | E {(4, 2): 1} | D changed chi changed | parent b,b' -x**3*(x - 1)*(x + 1)**2 ; x**3*(x - 1)*(x + 1)**2 | child x**3*(x + 1) ; x**5*(x + 1) | arrows [(1, 3), (2, 6), (3, 4), (4, 5), (4, 7), (5, 2), (6, 8), (7, 2)] [[[1, 3, 4]], [[3, 4, 5, 2], [3, 4, 7, 2]], [[4, 5, 2, 6], [4, 7, 2, 6]], [[7, 2, 6, 8]]]
+330300 [2, -7, 4, -2] depth 4 | E {(2, 4): 1} | D changed chi changed | parent b,b' -x**3*(x - 1)*(x + 1)**2 ; x**3*(x - 1)*(x + 1)**2 | child x**3*(x + 1) ; x**5*(x + 1) | arrows [(1, 3), (2, 5), (2, 7), (3, 2), (4, 6), (5, 4), (6, 8), (7, 4)] [[[1, 3, 2]], [[2, 5, 4, 6], [2, 7, 4, 6]], [[3, 2, 5, 4], [3, 2, 7, 4]], [[7, 4, 6, 8]]]
+330300 [2, -7, 4, 4] depth 4 | E {(2, 4): 1} | D changed chi changed | parent b,b' -x**3*(x - 1)*(x + 1)**2 ; x**3*(x - 1)*(x + 1)**2 | child x**3*(x + 1) ; x**5*(x + 1) | arrows [(1, 3), (2, 5), (2, 7), (3, 2), (4, 6), (5, 4), (6, 8), (7, 4)] [[[1, 3, 2]], [[2, 5, 4, 6], [2, 7, 4, 6]], [[3, 2, 5, 4], [3, 2, 7, 4]], [[7, 4, 6, 8]]]
+330300 [2, -7, -7, 5] depth 4 | E {(7, 5): 1} | D KEPT chi changed | parent b,b' -x**3*(x - 1)*(x + 1)**2 ; x**3*(x - 1)*(x + 1)**2 | child -x**3*(x - 1)*(x + 1)**2 ; x**3*(x - 1)*(x + 1)**2 | arrows [(1, 3), (2, 5), (3, 7), (4, 5), (5, 6), (6, 8), (7, 2), (7, 4)] [[[1, 3, 7]], [[2, 5, 6, 8]], [[3, 7, 2, 5], [3, 7, 4, 5]], [[4, 5, 6, 8]], [[7, 2, 5, 6], [7, 4, 5, 6]]]
+330300 [2, -7, -7, -7] depth 4 | E {(7, 5): 1} | D KEPT chi changed | parent b,b' -x**3*(x - 1)*(x + 1)**2 ; x**3*(x - 1)*(x + 1)**2 | child -x**3*(x - 1)*(x + 1)**2 ; x**3*(x - 1)*(x + 1)**2 | arrows [(1, 3), (2, 5), (3, 7), (4, 5), (5, 6), (6, 8), (7, 2), (7, 4)] [[[1, 3, 7]], [[2, 5, 6, 8]], [[3, 7, 2, 5], [3, 7, 4, 5]], [[4, 5, 6, 8]], [[7, 2, 5, 6], [7, 4, 5, 6]]]
+330330 [2, -7, 2, 2] depth 4 | E {(4, 2): 1} | D changed chi changed | parent b,b' x**3*(x - 1)**2*(x + 1)**2 ; x**2*(x - 1)**2*(x + 1)**2 | child -x**3*(x - 1)*(x + 1) ; x**4*(x - 1)*(x + 1) | arrows [(1, 3), (2, 6), (3, 4), (4, 5), (4, 7), (5, 2), (6, 8), (7, 2)] [[[1, 3, 4]], [[2, 6, 8]], [[3, 4, 5, 2], [3, 4, 7, 2]], [[4, 5, 2, 6], [4, 7, 2, 6]]]
+330330 [2, -7, 2, -4] depth 4 | E {(4, 2): 1} | D changed chi changed | parent b,b' x**3*(x - 1)**2*(x + 1)**2 ; x**2*(x - 1)**2*(x + 1)**2 | child -x**3*(x - 1)*(x + 1) ; x**4*(x - 1)*(x + 1) | arrows [(1, 3), (2, 6), (3, 4), (4, 5), (4, 7), (5, 2), (6, 8), (7, 2)] [[[1, 3, 4]], [[2, 6, 8]], [[3, 4, 5, 2], [3, 4, 7, 2]], [[4, 5, 2, 6], [4, 7, 2, 6]]]
+330330 [2, -7, 4, -2] depth 4 | E {(2, 4): 1} | D changed chi changed | parent b,b' x**3*(x - 1)**2*(x + 1)**2 ; x**2*(x - 1)**2*(x + 1)**2 | child -x**3*(x - 1)*(x + 1) ; x**4*(x - 1)*(x + 1) | arrows [(1, 3), (2, 5), (2, 7), (3, 2), (4, 6), (5, 4), (6, 8), (7, 4)] [[[1, 3, 2]], [[2, 5, 4, 6], [2, 7, 4, 6]], [[3, 2, 5, 4], [3, 2, 7, 4]], [[4, 6, 8]]]
+330330 [2, -7, 4, 4] depth 4 | E {(2, 4): 1} | D changed chi changed | parent b,b' x**3*(x - 1)**2*(x + 1)**2 ; x**2*(x - 1)**2*(x + 1)**2 | child -x**3*(x - 1)*(x + 1) ; x**4*(x - 1)*(x + 1) | arrows [(1, 3), (2, 5), (2, 7), (3, 2), (4, 6), (5, 4), (6, 8), (7, 4)] [[[1, 3, 2]], [[2, 5, 4, 6], [2, 7, 4, 6]], [[3, 2, 5, 4], [3, 2, 7, 4]], [[4, 6, 8]]]
+330330 [2, -7, -5, -5] depth 4 | E {(5, 7): 1} | D changed chi changed | parent b,b' x**3*(x - 1)**2*(x + 1)**2 ; x**2*(x - 1)**2*(x + 1)**2 | child -x**3*(x - 1)*(x + 1) ; x**4*(x - 1)*(x + 1) | arrows [(1, 3), (2, 7), (3, 5), (4, 7), (5, 2), (5, 4), (6, 8), (7, 6)] [[[1, 3, 5]], [[3, 5, 2, 7], [3, 5, 4, 7]], [[5, 2, 7, 6], [5, 4, 7, 6]], [[7, 6, 8]]]
+330330 [2, -7, -5, 7] depth 4 | E {(5, 7): 1} | D changed chi changed | parent b,b' x**3*(x - 1)**2*(x + 1)**2 ; x**2*(x - 1)**2*(x + 1)**2 | child -x**3*(x - 1)*(x + 1) ; x**4*(x - 1)*(x + 1) | arrows [(1, 3), (2, 7), (3, 5), (4, 7), (5, 2), (5, 4), (6, 8), (7, 6)] [[[1, 3, 5]], [[3, 5, 2, 7], [3, 5, 4, 7]], [[5, 2, 7, 6], [5, 4, 7, 6]], [[7, 6, 8]]]
+330330 [2, -7, -7, 5] depth 4 | E {(7, 5): 1} | D changed chi changed | parent b,b' x**3*(x - 1)**2*(x + 1)**2 ; x**2*(x - 1)**2*(x + 1)**2 | child -x**3*(x - 1)*(x + 1) ; x**4*(x - 1)*(x + 1) | arrows [(1, 3), (2, 5), (3, 7), (4, 5), (5, 6), (6, 8), (7, 2), (7, 4)] [[[1, 3, 7]], [[3, 7, 2, 5], [3, 7, 4, 5]], [[5, 6, 8]], [[7, 2, 5, 6], [7, 4, 5, 6]]]
+330330 [2, -7, -7, -7] depth 4 | E {(7, 5): 1} | D changed chi changed | parent b,b' x**3*(x - 1)**2*(x + 1)**2 ; x**2*(x - 1)**2*(x + 1)**2 | child -x**3*(x - 1)*(x + 1) ; x**4*(x - 1)*(x + 1) | arrows [(1, 3), (2, 5), (3, 7), (4, 5), (5, 6), (6, 8), (7, 2), (7, 4)] [[[1, 3, 7]], [[3, 7, 2, 5], [3, 7, 4, 5]], [[5, 6, 8]], [[7, 2, 5, 6], [7, 4, 5, 6]]]
+n 8 K 4 roots 030300,030330,330300,330330 {'J!=0 D kept': 8, 'J!=0 E = 0': 0, 'J!=0 Q kept': 0, 'J!=0 b kept': 8, 'J!=0 chi kept': 0, 'J!=0 steps': 24, 'J=0 D kept': 1680, 'J=0 E = 0': 1680, 'J=0 Q kept': 1680, 'J=0 b kept': 1680, 'J=0 chi kept': 1680, 'J=0 steps': 1680} 24.3
+
+# jstep links 7 4
+n 7 K 4 {'(row, row, positions)': 904, 'carried marks: D kept': 904, 'carried marks: all chi_pq kept': 904, 'chi kept': 904, 'pairs': 744, 'pairs, D(true ends) changed': 215, 'end moved: source, kept': 147, 'end moved: sink+source, kept': 136, 'end moved: both, kept': 75, 'end moved: sink, kept': 147, 'end moved: both+source, kept': 12, 'end moved: both+sink, kept': 12, 'end moved: sink, changed': 88, 'end moved: both, changed': 39, 'end moved: source, changed': 88} 31.0
+18 ratios D(new ends)/D(old), up to a power of x:
+   50 -1/(x - 1)**2 e.g. 00330 00230
+   40 -(x + 1)**2/((x**3 - x - 1)*(x**3 + x**2 - 1)) e.g. 03400 23330
+   36 -(x - 1)**2 e.g. 00030 00330
+   26 -(x**2 + x + 1)**2/((x**3 - x - 1)*(x**3 + x**2 - 1)) e.g. 03400 02400
+   14 -(x**3 - x - 1)*(x**3 + x**2 - 1)/(x**2 + x + 1)**2 e.g. 00400 04400
+   10 -(x**3 - x - 1)*(x**3 + x**2 - 1)/(x + 1)**2 e.g. 00300 24030
+   10 -1/((x**3 + x - 1)*(x**3 - x**2 - 1)) e.g. 35000 33400
+   4 -(x**2 + 1)**2/((x**3 + x - 1)*(x**3 - x**2 - 1)) e.g. 35000 25000
+   4 -1/((x**2 - x - 1)*(x**2 + x - 1)) e.g. 40400 34400
+   4 -1/((x - 1)**2*(x**2 + x + 1)**2) e.g. 45000 33400
+   4 (x**3 - x - 1)*(x**3 + x**2 - 1)/((x - 1)**2*(x + 1)**2*(x**2 + x + 1)**2) e.g. 45000 44400
+   2 -(x**3 + x - 1)*(x**3 - x**2 - 1) e.g. 00300 35000
+   2 -(x**3 + x - 1)*(x**3 - x**2 - 1)/(x**2 + 1)**2 e.g. 05000 55000
+   2 -(x - 1)**2*(x**2 + x + 1)**2/(x**2 + 1)**2 e.g. 05000 45000
+   2 (x**3 + x - 1)*(x**3 - x**2 - 1)/((x - 1)**2*(x**2 + x + 1)**2) e.g. 45000 35000
+   2 -(x**2 + 1)**2/((x - 1)**2*(x**2 + x + 1)**2) e.g. 45000 25000
+   2 (x - 1)**2*(x**2 + x + 1)**2/((x**3 + x - 1)*(x**3 - x**2 - 1)) e.g. 55000 45000
+   1 (x**3 - x - 1)*(x**3 + x**2 - 1)/((x + 1)**2*(x**3 + x - 1)*(x**3 - x**2 - 1)) e.g. 55000 44400
+
+real	0m32.071s
+user	1m59.896s
+sys	0m0.342s
+
+# jstep jonly 9 4 sample:250:170
+n 9 K 4 roots sample:250:170 {'J = 0': 200878, 'J = 0 with E != 0': 0, 'J != 0': 34, 'from 3304030': 8, 'from 0404000': 4, 'from 0303000': 4, 'from 3304000': 6, 'from 0303002': 4, 'from 2030300': 4, 'from 0304000': 4} 333.1
+   14 1 chi changed E (1,) e.g. 0303000 [2, -7, 2, 2] 0304000
+   8 -x**2/((x - 1)**2*(x + 1)**2) chi changed E (1,) e.g. 3304030 [2, -8, 2, 2] 3304000
+   4 (x + 1)**2*(x**3 + x - 1)*(x**3 - x**2 - 1)/((x**2 - x - 1)*(x**2 + x - 1)*(x**2 + x + 1)**2) chi changed E (1,) e.g. 0404000 [2, -8, 2, 2] 0404000
+   3 x*(x - 1)**2*(x + 1)**2/((x**3 - x - 1)*(x**3 + x**2 - 1)) chi changed E (1,) e.g. 3304030 [2, -8, -5, -5] 3304030
+   2 x*(x + 1)**2/(x**2 + x + 1)**2 chi changed E (1,) e.g. 3304000 [2, -8, -8, 6] 0304000
+   2 1 chi changed E (1, 1) e.g. 3304000 [2, -8, -8, -8] 0304000
+   1 -x**3/((x**3 - x - 1)*(x**3 + x**2 - 1)) chi changed E (1, 1) e.g. 3304030 [2, -8, -8, -8] 3304030
+
+real	5m34.540s
+user	21m55.408s
+sys	0m0.829s
+
+# jstep steps 9 4 <10 isolated pairs> (last line)
+n 9 K 4: J != 0 steps 4 (all from 0404000), D kept 0, chi kept 0 | J = 0 steps 24758, all kept (512.8 s)
+
+# jstep jonly 10 4 <9 isolated pairs> (the 7-digit 0405000 in the list was a typo: an n = 9 row, no J != 0 step)
+n 10 K 4 roots 0405000,04050000,05004000,05050000,05500000,04400000,00404000,05040000,04060000,06050000 {'J = 0': 39513, 'J = 0 with E != 0': 0, 'J != 0': 16, 'from 04050000': 4, 'from 05004000': 4, 'from 05050000': 4, 'from 00404000': 4} 100.7
+   4 (x**5 - x**3 - x**2 - x - 1)*(x**5 + x**4 + x**3 + x**2 - 1)/((x**5 - x**3 - 2*x**2 - 2*x - 1)*(x**5 + 2*x**4 + 2*x**3 + x**2 - 1)) chi changed E (1,) e.g. 04050000 [2, -9, 2, 2] 05004000
+   4 (x - 1)**2*(x + 1)**2*(x**2 + 1)**2/((x**4 - x - 1)*(x**4 + x**3 - 1)) chi changed E (1,) e.g. 05050000 [2, -9, 2, 2] 05050000
+   4 (x + 1)**2*(x**3 + x - 1)*(x**3 - x**2 - 1)/((x**2 - x - 1)*(x**2 + x - 1)*(x**2 + x + 1)**2) chi changed E (1,) e.g. 00404000 [3, -9, 3, 3] 00404000
+   2 x*(x + 1)**2*(x**3 + x - 1)*(x**3 - x**2 - 1)/((x**5 - x**3 - 2*x**2 - 2*x - 1)*(x**5 + 2*x**4 + 2*x**3 + x**2 - 1)) chi changed E (1,) e.g. 04050000 [2, -9, -9, 7] 05004000
+   2 (x**5 - x**3 - x**2 - x - 1)*(x**5 + x**4 + x**3 + x**2 - 1)/((x**5 - x**3 - 2*x**2 - 2*x - 1)*(x**5 + 2*x**4 + 2*x**3 + x**2 - 1)) chi changed E (1, 1) e.g. 04050000 [2, -9, -9, -9] 05004000
+
+real	1m41.913s
+user	5m15.330s
+sys	0m0.529s
+
+# jstep match 8|9|10
+030300 overlap 1 | steps 2 e.g. [2, -7, 2, 2] | D kept | rows with the child's Q 5 ['300300', '300302', '302300', '302302', '303330'] | min overlap 0 
+030300 overlap 1 | steps 2 e.g. [2, -7, -7, 5] | D kept | rows with the child's Q 5 ['030030', '030230', '230030', '230230', '333030'] | min overlap 0 
+030330 overlap 2 | steps 2 e.g. [2, -7, 2, 2] | D kept | rows with the child's Q 4 ['300330', '302330', '303300', '303302'] | min overlap 2 
+030330 overlap 2 | steps 4 e.g. [2, -7, -5, -5] | D changed | rows with the child's Q 23 ['030000', '030002', '030020', '030022', '030200', '030202', '030220', '030222', '230000', '230002'] | min overlap 0 LOWER
+330300 overlap 2 | steps 4 e.g. [2, -7, 2, 2] | D changed | rows with the child's Q 23 ['000300', '000302', '002300', '002302', '003330', '020300', '020302', '022300', '022302', '023330'] | min overlap 0 LOWER
+330300 overlap 2 | steps 2 e.g. [2, -7, -7, 5] | D kept | rows with the child's Q 4 ['033030', '233030', '330030', '330230'] | min overlap 2 
+330330 overlap 2 | steps 8 e.g. [2, -7, 2, 2] | D changed | rows with the child's Q 32 ['000330', '002330', '003300', '003302', '020330', '022330', '023300', '023302', '033000', '033002'] | min overlap 2 
+n 8 K 4 8.0
+
+real	0m9.073s
+user	0m26.038s
+sys	0m0.296s
+0404000 overlap 2 | steps 4 e.g. [2, -8, 2, 2] | D changed | rows with the child's Q 71 ['0035000', '0050030', '0055000', '0235000', '0250030', '0255000', '0333400', '0350000', '0350002', '0350400'] | min overlap 2 
+3304030 overlap 2 | steps 4 e.g. [2, -8, 2, 2] | D changed | rows with the child's Q 171 ['0003400', '0004030', '0004400', '0023400', '0024030', '0024400', '0033330', '0034000', '0034002', '0034030'] | min overlap 2 
+3304030 overlap 2 | steps 3 e.g. [2, -8, -5, -5] | D changed | rows with the child's Q 6 ['0330330', '2330330', '3300330', '3302330', '3303300', '3303302'] | min overlap 2 
+3304030 overlap 2 | steps 1 e.g. [2, -8, -8, -8] | D changed | rows with the child's Q 80 ['0000330', '0002330', '0003300', '0003302', '0020330', '0022330', '0023300', '0023302', '0033000', '0033002'] | min overlap 2 
+3304000 overlap 2 | steps 4 e.g. [2, -8, 2, 2] | D changed | rows with the child's Q 27 ['0004000', '0004002', '0024000', '0024002', '0034400', '0044030', '0204000', '0204002', '0224000', '0224002'] | min overlap 0 LOWER
+3304000 overlap 2 | steps 1 e.g. [2, -8, -8, 6] | D changed | rows with the child's Q 9 ['0330300', '0330302', '2330300', '2330302', '3300300', '3300302', '3302300', '3302302', '3303330'] | min overlap 2 
+3304000 overlap 2 | steps 1 e.g. [2, -8, -8, -8] | D kept | rows with the child's Q 4 ['0330400', '2330400', '3300400', '3302400'] | min overlap 2 
+0304000 overlap 1 | steps 2 e.g. [2, -8, 2, 2] | D kept | rows with the child's Q 6 ['3004000', '3004002', '3024000', '3024002', '3034400', '3044030'] | min overlap 0 
+0304000 overlap 1 | steps 1 e.g. [2, -8, -8, 6] | D changed | rows with the child's Q 12 ['0300300', '0300302', '0302300', '0302302', '0303330', '2300300', '2300302', '2302300', '2302302', '2303330'] | min overlap 0 
+0304000 overlap 1 | steps 1 e.g. [2, -8, -8, -8] | D kept | rows with the child's Q 5 ['0300400', '0302400', '2300400', '2302400', '3330400'] | min overlap 0 
+0303000 overlap 1 | steps 2 e.g. [2, -7, 2, 2] | D kept | rows with the child's Q 11 ['3003000', '3003002', '3003020', '3003022', '3023000', '3023002', '3023020', '3023022', '3033300', '3033302'] | min overlap 0 
+0303000 overlap 1 | steps 2 e.g. [2, -7, -7, 5] | D kept | rows with the child's Q 12 ['0300300', '0300302', '0302300', '0302302', '0303330', '2300300', '2300302', '2302300', '2302302', '2303330'] | min overlap 0 
+0303002 overlap 1 | steps 2 e.g. [2, -7, 2, 2] | D kept | rows with the child's Q 11 ['3003000', '3003002', '3003020', '3003022', '3023000', '3023002', '3023020', '3023022', '3033300', '3033302'] | min overlap 0 
+0303002 overlap 1 | steps 2 e.g. [2, -7, -7, 5] | D kept | rows with the child's Q 12 ['0300300', '0300302', '0302300', '0302302', '0303330', '2300300', '2300302', '2302300', '2302302', '2303330'] | min overlap 0 
+2030300 overlap 1 | steps 2 e.g. [3, -8, 3, 3] | D kept | rows with the child's Q 12 ['0300300', '0300302', '0302300', '0302302', '0303330', '2300300', '2300302', '2302300', '2302302', '2303330'] | min overlap 0 
+2030300 overlap 1 | steps 2 e.g. [3, -8, -8, 6] | D kept | rows with the child's Q 11 ['0030030', '0030230', '0230030', '0230230', '0333030', '2030030', '2030230', '2230030', '2230230', '2333030'] | min overlap 0 
+n 9 K 4 32.7
+
+real	0m33.766s
+user	1m56.513s
+sys	0m0.437s
+04050000 overlap 2 | steps 3 e.g. [2, -9, 2, 2] | D changed | rows with the child's Q 92 ['00360000', '00600030', '00660000', '02360000', '02600030', '02660000', '03335000', '03600000', '03600002', '03605000'] | min overlap 2 
+04050000 overlap 2 | steps 1 e.g. [2, -9, -9, 7] | D changed | rows with the child's Q 224 ['00035000', '00050030', '00055000', '00235000', '00250030', '00255000', '00333400', '00350000', '00350002', '00350400'] | min overlap 2 
+05004000 overlap 2 | steps 3 e.g. [2, -9, 2, 2] | D changed | rows with the child's Q 92 ['00360000', '00600030', '00660000', '02360000', '02600030', '02660000', '03335000', '03600000', '03600002', '03605000'] | min overlap 2 
+05004000 overlap 2 | steps 1 e.g. [2, -9, 2, -4] | D changed | rows with the child's Q 224 ['00035000', '00050030', '00055000', '00235000', '00250030', '00255000', '00333400', '00350000', '00350002', '00350400'] | min overlap 2 
+05050000 overlap 3 | steps 2 e.g. [2, -9, 2, 2] | D changed | rows with the child's Q 26 ['33450000', '33450002', '33450030', '33450400', '34550000', '34550002', '34550030', '34555000', '35050000', '35050002'] | min overlap 3 
+05050000 overlap 3 | steps 2 e.g. [2, -9, -9, 7] | D changed | rows with the child's Q 26 ['03345000', '03455000', '03505000', '04444400', '04550400', '05040330', '05050030', '05504030', '23345000', '23455000'] | min overlap 3 
+00404000 overlap 2 | steps 4 e.g. [3, -9, 3, 3] | D changed | rows with the child's Q 224 ['00035000', '00050030', '00055000', '00235000', '00250030', '00255000', '00333400', '00350000', '00350002', '00350400'] | min overlap 2 
+n 10 K 4 99.9
+
+real	1m41.037s
+user	6m30.686s
+sys	0m0.680s
+
+# land search, the 24 steps
+030300 [2, -7, 2, 2] then J = 0 steps: depth 3 states 72 -> {'300300': [-2, -2, 7]} 2.3
+030300 [2, -7, 2, -4] then J = 0 steps: depth 3 states 101 -> {'300300': [-2, 4, 7]} 2.9
+030300 [2, -7, -7, 5] then J = 0 steps: depth 3 states 101 -> {'030030': [-5, 7, -2]} 2.9
+030300 [2, -7, -7, -7] then J = 0 steps: depth 3 states 72 -> {'030030': [-2, 7, 7]} 2.9
+030330 [2, -7, 2, 2] then J = 0 steps: depth 1 states 9 -> {'303300': [5]} 2.9
+030330 [2, -7, 2, -4] then J = 0 steps: depth 3 states 104 -> {'303300': [2, 4, 5], '300330': [-2, 4, 5]} 6.1
+030330 [2, -7, -5, -5] then J = 0 steps: depth 3 states 101 -> {'030002': [-2, 5, 5], '403300': [5, 7, 2], '500330': [5, -7, 2]} 6.1
+030330 [2, -7, -5, 7] then J = 0 steps: depth 1 states 9 -> {'403300': [2]} 6.1
+030330 [2, -7, -7, 5] then J = 0 steps: depth 1 states 9 -> {'403300': [2]} 6.1
+030330 [2, -7, -7, -7] then J = 0 steps: depth 3 states 101 -> {'030002': [-2, 7, 7], '403300': [5, 2, 7], '500330': [-5, 2, 7]} 6.5
+330300 [2, -7, 2, 2] then J = 0 steps: depth 3 states 101 -> {'200300': [-2, -2, 7], '335000': [-2, 4, -7], '033400': [-2, -4, -7]} 6.7
+330300 [2, -7, 2, -4] then J = 0 steps: depth 1 states 9 -> {'033400': [-7]} 6.7
+330300 [2, -7, 4, -2] then J = 0 steps: depth 1 states 9 -> {'033400': [-7]} 6.7
+330300 [2, -7, 4, 4] then J = 0 steps: depth 3 states 101 -> {'335000': [2, -4, -7], '033400': [-2, -4, -7], '200300': [-4, -4, 7]} 8.7
+330300 [2, -7, -7, 5] then J = 0 steps: depth 3 states 104 -> {'330030': [-5, 7, -2], '033030': [-5, -7, -2]} 8.8
+330300 [2, -7, -7, -7] then J = 0 steps: depth 1 states 9 -> {'033030': [-2]} 8.8
+330330 [2, -7, 2, 2] then J = 0 steps: depth 1 states 9 -> {'203300': [5]} 8.8
+330330 [2, -7, 2, -4] then J = 0 steps: depth 1 states 9 -> {'033002': [-5]} 8.8
+330330 [2, -7, 4, -2] then J = 0 steps: depth 1 states 9 -> {'033002': [-5]} 8.8
+330330 [2, -7, 4, 4] then J = 0 steps: depth 1 states 9 -> {'203300': [5]} 8.8
+330330 [2, -7, -5, -5] then J = 0 steps: depth 1 states 9 -> {'033002': [-2]} 8.8
+330330 [2, -7, -5, 7] then J = 0 steps: depth 1 states 9 -> {'203300': [2]} 8.8
+330330 [2, -7, -7, 5] then J = 0 steps: depth 1 states 9 -> {'203300': [2]} 8.8
+330330 [2, -7, -7, -7] then J = 0 steps: depth 1 states 9 -> {'033002': [-2]} 8.8
+
+# land search 9 6 0404000
+0404000 [2, -8, 2, 2] then J = 0 steps: depth 4 states 545 -> {'5003000': [8, -2, 6, -2]} 8.8
+0404000 [2, -8, 2, -4] then J = 0 steps: depth 5 states 1909 -> {'0350000': [-2, -2, 4, 4, 8], '0455000': [-2, -2, 4, 4, -8], '5003000': [-2, 4, -6, 8, 2]} 23.6
+0404000 [2, -8, -8, 6] then J = 0 steps: depth 5 states 1908 -> {'5504000': [2, -6, 8, -6, 8], '0035000': [-2, -6, -8, -4, 2], '0500300': [-6, 8, -2, -6, 8]} 24.6
+0404000 [2, -8, -8, -8] then J = 0 steps: depth 4 states 543 -> {'0035000': [-2, 8, -4, 8]} 24.6
+
+# land replay
+330300
+    2 gate True tilting True | D kept | chi kept | all chi_pq kept | SNF tail [2, 2] | LNA None
+   -7 gate True tilting True | D kept | chi kept | all chi_pq kept | SNF tail [2, 2] | LNA None
+    2 gate True tilting True | D kept | chi kept | all chi_pq kept | SNF tail [2, 2] | LNA None
+   -4 gate True tilting False | D CHANGED | chi CHANGED | all chi_pq CHANGED | SNF tail [] | LNA None
+   -2 gate True tilting True | D kept | chi kept | all chi_pq kept | SNF tail [] | LNA None
+    7 gate True tilting True | D kept | chi kept | all chi_pq kept | SNF tail [] | LNA 020300
+00330300000
+    4 gate True tilting True | D kept | chi kept | all chi_pq kept | SNF tail [2, 2, 4] | LNA None
+   -9 gate True tilting True | D kept | chi kept | all chi_pq kept | SNF tail [2, 2, 4] | LNA None
+    4 gate True tilting True | D kept | chi kept | all chi_pq kept | SNF tail [2, 2, 4] | LNA None
+   -6 gate True tilting False | D CHANGED | chi CHANGED | all chi_pq CHANGED | SNF tail [16] | LNA None
+   -4 gate True tilting True | D kept | chi kept | all chi_pq kept | SNF tail [16] | LNA None
+    9 gate True tilting True | D kept | chi kept | all chi_pq kept | SNF tail [16] | LNA 00020300000
+330300
+    2 gate True tilting True | D kept | chi kept | all chi_pq kept | SNF tail [2, 2] | LNA None
+   -7 gate True tilting True | D kept | chi kept | all chi_pq kept | SNF tail [2, 2] | LNA None
+    2 gate True tilting True | D kept | chi kept | all chi_pq kept | SNF tail [2, 2] | LNA None
+    2 gate True tilting False | D CHANGED | chi CHANGED | all chi_pq CHANGED | SNF tail [] | LNA None
+   -2 gate True tilting True | D kept | chi kept | all chi_pq kept | SNF tail [] | LNA None
+   -2 gate True tilting True | D kept | chi kept | all chi_pq kept | SNF tail [] | LNA None
+    7 gate True tilting True | D kept | chi kept | all chi_pq kept | SNF tail [] | LNA 200300
+030300
+    2 gate True tilting True | D kept | chi kept | all chi_pq kept | SNF tail [11] | LNA None
+   -7 gate True tilting True | D kept | chi kept | all chi_pq kept | SNF tail [11] | LNA None
+    2 gate True tilting True | D kept | chi kept | all chi_pq kept | SNF tail [11] | LNA None
+    2 gate True tilting False | D kept | chi CHANGED | all chi_pq CHANGED | SNF tail [2, 2] | LNA None
+   -2 gate True tilting True | D kept | chi kept | all chi_pq kept | SNF tail [2, 2] | LNA None
+   -2 gate True tilting True | D kept | chi kept | all chi_pq kept | SNF tail [2, 2] | LNA None
+    7 gate True tilting True | D kept | chi kept | all chi_pq kept | SNF tail [2, 2] | LNA 300300
+
+# land harness 330300 5 and 6
+330300 K 5 rows reached 6 | ends kept and overlap lowered [] 5.1
+330300 K 6 rows reached 11 | ends kept and overlap lowered [('020300', [2, -7, 2, -4, -2, 7])] 13.6

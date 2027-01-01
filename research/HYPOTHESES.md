@@ -7,7 +7,7 @@ it. Status is one of `OPEN`, `SUPPORTED`, `CONFIRMED → F-nnn`, `REFUTED → R-
 ---
 
 ## H-034 — Residue of H-023: outside its stated scope (R steps, parents with an oriented cycle, non-minimal relations, depth >= 5 samples), the library child of a gate-admitted J = 0 step is End(T)^op
-*2026-12-22* · *workshop cycle 004 planning* · **OPEN** *(split from H-023, which is SUPPORTED at scope; no step outside the scope has been refuted)*
+*2026-12-22* · *workshop cycle 004 planning* · **SUPPORTED, closable at conference 172** *(E-427, round 170: R steps = Theorem S for the opposite algebra, D(i) cyclic refused by the library, the 17 `reduce` raises are all at gate-refused steps; Lemma N' accepted; over Q, relative to the code reading of E-404; split from H-023)*
 
 **Claim:** at every gate-admitted J = 0 step that is an R step, or whose parent has an oriented cycle or non-minimal relations, `reduce(mutateAtVertex)` is isomorphic to End(T)^op for the tilting complex T of Lemma H, and the equivalence holds in D^b(mod) (not only per). Inside H-023's scope the same sentence for 'other' children is a reading question (do E-382's lemmas with E-386 cover them without the classification?), settled by one reading slot in phase 1; if they do, 'other' leaves this entry. F1, F2 (E-381) are citation debts, not part of the claim (discharged in the literature by E-406). **Round 161 (E-404):** 'other' children, depth >= 5, non-minimal relations and cyclic parents with D(i) acyclic are covered over Q by Theorem S (relative to a code reading; step 7 is false over F_2); what remains is R steps (op-duality only), D(i) cyclic parents, and whether `reduce` can raise at a gate-admitted cyclic parent (17 of 618 raised). **Falsifiable:** one such step with a child not isomorphic to End(T)^op, or with a changed derived invariant (Cartan form, Phi, Hochschild data). Cyclic children: E-389 (60 steps, Lemma-H certificate YES) is the only data so far.
 
@@ -1108,7 +1108,7 @@ by hand is cheap and, this time, it was the search bound.
 ---
 
 ## H-010 — Overlap is reducible only at an end, and that is a theorem about the procedure
-*2026-09-16, strengthened the same day* · **SUPPORTED** *(E-421, round 167: end discriminant, pairs at every margin; E-412, round 163: gap-2 argument for tilting mutations on three isolated pairs, not retired; E-367: 0 of 16 clean cells lower)*
+*2026-09-16, strengthened the same day* · **SUPPORTED** *(E-426, round 170: at J != 0 the gate-only walk 330300 -> 020300 makes a pair block almost separate, Lemma 1 of E-412 fails there, F-062 (J = 0) stands; E-421, round 167: end discriminant, pairs at every margin; E-412, round 163: gap-2 argument for tilting mutations on three isolated pairs, not retired; E-367: 0 of 16 clean cells lower)*
 
 F-022 is an empirical statement: no interior sequence found so far reduces the
 overlap of an isolated pair. The suspicion is that it is exact -- that **no**

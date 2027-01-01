@@ -1,0 +1,66 @@
+SEVEN N=11 size=36 a=222303030 b=230400230
+  charpoly [(x + 1, 1), (x**10 - 2*x**8 - 4*x**7 - 5*x**6 - 6*x**5 - 5*x**4 - 4*x**3 - 2*x**2 + 1, 1)]
+  L[x + 1] rank 1 isometric=(True, 'enum')
+    a: C|L=[[2]] det=2 SNF(S|L)=[4] values<= 2: [(0, 1), (2, 2)]
+    b: C|L=[[2]] det=2 SNF(S|L)=[4] values<= 2: [(0, 1), (2, 2)]
+  K[salem] SNF(S|K) [2, 26] / [2, 26]  SNF(C|K) [2] / [2]  q(S|K) equal=False
+SEVEN N=11 size=242 a=222223030 b=224002230
+  charpoly [(x + 1, 1), (x**10 - x**8 - 2*x**7 - 2*x**6 - 2*x**5 - 2*x**4 - 2*x**3 - x**2 + 1, 1)]
+  L[x + 1] rank 1 isometric=(True, 'enum')
+    a: C|L=[[2]] det=2 SNF(S|L)=[4] values<= 2: [(0, 1), (2, 2)]
+    b: C|L=[[2]] det=2 SNF(S|L)=[4] values<= 2: [(0, 1), (2, 2)]
+  K[salem] SNF(S|K) [2, 10] / [2, 10]  SNF(C|K) [2] / [2]  q(S|K) equal=False
+SEVEN N=11 size=282 a=222230300 b=224002300
+  charpoly [(x + 1, 1), (x**10 - x**8 - 3*x**7 - 3*x**6 - 4*x**5 - 3*x**4 - 3*x**3 - x**2 + 1, 1)]
+  L[x + 1] rank 1 isometric=(True, 'enum')
+    a: C|L=[[4]] det=4 SNF(S|L)=[8] values<= 4: [(0, 1), (4, 2)]
+    b: C|L=[[4]] det=4 SNF(S|L)=[8] values<= 4: [(0, 1), (4, 2)]
+  K[salem] SNF(S|K) [2, 32] / [2, 32]  SNF(C|K) [4] / [4]  q(S|K) equal=False
+SEVEN N=12 size=54 a=2222303030 b=2302500030
+  charpoly [(x + 1, 2), (x**2 + 1, 1), (x**8 - x**7 - 2*x**6 - 2*x**5 - 2*x**3 - 2*x**2 - x + 1, 1)]
+  L[(x + 1)**2] rank 2 isometric=(True, 'enum')
+    a: C|L=[[2, 0], [0, 4]] det=8 SNF(S|L)=[4, 8] values<= 4: [(0, 1), (2, 2), (4, 2)]
+    b: C|L=[[2, 0], [0, 4]] det=8 SNF(S|L)=[4, 8] values<= 4: [(0, 1), (2, 2), (4, 2)]
+  L[x**2 + 1] rank 2 isometric=(True, 'enum')
+    a: C|L=[[3, 3], [-3, 3]] det=18 SNF(S|L)=[6, 6] values<= 3: [(0, 1), (3, 4)]
+    b: C|L=[[3, 3], [-3, 3]] det=18 SNF(S|L)=[6, 6] values<= 3: [(0, 1), (3, 4)]
+  L[(x + 1)**2*(x**2 + 1)] rank 4 isometric=(False, 'enum')
+    a: C|L=[[3, 3, 1, -1], [0, 3, 3, 0], [-2, 0, 3, 0], [-1, -3, -3, 3]] det=36 SNF(S|L)=[12, 24] values<= 3: [(0, 1), (2, 2), (3, 20)]
+    b: C|L=[[2, -1, 2, 0], [-1, 2, -1, 0], [-1, -1, 2, 0], [0, 0, 0, 4]] det=36 SNF(S|L)=[12, 24] values<= 4: [(0, 1), (2, 10), (3, 4), (4, 2)]
+  K[salem] SNF(S|K) [6, 48] / [6, 48]  SNF(C|K) [3, 12] / [3, 12]  q(S|K) equal=False
+SEVEN N=12 size=54 a=2302304000 b=2400240030
+  charpoly [(x + 1, 2), (x**2 + x + 1, 1), (x**8 - 2*x**7 - 2*x**5 + x**4 - 2*x**3 - 2*x + 1, 1)]
+  L[(x + 1)**2] rank 2 isometric=(False, 'enum')
+    a: C|L=[[4, -1], [-1, 3]] det=11 SNF(S|L)=[2, 22] values<= 4: [(0, 1), (3, 2), (4, 2)]
+    b: C|L=[[2, -1], [-1, 6]] det=11 SNF(S|L)=[2, 22] values<= 6: [(0, 1), (2, 2), (6, 4)]
+  L[x**2 + x + 1] rank 2 isometric=(True, 'enum')
+    a: C|L=[[2, 2], [0, 2]] det=4 SNF(S|L)=[2, 6] values<= 2: [(0, 1), (2, 6)]
+    b: C|L=[[2, 2], [0, 2]] det=4 SNF(S|L)=[2, 6] values<= 2: [(0, 1), (2, 6)]
+  L[(x + 1)**2*(x**2 + x + 1)] rank 4 isometric=(False, 'enum')
+    a: C|L=[[2, 0, 0, 0], [-2, 2, 0, 0], [0, 0, 4, -1], [0, 0, -1, 3]] det=44 SNF(S|L)=[2, 2, 2, 66] values<= 4: [(0, 1), (2, 6), (3, 2), (4, 2)]
+    b: C|L=[[2, -1, 0, 0], [-1, 8, -2, 0], [0, 0, 2, 2], [0, 2, 0, 2]] det=44 SNF(S|L)=[2, 2, 2, 66] values<= 8: [(0, 1), (2, 8), (4, 12), (6, 10), (8, 44)]
+  K[salem] SNF(S|K) [2, 110] / [2, 110]  SNF(C|K) [2, 22] / [2, 22]  q(S|K) equal=False
+140 N=12 size=140 a=2223023030 b=2230302230
+  charpoly [(x + 1, 2), (x**2 + 1, 1), (x**8 - x**7 - 2*x**6 - x**5 + x**4 - x**3 - 2*x**2 - x + 1, 1)]
+  L[(x + 1)**2] rank 2 isometric=(True, 'enum')
+    a: C|L=[[2, 0], [0, 3]] det=6 SNF(S|L)=[2, 12] values<= 3: [(0, 1), (2, 2), (3, 2)]
+    b: C|L=[[2, 0], [0, 3]] det=6 SNF(S|L)=[2, 12] values<= 3: [(0, 1), (2, 2), (3, 2)]
+  L[x**2 + 1] rank 2 isometric=(True, 'enum')
+    a: C|L=[[7, 7], [-7, 7]] det=98 SNF(S|L)=[14, 14] values<= 7: [(0, 1), (7, 4)]
+    b: C|L=[[7, 7], [-7, 7]] det=98 SNF(S|L)=[14, 14] values<= 7: [(0, 1), (7, 4)]
+  L[(x + 1)**2*(x**2 + 1)] rank 4 isometric=(True, 'enum')
+    a: C|L=[[4, -1, 4, 0], [-1, 2, -1, 0], [-3, -1, 4, 0], [0, 0, 0, 3]] det=147 SNF(S|L)=[14, 84] values<= 4: [(0, 1), (2, 2), (3, 2), (4, 8)]
+    b: C|L=[[4, -1, 4, 0], [-1, 2, -1, 0], [-3, -1, 4, 0], [0, 0, 0, 3]] det=147 SNF(S|L)=[14, 84] values<= 4: [(0, 1), (2, 2), (3, 2), (4, 8)]
+  K[salem] SNF(S|K) [7, 105] / [7, 105]  SNF(C|K) [7, 21] / [7, 21]  q(S|K) equal=True
+SEVEN N=12 size=372 a=2222240030 b=2230240000
+  charpoly [(x + 1, 2), (x**10 - x**9 - 3*x**7 - x**6 - 3*x**5 - x**4 - 3*x**3 - x + 1, 1)]
+  L[(x + 1)**2] rank 2 isometric=(False, 'enum')
+    a: C|L=[[2, -1], [-1, 6]] det=11 SNF(S|L)=[2, 22] values<= 6: [(0, 1), (2, 2), (6, 4)]
+    b: C|L=[[4, -1], [-1, 3]] det=11 SNF(S|L)=[2, 22] values<= 4: [(0, 1), (3, 2), (4, 2)]
+  K[salem] SNF(S|K) [11, 11] / [11, 11]  SNF(C|K) [11] / [11]  q(S|K) equal=True
+SEVEN N=12 size=754 a=2222302300 b=2224002230
+  charpoly [(x + 1, 2), (x**10 - x**9 - 2*x**7 - 3*x**5 - 2*x**3 - x + 1, 1)]
+  L[(x + 1)**2] rank 2 isometric=(False, 'enum')
+    a: C|L=[[3, -1], [-1, 4]] det=11 SNF(S|L)=[2, 22] values<= 4: [(0, 1), (3, 2), (4, 2)]
+    b: C|L=[[2, -1], [-1, 6]] det=11 SNF(S|L)=[2, 22] values<= 6: [(0, 1), (2, 2), (6, 4)]
+  K[salem] SNF(S|K) [77] / [77]  SNF(C|K) [11] / [11]  q(S|K) equal=False

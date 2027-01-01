@@ -6,6 +6,34 @@ nothing, which are recorded precisely so they are not repeated. See
 
 ---
 
+## E-427 — H-034 (scholar): Lemma N' (for a gate-admitted, library-accepted step with no redundant relation out of i, `reduce` never raises and returns a child isomorphic to the pre-`reduce` child), all 17 recorded `reduce` raises of E-404 are at gate-refused steps (cycle upstream of i), 0 of 367 gate-admitted raised; R steps are Theorem S for the opposite algebra; over Q, relative to the code reading of E-404 (SUPPORTED, not proved)
+*2026-12-31* · **`workshop/rounds/170/scholar.md` (`scholar_notecheck.py`)** · *workshop round 170, scholar, refereed by theorist (accept, no required items)*
+
+Scope: steps the library performs by default (`isMutable` true, `mutateAtVertex` does not refuse), F and R side, over Q, uniform relations of length >= 2, finite-dimensional parent. Relative to E-404's code reading (Theorem S), not redone; Happel 1988 not read. Lemma N' needs no relation starting at i to be redundant; it does not cover `allowCyclic=True`, `allowCycleAbove=True`, characteristic p (false over F_2, E-404) or J != 0 steps.
+Result: correction of the record: H-034 and STATE placed the 17 of 618 raises at gate-admitted cyclic parents; they are all at gate-refused steps. Check (random parents of 6-8 vertices with one 2-cycle, 3 x 8 000 draws): 0 raises at 45 887 gate-admitted and 2 703 gate-refused steps without a redundant relation out of i; 3 of 631 with one; 1 019 of 28 786 with a cycle upstream. Referee's own family: 0 raises in 22 207 steps meeting the hypothesis. Literature matched in the sources: Ladkani 1001.4765v1 Cor 2.5 (tilting half of the R duality), Fosse 2112.08129v2 Thm 3.1 (printed rule; left case only "entirely dual", unnumbered), Darpo-Iyama 1702.01866v3 Prop 2.17 replaces Happel's Serre-functor statement, whose own number stays UNVERIFIED (2312.07323v2 cites [Hap88, I.4.6]).
+Power: where the hypothesis fails `reduce` does raise (1 019 of 28 786 with a cycle upstream; 3 of 631 with a redundant relation); planted cyclic E-386 (c) raises and stops raising when the redundant relation is removed.
+Consequence: H-034 stays a hypothesis of the library reading but has no open step besides this one; conference 172 may close it. The wording "whenever `reduce` returns; it always returns on a reduced parent" replaces "always".
+Reproduce: `workshop/rounds/170/scholar.md` *Reproduction*.
+
+## E-426 — H-010 J != 0 (maverick): at n = 8, K = 4, 8 of 24 J != 0 steps keep the end discriminant D (chi changes) and 16 divide Delta by the factor of one (3,3) pair block; the gate-only walk 330300 -> 020300 (almost separate) in 6 interior steps with one J != 0 step; Delta(row) = beta(x) beta(1/x) (identity, all n)
+*2026-12-31* · **`workshop/rounds/170/maverick.md` (`maverick_jstep.py`)** · *workshop round 170, maverick, refereed by toolsmith (accept; ledger wording: "four other multipliers at 10 steps"; F-062, stated for J = 0, stands)*
+
+Scope: gate-admitted interior steps. n = 8, K = 4: all 24 J != 0 steps; n = 9, K = 4: random 250 of 1 430 rows, 10 isolated pairs; n = 10, K = 4: 9 hand-chosen isolated pairs; 215 changing links n = 7, K = 4: all rows. Walks with one J != 0 step; J != 0 steps first met beyond depth 4 not covered.
+Result: (1) D does not change by one rule at J != 0: n = 8 gives 8 keeps, 16 divisions by 1/Delta(33); n = 9 gives other multipliers at 10 steps. (2) `330300` (pair block with a bystander, not an isolated pair) reaches the almost separate `020300` by [2, -7, 2, -4, -2, 7] with only the 4th step J != 0 (also with free vertices, n = 13); `lnaMoves.localMutationSequences` finds it at 6 steps, none at 5; referee confirmed by own determinants. So E-412's Lemma 1 (every chi_pq preserved) fails at J != 0, and H-010 as a statement about gate-only walks has a counterexample; F-062 (tilting, J = 0) is unaffected. No isolated pair tested (n <= 10, K = 4) lowers after a J != 0 step. (3) The 215 changing links are all J = 0. (4) Identity: D = beta beta' (off-diagonal minors of the padded matrix, Desnanot-Jacobi), Delta = beta(x) beta(1/x); 622 rows n = 4..8, 0 failures. The Coxeter-key guard or `refuseNonTilting` removes every J != 0 step seen.
+Power: all 1 680 J = 0 steps at n = 8 keep D (YES control); J != 0 steps change chi 74 of 74 times; planted x^n for x^(n+1) fails 622 of 622.
+Reproduce: `workshop/rounds/170/maverick.md` *Reproduction*.
+
+## E-425 — H-024 / F-055 (experimentalist): the Cartan-lattice test separates the 140 pair and all 7 q_S-carried pairs of E-398 with an interval bound (no float in the verdict); for 4 of the 7 the NO follows without q_S from the parity of C(x,x) on a rank 2 or 4 cyclotomic eigenlattice, constant on each quipu class of the 4 whole key groups (1 234 LNAs, n = 12), not finer than q_S there
+*2026-12-31* · **`workshop/rounds/170/experimentalist.md` (`experimentalist_*.py`)** · *workshop round 170, experimentalist, refereed by skeptic (minor revision; response did all required items)*
+
+Scope: n = 9..12; E-292's 20 cross pairs (the 140 pair, the 7 pairs, 12 control pairs) and 20 within-quipu controls; one pair per key group for the full search; parity certificate on 4 whole key groups (sizes 54, 372, 754, 54) of 4 of the 7 pairs. Domain as F-055 (S of signature (n-1, 1)); not covered: lam < 1.5 on the NO side, singular S, GL_n(Z)-conjugacy of Phi for the 8 pairs.
+Result: verdicts already on record (E-269, E-292, E-398); new: the interval-bounded enumeration (the 140 NO rigorous up to code correctness) and the q_S-free parity certificate for 4 pairs; the 140 pair and the three n = 11 pairs have no small certificate (full search, or q_S at n = 11).
+Power: NO on 12 of 12 pairs with non-conjugate Phi, YES on 20 of 20 derived-equivalent controls with |det R| = 1; with the enumeration bound scaled by 0.999 / 0.995 / 0.99, 19 / 6 / 3 of the 20 controls stay YES (false NO 1 / 14 / 17): the controls catch a bound 0.5 to 1 % too low, not 0.1 %. (The first plant, factor 1/2, was vacuous.)
+Consequence: F-055 stands; H-032's Cartan-lattice test adds no new separation. 
+Reproduce: `workshop/rounds/170/experimentalist.md` *Reproduction*.
+
+---
+
 ## E-424 — T10 / F-057 at n = 12: the Coxeter-key guard admits a planted J != 0 step exactly when the key is kept (5 recorded + 11 new plants at about 4 sites, SNF(C + C^T) changing), refuses 812 of 828 labelled plants (all key-moving), and one crossing runs in the new direction, tail 12 -> 20 (4040033030, no LNA found on the far side); `refuseNonTilting` refuses all 828 (time-capped samples, labelled plants, no rate)
 *2026-12-31* · **`workshop/rounds/169/skeptic.md` (`skeptic_*.py`)** · *workshop round 169, skeptic, refereed by toolsmith (minor revision; response did 3 of 3 required items, the count of distinct sites among the 812 not done)*
 

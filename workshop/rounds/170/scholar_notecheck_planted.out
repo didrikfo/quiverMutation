@@ -1,0 +1,4 @@
+E-386 (c), acyclic, @0: ('no cycle upstream', 'gate', 'redundant out of i', 'raises')
+E-386 (c) + 6<->7 -> 5 (cyclic, connected), @0: ('no cycle upstream', 'gate', 'redundant out of i', 'raises')
+same with r1 (redundant) deleted, @0: ('no cycle upstream', 'gate', 'irredundant out of i', 'ok')
+E-211 @1: gate True ; library step: refused

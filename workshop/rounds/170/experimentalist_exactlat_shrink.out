@@ -1,0 +1,21 @@
+KNOWN-NO N=9 size=36 a=2223030 b=2400230 a2=2203030 CROSS {'yes': False, 'nvec': 2, 'cand': [0, 0], 'det': None} | CTRL {'yes': False, 'nvec': 2, 'cand': [0, 0], 'det': None} 1.5s
+KNOWN-NO N=10 size=45 a=22240030 b=22303000 a2=22040030 CROSS {'yes': False, 'nvec': 2, 'cand': [0, 0], 'det': None} | CTRL {'yes': False, 'nvec': 2, 'cand': [0, 0], 'det': None} 1.2s
+KNOWN-NO N=10 size=176 a=22223030 b=22302300 a2=22203030 CROSS {'yes': False, 'nvec': 3, 'cand': [0, 0, 0], 'det': None} | CTRL {'yes': False, 'nvec': 2, 'cand': [0, 0], 'det': None} 1.3s
+SEVEN    N=11 size=36 a=222303030 b=230400230 a2=220303030 CROSS {'yes': False, 'nvec': 2, 'cand': [0, 0], 'det': None} | CTRL {'yes': False, 'nvec': 2, 'cand': [0, 0], 'det': None} 1.4s
+KNOWN-NO N=11 size=50 a=223023030 b=302240030 a2=223003030 CROSS {'yes': False, 'nvec': 3, 'cand': [0, 0, 0], 'det': None} | CTRL {'yes': False, 'nvec': 3, 'cand': [0, 0, 0], 'det': None} 2.0s
+SEVEN    N=11 size=242 a=222223030 b=224002230 a2=222203030 CROSS {'yes': False, 'nvec': 2, 'cand': [0, 0], 'det': None} | CTRL {'yes': False, 'nvec': 2, 'cand': [0, 0], 'det': None} 1.8s
+SEVEN    N=11 size=282 a=222230300 b=224002300 a2=222230302 CROSS {'yes': False, 'nvec': 2, 'cand': [0, 0], 'det': None} | CTRL {'yes': False, 'nvec': 1, 'cand': [0], 'det': None} 1.7s
+KNOWN-NO N=12 size=37 a=2230303000 b=2400400230 a2=2230303020 CROSS {'yes': False, 'nvec': 2, 'cand': [0, 0], 'det': None} | CTRL {'yes': False, 'nvec': 2, 'cand': [0, 0], 'det': None} 2.2s
+SEVEN    N=12 size=54 a=2222303030 b=2302500030 a2=2220303030 CROSS {'yes': False, 'nvec': 3, 'cand': [0, 0, 0], 'det': None} | CTRL {'yes': False, 'nvec': 2, 'cand': [0, 0], 'det': None} 2.3s
+SEVEN    N=12 size=54 a=2302304000 b=2400240030 a2=2302304002 CROSS {'yes': False, 'nvec': 2, 'cand': [0, 0], 'det': None} | CTRL {'yes': False, 'nvec': 2, 'cand': [0, 0], 'det': None} 1.7s
+140      N=12 size=140 a=2223023030 b=2230302230 a2=2223003030 CROSS {'yes': False, 'nvec': 2, 'cand': [0, 0], 'det': None} | CTRL {'yes': False, 'nvec': 3, 'cand': [0, 0, 0], 'det': None} 2.3s
+KNOWN-NO N=12 size=148 a=2230302300 b=2304002230 a2=2230302302 CROSS {'yes': False, 'nvec': 3, 'cand': [0, 0, 0], 'det': None} | CTRL {'yes': False, 'nvec': 2, 'cand': [0, 0], 'det': None} 2.2s
+KNOWN-NO N=12 size=178 a=2230230300 b=2240023030 a2=2230230302 CROSS {'yes': False, 'nvec': 2, 'cand': [0, 0], 'det': None} | CTRL {'yes': False, 'nvec': 2, 'cand': [0, 0], 'det': None} 1.9s
+KNOWN-NO N=12 size=298 a=2222303000 b=2250002300 a2=2222303020 CROSS {'yes': False, 'nvec': 3, 'cand': [0, 0, 0], 'det': None} | CTRL {'yes': False, 'nvec': 2, 'cand': [0, 0], 'det': None} 2.0s
+KNOWN-NO N=12 size=372 a=2222230300 b=2223024000 a2=2222230302 CROSS {'yes': False, 'nvec': 2, 'cand': [0, 0], 'det': None} | CTRL {'yes': False, 'nvec': 1, 'cand': [0], 'det': None} 2.4s
+SEVEN    N=12 size=372 a=2222240030 b=2230240000 a2=2222040030 CROSS {'yes': False, 'nvec': 2, 'cand': [0, 0], 'det': None} | CTRL {'yes': False, 'nvec': 2, 'cand': [0, 0], 'det': None} 2.4s
+KNOWN-NO N=12 size=550 a=2223023000 b=2250002230 a2=2223023020 CROSS {'yes': False, 'nvec': 2, 'cand': [0, 0], 'det': None} | CTRL {'yes': False, 'nvec': 3, 'cand': [0, 0, 0], 'det': None} 2.4s
+SEVEN    N=12 size=754 a=2222302300 b=2224002230 a2=2222302302 CROSS {'yes': False, 'nvec': 2, 'cand': [0, 0], 'det': None} | CTRL {'yes': False, 'nvec': 2, 'cand': [0, 0], 'det': None} 2.5s
+KNOWN-NO N=12 size=993 a=2230223000 b=2240022230 a2=2230223020 CROSS {'yes': False, 'nvec': 2, 'cand': [0, 0], 'det': None} | CTRL {'yes': False, 'nvec': 2, 'cand': [0, 0], 'det': None} 2.1s
+KNOWN-NO N=12 size=2516 a=2230222300 b=2400222230 a2=2230222302 CROSS {'yes': False, 'nvec': 2, 'cand': [0, 0], 'det': None} | CTRL {'yes': False, 'nvec': 2, 'cand': [0, 0], 'det': None} 2.1s
+SUMMARY (class, congruent / all pieces isometric): count {('KNOWN-NO', False): 12, ('CTRL', False): 20, ('SEVEN', False): 7, ('140', False): 1}

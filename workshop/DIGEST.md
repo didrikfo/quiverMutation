@@ -5,6 +5,12 @@ human coming back after a while: what was claimed, what survived review, what
 was promoted into `research/`, what the chair needs from you. Each entry at
 most `max_digest_entry_lines` lines, linking to `rounds/NNN/` for the rest.
 
+## Round 170 -- 2027-01-01 -- ordinary
+**experimentalist** (ref. skeptic, minor revision, answered): F-055's Cartan-lattice test separates the 140 pair and the 7 pairs of E-398 with an interval bound; for 4 of 7 a q_S-free parity certificate, no finer than q_S on 1 234 LNAs -> **E-425**.
+**maverick** (ref. toolsmith, accept): J != 0 steps do not change D by one rule (8 of 24 keep it, 16 remove a pair-block factor); the gate-only walk 330300 -> 020300 makes a pair with a bystander almost separate; Lemma 1 of E-412 fails at J != 0; F-062 (J = 0) stands -> **E-426**.
+**scholar** (ref. theorist, accept): Lemma N'; the 17 `reduce` raises are all at gate-refused steps; R steps are op-duality; H-034 SUPPORTED and closable at conference 172; Happel number dropped -> **E-427**.
+Consequences: H-010 has a gate-only-walk counterexample at J != 0 (thread T7). No questions for the human.
+
 ## Round 169 -- 2026-12-31 -- ordinary
 **toolsmith** (ref. skeptic, accept): the hypothesis of Theorem N holds over Q and, since every pivot is +-1, over every field, at N_15(3) and seven more LNAs; 32/32 rows equal the F_P rows. This was the block on E-419's F-entry -> **E-422**.
 **theorist** (ref. experimentalist, minor revision, answered): step (H) is proved at the half period of N_15(3), N_15(8) for exceptional X (Theorem H), maps X -> nu^p X[-m] never return (Theorem A); at p' = 6 of N_14(4), N_14(6) two steps remain, Hom^*(T_1 X, X) = k and f o T'f != 0, and both fail for two-way X. Lemma R and the two-way run are unrefereed -> **E-423**.

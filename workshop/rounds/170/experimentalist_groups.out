@@ -1,0 +1,18 @@
+group of 54: a=2302304000 b=2400240030 g=(x + 1)**2  rank 2, 4 classes
+   none      odd classes  0  q_S class #1  : 6 LNAs
+   none      odd classes  2  q_S class #0  : 16 LNAs
+   quipu(a)  odd classes  2  q_S class #0  : 24 LNAs
+   quipu(b)  odd classes  0  q_S class #1  : 8 LNAs
+group of 372: a=2222240030 b=2230240000 g=(x + 1)**2  rank 2, 4 classes
+   none      odd classes  2  q_S class #1  : 184 LNAs
+   quipu(a)  odd classes  0  q_S class #0  : 68 LNAs
+   quipu(b)  odd classes  2  q_S class #1  : 120 LNAs
+group of 754: a=2222302300 b=2224002230 g=(x + 1)**2  rank 2, 4 classes
+   none      odd classes  0  q_S class #1  : 208 LNAs
+   none      odd classes  2  q_S class #0  : 262 LNAs
+   quipu(a)  odd classes  2  q_S class #0  : 204 LNAs
+   quipu(b)  odd classes  0  q_S class #1  : 80 LNAs
+group of 54: a=2222303030 b=2302500030 g=(x + 1)**2*(x**2 + 1)  rank 4, 16 classes
+   none      odd classes  4  q_S class #1  : 8 LNAs
+   quipu(a)  odd classes 12  q_S class #0  : 34 LNAs
+   quipu(b)  odd classes  4  q_S class #1  : 12 LNAs

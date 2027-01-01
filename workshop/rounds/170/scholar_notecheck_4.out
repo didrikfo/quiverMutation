@@ -1,0 +1,20 @@
+draws 8000 seed 4, 113 s
+   5017  F | cycle upstream | no gate | irredundant out of i | ok
+    165  F | cycle upstream | no gate | irredundant out of i | raises
+     20  F | cycle upstream | no gate | redundant out of i | ok
+      1  F | cycle upstream | no gate | redundant out of i | raises
+   8871  F | no cycle upstream | gate | irredundant out of i | ok
+    120  F | no cycle upstream | gate | redundant out of i | ok
+    418  F | no cycle upstream | no gate | irredundant out of i | ok
+      1  F | no cycle upstream | no gate | redundant out of i | ok
+  39689  F | refused or sink
+   4203  R | cycle upstream | no gate | irredundant out of i | ok
+    153  R | cycle upstream | no gate | irredundant out of i | raises
+     11  R | cycle upstream | no gate | redundant out of i | ok
+      1  R | cycle upstream | no gate | redundant out of i | raises
+   6487  R | no cycle upstream | gate | irredundant out of i | ok
+    108  R | no cycle upstream | gate | redundant out of i | ok
+      2  R | no cycle upstream | gate | redundant out of i | raises
+    494  R | no cycle upstream | no gate | irredundant out of i | ok
+      1  R | no cycle upstream | no gate | redundant out of i | ok
+  42842  R | refused or sink
