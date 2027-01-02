@@ -1,0 +1,95 @@
+== T'K_2 ~ K_2 as bimodules
+REL 444444444400 F_32003  dim HH^13(A, nu^-11) = 1; K: 54 terms, d^2 = 0: True; nu^-6[7] K: ISO  (0 s)
+REL 666666660000 F_32003  dim HH^13(A, nu^-11) = 1; K: 34 terms, d^2 = 0: True; nu^-6[7] K: ISO  (0 s)
+REL 444444444400 F_1000003  dim HH^13(A, nu^-11) = 1; K: 54 terms, d^2 = 0: True; nu^-6[7] K: ISO  (0 s)
+REL 666666660000 F_1000003  dim HH^13(A, nu^-11) = 1; K: 34 terms, d^2 = 0: True; nu^-6[7] K: ISO  (0 s)
+REL 444444444400 F_2147483647  dim HH^13(A, nu^-11) = 1; K: 54 terms, d^2 = 0: True; nu^-6[7] K: ISO  (0 s)
+REL 666666660000 F_2147483647  dim HH^13(A, nu^-11) = 1; K: 34 terms, d^2 = 0: True; nu^-6[7] K: ISO  (0 s)
+REL 3333333333330 F_32003  dim HH^10(A, nu^-9) = 1; K: 107 terms, d^2 = 0: True; nu^-8[9] K: ISO  (0 s)
+REL 8888888000000 F_32003  dim HH^10(A, nu^-9) = 1; K: 56 terms, d^2 = 0: True; nu^-8[9] K: ISO  (0 s)
+== controls
+REL 555555555000 F_32003  dim HH^6(A, nu^-5) = 1; K: 52 terms, d^2 = 0: True; nu^-6[7] K: NO (terms differ)  (0 s)
+REL 444444444400 F_32003  dim HH^13(A, nu^-11) = 1; K: 54 terms, d^2 = 0: True; nu^-6[8] K: NO (terms differ)  (0 s)
+REL 444444444400 F_32003  dim HH^13(A, nu^-11) = 1; K: 54 terms, d^2 = 0: True; nu^-3[3] K: NO (terms differ)  (0 s)
+REL 444444444400 F_32003  dim HH^13(A, nu^-11) = 1; K: 54 terms, d^2 = 0: True; nu^-5[6] K: NO (terms differ)  (0 s)
+REL 444444444400 F_32003  dim HH^14(A, nu^-12) = 1; K: 122 terms, d^2 = 0: True; nu^-6[7] K: NO (terms differ)  (0 s)
+REL 444444444400 F_32003  dim HH^13(A, nu^-11) = 1; K: 126 terms, d^2 = 0: True; nu^-6[7] K: NO (terms differ)   PLANT zero  (0 s)
+REL 444444444400 F_32003  dim HH^13(A, nu^-11) = 1; K: 54 terms, d^2 = 0: False; nu^-6[7] K: NO (singular in 5 draws)   PLANT sign  (0 s)
+== row b and two-way
+REL 444444444400 F_2147483647 seed 5, uniserials + 250 random (43 s)
+   one-way | sum a = 2 | shape True | T1 = 1 | o = 0 | C = E_{i+5} | ret True : 37
+   one-way | sum a = 2 | shape True | T1 = 1 | o = 1 | C = E_{i+5} | ret True : 15
+   one-way | sum a = 2 | shape True | T1 = 1 | o = 2 | C = E_{i+5} | ret True : 2
+   two-way | sum a = 4 | shape False | T1 = 1 | o = 1 | C = no E | ret True : 19
+   two-way | sum a = 4 | shape False | T1 = 2 | o = 1 | C = no E | ret False : 28
+   two-way | sum a = 4 | shape False | T1 = 2 | o = 1 | C = no E | ret True : 10
+   two-way | sum a = 4 | shape False | T1 = 2 | o = 3 | C = no E | ret False : 1
+   two-way | sum a = 4 | shape False | T1 = 2 | o = 3 | C = no E | ret True : 1
+   two-way | sum a = 6 | shape False | T1 = 3 | o = 3 | C = no E | ret False : 1
+   two-way | sum a = 6 | shape False | T1 = 3 | o = 4 | C = no E | ret True : 1
+   two-way | sum a = 6 | shape False | T1 = 4 | o = 3 | C = no E | ret False : 1
+REL 444444444400 F_32003 seed 6, uniserials + 60 random (14 s)
+   one-way | sum a = 2 | shape True | T1 = 1 | o = 0 | C = E_{i+5} | ret True : 26
+   one-way | sum a = 2 | shape True | T1 = 1 | o = 1 | C = E_{i+5} | ret True : 7
+   two-way | sum a = 4 | shape False | T1 = 1 | o = 1 | C = no E | ret True : 5
+   two-way | sum a = 4 | shape False | T1 = 2 | o = 1 | C = no E | ret False : 7
+   two-way | sum a = 4 | shape False | T1 = 2 | o = 1 | C = no E | ret True : 4
+REL 666666660000 F_2147483647 seed 5, uniserials + 250 random (44 s)
+   one-way | sum a = 2 | shape True | T1 = 1 | o = 0 | C = E_{i+5} | ret True : 19
+   one-way | sum a = 2 | shape True | T1 = 1 | o = 1 | C = E_{i+5} | ret True : 15
+   two-way | sum a = 4 | shape False | T1 = 1 | o = 1 | C = no E | ret True : 12
+   two-way | sum a = 4 | shape False | T1 = 1 | o = 3 | C = no E | ret True : 2
+   two-way | sum a = 4 | shape False | T1 = 2 | o = 1 | C = no E | ret False : 15
+   two-way | sum a = 4 | shape False | T1 = 2 | o = 1 | C = no E | ret True : 5
+   two-way | sum a = 4 | shape False | T1 = 2 | o = 3 | C = no E | ret False : 3
+   two-way | sum a = 4 | shape False | T1 = 2 | o = 3 | C = no E | ret True : 2
+   two-way | sum a = 4 | shape False | T1 = 3 | o = 1 | C = no E | ret False : 2
+   two-way | sum a = 6 | shape False | T1 = 3 | o = 3 | C = no E | ret False : 2
+   two-way | sum a = 6 | shape False | T1 = 4 | o = 3 | C = no E | ret False : 7
+   two-way | sum a = 6 | shape False | T1 = 4 | o = 4 | C = no E | ret False : 4
+   two-way | sum a = 6 | shape False | T1 = 5 | o = 3 | C = no E | ret False : 4
+   two-way | sum a = 6 | shape False | T1 = 5 | o = 4 | C = no E | ret False : 2
+REL 666666660000 F_32003 seed 6, uniserials + 60 random (17 s)
+   one-way | sum a = 2 | shape True | T1 = 1 | o = 0 | C = E_{i+5} | ret True : 14
+   one-way | sum a = 2 | shape True | T1 = 1 | o = 1 | C = E_{i+5} | ret True : 7
+   one-way | sum a = 2 | shape True | T1 = 1 | o = 2 | C = E_{i+5} | ret True : 1
+   two-way | sum a = 4 | shape False | T1 = 1 | o = 1 | C = no E | ret True : 5
+   two-way | sum a = 4 | shape False | T1 = 2 | o = 1 | C = no E | ret False : 4
+   two-way | sum a = 4 | shape False | T1 = 2 | o = 1 | C = no E | ret True : 4
+   two-way | sum a = 4 | shape False | T1 = 2 | o = 3 | C = no E | ret False : 1
+   two-way | sum a = 4 | shape False | T1 = 3 | o = 1 | C = no E | ret False : 1
+   two-way | sum a = 6 | shape False | T1 = 4 | o = 4 | C = no E | ret False : 1
+REL 444444444400 F_2147483647 seed 5, uniserials + 20 random PLANT f = 0 (12 s)
+   one-way | sum a = 2 | shape True | T1 = 1 | o = 0 | C = no E | ret False : 21
+   one-way | sum a = 2 | shape True | T1 = 1 | o = 1 | C = no E | ret False : 4
+   two-way | sum a = 4 | shape False | T1 = 1 | o = 1 | C = no E | ret False : 2
+   two-way | sum a = 4 | shape False | T1 = 2 | o = 1 | C = no E | ret False : 7
+== shapes of a
+REL 444444444400 F_2147483647 seed 7, uniserials + 800 random (126 s)
+   in V_2 2 distance 1, degree step 0 : 16
+   in V_2 2 distance 2 : 10
+   in V_2 2 distance 3 : 4
+   outside V_2 0 None : 8
+   outside V_2 10 None : 4
+   outside V_2 2 distance 1, degree step -2 : 21
+   outside V_2 2 distance 2 : 33
+   outside V_2 2 distance 3 : 50
+   outside V_2 2 distance 4 : 54
+   outside V_2 2 distance 5 : 84
+   outside V_2 4 None : 317
+   outside V_2 6 None : 181
+   outside V_2 8 None : 47
+REL 666666660000 F_2147483647 seed 7, uniserials + 800 random (112 s)
+   in V_2 2 distance 1, degree step 0 : 14
+   in V_2 2 distance 2 : 9
+   in V_2 2 distance 3 : 5
+   outside V_2 0 None : 9
+   outside V_2 10 None : 3
+   outside V_2 2 distance 1, degree step -2 : 18
+   outside V_2 2 distance 2 : 33
+   outside V_2 2 distance 3 : 62
+   outside V_2 2 distance 4 : 66
+   outside V_2 2 distance 5 : 61
+   outside V_2 4 None : 331
+   outside V_2 6 None : 185
+   outside V_2 8 None : 44

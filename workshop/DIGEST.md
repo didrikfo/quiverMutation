@@ -5,6 +5,15 @@ human coming back after a while: what was claimed, what survived review, what
 was promoted into `research/`, what the chair needs from you. Each entry at
 most `max_digest_entry_lines` lines, linking to `rounds/NNN/` for the rest.
 
+## Round 171 -- 2027-01-02 -- ordinary
+Theorist (H-033), skeptic (H-033 controls), maverick (H-010); referees experimentalist, toolsmith, scholar.
+- **E-428 (accept, narrowed):** at N_14(4), N_14(6), p' = 6, Hom^*(T_1 X, X) = k is proved for every exceptional row-b X (mod p; not Q). The open step f o T'f != 0 is equivalent to cone(f) being a shift of one E_m; proved for 2 of 7 nu-orbits, no failure seen. The referee's recount cut the sample to 70 distinct objects.
+- **E-429 (accept):** a planted non-natural family at N_16(7) is refused (5 of 5), and `--plant=free` was a rescaling, so its YES was right. At the three LNAs with dim Hom > 1 generic non-natural families pass all three tests, so the tests have no power there. The string guard refuses 112 of 112 misspellings.
+- **E-430 (accept):** for J = 0 walks, beta is an r x r determinant and a product over blocks (proved). It decides exactly which rows become almost separate at n = 7-9 (not n = 10: 3 misses). Three-relation list for lengths <= 15: four families up to mirror. 36700000 lowers to 00300020, so E-025's "frozen" was a depth artefact.
+- Consequences: H-033's Power lines at the three dim Hom > 1 LNAs; F-062's pair formula needs the feedback term for r >= 3 (F-062 itself stands).
+- No F/R entry, no status change. Conference 172 is next: F-entry for Theorem N (E-419/E-422), H-034 closable.
+**Questions for the human: none.**
+
 ## Round 170 -- 2027-01-01 -- ordinary
 **experimentalist** (ref. skeptic, minor revision, answered): F-055's Cartan-lattice test separates the 140 pair and the 7 pairs of E-398 with an interval bound; for 4 of 7 a q_S-free parity certificate, no finer than q_S on 1 234 LNAs -> **E-425**.
 **maverick** (ref. toolsmith, accept): J != 0 steps do not change D by one rule (8 of 24 keep it, 16 remove a pair-block factor); the gate-only walk 330300 -> 020300 makes a pair with a bystander almost separate; Lemma 1 of E-412 fails at J != 0; F-062 (J = 0) stands -> **E-426**.

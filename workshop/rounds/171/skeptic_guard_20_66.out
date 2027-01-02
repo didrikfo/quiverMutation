@@ -1,0 +1,15 @@
+N_16(7) 77777777700000 itself: HOLDS [('16', '16'), ('16', '16')]
+  other algebra | digit leaves the quiver | unguarded check: timeout            1   e.g. ['77777779700000']
+  other algebra | legal string            | unguarded check: HOLDS              1   e.g. ['77777777000000']
+  other algebra | legal string            | unguarded check: not established   16   e.g. ['77677777700000', '77877777700000', '77977777700000']
+  other algebra | legal string            | unguarded check: timeout           28   e.g. ['77577777700000', '77737777700000', '77747777700000']
+  guard refuses 46 of 46
+  string of N_16(6) refused: True; with the string guard off, the definition check refuses it: True
+  string of N_16(8) refused: True; with the string guard off, the definition check refuses it: True
+  string of N_15(7) refused: True; with the string guard off, the definition check refuses it: True
+  string of N_17(7) refused: True; with the string guard off, the definition check refuses it: True
+(361 s)
+
+real	6m1.117s
+user	10m37.705s
+sys	0m2.531s

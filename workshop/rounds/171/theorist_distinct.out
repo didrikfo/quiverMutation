@@ -1,0 +1,103 @@
+== theorist_distinct.py
+REL 444444444400 row b   all      :  87 rows, 34 of them uniserial,  40 distinct,   3 up to nu
+REL 444444444400 row b   o = 0    :  62 rows, 28 of them uniserial,  26 distinct,   1 up to nu
+REL 444444444400 row b   o != 0   :  25 rows,  6 of them uniserial,  14 distinct,   2 up to nu
+REL 444444444400 row b   return   :  87 rows, 34 of them uniserial,  40 distinct,   3 up to nu
+REL 444444444400 row b   no return:   0 rows,  0 of them uniserial,   0 distinct,   0 up to nu
+REL 444444444400 two-way all      :  78 rows, 12 of them uniserial,  56 distinct,  13 up to nu
+REL 444444444400 two-way o = 0    :   0 rows,  0 of them uniserial,   0 distinct,   0 up to nu
+REL 444444444400 two-way o != 0   :  78 rows, 12 of them uniserial,  56 distinct,  13 up to nu
+REL 444444444400 two-way return   :  40 rows,  8 of them uniserial,  27 distinct,   6 up to nu
+REL 444444444400 two-way no return:  38 rows,  4 of them uniserial,  29 distinct,   7 up to nu
+REL 444444444400 a = delta_m + delta_{m+1}, in V_2: 16 rows, 11 distinct, 1 up to nu; shift of some E_m: 16, values of m: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+REL 444444444400 a = delta_m + delta_{m+1}, outside V_2: 21 rows, 21 distinct, 3 up to nu; shift of some E_m: 0, values of m: []
+REL 666666660000 row b   all      :  56 rows, 28 of them uniserial,  30 distinct,   3 up to nu
+REL 666666660000 row b   o = 0    :  33 rows, 20 of them uniserial,  18 distinct,   1 up to nu
+REL 666666660000 row b   o != 0   :  23 rows,  8 of them uniserial,  12 distinct,   2 up to nu
+REL 666666660000 row b   return   :  56 rows, 28 of them uniserial,  30 distinct,   3 up to nu
+REL 666666660000 row b   no return:   0 rows,  0 of them uniserial,   0 distinct,   0 up to nu
+REL 666666660000 two-way all      :  75 rows, 14 of them uniserial,  53 distinct,  29 up to nu
+REL 666666660000 two-way o = 0    :   0 rows,  0 of them uniserial,   0 distinct,   0 up to nu
+REL 666666660000 two-way o != 0   :  75 rows, 14 of them uniserial,  53 distinct,  29 up to nu
+REL 666666660000 two-way return   :  29 rows, 10 of them uniserial,  15 distinct,   7 up to nu
+REL 666666660000 two-way no return:  46 rows,  4 of them uniserial,  38 distinct,  22 up to nu
+REL 666666660000 a = delta_m + delta_{m+1}, in V_2: 14 rows, 11 distinct, 1 up to nu; shift of some E_m: 14, values of m: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+REL 666666660000 a = delta_m + delta_{m+1}, outside V_2: 18 rows, 18 distinct, 2 up to nu; shift of some E_m: 0, values of m: []
+== theorist_orbits.py (seeds 1, 2 per LNA)
+REL 444444444400 F_P: 57 row-b rows of theorist_rowb.py (250, seed 5) = 3 nu-orbits, rows per orbit [2, 16, 39], merge failures 0; smallest members:
+    {0: [(14, 14)]}
+    {0: [(13, 14)], 1: [(12, 14)], 2: [(9, 12)], 3: [(6, 9)], 4: [(3, 6)], 5: [(2, 5)]}
+    {0: [(14, 14)], 1: [(11, 14)], 2: [(9, 12)], 3: [(7, 10)]}
+walk: 2000 steps, seed 1, 212 cones, 0 over 100 terms; nu-orbits: 12 uniserial, 106 in all, smallest members up to 25 terms; merge failures 0 (238 s)
+   in V_1 : 1
+   in V_2 : 1
+   other : 79
+   row b, deg f = 0, shape True, o = 0, C = E_{i+5}: True, return True : 1
+   row b, deg f = 0, shape True, o = 1, C = E_{i+5}: True, return True : 1
+   row b, deg f = 0, shape True, o = 2, C = E_{i+5}: True, return True : 1
+   two-way, deg f = 0, return False : 14
+   two-way, deg f = 0, return True : 5
+   two-way, deg f = 1, return False : 3
+   row-b orbit: o = 2 {0: [(14, 14), (14, 14)], 1: [(11, 14), (12, 14)], 2: [(9, 12), (10, 13)], 3: [(7, 10)]}
+   row-b orbit: o = 1 {0: [(14, 14)], 1: [(11, 14)], 2: [(9, 12)], 3: [(7, 10)]}
+   row-b orbit: o = 0 {0: [(14, 14)]}
+REL 444444444400 F_P: 57 row-b rows of theorist_rowb.py (250, seed 5) = 3 nu-orbits, rows per orbit [2, 16, 39], merge failures 0; smallest members:
+    {0: [(14, 14)]}
+    {0: [(13, 14)], 1: [(12, 14)], 2: [(9, 12)], 3: [(6, 9)], 4: [(3, 6)], 5: [(2, 5)]}
+    {0: [(14, 14)], 1: [(11, 14)], 2: [(9, 12)], 3: [(7, 10)]}
+walk: 4000 steps, seed 2, 373 cones, 0 over 100 terms; nu-orbits: 12 uniserial, 173 in all, smallest members up to 23 terms; merge failures 0 (345 s)
+   N: outside V_2, degree step -2 : 1
+   in V_1 : 1
+   in V_2 : 2
+   other : 135
+   row b, deg f = 0, shape True, o = 0, C = E_{i+5}: True, return True : 1
+   row b, deg f = 0, shape True, o = 1, C = E_{i+5}: True, return True : 1
+   row b, deg f = 0, shape True, o = 2, C = E_{i+5}: True, return True : 1
+   row b, deg f = 0, shape True, o = 4, C = E_{i+5}: True, return True : 1
+   two-way, deg f = 0, return False : 15
+   two-way, deg f = 0, return True : 9
+   two-way, deg f = 1, return False : 6
+   row-b orbit: o = 4 {0: [(13, 14), (14, 14)], 1: [(11, 14), (12, 14)], 2: [(8, 11), (9, 12), (10, 13)], 3: [(6, 9), (7, 10)], 4: [(4, 7)]}
+   row-b orbit: o = 2 {0: [(14, 14)], 1: [(12, 14)], 2: [(10, 13)], 3: [(8, 11)], 4: [(5, 8)], 5: [(3, 6)], 6: [(1, 4)]}
+   row-b orbit: o = 1 {0: [(14, 14)], 1: [(11, 14)], 2: [(9, 12)], 3: [(7, 10)]}
+   row-b orbit: o = 0 {0: [(14, 14)]}
+REL 666666660000 F_P: 33 row-b rows of theorist_rowb.py (250, seed 5) = 2 nu-orbits, rows per orbit [14, 19], merge failures 0; smallest members:
+    {0: [(14, 14)], 1: [(10, 14)], 2: [(7, 12)]}
+    {0: [(11, 14)], 1: [(10, 14)]}
+walk: 2000 steps, seed 1, 272 cones, 0 over 100 terms; nu-orbits: 17 uniserial, 142 in all, smallest members up to 25 terms; merge failures 0 (345 s)
+   in V_1 : 1
+   in V_2 : 1
+   other : 101
+   row b, deg f = 0, shape True, o = 0, C = E_{i+5}: True, return True : 1
+   row b, deg f = 0, shape True, o = 1, C = E_{i+5}: True, return True : 1
+   two-way, deg f = 0, return False : 26
+   two-way, deg f = 0, return True : 7
+   two-way, deg f = 1, return False : 4
+   row-b orbit: o = 1 {0: [(14, 14)], 1: [(10, 14)], 2: [(7, 12)]}
+   row-b orbit: o = 0 {0: [(11, 14)], 1: [(10, 14)]}
+REL 666666660000 F_P: 33 row-b rows of theorist_rowb.py (250, seed 5) = 2 nu-orbits, rows per orbit [14, 19], merge failures 0; smallest members:
+    {0: [(14, 14)], 1: [(10, 14)], 2: [(7, 12)]}
+    {0: [(11, 14)], 1: [(10, 14)]}
+walk: 4000 steps, seed 2, 453 cones, 0 over 100 terms; nu-orbits: 17 uniserial, 219 in all, smallest members up to 37 terms; merge failures 0 (400 s)
+   in V_1 : 1
+   in V_2 : 1
+   other : 178
+   row b, deg f = 0, shape True, o = 0, C = E_{i+5}: True, return True : 1
+   row b, deg f = 0, shape True, o = 1, C = E_{i+5}: True, return True : 1
+   row b, deg f = 0, shape True, o = 2, C = E_{i+5}: True, return True : 1
+   two-way, deg f = 0, return False : 28
+   two-way, deg f = 0, return True : 5
+   two-way, deg f = 1, return False : 3
+   row-b orbit: o = 2 {0: [(14, 14)], 1: [(10, 14)], 2: [(5, 10)], 3: [(1, 6)]}
+   row-b orbit: o = 1 {0: [(14, 14)], 1: [(10, 14)], 2: [(7, 12)]}
+   row-b orbit: o = 0 {0: [(11, 14)], 1: [(10, 14)]}
+== theorist_classes.py
+REL 444444444400: 40 row-b objects, 4 K0-orbits
+   size 264: {'walk, o = 2': 2}
+   size 264: {'F_32003 draw, o = 1': 7, 'walk, o = 1': 2}
+   size 264: {'F_32003 draw, o = 0': 26, 'walk, o = 0': 2}
+   size 264: {'walk, o = 4': 1}
+REL 666666660000: 27 row-b objects, 3 K0-orbits
+   size 264: {'F_32003 draw, o = 1': 8, 'walk, o = 1': 2}
+   size 264: {'F_32003 draw, o = 0': 13, 'walk, o = 0': 2}
+   size 264: {'F_32003 draw, o = 2': 1, 'walk, o = 2': 1}

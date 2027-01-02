@@ -1,0 +1,14 @@
+N_16(7) 77777777700000 itself: HOLDS [('16', '16'), ('16', '16')]
+  other algebra | legal string            | unguarded check: HOLDS              7   e.g. ['07777777700000', '37777777700000', '47777777700000']
+  other algebra | legal string            | unguarded check: not established    6   e.g. ['27777777700000', '70777777700000', '72777777700000']
+  other algebra | legal string            | unguarded check: timeout            7   e.g. ['73777777700000', '75777777700000', '76777777700000']
+  guard refuses 20 of 20
+  string of N_16(6) refused: True; with the string guard off, the definition check refuses it: True
+  string of N_16(8) refused: True; with the string guard off, the definition check refuses it: True
+  string of N_15(7) refused: True; with the string guard off, the definition check refuses it: True
+  string of N_17(7) refused: True; with the string guard off, the definition check refuses it: True
+(113 s)
+
+real	1m53.545s
+user	4m15.365s
+sys	0m0.513s

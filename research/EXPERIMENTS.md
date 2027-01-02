@@ -6,6 +6,30 @@ nothing, which are recorded precisely so they are not repeated. See
 
 ---
 
+## E-430 — H-010 (maverick): blocks of r >= 3 relations, tilting walks (J = 0): the end factor beta is an r x r determinant read off the relations, beta is the product over overlap blocks (proved, all n), and at n = 7, 8, 9 it decides exactly which rows an interior tilting walk makes almost separate (160 of 160 let through at n = 9 lower; not exact at n = 10, 3 of 569 missed); for three relations an isolated block is let through iff t1 = s3 + 1 and (u, m, q, w) is in four families up to mirror (seven conditions), lengths <= 15 only
+*2027-01-02* · **`workshop/rounds/171/maverick.md` (`maverick_rule.py`, `maverick_walk.py`)** · *workshop round 171, maverick, refereed by scholar (accept; "five families" corrected to four up to mirror, seven conditions)*
+
+Scope: J = 0 tilting walks, interior in E-412's sense, target almost separate. Rule and block product: all n, all r (proof in the submission, referee checked line by line and on 1 499 random rows n = 10..18, 0 failures). Three-relation list: 59 787 blocks of length <= 15 (referee: 482 734 blocks to length 22, 0 disagreements). J != 0 beyond depth 4 not done (one gate-only run: no power). Lowering to intermediate overlap >= 2 and r >= 4 not covered.
+Result: (1) for r <= 2 the determinant has one term fewer than for r >= 3 (a feedback term), so F-062's pair formula does not extend as it stands. (2) Row excluded by beta (not a product of [k]'s) never becomes almost separate by an interior tilting walk (a theorem; 0 of 35 at n = 7, 0 of 33 at n = 8 with a block of >= 3). (3) (1:3)(2:6)(3:7) = 36700000 lowers to 00300020 in 14 tilting steps: E-025's "frozen" reading was a depth artefact; the companion (1:5)(2:6)(3:7) has beta(1) = 0 and stays excluded. Note: the quoted phrase is H-010's caveat, not E-025's text; F-022's qualification needs the same amendment.
+Power: NO side true and observed (excluded rows do not lower); planted error (drop the feedback term) caught in 386 of 386 rows with a block of >= 3 at n = 9 and 0 of 1 044 others; referee: 859 of 859.
+Reproduce: `workshop/rounds/171/maverick.md` *Reproduction*.
+
+## E-429 — H-033 (skeptic): at N_16(7) a planted non-natural family (natural family set to 0 on one of 5 blocks) is refused by the obstruction o and by the return test (5 of 5); `--plant=free` at the eight LNAs of E-419 was a rescaling of a natural family (its YES was correct); at 0033440400, 00334403330, 0044055000 generic non-natural families pass squares, o = 0 and the return test (20 of 20 per row, >= 19 certified non-natural by dim HH = 1), so no test of Theorem N has power there; the string guard refuses 112 of 112 one-digit misspellings of N_16(7), the unguarded check says HOLDS at 14 of the 87 that name another algebra
+*2027-01-02* · **`workshop/rounds/171/skeptic.md` (`skeptic_family.py`, `skeptic_hh.py`)** · *workshop round 171, skeptic, refereed by toolsmith (minor revision; response did 3 of 3)*
+
+Scope: full-period pairs of E-419; F_P and F_32003; "generic" = outside a proper subspace; guard at N_16(7) only, 40 s cap (43 undecided in the kept run, depends on load). Half periods, step (H), Q, misspellings at other LNAs not covered. One obstruction implementation (E-419's).
+Result: the Power lines of E-419/E-422/E-423 hold at the eight LNAs (return test accepts exactly the natural support, up to rescaling) and fail at the three LNAs with dim Hom > 1, where (V3) fails; no consequence for Theorem N at the eight LNAs.
+Power: the submission is the NO control (table of plants in the submission).
+Reproduce: `workshop/rounds/171/skeptic.md` *Reproduction*.
+
+## E-428 — H-033 (theorist): at N_14(4) and N_14(6), p' = 6, Hom^*(T_1 X, X) = k for every exceptional X in row b (proved from finite checks over F_32003, F_1000003, F_P; not Q, Lemma H2 mod p only); the open step f o T'f != 0 is equivalent to cone(f) being a shift of one E_m, is proved when Hom^1(T'X, T_2 X) = 0, and held on every row-b object seen, but the sample is 70 distinct objects = 6 nu-orbits (+1 from a walk), the proved case covers 2 of 7
+*2027-01-02* · **`workshop/rounds/171/theorist.md` (`theorist_bimod.py`, `theorist_rowb.py`, `theorist_distinct.py`, `theorist_orbits.py`)** · *workshop round 171, theorist, refereed by experimentalist (minor revision; response did 3 of 3; Lemma H2 over Q and the referee's own walk counted up to nu not done)*
+
+Scope: N_14(4) = 444444444400, N_14(6) = 666666660000, p' = 6 only; X with End^* = k, Hom^*(nu^6 X, X) total dimension 1, Hom^*(X, nu^6 X) = 0. Two-way X excluded (statement false there, E-423). (H'2) not proved; referee's 79 cases from a second generator gave no counterexample.
+Result: Theorem H1 (K_1(X) is the sum of shifts of E_i and E_{i+5}); Lemma H2 (T'K_2 ~ K_2 as bimodules; ISO at primes 2, 3, 5, 7, 65521, 10 of 10); Proposition H3; Proposition H4 (four equivalent forms of (H'2), form (4) from the referee); open step (N) stated. No claim beyond the scope.
+Power: bimodule test says NO at N_14(5) and at wrong (p', m); planted zeta_2 = 0 gives NO; the f := 0 plant fails trivially (tests the code only).
+Reproduce: `workshop/rounds/171/theorist.md` *Reproduction*.
+
 ## E-427 — H-034 (scholar): Lemma N' (for a gate-admitted, library-accepted step with no redundant relation out of i, `reduce` never raises and returns a child isomorphic to the pre-`reduce` child), all 17 recorded `reduce` raises of E-404 are at gate-refused steps (cycle upstream of i), 0 of 367 gate-admitted raised; R steps are Theorem S for the opposite algebra; over Q, relative to the code reading of E-404 (SUPPORTED, not proved)
 *2026-12-31* · **`workshop/rounds/170/scholar.md` (`scholar_notecheck.py`)** · *workshop round 170, scholar, refereed by theorist (accept, no required items)*
 

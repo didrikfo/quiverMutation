@@ -1,0 +1,556 @@
+== maverick_rule.py check 9
+n=4 longest block 0: {'rows': 1, 'ruleFails': False, 'blockProductFails': False, 'plantedFails': False}
+n=4 longest block 1: {'rows': 4, 'ruleFails': 0, 'blockProductFails': 0, 'plantedFails': 0}
+n=5 longest block 0: {'rows': 1, 'ruleFails': False, 'blockProductFails': False, 'plantedFails': False}
+n=5 longest block 1: {'rows': 12, 'ruleFails': 0, 'blockProductFails': 0, 'plantedFails': 0}
+n=5 longest block 2: {'rows': 1, 'ruleFails': False, 'blockProductFails': False, 'plantedFails': False}
+n=6 longest block 0: {'rows': 1, 'ruleFails': False, 'blockProductFails': False, 'plantedFails': False}
+n=6 longest block 1: {'rows': 33, 'ruleFails': 0, 'blockProductFails': 0, 'plantedFails': 0}
+n=6 longest block 2: {'rows': 7, 'ruleFails': 0, 'blockProductFails': 0, 'plantedFails': 0}
+n=6 longest block 3: {'rows': 1, 'ruleFails': False, 'blockProductFails': False, 'plantedFails': True}
+n=7 longest block 0: {'rows': 1, 'ruleFails': False, 'blockProductFails': False, 'plantedFails': False}
+n=7 longest block 1: {'rows': 88, 'ruleFails': 0, 'blockProductFails': 0, 'plantedFails': 0}
+n=7 longest block 2: {'rows': 32, 'ruleFails': 0, 'blockProductFails': 0, 'plantedFails': 0}
+n=7 longest block 3: {'rows': 10, 'ruleFails': 0, 'blockProductFails': 0, 'plantedFails': 10}
+n=7 longest block 4: {'rows': 1, 'ruleFails': False, 'blockProductFails': False, 'plantedFails': True}
+n=8 longest block 0: {'rows': 1, 'ruleFails': False, 'blockProductFails': False, 'plantedFails': False}
+n=8 longest block 1: {'rows': 232, 'ruleFails': 0, 'blockProductFails': 0, 'plantedFails': 0}
+n=8 longest block 2: {'rows': 123, 'ruleFails': 0, 'blockProductFails': 0, 'plantedFails': 0}
+n=8 longest block 3: {'rows': 58, 'ruleFails': 0, 'blockProductFails': 0, 'plantedFails': 58}
+n=8 longest block 4: {'rows': 14, 'ruleFails': 0, 'blockProductFails': 0, 'plantedFails': 14}
+n=8 longest block 5: {'rows': 1, 'ruleFails': False, 'blockProductFails': False, 'plantedFails': True}
+n=9 longest block 0: {'rows': 1, 'ruleFails': False, 'blockProductFails': False, 'plantedFails': False}
+n=9 longest block 1: {'rows': 609, 'ruleFails': 0, 'blockProductFails': 0, 'plantedFails': 0}
+n=9 longest block 2: {'rows': 434, 'ruleFails': 0, 'blockProductFails': 0, 'plantedFails': 0}
+n=9 longest block 3: {'rows': 262, 'ruleFails': 0, 'blockProductFails': 0, 'plantedFails': 262}
+n=9 longest block 4: {'rows': 104, 'ruleFails': 0, 'blockProductFails': 0, 'plantedFails': 104}
+n=9 longest block 5: {'rows': 19, 'ruleFails': 0, 'blockProductFails': 0, 'plantedFails': 19}
+n=9 longest block 6: {'rows': 1, 'ruleFails': False, 'blockProductFails': False, 'plantedFails': True}
+== maverick_rule.py rows 7
+n=7 longest block 2: {'beta(1)=0': 16, 'non-cyclotomic': 16}
+n=7 longest block 3: {'NOT EXCLUDED': 8, 'non-cyclotomic': 2}
+n=7 longest block 4: {'non-cyclotomic': 1}
+{(2, 'planted rule gives the other verdict'): 0, (3, 'planted rule gives the other verdict'): 6, (4, 'planted rule gives the other verdict'): 0}
+8 not excluded: 03330,23330,33300,33302,33400,34400,40330,44030
+== maverick_rule.py rows 8
+n=8 longest block 2: {'beta(1)=0': 55, 'non-cyclotomic': 68}
+n=8 longest block 3: {'NOT EXCLUDED': 39, 'non-cyclotomic': 15, 'beta(1)=0': 4}
+n=8 longest block 4: {'non-cyclotomic': 9, 'beta(1)=0': 4, 'NOT EXCLUDED': 1}
+n=8 longest block 5: {'non-cyclotomic': 1}
+{(2, 'planted rule gives the other verdict'): 0, (3, 'planted rule gives the other verdict'): 29, (4, 'planted rule gives the other verdict'): 1, (5, 'planted rule gives the other verdict'): 0}
+40 not excluded: 003330,023330,033300,033302,033400,034400,040330,044030,203330,223330,233300,233302,233400,234400,240330,244030,303330,333000,333002,333020,333022,333030,334000,334002,335000,344000,344002,345000,355000,403300,403302,404400,440300,440302,440400,444400,450400,500330,504030,550030
+== maverick_rule.py rows 9
+n=9 longest block 2: {'beta(1)=0': 187, 'non-cyclotomic': 247}
+n=9 longest block 3: {'NOT EXCLUDED': 152, 'non-cyclotomic': 83, 'beta(1)=0': 27}
+n=9 longest block 4: {'non-cyclotomic': 68, 'beta(1)=0': 28, 'NOT EXCLUDED': 8}
+n=9 longest block 5: {'non-cyclotomic': 10, 'beta(1)=0': 9}
+n=9 longest block 6: {'non-cyclotomic': 1}
+{(2, 'planted rule gives the other verdict'): 0, (3, 'planted rule gives the other verdict'): 114, (4, 'planted rule gives the other verdict'): 8, (5, 'planted rule gives the other verdict'): 0, (6, 'planted rule gives the other verdict'): 0}
+160 not excluded: 0003330,0023330,0033300,0033302,0033400,0034400,0040330,0044030,0203330,0223330,0233300,0233302,0233400,0234400,0240330,0244030,0303330,0333000,0333002,0333020,0333022,0333030,0334000,0334002,0335000,0344000,0344002,0345000,0355000,0403300,0403302,0404400,0440300,0440302,0440400,0444400,0450400,0500330,0504030,0550030,2003330,2023330,2033300,2033302,2033400,2034400,2040330,2044030,2203330,2223330,2233300,2233302,2233400,2234400,2240330,2244030,2303330,2333000,2333002,2333020,2333022,2333030,2334000,2334002,2335000,2344000,2344002,2345000,2355000,2403300,2403302,2404400,2440300,2440302,2440400,2444400,2450400,2500330,2504030,2550030,3003330,3023330,3033300,3033302,3033400,3034400,3040330,3044030,3330000,3330002,3330020,3330022,3330030,3330200,3330202,3330220,3330222,3330230,3330300,3330302,3330400,3340000,3340002,3340020,3340022,3340030,3350000,3350002,3360000,3440000,3440002,3440020,3440022,3440030,3450000,3450002,3550000,3550002,3560000,3660000,4003330,4033000,4033002,4033020,4033022,4033030,4044000,4044002,4055000,4403000,4403002,4403020,4403022,4403030,4404000,4404002,4405000,4444000,4444002,4455000,4504000,4504002,4505000,4555000,4605000,5003300,5003302,5004400,5040300,5040302,5050400,5500300,5500302,5500400,5504400,5550400,5600400,6000330,6050030,6600030
+== maverick_rule.py miss 9
+n = 9 not excluded 160 of these excluded by Q 0
+== maverick_rule.py miss 10
+missed: 33440330 ['(1,3) (2,3) (3,4) (4,4) (6,3) (7,3)'] k = (2,) almost separate rows with that beta on n vertices: 448
+missed: 34045000 ['(1,3) (2,4) (4,4) (5,5)'] k = (2,) almost separate rows with that beta on n vertices: 448
+missed: 50404030 ['(1,5) (3,4) (5,4) (7,3)'] k = (2,) almost separate rows with that beta on n vertices: 448
+n = 10 not excluded 569 of these excluded by Q 3
+== maverick_rule.py census 3 8
+blocks of 3, lengths <= 8: {'NOT EXCLUDED': 97, 'non-cyclotomic': 1375, 'beta(1)=0': 69, 'not a product of [k]': 6}
+   (1,3) (2,3) (3,3) overlaps [2, 2] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,3) (2,3) (3,4) overlaps [2, 2] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,3) (2,3) (3,5) overlaps [2, 2] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,3) (2,3) (3,6) overlaps [2, 2] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,3) (2,3) (3,7) overlaps [2, 2] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,3) (2,3) (3,8) overlaps [2, 2] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,3) (2,4) (3,4) overlaps [2, 3] t1-s_last 1 beta = prod [k], k = (3,)
+   (1,3) (2,4) (3,5) overlaps [2, 3] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,3) (2,5) (3,5) overlaps [2, 4] t1-s_last 1 beta = prod [k], k = (4,)
+   (1,3) (2,5) (3,6) overlaps [2, 4] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,3) (2,6) (3,6) overlaps [2, 5] t1-s_last 1 beta = prod [k], k = (5,)
+   (1,3) (2,6) (3,7) overlaps [2, 5] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,3) (2,7) (3,7) overlaps [2, 6] t1-s_last 1 beta = prod [k], k = (6,)
+   (1,3) (2,7) (3,8) overlaps [2, 6] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,3) (2,8) (3,8) overlaps [2, 7] t1-s_last 1 beta = prod [k], k = (7,)
+   (1,4) (2,4) (4,3) overlaps [3, 2] t1-s_last 1 beta = prod [k], k = (3,)
+   (1,4) (2,4) (4,4) overlaps [3, 2] t1-s_last 1 beta = prod [k], k = (3,)
+   (1,4) (2,4) (4,5) overlaps [3, 2] t1-s_last 1 beta = prod [k], k = (3,)
+   (1,4) (2,4) (4,6) overlaps [3, 2] t1-s_last 1 beta = prod [k], k = (3,)
+   (1,4) (2,4) (4,7) overlaps [3, 2] t1-s_last 1 beta = prod [k], k = (3,)
+   (1,4) (2,4) (4,8) overlaps [3, 2] t1-s_last 1 beta = prod [k], k = (3,)
+   (1,4) (2,5) (4,4) overlaps [3, 3] t1-s_last 1 beta = prod [k], k = (4,)
+   (1,4) (2,5) (4,5) overlaps [3, 3] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,4) (2,6) (4,5) overlaps [3, 4] t1-s_last 1 beta = prod [k], k = (5,)
+   (1,4) (2,7) (4,6) overlaps [3, 5] t1-s_last 1 beta = prod [k], k = (6,)
+   (1,4) (2,8) (4,7) overlaps [3, 6] t1-s_last 1 beta = prod [k], k = (7,)
+   (1,4) (3,3) (4,3) overlaps [2, 2] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,4) (3,4) (4,4) overlaps [2, 3] t1-s_last 1 beta = prod [k], k = (3,)
+   (1,4) (3,5) (4,5) overlaps [2, 4] t1-s_last 1 beta = prod [k], k = (4,)
+   (1,4) (3,6) (4,6) overlaps [2, 5] t1-s_last 1 beta = prod [k], k = (5,)
+   (1,4) (3,7) (4,7) overlaps [2, 6] t1-s_last 1 beta = prod [k], k = (6,)
+   (1,4) (3,8) (4,8) overlaps [2, 7] t1-s_last 1 beta = prod [k], k = (7,)
+   (1,5) (2,5) (5,3) overlaps [4, 2] t1-s_last 1 beta = prod [k], k = (4,)
+   (1,5) (2,5) (5,4) overlaps [4, 2] t1-s_last 1 beta = prod [k], k = (4,)
+   (1,5) (2,5) (5,5) overlaps [4, 2] t1-s_last 1 beta = prod [k], k = (4,)
+   (1,5) (2,5) (5,6) overlaps [4, 2] t1-s_last 1 beta = prod [k], k = (4,)
+   (1,5) (2,5) (5,7) overlaps [4, 2] t1-s_last 1 beta = prod [k], k = (4,)
+   (1,5) (2,5) (5,8) overlaps [4, 2] t1-s_last 1 beta = prod [k], k = (4,)
+   (1,5) (2,6) (5,4) overlaps [4, 3] t1-s_last 1 beta = prod [k], k = (5,)
+   (1,5) (2,6) (5,5) overlaps [4, 3] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,5) (2,7) (5,5) overlaps [4, 4] t1-s_last 1 beta = prod [k], k = (6,)
+   (1,5) (2,8) (5,6) overlaps [4, 5] t1-s_last 1 beta = prod [k], k = (7,)
+   (1,5) (3,4) (5,3) overlaps [3, 2] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,5) (3,5) (5,4) overlaps [3, 3] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,5) (3,6) (5,5) overlaps [3, 4] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,5) (3,7) (5,6) overlaps [3, 5] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,5) (3,8) (5,7) overlaps [3, 6] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,5) (4,3) (5,3) overlaps [2, 2] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,5) (4,4) (5,4) overlaps [2, 3] t1-s_last 1 beta = prod [k], k = (3,)
+   (1,5) (4,5) (5,5) overlaps [2, 4] t1-s_last 1 beta = prod [k], k = (4,)
+   (1,5) (4,6) (5,6) overlaps [2, 5] t1-s_last 1 beta = prod [k], k = (5,)
+   (1,5) (4,7) (5,7) overlaps [2, 6] t1-s_last 1 beta = prod [k], k = (6,)
+   (1,5) (4,8) (5,8) overlaps [2, 7] t1-s_last 1 beta = prod [k], k = (7,)
+   (1,6) (2,6) (6,3) overlaps [5, 2] t1-s_last 1 beta = prod [k], k = (5,)
+   (1,6) (2,6) (6,4) overlaps [5, 2] t1-s_last 1 beta = prod [k], k = (5,)
+   (1,6) (2,6) (6,5) overlaps [5, 2] t1-s_last 1 beta = prod [k], k = (5,)
+   (1,6) (2,6) (6,6) overlaps [5, 2] t1-s_last 1 beta = prod [k], k = (5,)
+   (1,6) (2,6) (6,7) overlaps [5, 2] t1-s_last 1 beta = prod [k], k = (5,)
+   (1,6) (2,6) (6,8) overlaps [5, 2] t1-s_last 1 beta = prod [k], k = (5,)
+   (1,6) (2,7) (6,4) overlaps [5, 3] t1-s_last 1 beta = prod [k], k = (6,)
+   (1,6) (2,7) (6,5) overlaps [5, 3] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,6) (2,8) (6,5) overlaps [5, 4] t1-s_last 1 beta = prod [k], k = (7,)
+   (1,6) (3,5) (6,3) overlaps [4, 2] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,6) (5,3) (6,3) overlaps [2, 2] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,6) (5,4) (6,4) overlaps [2, 3] t1-s_last 1 beta = prod [k], k = (3,)
+   (1,6) (5,5) (6,5) overlaps [2, 4] t1-s_last 1 beta = prod [k], k = (4,)
+   (1,6) (5,6) (6,6) overlaps [2, 5] t1-s_last 1 beta = prod [k], k = (5,)
+   (1,6) (5,7) (6,7) overlaps [2, 6] t1-s_last 1 beta = prod [k], k = (6,)
+   (1,6) (5,8) (6,8) overlaps [2, 7] t1-s_last 1 beta = prod [k], k = (7,)
+   (1,7) (2,7) (7,3) overlaps [6, 2] t1-s_last 1 beta = prod [k], k = (6,)
+   (1,7) (2,7) (7,4) overlaps [6, 2] t1-s_last 1 beta = prod [k], k = (6,)
+   (1,7) (2,7) (7,5) overlaps [6, 2] t1-s_last 1 beta = prod [k], k = (6,)
+   (1,7) (2,7) (7,6) overlaps [6, 2] t1-s_last 1 beta = prod [k], k = (6,)
+   (1,7) (2,7) (7,7) overlaps [6, 2] t1-s_last 1 beta = prod [k], k = (6,)
+   (1,7) (2,7) (7,8) overlaps [6, 2] t1-s_last 1 beta = prod [k], k = (6,)
+   (1,7) (2,8) (7,4) overlaps [6, 3] t1-s_last 1 beta = prod [k], k = (7,)
+   (1,7) (2,8) (7,5) overlaps [6, 3] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,7) (3,6) (7,3) overlaps [5, 2] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,7) (6,3) (7,3) overlaps [2, 2] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,7) (6,4) (7,4) overlaps [2, 3] t1-s_last 1 beta = prod [k], k = (3,)
+   (1,7) (6,5) (7,5) overlaps [2, 4] t1-s_last 1 beta = prod [k], k = (4,)
+   (1,7) (6,6) (7,6) overlaps [2, 5] t1-s_last 1 beta = prod [k], k = (5,)
+   (1,7) (6,7) (7,7) overlaps [2, 6] t1-s_last 1 beta = prod [k], k = (6,)
+   (1,7) (6,8) (7,8) overlaps [2, 7] t1-s_last 1 beta = prod [k], k = (7,)
+   (1,8) (2,8) (8,3) overlaps [7, 2] t1-s_last 1 beta = prod [k], k = (7,)
+   (1,8) (2,8) (8,4) overlaps [7, 2] t1-s_last 1 beta = prod [k], k = (7,)
+   (1,8) (2,8) (8,5) overlaps [7, 2] t1-s_last 1 beta = prod [k], k = (7,)
+   (1,8) (2,8) (8,6) overlaps [7, 2] t1-s_last 1 beta = prod [k], k = (7,)
+   (1,8) (2,8) (8,7) overlaps [7, 2] t1-s_last 1 beta = prod [k], k = (7,)
+   (1,8) (2,8) (8,8) overlaps [7, 2] t1-s_last 1 beta = prod [k], k = (7,)
+   (1,8) (3,7) (8,3) overlaps [6, 2] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,8) (7,3) (8,3) overlaps [2, 2] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,8) (7,4) (8,4) overlaps [2, 3] t1-s_last 1 beta = prod [k], k = (3,)
+   (1,8) (7,5) (8,5) overlaps [2, 4] t1-s_last 1 beta = prod [k], k = (4,)
+   (1,8) (7,6) (8,6) overlaps [2, 5] t1-s_last 1 beta = prod [k], k = (5,)
+   (1,8) (7,7) (8,7) overlaps [2, 6] t1-s_last 1 beta = prod [k], k = (6,)
+   (1,8) (7,8) (8,8) overlaps [2, 7] t1-s_last 1 beta = prod [k], k = (7,)
+== maverick_rule.py census 4 7
+blocks of 4, lengths <= 7: {'non-cyclotomic': 7488, 'beta(1)=0': 517, 'NOT EXCLUDED': 98, 'not a product of [k]': 169}
+   (1,3) (2,4) (3,7) (7,5) overlaps [2, 3, 3] t1-s_last -3 beta = prod [k], k = (2,)
+   (1,3) (2,4) (4,4) (5,5) overlaps [2, 2, 3] t1-s_last -1 beta = prod [k], k = (2,)
+   (1,3) (2,4) (4,5) (5,6) overlaps [2, 2, 4] t1-s_last -1 beta = prod [k], k = (5,)
+   (1,3) (2,5) (4,5) (5,6) overlaps [2, 3, 4] t1-s_last -1 beta = prod [k], k = (2,)
+   (1,3) (2,5) (5,5) (6,6) overlaps [2, 2, 4] t1-s_last -2 beta = prod [k], k = (8,)
+   (1,3) (2,6) (4,6) (5,7) overlaps [2, 4, 5] t1-s_last -1 beta = prod [k], k = (2,)
+   (1,3) (2,6) (5,5) (7,4) overlaps [2, 3, 3] t1-s_last -3 beta = prod [k], k = (2,)
+   (1,3) (2,6) (5,6) (7,5) overlaps [2, 3, 4] t1-s_last -3 beta = prod [k], k = (5,)
+   (1,3) (2,7) (5,6) (7,5) overlaps [2, 4, 4] t1-s_last -3 beta = prod [k], k = (2,)
+   (1,3) (2,7) (6,6) (8,5) overlaps [2, 3, 4] t1-s_last -4 beta = prod [k], k = (8,)
+   (1,4) (2,4) (3,4) (4,4) overlaps [3, 3, 3] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,4) (2,4) (3,5) (4,5) overlaps [3, 3, 4] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,4) (2,4) (3,6) (4,6) overlaps [3, 3, 5] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,4) (2,4) (3,7) (4,7) overlaps [3, 3, 6] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,4) (2,5) (3,5) (4,5) overlaps [3, 4, 4] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,4) (2,5) (4,6) (8,3) overlaps [3, 3, 2] t1-s_last -3 beta = prod [k], k = (2,)
+   (1,4) (2,5) (4,7) (8,4) overlaps [3, 3, 3] t1-s_last -3 beta = prod [k], k = (3, 2)
+   (1,4) (2,5) (4,7) (8,5) overlaps [3, 3, 3] t1-s_last -3 beta = prod [k], k = (6, 2)
+   (1,4) (2,5) (5,4) (6,5) overlaps [3, 2, 3] t1-s_last -1 beta = prod [k], k = (3, 2)
+   (1,4) (2,5) (5,5) (6,6) overlaps [3, 2, 4] t1-s_last -1 beta = prod [k], k = (4, 3)
+   (1,4) (2,5) (5,5) (6,7) overlaps [3, 2, 4] t1-s_last -1 beta = prod [k], k = (6, 3)
+   (1,4) (2,6) (3,6) (4,6) overlaps [3, 5, 5] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,4) (2,6) (5,5) (6,6) overlaps [3, 3, 4] t1-s_last -1 beta = prod [k], k = (5,)
+   (1,4) (2,6) (5,5) (6,7) overlaps [3, 3, 4] t1-s_last -1 beta = prod [k], k = (8,)
+   (1,4) (2,6) (5,5) (7,5) overlaps [3, 3, 3] t1-s_last -2 beta = prod [k], k = (5, 2)
+   (1,4) (2,6) (6,5) (7,7) overlaps [3, 2, 4] t1-s_last -2 beta = prod [k], k = (8, 3)
+   (1,4) (2,6) (6,6) (8,7) overlaps [3, 2, 4] t1-s_last -3 beta = prod [k], k = (10, 3)
+   (1,4) (2,7) (3,7) (4,7) overlaps [3, 6, 6] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,4) (2,7) (6,5) (8,4) overlaps [3, 3, 3] t1-s_last -3 beta = prod [k], k = (3, 2)
+   (1,4) (2,7) (6,5) (8,5) overlaps [3, 3, 3] t1-s_last -3 beta = prod [k], k = (8, 2)
+   (1,4) (2,7) (6,6) (8,5) overlaps [3, 3, 4] t1-s_last -3 beta = prod [k], k = (4, 3)
+   (1,4) (2,7) (6,6) (8,6) overlaps [3, 3, 4] t1-s_last -3 beta = prod [k], k = (6, 5)
+   (1,4) (3,3) (4,5) (6,5) overlaps [2, 2, 3] t1-s_last -1 beta = prod [k], k = (2,)
+   (1,4) (3,3) (4,6) (6,6) overlaps [2, 2, 4] t1-s_last -1 beta = prod [k], k = (5,)
+   (1,5) (2,5) (3,5) (5,4) overlaps [4, 4, 3] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,5) (2,5) (3,6) (5,5) overlaps [4, 4, 4] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,5) (2,5) (3,7) (5,6) overlaps [4, 4, 5] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,5) (2,5) (4,4) (5,4) overlaps [4, 3, 3] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,5) (2,5) (4,5) (5,5) overlaps [4, 3, 4] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,5) (2,5) (4,6) (5,6) overlaps [4, 3, 5] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,5) (2,5) (4,7) (5,7) overlaps [4, 3, 6] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,5) (2,6) (4,5) (5,5) overlaps [4, 4, 4] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,5) (2,6) (4,7) (9,3) overlaps [4, 4, 2] t1-s_last -3 beta = prod [k], k = (2,)
+   (1,5) (2,6) (5,6) (9,3) overlaps [4, 3, 2] t1-s_last -3 beta = prod [k], k = (5,)
+   (1,5) (2,6) (5,7) (9,4) overlaps [4, 3, 3] t1-s_last -3 beta = prod [k], k = (4, 3)
+   (1,5) (2,6) (5,7) (10,3) overlaps [4, 3, 2] t1-s_last -4 beta = prod [k], k = (8,)
+   (1,5) (2,7) (4,6) (5,6) overlaps [4, 5, 5] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,5) (2,7) (6,5) (8,5) overlaps [4, 3, 3] t1-s_last -2 beta = prod [k], k = (4, 4)
+   (1,5) (2,7) (6,5) (8,6) overlaps [4, 3, 3] t1-s_last -2 beta = prod [k], k = (6, 4)
+   (1,5) (3,4) (4,6) (7,5) overlaps [3, 3, 3] t1-s_last -1 beta = prod [k], k = (2,)
+   (1,5) (3,4) (5,4) (7,3) overlaps [3, 2, 2] t1-s_last -1 beta = prod [k], k = (2,)
+   (1,5) (3,4) (5,5) (7,4) overlaps [3, 2, 3] t1-s_last -1 beta = prod [k], k = (3, 2)
+   (1,5) (3,4) (5,5) (7,5) overlaps [3, 2, 3] t1-s_last -1 beta = prod [k], k = (6, 2)
+   (1,5) (3,4) (5,6) (7,6) overlaps [3, 2, 4] t1-s_last -1 beta = prod [k], k = (5, 4)
+   (1,5) (3,4) (5,6) (8,5) overlaps [3, 2, 3] t1-s_last -2 beta = prod [k], k = (8, 2)
+   (1,5) (3,4) (5,7) (8,7) overlaps [3, 2, 4] t1-s_last -2 beta = prod [k], k = (6, 6)
+   (1,5) (3,5) (5,6) (8,4) overlaps [3, 3, 3] t1-s_last -2 beta = prod [k], k = (5, 2)
+   (1,5) (3,5) (5,7) (8,5) overlaps [3, 3, 4] t1-s_last -2 beta = prod [k], k = (4, 4)
+   (1,5) (3,5) (5,7) (9,4) overlaps [3, 3, 3] t1-s_last -3 beta = prod [k], k = (8, 2)
+   (1,5) (3,5) (6,3) (7,4) overlaps [3, 2, 2] t1-s_last -1 beta = prod [k], k = (2,)
+   (1,5) (3,5) (6,4) (7,5) overlaps [3, 2, 3] t1-s_last -1 beta = prod [k], k = (6, 2)
+   (1,5) (3,6) (6,4) (7,5) overlaps [3, 3, 3] t1-s_last -1 beta = prod [k], k = (2,)
+   (1,5) (3,6) (7,4) (8,5) overlaps [3, 2, 3] t1-s_last -2 beta = prod [k], k = (8, 2)
+   (1,5) (3,6) (7,5) (8,6) overlaps [3, 2, 4] t1-s_last -2 beta = prod [k], k = (7, 4)
+   (1,5) (3,7) (6,5) (7,6) overlaps [3, 4, 4] t1-s_last -1 beta = prod [k], k = (2,)
+   (1,5) (3,7) (7,4) (9,3) overlaps [3, 3, 2] t1-s_last -3 beta = prod [k], k = (2,)
+   (1,5) (3,7) (7,5) (9,4) overlaps [3, 3, 3] t1-s_last -3 beta = prod [k], k = (6, 2)
+   (1,5) (4,3) (5,6) (7,6) overlaps [2, 2, 4] t1-s_last -1 beta = prod [k], k = (8,)
+   (1,6) (2,6) (3,6) (6,4) overlaps [5, 5, 3] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,6) (2,6) (3,7) (6,5) overlaps [5, 5, 4] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,6) (2,6) (5,4) (6,4) overlaps [5, 3, 3] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,6) (2,6) (5,5) (6,5) overlaps [5, 3, 4] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,6) (2,6) (5,6) (6,6) overlaps [5, 3, 5] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,6) (2,6) (5,7) (6,7) overlaps [5, 3, 6] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,6) (2,7) (5,5) (6,5) overlaps [5, 4, 4] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,6) (3,5) (4,7) (8,5) overlaps [4, 4, 3] t1-s_last -1 beta = prod [k], k = (2,)
+   (1,6) (3,5) (5,5) (8,3) overlaps [4, 3, 2] t1-s_last -1 beta = prod [k], k = (2,)
+   (1,6) (3,5) (5,6) (8,4) overlaps [4, 3, 3] t1-s_last -1 beta = prod [k], k = (5,)
+   (1,6) (3,5) (6,4) (8,3) overlaps [4, 2, 2] t1-s_last -1 beta = prod [k], k = (5,)
+   (1,6) (3,5) (6,5) (8,4) overlaps [4, 2, 3] t1-s_last -1 beta = prod [k], k = (4, 3)
+   (1,6) (3,5) (6,5) (9,3) overlaps [4, 2, 2] t1-s_last -2 beta = prod [k], k = (8,)
+   (1,6) (3,5) (6,6) (9,5) overlaps [4, 2, 3] t1-s_last -2 beta = prod [k], k = (7, 4)
+   (1,6) (3,6) (6,7) (10,4) overlaps [4, 3, 3] t1-s_last -3 beta = prod [k], k = (6, 5)
+   (1,6) (3,6) (7,3) (8,4) overlaps [4, 2, 2] t1-s_last -1 beta = prod [k], k = (5,)
+   (1,6) (3,6) (7,3) (8,5) overlaps [4, 2, 2] t1-s_last -1 beta = prod [k], k = (8,)
+   (1,6) (3,6) (7,4) (8,5) overlaps [4, 2, 3] t1-s_last -1 beta = prod [k], k = (5, 4)
+   (1,6) (4,5) (6,7) (9,5) overlaps [3, 3, 4] t1-s_last -2 beta = prod [k], k = (6, 4)
+   (1,7) (2,7) (3,7) (7,4) overlaps [6, 6, 3] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,7) (2,7) (6,4) (7,4) overlaps [6, 3, 3] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,7) (2,7) (6,5) (7,5) overlaps [6, 3, 4] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,7) (2,7) (6,6) (7,6) overlaps [6, 3, 5] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,7) (2,7) (6,7) (7,7) overlaps [6, 3, 6] t1-s_last 1 beta = prod [k], k = (2,)
+   (1,7) (3,6) (5,6) (9,3) overlaps [5, 4, 2] t1-s_last -1 beta = prod [k], k = (2,)
+   (1,7) (4,5) (6,6) (9,4) overlaps [4, 3, 3] t1-s_last -1 beta = prod [k], k = (8,)
+   (1,7) (4,5) (7,5) (9,4) overlaps [4, 2, 3] t1-s_last -1 beta = prod [k], k = (6, 3)
+   (1,7) (4,5) (7,6) (10,4) overlaps [4, 2, 3] t1-s_last -2 beta = prod [k], k = (8, 3)
+   (1,7) (4,6) (8,6) (11,4) overlaps [4, 2, 3] t1-s_last -3 beta = prod [k], k = (10, 3)
+   (1,7) (4,7) (9,4) (10,5) overlaps [4, 2, 3] t1-s_last -2 beta = prod [k], k = (6, 6)
+== maverick_rule.py family 15
+L = 15 {'blocks': 59787, 'not excluded': 447, 'family wrong': 0}
+== maverick_walk.py 7_4_no
+8 roots
+23330 ov 2 rows 2 -> 22300 [3, 3]22300
+33302 ov 2 rows 2 -> 23002 [2, 2]23002
+33300 ov 2 rows 2 -> 23000 [2, 2]23000
+33400 ov 2 rows 2 -> 20300 [2, -5, 2]20300
+03330 ov 2 rows 3 -> 02300 [3, 3]02300
+34400 ov 3 rows 2 -> 24000 [2, 2]24000
+44030 ov 3 rows 3 -> 24000 [2, 2, 3, 3]24000
+40330 ov 2 rows 3 -> 23000 [3, 2, 3, 2]23000
+n=7 K=4 no: 8 of 8 roots reach an almost separate row, 2 s
+== maverick_walk.py 7_4_yes
+35 roots
+02330 ov 2 rows 6 -> None lowest max overlap 2
+03300 ov 2 rows 3 -> None lowest max overlap 2
+03302 ov 2 rows 6 -> None lowest max overlap 2
+00330 ov 2 rows 3 -> None lowest max overlap 2
+04400 ov 3 rows 2 -> None lowest max overlap 3
+03400 ov 2 rows 5 -> None lowest max overlap 2
+04030 ov 2 rows 5 -> None lowest max overlap 2
+22330 ov 2 rows 3 -> None lowest max overlap 2
+23302 ov 2 rows 3 -> None lowest max overlap 2
+20330 ov 2 rows 6 -> None lowest max overlap 2
+24030 ov 2 rows 5 -> None lowest max overlap 2
+30330 ov 2 rows 1 -> None lowest max overlap 2
+23400 ov 2 rows 5 -> None lowest max overlap 2
+23300 ov 2 rows 6 -> None lowest max overlap 2
+24400 ov 3 rows 3 -> None lowest max overlap 2
+33022 ov 2 rows 3 -> None lowest max overlap 2
+33030 ov 2 rows 1 -> None lowest max overlap 2
+33000 ov 2 rows 3 -> None lowest max overlap 2
+33020 ov 2 rows 6 -> None lowest max overlap 2
+33330 ov 2 rows 5 -> None lowest max overlap 2
+33002 ov 2 rows 6 -> None lowest max overlap 2
+34030 ov 2 rows 3 -> None lowest max overlap 2
+34002 ov 2 rows 5 -> None lowest max overlap 2
+35000 ov 2 rows 2 -> None lowest max overlap 2
+40400 ov 2 rows 1 -> None lowest max overlap 2
+40302 ov 2 rows 5 -> None lowest max overlap 2
+44002 ov 3 rows 3 -> None lowest max overlap 2
+40300 ov 2 rows 5 -> None lowest max overlap 2
+34000 ov 2 rows 5 -> None lowest max overlap 2
+44000 ov 3 rows 2 -> None lowest max overlap 3
+45000 ov 3 rows 1 -> None lowest max overlap 3
+55000 ov 4 rows 1 -> None lowest max overlap 4
+50400 ov 3 rows 1 -> None lowest max overlap 3
+50030 ov 2 rows 2 -> None lowest max overlap 2
+44400 ov 3 rows 5 -> None lowest max overlap 2
+n=7 K=4 yes: 0 of 35 roots reach an almost separate row, 55 s
+== maverick_walk.py 8_4_no
+40 roots
+023330 ov 2 rows 4 -> 022300 [4, 4]022300
+033302 ov 2 rows 3 -> 023002 [3, 3]023002
+003330 ov 2 rows 3 -> 002300 [4, 4]002300
+033300 ov 2 rows 4 -> 023000 [3, 3]023000
+033400 ov 2 rows 4 -> 200300 [3, 2, -6, 3]200300
+034400 ov 3 rows 2 -> 024000 [3, 3]024000
+223330 ov 2 rows 2 -> 222300 [4, 4]222300
+203330 ov 2 rows 4 -> 202300 [4, 4]202300
+040330 ov 2 rows 7 -> 023000 [4, 3, 4, 3]023000
+233302 ov 2 rows 2 -> 223002 [3, 3]223002
+233300 ov 2 rows 2 -> 223000 [3, 3]223000
+044030 ov 3 rows 4 -> 004002 [-7, -7]004002
+233400 ov 2 rows 2 -> 220300 [3, -6, 3]220300
+234400 ov 3 rows 2 -> 224000 [3, 3]224000
+240330 ov 2 rows 3 -> 223000 [4, 3, 4, 3]223000
+244030 ov 3 rows 3 -> 224000 [3, 3, 4, 4]224000
+303330 ov 2 rows 2 -> 302300 [4, 4]302300
+333022 ov 2 rows 2 -> 230022 [2, 2]230022
+333002 ov 2 rows 2 -> 230002 [2, 2]230002
+333020 ov 2 rows 2 -> 230020 [2, 2]230020
+333030 ov 2 rows 2 -> 230030 [2, 2]230030
+334002 ov 2 rows 3 -> 203002 [2, -5, 2]203002
+333000 ov 2 rows 2 -> 230000 [2, 2]230000
+344002 ov 3 rows 2 -> 240002 [2, 2]240002
+334000 ov 2 rows 2 -> 203000 [2, -5, 2]203000
+335000 ov 2 rows 3 -> 200300 [2, -5, -6, 2]200300
+344000 ov 3 rows 2 -> 240000 [2, 2]240000
+355000 ov 4 rows 2 -> 250000 [2, 2]250000
+403300 ov 2 rows 4 -> 230000 [3, 2, 3, 2]230000
+403302 ov 2 rows 3 -> 230002 [3, 2, 3, 2]230002
+440302 ov 3 rows 3 -> 240002 [2, 2, 3, 3]240002
+404400 ov 3 rows 3 -> 240000 [3, 2, 3, 2]240000
+440300 ov 3 rows 3 -> 240000 [2, 2, 3, 3]240000
+440400 ov 3 rows 4 -> 004002 [-6, -6, -7, -7]004002
+450400 ov 3 rows 3 -> 250000 [2, 2, 3, 3]250000
+345000 ov 3 rows 7 -> 203000 [2, -6, 2, -6]334000 [2, -5, 2]203000
+500330 ov 2 rows 4 -> 030002 [-7, 4, 3, -7]030002
+550030 ov 4 rows 4 -> 050002 [-7, -7]050002
+444400 ov 3 rows 7 -> 203000 [3, 3]334000 [2, -5, 2]203000
+504030 ov 3 rows 7 -> 203000 [3, 3, 4, 4]334000 [2, -5, 2]203000
+n=8 K=4 no: 40 of 40 roots reach an almost separate row, 51 s
+== maverick_walk.py 8_4_yes3
+33 roots
+233330 ov 2 rows 8 -> None lowest max overlap 2
+234030 ov 2 rows 6 -> None lowest max overlap 2
+034030 ov 2 rows 9 -> None lowest max overlap 2
+033330 ov 2 rows 18 -> None lowest max overlap 2
+333302 ov 2 rows 8 -> None lowest max overlap 2
+044400 ov 3 rows 10 -> None lowest max overlap 2
+333330 ov 2 rows 6 -> None lowest max overlap 2
+244400 ov 3 rows 18 -> None lowest max overlap 2
+333400 ov 2 rows 6 -> None lowest max overlap 2
+334400 ov 3 rows 4 -> None lowest max overlap 2
+340302 ov 2 rows 6 -> None lowest max overlap 2
+333300 ov 2 rows 18 -> None lowest max overlap 2
+340400 ov 2 rows 4 -> None lowest max overlap 2
+344030 ov 3 rows 3 -> None lowest max overlap 2
+340300 ov 2 rows 9 -> None lowest max overlap 2
+344400 ov 3 rows 4 -> None lowest max overlap 2
+334030 ov 2 rows 18 -> None lowest max overlap 2
+350030 ov 2 rows 3 -> None lowest max overlap 2
+350400 ov 3 rows 4 -> None lowest max overlap 3
+403330 ov 2 rows 6 -> None lowest max overlap 2
+340330 ov 2 rows 18 -> None lowest max overlap 2
+404030 ov 2 rows 4 -> None lowest max overlap 2
+440330 ov 3 rows 4 -> None lowest max overlap 2
+403400 ov 2 rows 9 -> None lowest max overlap 2
+444030 ov 3 rows 4 -> None lowest max overlap 2
+450030 ov 3 rows 4 -> None lowest max overlap 3
+444002 ov 3 rows 18 -> None lowest max overlap 2
+444000 ov 3 rows 10 -> None lowest max overlap 2
+455000 ov 4 rows 6 -> None lowest max overlap 2
+445000 ov 3 rows 10 -> None lowest max overlap 2
+555000 ov 4 rows 3 -> None lowest max overlap 3
+550400 ov 4 rows 6 -> None lowest max overlap 2
+504400 ov 3 rows 10 -> None lowest max overlap 2
+n=8 K=4 yes: 0 of 33 roots reach an almost separate row, 279 s
+== maverick_walk.py 9_4_no
+160 roots
+0023330 ov 2 rows 4 -> 0022300 [5, 5]0022300
+0033302 ov 2 rows 3 -> 0023002 [4, 4]0023002
+0033300 ov 2 rows 3 -> 0023000 [4, 4]0023000
+0003330 ov 2 rows 3 -> 0002300 [5, 5]0002300
+0033400 ov 2 rows 5 -> 0200300 [4, 3, -7, 4]0200300
+0034400 ov 3 rows 2 -> 0024000 [4, 4]0024000
+0223330 ov 2 rows 5 -> 2202300 [2, 2, 5, 5]2202300
+0203330 ov 2 rows 5 -> 0202300 [5, 5]0202300
+0040330 ov 2 rows 8 -> 0023000 [5, 4, 5, 4]0023000
+0044030 ov 3 rows 4 -> 0004002 [-8, -8]0004002
+0233302 ov 2 rows 4 -> 0223002 [4, 4]0223002
+0233300 ov 2 rows 4 -> 0223000 [4, 4]0223000
+0233400 ov 2 rows 5 -> 2020300 [2, 4, -7, 4]2020300
+0234400 ov 3 rows 3 -> 0224000 [4, 4]0224000
+0240330 ov 2 rows 6 -> 2003002 [2, -8, 5, -8]2003002
+0244030 ov 3 rows 5 -> 0204002 [-8, -8]0204002
+0303330 ov 2 rows 2 -> 0302300 [5, 5]0302300
+0333022 ov 2 rows 3 -> 0230022 [3, 3]0230022
+0333002 ov 2 rows 5 -> 0230002 [3, 3]0230002
+0333020 ov 2 rows 4 -> 0230020 [3, 3]0230020
+0333000 ov 2 rows 4 -> 0230000 [3, 3]0230000
+0333030 ov 2 rows 3 -> 0230030 [3, 3]0230030
+0334002 ov 2 rows 5 -> 2003002 [3, 2, -6, 3]2003002
+0334000 ov 2 rows 6 -> 2003000 [3, 2, -6, 3]2003000
+0344002 ov 3 rows 2 -> 0240002 [3, 3]0240002
+0335000 ov 2 rows 4 -> 0200300 [3, -6, -7, 3]0200300
+0344000 ov 3 rows 2 -> 0240000 [3, 3]0240000
+0403302 ov 2 rows 7 -> 0230002 [4, 3, 4, 3]0230002
+0355000 ov 4 rows 2 -> 0250000 [3, 3]0250000
+0403300 ov 2 rows 9 -> 0230000 [4, 3, 4, 3]0230000
+0440302 ov 3 rows 4 -> 0040022 [-7, -7]0040022
+0404400 ov 3 rows 3 -> 0240000 [4, 3, 4, 3]0240000
+0440300 ov 3 rows 4 -> 0040020 [-7, -7]0040020
+0440400 ov 3 rows 5 -> 0004002 [-7, -7, -8, -8]0004002
+0450400 ov 3 rows 5 -> 0250000 [3, 3, 4, 4]0250000
+0500330 ov 2 rows 7 -> 0030002 [-8, 5, 4, -8]0030002
+0345000 ov 3 rows 12 -> 2003000 [3, -7, 3, -7]0334000 [3, 2, -6, 3]2003000
+2003330 ov 2 rows 5 -> 2002300 [5, 5]2002300
+2023330 ov 2 rows 5 -> 2022300 [5, 5]2022300
+0550030 ov 4 rows 4 -> 0050002 [-8, -8]0050002
+0444400 ov 3 rows 12 -> 2003000 [2, 2, 4, 4]3350000 [2, -5, -6, 2]2003000
+2033400 ov 2 rows 5 -> 0220300 [-3, 4, -7, 4]0220300
+2033300 ov 2 rows 5 -> 2023000 [4, 4]2023000
+2033302 ov 2 rows 4 -> 2023002 [4, 4]2023002
+2034400 ov 3 rows 3 -> 2024000 [4, 4]2024000
+2040330 ov 2 rows 9 -> 0203002 [-3, -8, 5, -8]0203002
+2223330 ov 2 rows 2 -> 2222300 [5, 5]2222300
+2044030 ov 3 rows 5 -> 2004002 [-8, -8]2004002
+2203330 ov 2 rows 5 -> 2202300 [5, 5]2202300
+2233302 ov 2 rows 2 -> 2223002 [4, 4]2223002
+2233300 ov 2 rows 2 -> 2223000 [4, 4]2223000
+2233400 ov 2 rows 2 -> 2220300 [4, -7, 4]2220300
+2234400 ov 3 rows 2 -> 2224000 [4, 4]2224000
+2240330 ov 2 rows 3 -> 2223000 [5, 4, 5, 4]2223000
+2303330 ov 2 rows 2 -> 2302300 [5, 5]2302300
+2244030 ov 3 rows 3 -> 2224000 [4, 4, 5, 5]2224000
+2333020 ov 2 rows 2 -> 2230020 [3, 3]2230020
+2333002 ov 2 rows 2 -> 2230002 [3, 3]2230002
+2333000 ov 2 rows 2 -> 2230000 [3, 3]2230000
+2333022 ov 2 rows 2 -> 2230022 [3, 3]2230022
+2333030 ov 2 rows 2 -> 2230030 [3, 3]2230030
+2334002 ov 2 rows 3 -> 2203002 [3, -6, 3]2203002
+2334000 ov 2 rows 2 -> 2203000 [3, -6, 3]2203000
+2335000 ov 2 rows 3 -> 2200300 [3, -6, -7, 3]2200300
+2344002 ov 3 rows 2 -> 2240002 [3, 3]2240002
+2344000 ov 3 rows 2 -> 2240000 [3, 3]2240000
+2355000 ov 4 rows 2 -> 2250000 [3, 3]2250000
+2403302 ov 2 rows 3 -> 2230002 [4, 3, 4, 3]2230002
+2403300 ov 2 rows 4 -> 2230000 [4, 3, 4, 3]2230000
+2404400 ov 3 rows 3 -> 2240000 [4, 3, 4, 3]2240000
+2345000 ov 3 rows 8 -> 2203000 [3, -7, 3, -7]2334000 [3, -6, 3]2203000
+2440302 ov 3 rows 3 -> 2240002 [3, 3, 4, 4]2240002
+2440300 ov 3 rows 3 -> 2240000 [3, 3, 4, 4]2240000
+2440400 ov 3 rows 5 -> 2004002 [-7, -7, -8, -8]2004002
+2500330 ov 2 rows 4 -> 2030002 [-8, 5, 4, -8]2030002
+2450400 ov 3 rows 3 -> 2250000 [3, 3, 4, 4]2250000
+2550030 ov 4 rows 4 -> 2050002 [-8, -8]2050002
+2444400 ov 3 rows 8 -> 2203000 [4, 4]2334000 [3, -6, 3]2203000
+3003330 ov 2 rows 3 -> 3002300 [5, 5]3002300
+3023330 ov 2 rows 2 -> 3022300 [5, 5]3022300
+2504030 ov 3 rows 9 -> 2203000 [4, 4, 5, 5]2334000 [3, -6, 3]2203000
+3033302 ov 2 rows 2 -> 3023002 [4, 4]3023002
+3033300 ov 2 rows 2 -> 3023000 [4, 4]3023000
+3033400 ov 2 rows 3 -> 3020300 [4, -7, 4]3020300
+3034400 ov 3 rows 2 -> 3024000 [4, 4]3024000
+0504030 ov 3 rows 12 -> 2003000 [4, 4, 5, 5]0334000 [3, 2, -6, 3]2003000
+3040330 ov 2 rows 3 -> 3023000 [5, 4, 5, 4]3023000
+3044030 ov 3 rows 3 -> 3004002 [-8, -8]3004002
+3330022 ov 2 rows 2 -> 2300022 [2, 2]2300022
+3330002 ov 2 rows 2 -> 2300002 [2, 2]2300002
+3330020 ov 2 rows 2 -> 2300020 [2, 2]2300020
+3330000 ov 2 rows 2 -> 2300000 [2, 2]2300000
+3330202 ov 2 rows 2 -> 2300202 [2, 2]2300202
+3330030 ov 2 rows 2 -> 2300030 [2, 2]2300030
+3330200 ov 2 rows 2 -> 2300200 [2, 2]2300200
+3330222 ov 2 rows 2 -> 2300222 [2, 2]2300222
+3330220 ov 2 rows 2 -> 2300220 [2, 2]2300220
+3330230 ov 2 rows 2 -> 2300230 [2, 2]2300230
+3330302 ov 2 rows 2 -> 2300302 [2, 2]2300302
+3330300 ov 2 rows 2 -> 2300300 [2, 2]2300300
+3330400 ov 2 rows 2 -> 2300400 [2, 2]2300400
+3340022 ov 2 rows 3 -> 2030022 [2, -5, 2]2030022
+3340002 ov 2 rows 2 -> 2030002 [2, -5, 2]2030002
+3340020 ov 2 rows 3 -> 2030020 [2, -5, 2]2030020
+3340030 ov 2 rows 2 -> 2030030 [2, -5, 2]2030030
+3340000 ov 2 rows 2 -> 2030000 [2, -5, 2]2030000
+3350002 ov 2 rows 5 -> 2003002 [2, -5, -6, 2]2003002
+3350000 ov 2 rows 4 -> 2003000 [2, -5, -6, 2]2003000
+3440002 ov 3 rows 2 -> 2400002 [2, 2]2400002
+3440022 ov 3 rows 2 -> 2400022 [2, 2]2400022
+3440000 ov 3 rows 2 -> 2400000 [2, 2]2400000
+3440020 ov 3 rows 2 -> 2400020 [2, 2]2400020
+3440030 ov 3 rows 2 -> 2400030 [2, 2]2400030
+3360000 ov 2 rows 4 -> 0200300 [-5, -5]0335000 [3, -6, -7, 3]0200300
+3550002 ov 4 rows 2 -> 2500002 [2, 2]2500002
+3450002 ov 3 rows 9 -> 2030002 [2, 2, 2]2500330 [-8, 5, 4, -8]2030002
+3550000 ov 4 rows 2 -> 2500000 [2, 2]2500000
+4003330 ov 2 rows 2 -> 4002300 [5, 5]4002300
+3660000 ov 5 rows 2 -> 2600000 [2, 2]2600000
+4033000 ov 2 rows 4 -> 2300000 [3, 2, 3, 2]2300000
+4033002 ov 2 rows 5 -> 2300002 [3, 2, 3, 2]2300002
+4033022 ov 2 rows 3 -> 2300022 [3, 2, 3, 2]2300022
+4033030 ov 2 rows 3 -> 2300030 [3, 2, 3, 2]2300030
+4033020 ov 2 rows 4 -> 2300020 [3, 2, 3, 2]2300020
+4044002 ov 3 rows 3 -> 2400002 [3, 2, 3, 2]2400002
+4044000 ov 3 rows 4 -> 2400000 [3, 2, 3, 2]2400000
+3450000 ov 3 rows 12 -> 2030000 [2, -6, 2, -6]3340000 [2, -5, 2]2030000
+4055000 ov 4 rows 3 -> 2500000 [3, 2, 3, 2]2500000
+4403002 ov 3 rows 3 -> 2400002 [2, 2, 3, 3]2400002
+4403022 ov 3 rows 3 -> 2400022 [2, 2, 3, 3]2400022
+4403020 ov 3 rows 3 -> 2400020 [2, 2, 3, 3]2400020
+4403030 ov 3 rows 3 -> 2400030 [2, 2, 3, 3]2400030
+4403000 ov 3 rows 3 -> 2400000 [2, 2, 3, 3]2400000
+4404002 ov 3 rows 4 -> 0040022 [-6, -6, -7, -7]0040022
+4404000 ov 3 rows 4 -> 0040020 [-6, -6, -7, -7]0040020
+4405000 ov 3 rows 5 -> 0004002 [-6, -6]0440400 [-7, -7, -8, -8]0004002
+4444002 ov 3 rows 9 -> 2030002 [3, 3]3340002 [2, -5, 2]2030002
+3560000 ov 4 rows 12 -> 0030002 [-7, -7]4555000 [-6, -7, -7, -6]0500330 [-8, 5, 4, -8]0030002
+4504002 ov 3 rows 3 -> 2500002 [2, 2, 3, 3]2500002
+4504000 ov 3 rows 3 -> 2500000 [2, 2, 3, 3]2500000
+4455000 ov 4 rows 11 -> 2003000 [3, 3]3350000 [2, -5, -6, 2]2003000
+4444000 ov 3 rows 12 -> 2030000 [3, 3]3340000 [2, -5, 2]2030000
+5003300 ov 2 rows 5 -> 0300020 [-7, 4, 3, -7]0300020
+4605000 ov 4 rows 3 -> 2600000 [2, 2, 3, 3]2600000
+5003302 ov 2 rows 5 -> 0300022 [-7, 4, 3, -7]0300022
+5004400 ov 3 rows 4 -> 2400000 [4, 4]4044000 [3, 2, 3, 2]2400000
+5040302 ov 3 rows 9 -> 2030002 [3, 3, 4, 4]3340002 [2, -5, 2]2030002
+4505000 ov 3 rows 11 -> 2003000 [-7, -7]5550400 [3, 3, 4, 4]3350000 [2, -5, -6, 2]2003000
+5040300 ov 3 rows 12 -> 2030000 [3, 3, 4, 4]3340000 [2, -5, 2]2030000
+4555000 ov 4 rows 12 -> 0030002 [-6, -7, -7, -6]0500330 [-8, 5, 4, -8]0030002
+5500302 ov 4 rows 4 -> 0500022 [-7, -7]0500022
+5500400 ov 4 rows 4 -> 0050002 [-7, -7, -8, -8]0050002
+5500300 ov 4 rows 4 -> 0500020 [-7, -7]0500020
+5600400 ov 4 rows 5 -> 0600002 [-7, -8, -8, -7]0600002
+6000330 ov 2 rows 5 -> 0300020 [5, 5]5003300 [-7, 4, 3, -7]0300020
+5550400 ov 4 rows 11 -> 2003000 [3, 3, 4, 4]3350000 [2, -5, -6, 2]2003000
+5050400 ov 3 rows 12 -> 0030002 [3, 3]4555000 [-6, -7, -7, -6]0500330 [-8, 5, 4, -8]0030002
+6600030 ov 5 rows 4 -> 0600002 [-8, -8]0600002
+5504400 ov 4 rows 12 -> 0030002 [-7, -7]0500330 [-8, 5, 4, -8]0030002
+6050030 ov 4 rows 11 -> 2003000 [3, 3]5550400 [3, 3, 4, 4]3350000 [2, -5, -6, 2]2003000
+n=9 K=4 no: 160 of 160 roots reach an almost separate row, 515 s
+== replay 36700000 0
+margin 0 n 10 36700000 -> 46660000 -> 45550000 -> 05003300 -> 00300020 max overlap 0 tilting steps 14
+== replay 36700000 1
+margin 1 n 12 0367000000 -> 0466600000 -> 0455500000 -> 0050033000 -> 0003000200 max overlap 0 tilting steps 14
+== replay 36700000 3
+margin 3 n 16 00036700000000 -> 00046660000000 -> 00045550000000 -> 00005003300000 -> 00000300020000 max overlap 0 tilting steps 14
+== replay 36700000 5
+margin 5 n 20 000003670000000000 -> 000004666000000000 -> 000004555000000000 -> 000000500330000000 -> 000000030002000000 max overlap 0 tilting steps 14

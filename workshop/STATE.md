@@ -2,12 +2,12 @@
 
 Owned by the chair. Rewritten (not appended) at the end of every round, under 12 000 bytes, each thread entry under 600 characters; history lives in the E-entries and `cycles/CCC/phase-P.md`. Every persona reads this first.
 
-last_round: 170
+last_round: 171
 cycle: 4 (rounds 161-180; plan in cycles/004/plan.md). Cycle 3 closed: rounds/160/proceedings.md, cycles/003/backlog.md, cycles/003/retrospective.md
-phase: 3 (rounds 169-172); round 171 next (ordinary)
+phase: 3 (rounds 169-172); round 172 next (conference; may name an H-033 problem session)
 focus: research (plan.md: phases 3-4 research; the 172 conference may name a problem session for H-033 if one lemma is left). Phase 5: replication + backlog.
-next_round_kind: ordinary
-Rounds 161-170 done (phase 1: E-404..E-412, F-061, R-020; phase 2: E-413..E-421, F-062, R-021; summaries cycles/004/phase-1.md, phase-2.md). Phase 3 agenda below; 169 took items 1 (Q step, T), 4; 170 took items 2 (J != 0), 3, and the H-034 breadth slot. Left for 171: item 1 (two open steps at N_14's, Lemma R referee), H-010 m >= 3 / J != 0 beyond depth 4, N_16(7), F-058 Q-run.
+next_round_kind: conference
+Rounds 161-171 done (phase 1: E-404..E-412, F-061, R-020; phase 2: E-413..E-421, F-062, R-021; summaries cycles/004/phase-1.md, phase-2.md). Phase 3 agenda below; 169 took items 1 (Q step, T), 4; 170 took items 2 (J != 0), 3, and the H-034 breadth slot. 171 took items 1 (theorist), the T10/H-033 planted-family check (skeptic) and H-010 m >= 3 (maverick). Left: conference 172 ledger (F-entry for Theorem N/E-419 now unblocked by E-422; H-034 closable); (H'2) open step (N) at N_14's; J != 0 beyond depth 4; N_16(7) model.
 
 ## What the project is doing now
 Tilting mutation of quivers with relations; derived equivalence of Nakayama algebras (LNAs). The search (`quivermutation/search.py`) walks mutations under a *gate* and a *Coxeter-key guard*; the guard is not a tilting test (E-147, E-151, E-332), and whether a guarded walk leaves a derived class through a J != 0 step is settled only at n = 11 (F-057); n = 12 and depth >= 8 are open. Cycle 2 retrospective: cycles/002/retrospective.md; cycle 1: cycles/001/retrospective.md; retrospective 2: retrospectives/002-rounds-045-100.md.
@@ -20,8 +20,8 @@ Tilting mutation of quivers with relations; derived equivalence of Nakayama alge
 5. Free: N_16(7) model (theorist/scholar), F-058 Q-run, held-out slopes.
 
 ## Open threads
-- **T3/T8 / H-033 (agenda 1)** · Round 169: E-422 (Theorem N hypothesis over Q, hence every field: E-419's F-entry no longer blocked; conference 172 writes it); E-423 ((H) proved for exceptional X at N_15's; at N_14(4), N_14(6) open: Hom^*(T_1 X, X) = k and f o T'f != 0, both false for two-way X; Lemma R unrefereed). Round 166: R-021. Last 169 · theorist, toolsmith.
-- **T7 / H-010** SUPPORTED · F-062 (J = 0 only). Round 170: E-426 (J != 0 steps: D kept at 8 of 24 (n = 8), else divided by one pair-block factor; gate-only walk 330300 -> 020300 lowers a pair with a bystander; Lemma 1 of E-412 fails at J != 0; isolated pairs: no lowering found n <= 10). Open: m >= 3, blocks of >= 3 relations, J != 0 beyond depth 4. Last 170 · maverick.
+- **T3/T8 / H-033 (agenda 1)** · Round 169: E-422 (Theorem N hypothesis over Q, hence every field: E-419's F-entry no longer blocked; conference 172 writes it); E-423 ((H) proved for exceptional X at N_15's; at N_14(4), N_14(6) open: Hom^*(T_1 X, X) = k and f o T'f != 0, both false for two-way X; Lemma R unrefereed). Round 166: R-021. Round 171: E-428 (Hom^*(T_1 X, X) = k proved for row b at N_14(4), N_14(6); (H'2) = step (N) open, 2 of 7 nu-orbits proved; mod p only). E-429 (skeptic): o-test and return test have no power at the 3 LNAs with dim Hom > 1; controls fine at N_16(7). Last 171 · theorist, skeptic.
+- **T7 / H-010** SUPPORTED · F-062 (J = 0 only). Round 170: E-426 (J != 0 steps: D kept at 8 of 24 (n = 8), else divided by one pair-block factor; gate-only walk 330300 -> 020300 lowers a pair with a bystander; Lemma 1 of E-412 fails at J != 0; isolated pairs: no lowering found n <= 10). Open: m >= 3, blocks of >= 3 relations, J != 0 beyond depth 4. Round 171: E-430 (beta = r x r determinant, product over blocks, proved; decides exactly n = 7-9 for J = 0; 3-relation families; (1:3)(2:6)(3:7) lowers). Open: J != 0 beyond depth 4, r >= 4, n = 10 misses. Last 171 · maverick.
 - **H-032 / T10 / H-024** · E-425 (170): Cartan-lattice test separates the 140 pair and 7 pairs with an interval bound; q_S-free parity certificate for 4 of 7 (1 234 LNAs, no finer than q_S); 140 pair: full search only. E-420 (167): twisted products/rotation no power. H-032 OPEN, lower bound 3 components. Last 170 · experimentalist.
 - **T10 · guard audit** · Round 169: E-424 (guard admits key-kept J != 0 plants at n = 12, new crossing tail 12 -> 20; refuses only key-moving; F-057 updated).  · H-015 (R-017), H-032 · F-057. E-409 (162): twisted HH dims have power but add nothing over Cartan level, miss F-055 and the 14-class: STOP this count. `refuseNonTilting` default OFF (decided 140). E-403 (159): CLOSABLE (33-class depth 7 with refusal on is decided in advance; one more ball inert); 15 of 28 depth-8 14-class balls find no join, H-032 lower bound 3; 13 largest balls (~11 000 CPU-s) overnight, not approved. CLOSED at 160 for depth 7; depth 8 not approved. · 169 · skeptic
 - **T5 / H-023 -> H-034 · child = End(T)** · H-023 SUPPORTED at scope; F-060. Round 161: E-404 (Theorem S over Q: 'other' and cyclic-through-i* covered; false over F_2 at step 7), E-405 (non-author module certificate YES at 2 000 + 129 steps). Round 170: E-427 (Lemma N' accepted; the 17 raises are all at gate-refused steps; R = op duality; D(i) cyclic refused): H-034 SUPPORTED, **closable at conference 172**. No more sampling. Happel number dropped (Darpo-Iyama Prop 2.17 cited). · 170 · scholar
@@ -65,3 +65,4 @@ Step 4 of H-023 (library child: a code reading plus Theorem S over Q (E-404), ha
 168 (conference, all six)
 169 theorist, toolsmith, skeptic
 170 experimentalist, maverick, scholar
+171 theorist, skeptic, maverick

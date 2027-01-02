@@ -1,0 +1,60 @@
+00334403330 F_2147483647 T = nu^5[-6] -> id, RET with (7,8): dim HH^6(nu^-5) = 1; (V3) fails at 2; dim SQ 6, dim {o = 0} 3
+  rank of the projection to place i (dim Hom >= 2 only), SQ / {o = 0}: i=2: 1 / 1 of 2, i=3: 2 / 2 of 4
+  o = 0    20 draws: SQ yes 20, OB yes 20, RET yes 20, all three yes 20; non-natural >= 19 (place 3)  (23 s)
+  SQ only  20 draws: SQ yes 20, OB yes 0, RET yes 20, all three yes 0; non-natural >= 19 (place 3)  (46 s)
+  free     20 draws: SQ yes 0, OB yes 0, RET yes 20, all three yes 0; non-natural >= 19 (place 2)  (69 s)
+00334403330 F_2147483647 T = nu^7[-8] -> id, RET with (5,6): dim HH^8(nu^-7) = 1; (V3) fails at 3; dim SQ 4, dim {o = 0} 2
+  rank of the projection to place i (dim Hom >= 2 only), SQ / {o = 0}: i=2: 2 / 2 of 2, i=3: 3 / 2 of 4
+  o = 0    20 draws: SQ yes 20, OB yes 20, RET yes 20, all three yes 20; non-natural >= 19 (place 2)  (25 s)
+  SQ only  20 draws: SQ yes 20, OB yes 0, RET yes 20, all three yes 0; non-natural >= 19 (place 2)  (48 s)
+  free     20 draws: SQ yes 0, OB yes 0, RET yes 20, all three yes 0; non-natural >= 19 (place 2)  (71 s)
+0033440400 F_2147483647 T = nu^5[-6] -> id, RET with (9,10): dim HH^6(nu^-5) = 1; (V3) fails at 4; dim SQ 6, dim {o = 0} 3
+  rank of the projection to place i (dim Hom >= 2 only), SQ / {o = 0}: i=2: 1 / 1 of 3, i=3: 2 / 2 of 6, i=10: 1 / 1 of 2
+  o = 0    20 draws: SQ yes 20, OB yes 20, RET yes 20, all three yes 20; non-natural >= 19 (place 3)  (34 s)
+  SQ only  20 draws: SQ yes 20, OB yes 0, RET yes 20, all three yes 0; non-natural >= 19 (place 3)  (68 s)
+  free     20 draws: SQ yes 0, OB yes 0, RET yes 20, all three yes 0; non-natural >= 19 (place 2)  (88 s)
+0033440400 F_2147483647 T = nu^9[-10] -> id, RET with (5,6): dim HH^10(nu^-9) = 1; (V3) fails at 3; dim SQ 4, dim {o = 0} 2
+  rank of the projection to place i (dim Hom >= 2 only), SQ / {o = 0}: i=2: 2 / 2 of 2, i=3: 3 / 2 of 4
+  o = 0    20 draws: SQ yes 20, OB yes 20, RET yes 20, all three yes 20; non-natural >= 19 (place 2)  (52 s)
+  SQ only  20 draws: SQ yes 20, OB yes 0, RET yes 20, all three yes 0; non-natural >= 19 (place 2)  (85 s)
+  free     20 draws: SQ yes 0, OB yes 0, RET yes 20, all three yes 0; non-natural >= 19 (place 2)  (112 s)
+0044055000 F_2147483647 T = nu^5[-6] -> id, RET with (9,10): dim HH^6(nu^-5) = 1; (V3) fails at 3; dim SQ 6, dim {o = 0} 6
+  rank of the projection to place i (dim Hom >= 2 only), SQ / {o = 0}: i=2: 2 / 2 of 3, i=3: 3 / 3 of 6, i=8: 2 / 2 of 3, i=12: 3 / 3 of 3
+  o = 0    20 draws: SQ yes 20, OB yes 20, RET yes 20, all three yes 20; non-natural >= 19 (place 2)  (43 s)
+  SQ only  20 draws: SQ yes 20, OB yes 20, RET yes 20, all three yes 20; non-natural >= 19 (place 2)  (81 s)
+  free     20 draws: SQ yes 0, OB yes 0, RET yes 20, all three yes 0; non-natural >= 19 (place 2)  (103 s)
+0044055000 F_2147483647 T = nu^9[-10] -> id, RET with (5,6): dim HH^10(nu^-9) = 1; (V3) fails at 2; dim SQ 4, dim {o = 0} 2
+  rank of the projection to place i (dim Hom >= 2 only), SQ / {o = 0}: i=2: 1 / 1 of 2, i=3: 2 / 2 of 4, i=8: 1 / 1 of 2, i=12: 1 / 1 of 2
+  o = 0    20 draws: SQ yes 20, OB yes 20, RET yes 20, all three yes 20; non-natural >= 19 (place 3)  (75 s)
+  SQ only  20 draws: SQ yes 20, OB yes 0, RET yes 20, all three yes 0; non-natural >= 19 (place 3)  (111 s)
+  free     20 draws: SQ yes 0, OB yes 0, RET yes 20, all three yes 0; non-natural >= 19 (place 2)  (145 s)
+00334403330 F_32003 T = nu^5[-6] -> id, RET with (7,8): dim HH^6(nu^-5) = 1; (V3) fails at 2; dim SQ 6, dim {o = 0} 3
+  rank of the projection to place i (dim Hom >= 2 only), SQ / {o = 0}: i=2: 1 / 1 of 2, i=3: 2 / 2 of 4
+  o = 0    20 draws: SQ yes 20, OB yes 20, RET yes 20, all three yes 20; non-natural >= 19 (place 3)  (25 s)
+  SQ only  20 draws: SQ yes 20, OB yes 0, RET yes 20, all three yes 0; non-natural >= 19 (place 3)  (50 s)
+  free     20 draws: SQ yes 0, OB yes 0, RET yes 20, all three yes 0; non-natural >= 19 (place 2)  (76 s)
+00334403330 F_32003 T = nu^7[-8] -> id, RET with (5,6): dim HH^8(nu^-7) = 1; (V3) fails at 3; dim SQ 4, dim {o = 0} 2
+  rank of the projection to place i (dim Hom >= 2 only), SQ / {o = 0}: i=2: 2 / 2 of 2, i=3: 3 / 2 of 4
+  o = 0    20 draws: SQ yes 20, OB yes 20, RET yes 20, all three yes 20; non-natural >= 19 (place 2)  (23 s)
+  SQ only  20 draws: SQ yes 20, OB yes 0, RET yes 20, all three yes 0; non-natural >= 19 (place 2)  (45 s)
+  free     20 draws: SQ yes 0, OB yes 0, RET yes 20, all three yes 0; non-natural >= 19 (place 2)  (72 s)
+0033440400 F_32003 T = nu^5[-6] -> id, RET with (9,10): dim HH^6(nu^-5) = 1; (V3) fails at 4; dim SQ 6, dim {o = 0} 3
+  rank of the projection to place i (dim Hom >= 2 only), SQ / {o = 0}: i=2: 1 / 1 of 3, i=3: 2 / 2 of 6, i=10: 1 / 1 of 2
+  o = 0    20 draws: SQ yes 20, OB yes 20, RET yes 20, all three yes 20; non-natural >= 19 (place 3)  (31 s)
+  SQ only  20 draws: SQ yes 20, OB yes 0, RET yes 20, all three yes 0; non-natural >= 19 (place 3)  (66 s)
+  free     20 draws: SQ yes 0, OB yes 0, RET yes 20, all three yes 0; non-natural >= 19 (place 2)  (95 s)
+0033440400 F_32003 T = nu^9[-10] -> id, RET with (5,6): dim HH^10(nu^-9) = 1; (V3) fails at 3; dim SQ 4, dim {o = 0} 2
+  rank of the projection to place i (dim Hom >= 2 only), SQ / {o = 0}: i=2: 2 / 2 of 2, i=3: 3 / 2 of 4
+  o = 0    20 draws: SQ yes 20, OB yes 20, RET yes 20, all three yes 20; non-natural >= 19 (place 2)  (50 s)
+  SQ only  20 draws: SQ yes 20, OB yes 0, RET yes 20, all three yes 0; non-natural >= 19 (place 2)  (97 s)
+  free     20 draws: SQ yes 0, OB yes 0, RET yes 20, all three yes 0; non-natural >= 19 (place 2)  (124 s)
+0044055000 F_32003 T = nu^5[-6] -> id, RET with (9,10): dim HH^6(nu^-5) = 1; (V3) fails at 3; dim SQ 6, dim {o = 0} 6
+  rank of the projection to place i (dim Hom >= 2 only), SQ / {o = 0}: i=2: 2 / 2 of 3, i=3: 3 / 3 of 6, i=8: 2 / 2 of 3, i=12: 3 / 3 of 3
+  o = 0    20 draws: SQ yes 20, OB yes 20, RET yes 20, all three yes 20; non-natural >= 19 (place 2)  (38 s)
+  SQ only  20 draws: SQ yes 20, OB yes 20, RET yes 20, all three yes 20; non-natural >= 19 (place 2)  (85 s)
+  free     20 draws: SQ yes 0, OB yes 0, RET yes 20, all three yes 0; non-natural >= 19 (place 2)  (107 s)
+0044055000 F_32003 T = nu^9[-10] -> id, RET with (5,6): dim HH^10(nu^-9) = 1; (V3) fails at 2; dim SQ 4, dim {o = 0} 2
+  rank of the projection to place i (dim Hom >= 2 only), SQ / {o = 0}: i=2: 1 / 1 of 2, i=3: 2 / 2 of 4, i=8: 1 / 1 of 2, i=12: 1 / 1 of 2
+  o = 0    20 draws: SQ yes 20, OB yes 20, RET yes 20, all three yes 20; non-natural >= 19 (place 3)  (79 s)
+  SQ only  20 draws: SQ yes 20, OB yes 0, RET yes 20, all three yes 0; non-natural >= 19 (place 3)  (117 s)
+  free     20 draws: SQ yes 0, OB yes 0, RET yes 20, all three yes 0; non-natural >= 19 (place 2)  (152 s)
